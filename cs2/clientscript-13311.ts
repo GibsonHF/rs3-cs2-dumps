@@ -183,11 +183,6 @@ function script13311(int0: number, int1: number, int2: number, int3: number): vo
             script13672(int0);
             break;
         }
-        case 32: {
-            script13313(int0, 0, script2244());
-            IF_SETONVARTRANSMIT(callback(script13312, -2147483645, int1, 8159, 1), int0);
-            break;
-        }
         case 33: {
             script13313(int0, 0, script12422(script12377(varbitplayer_42027, 0, 16), 16, 65536));
             IF_SETONVARTRANSMIT(callback(script3973, -2147483645, int1, 8154, 1), int0);

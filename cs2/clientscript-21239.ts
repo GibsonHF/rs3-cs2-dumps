@@ -13,7 +13,7 @@ function script21239(): void {
         script21238();
         stack(6);
         stack(-1);
-        unk11849();
+        unk11677();
         string0 = ``;
         int2 = (int2 + 1);
     };

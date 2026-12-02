@@ -1,5 +1,14 @@
 //
 function script7083(int0: number): number {
+    if ((int0 == 14539)) {
+        return varbitplayer_5941;
+    };
+    if ((struct_getparam(int0, 8841) == 1)) {
+        if (((varbitplayer_5941 == 1) && (varbitplayer_36831 == (struct_getparam(int0, 7395) + 1)))) {
+            return 1;
+        };
+        return 0;
+    };
     switch (int0) {
         case 14541:
         case 14542:

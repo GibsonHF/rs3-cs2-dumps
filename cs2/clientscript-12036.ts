@@ -33,7 +33,7 @@ function script12036(int0: number, int1: number, string0: string): void {
     } else {
         return;
     };
-    var int3 = 5;
+    var int3 = 0;
     var int4 = IGNORE_COUNT();
     var int5 = 0;
     var int6 = script12023(int0);

@@ -42,6 +42,12 @@ function script14090(int0: number): number {
             };
             return 34963 as obj;
         }
+        case 32644: {
+            if ((varbitplayer_14864 == 1)) {
+                return 11749 as obj;
+            };
+            return 32644 as obj;
+        }
         case 16295: {
             switch (varbitplayer_3008) {
                 case 1: {
@@ -119,10 +125,8 @@ function script14090(int0: number): number {
             break;
         }
         case 47718: {
-            switch (varbitplayer_43690) {
-                case 0: {
-                    return 47718 as obj;
-                }
+            if ((varbitplayer_43690 == 1)) {
+                return 47718 as obj;
             };
             break;
         }

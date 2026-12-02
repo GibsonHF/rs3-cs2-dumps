@@ -8084,9 +8084,6 @@ function script13281(int0: number): number {
             if ((varbitplayer_21067 == 1)) {
                 int7 = SETBIT(int7, 11);
             };
-            if ((varbitplayer_21069 == 1)) {
-                int7 = SETBIT(int7, 12);
-            };
             if ((varbitplayer_28747 == 1)) {
                 int7 = SETBIT(int7, 13);
                 int7 = SETBIT(int7, 14);
@@ -8609,6 +8606,7 @@ function script13281(int0: number): number {
         case 3899:
         case 3900:
         case 3901:
+        case 4622:
         case 3902:
         case 3903:
         case 3904:

@@ -20,7 +20,7 @@ function script21143(): void {
             stack(-2147483646);
             stack("ii");
             stack(103940099);
-            unk11656();
+            unk11599();
             if ((int2 == 1)) {
                 stack(21182);
                 stack(103940106);

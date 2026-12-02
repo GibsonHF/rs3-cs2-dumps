@@ -46,7 +46,7 @@ function script5662(int0: number, int1: number): void {
     var int8 = 0;
     var int9 = 0;
     var string1 = "0";
-    if ((IF_GETHIDE(comp(1477, 641)) == false)) {  // toplevel_v2:xp_popup_text_window_content
+    if ((IF_GETHIDE(comp(1477, 663)) == false)) {  // toplevel_v2:calendar_window_background
         if ((varplayer_95 > 0)) {
             if (((int7 == 0) || (int2 > 1))) {
                 int9 = MODULO(varplayer_95, 10);
@@ -65,7 +65,7 @@ function script5662(int0: number, int1: number): void {
                 string0 = `( bonus)`;
             };
         };
-        CC_CREATE(comp(1477, 642), 4, IF_GETNEXTSUBID(comp(1477, 642)));  // toplevel_v2:hud_window
+        CC_CREATE(comp(1477, 664), 4, IF_GETNEXTSUBID(comp(1477, 664)));  // toplevel_v2:calendar_window_content
         if ((int7 != 0)) {
             if ((int2 == 1)) {
                 if ((int7 == 1)) {
@@ -82,12 +82,12 @@ function script5662(int0: number, int1: number): void {
         CC_SETONTIMER(callback(script5657, -2147483645, CC_GETID(), 0));
         CC_SETSIZE(200, 25, 0, 0);
         CC_SETTEXTFONT(212 as fontmetrics);
-        CC_SETCOLOUR(16101953);
+        CC_SETCOLOUR(15777401);
         CC_SETTEXTSHADOW(true);
         CC_SETTEXTALIGN(1, 1, 0);
         CC_SETPOSITION(0, 0, 1, 2);
     } else {
-        CC_DELETEALL(comp(1477, 642));  // toplevel_v2:hud_window
+        CC_DELETEALL(comp(1477, 664));  // toplevel_v2:calendar_window_content
     };
     if ((int1 == 1)) {
         script5653();

@@ -1,7 +1,7 @@
 //
 function script10444(): void {
-    var int0 = comp(1477, 905);  // toplevel_v2:dropdown_border
-    var int1 = comp(1477, 910);  // toplevel_v2:dropdown_blocking
+    var int0 = comp(1477, 938);
+    var int1 = comp(1477, 943);
     switch (IF_GETTOP()) {
         case 906: {
             int0 = comp(906, 159);  // lobbyscreen:dropdown_panel
@@ -9,13 +9,13 @@ function script10444(): void {
             break;
         }
         case 744: {
-            int0 = comp(744, 363);  // loginscreen:com_363
-            int1 = comp(744, 368);  // loginscreen:32bit_warning_okay
+            int0 = comp(744, 364);  // loginscreen:popup_content_layer_8
+            int1 = comp(744, 369);  // loginscreen:32bit_warning_border
             break;
         }
         default: {
-            int0 = comp(1477, 905);  // toplevel_v2:dropdown_border
-            int1 = comp(1477, 910);  // toplevel_v2:dropdown_blocking
+            int0 = comp(1477, 938);
+            int1 = comp(1477, 943);
             break;
         }
     };

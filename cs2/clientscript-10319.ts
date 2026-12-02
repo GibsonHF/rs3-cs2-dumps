@@ -33,7 +33,7 @@ function script10319(int0: number): void {
         CC_DELETEALL(int1);
         CC_DELETEALL(int2);
         CC_DELETEALL(int3);
-        script10629(int1, IF_GETNEXTSUBID(int1), IF_GETWIDTH(int1), IF_GETHEIGHT(int1), 0, 0, "You are not currently in a group.", 16777215, 28, 1, 1, 13, 0);
+        script10629(int1, IF_GETNEXTSUBID(int1), IF_GETWIDTH(int1), IF_GETHEIGHT(int1), 0, 0, "You are not currently in a group.<br><br>Once in a group, you can talk by starting your chat with ////.", 16777215, 27, 1, 1, 13, 0);
     };
     return;
 }

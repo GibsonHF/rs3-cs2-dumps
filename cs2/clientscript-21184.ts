@@ -26,7 +26,7 @@ function script21184(): void {
     };
     var int5 = 0;
     var int6 = 0;
-    unk12223();
+    unk11877();
     [int6, int5] = [];
     stack(int6);
     stack(int5);
@@ -45,10 +45,10 @@ function script21184(): void {
     var int9 = -1;
     while ((int7 < int5)) {
         stack(int7);
-        unk12174();
+        unk11315();
         int9 = [];
         stack(int9);
-        unk11541();
+        unk11777();
         if (BRANCH_EQUALS(0)) {
             script14391(int0, int7, 0, int8, 0, 0, 0, 72, 1, 0);
             cc_setparam(9501, int9);

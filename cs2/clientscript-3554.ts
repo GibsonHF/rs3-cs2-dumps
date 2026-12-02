@@ -8,11 +8,17 @@ function script3554(int0: number): number {
     if (((int1 == 0) && (int2 == 0))) {
         return 1;
     };
-    if (((int1 == 1) && (PLAYERMEMBER() == true))) {
-        return 0;
+    if ((int1 == 1)) {
+        script1930();
+        if (BRANCH_EQUALS(1)) {
+            return 0;
+        };
     };
-    if (((int2 == 1) && (PLAYERMEMBER() == false))) {
-        return 0;
+    if ((int2 == 1)) {
+        script1930();
+        if (BRANCH_EQUALS(0)) {
+            return 0;
+        };
     };
     return 1;
 }

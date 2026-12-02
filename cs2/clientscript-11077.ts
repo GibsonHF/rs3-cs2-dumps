@@ -37,9 +37,6 @@ function script11077(int0: number): number {
         case 28501: {
             return varbitplayer_1895;
         }
-        case 24189: {
-            return SCALE(varplayer_6500, MAX(1, script2915()), 100);
-        }
         case 35799: {
             return varbitplayer_28719;
         }

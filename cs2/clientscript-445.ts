@@ -57,6 +57,42 @@ function script445(int0: number, int1: number): void {
             varbitplayer_62195 = int1;
             break;
         }
+        case 14: {
+            varbitplayer_14865 = int1;
+            break;
+        }
+        case 15: {
+            varbitplayer_14866 = int1;
+            break;
+        }
+        case 16: {
+            varbitplayer_14867 = int1;
+            break;
+        }
+        case 17: {
+            varbitplayer_14868 = int1;
+            break;
+        }
+        case 18: {
+            varbitplayer_14869 = int1;
+            break;
+        }
+        case 19: {
+            varbitplayer_14870 = int1;
+            break;
+        }
+        case 20: {
+            varbitplayer_14871 = int1;
+            break;
+        }
+        case 21: {
+            varbitplayer_14872 = int1;
+            break;
+        }
+        case 22: {
+            varbitplayer_14873 = int1;
+            break;
+        }
         case 100: {
             varclient_4270 = int1;
             break;

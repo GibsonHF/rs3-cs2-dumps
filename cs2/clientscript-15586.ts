@@ -45,7 +45,8 @@ function script15586(): void {
     IF_SETCOLOUR(int0, comp(798, 94));  // game_mode_selection:group_ironman_point_text_4
     IF_SETGRAPHIC(int2, comp(798, 93));  // game_mode_selection:group_ironman_point_bullet_4
     switch (varbitplayer_25406) {
-        case 0: {
+        case 0:
+        case 6: {
             script13992(52297741, -1, 28547, 1);
             IF_SETGRAPHIC(34545 as graphic, comp(798, 14));  // game_mode_selection:bg_standard_image
             IF_SETCOLOUR(int1, comp(798, 16));  // game_mode_selection:text_standard

@@ -33,7 +33,7 @@ function script2470(int0: number, int1: number, string0: string): void {
     } else {
         return;
     };
-    var int3 = 5;
+    var int3 = 0;
     var int4 = FRIEND_COUNT();
     var int5 = 0;
     var int6 = script2968(int0);
@@ -45,7 +45,7 @@ function script2470(int0: number, int1: number, string0: string): void {
     var int12 = 0;
     var int13 = script6431();
     var int14 = (4 + enum_getvalue(25, 0, 8549, 26));
-    var int15 = 1;
+    var int15 = 2;
     if ((int13 == 1)) {
         int14 = (10 + enum_getvalue(25, 0, 8549, 32));
         int15 = 5;
@@ -98,11 +98,11 @@ function script2470(int0: number, int1: number, string0: string): void {
         IF_SETSCROLLPOS(0, 0, int6);
     };
     if ((int3 > IF_GETHEIGHT(int6))) {
-        IF_SETSIZE(16, 60, 1, 1, int6);
+        IF_SETSIZE(16, 64, 1, 1, int6);
         IF_SETSCROLLSIZE(0, int3, int6);
         script7791(int7, int6);
     } else {
-        IF_SETSIZE(0, 60, 1, 1, int6);
+        IF_SETSIZE(0, 64, 1, 1, int6);
         IF_SETSCROLLPOS(0, 0, int6);
         IF_SETSCROLLSIZE(0, 0, int6);
         CC_DELETEALL(int7);

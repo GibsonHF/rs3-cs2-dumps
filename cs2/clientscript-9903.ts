@@ -33,10 +33,12 @@ function script9903(): void {
         IF_SETHIDE(false, comp(1465, 24));  // toplevel_v2_minimap:minimap_circle_move_layer
         IF_SETHIDE(true, comp(1465, 1));  // toplevel_v2_minimap:minimap_hud_nis
         IF_SETHIDE(false, comp(1465, 7));  // toplevel_v2_minimap:minimap_hud_legacy
+        stack(varbitplayer_62462);
+        script21740();
         IF_SETHIDE(true, comp(1465, 2));  // toplevel_v2_minimap:minimap_graphic_footer
         IF_SETSIZE(220, 220, 0, 0, comp(1465, 0));  // toplevel_v2_minimap:minimap
         IF_SETPOSITION(6, 6, 2, 0, comp(1465, 0));  // toplevel_v2_minimap:minimap
-        IF_SETPOSITION(184, 14, 2, 0, comp(1919, 0));  // toplevel_v2_compass:compass_layer
+        IF_SETPOSITION(185, 13, 2, 0, comp(1919, 0));  // toplevel_v2_compass:compass_layer
         IF_SETPOSITION(182, 11, 2, 0, comp(1465, 12));  // toplevel_v2_minimap:compass_layer
         if (((varplayer_12314 > 0) && (varbitplayer_27169 == 1))) {
             IF_SETPOSITION(206, 55, 2, 0, comp(1465, 9));  // toplevel_v2_minimap:league_button
@@ -151,5 +153,6 @@ function script9903(): void {
         IF_SETHIDE(int0, comp(1465, 6));  // toplevel_v2_minimap:graphic_botright
         script8705(1004);
     };
+    script21807();
     return;
 }

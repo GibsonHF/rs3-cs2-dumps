@@ -1,7 +1,7 @@
 //
 function script21209(): void {
     stack(int2);
-    unk11541();
+    unk11777();
     if (BRANCH_EQUALS(1)) {
         stack(0);
         return;
@@ -24,7 +24,7 @@ function script21209(): void {
     stack(int2);
     stack(3);
     stack(-1);
-    unk11539();
+    unk11899();
     var int6 = script734();
     var string5 = "Enabled";
     if ((int6 == 0)) {
@@ -73,12 +73,12 @@ function script21209(): void {
         stack(-2147483647);
         stack(-2147483646);
         stack("iiiii");
-        unk11208();
+        unk11896();
         stack(int11);
         script21130();
         script7918(4, 0, 0, 1, 112, 63, 0, 0, -1);
         stack(string3);
-        unk11564();
+        unk11784();
         stack(int8);
         script21130();
         script10485(120, 4, 0, 0, 300, 18, 0, 0, 17514, string0);
@@ -165,7 +165,7 @@ function script21209(): void {
                 stack(int2);
                 stack(26);
                 stack(-1);
-                unk11539();
+                unk11899();
                 if (BRANCH_EQUALS(0)) {
                     script7872(0, 1, 0, 0);
                     CC_SETONMOUSEREPEAT(callback(script8799, string7, -2147483645, -2147483643));

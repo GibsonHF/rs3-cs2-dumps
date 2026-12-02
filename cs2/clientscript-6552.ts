@@ -12,5 +12,8 @@ function script6552(int0: number): number {
     if ((enum_getreversecount(33, 8842 as cs2enum, int0) != 0)) {
         return 1;
     };
+    if ((enum_getreversecount(33, 14535 as cs2enum, int0) != 0)) {
+        return 1;
+    };
     return 0;
 }

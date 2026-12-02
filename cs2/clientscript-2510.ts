@@ -7,46 +7,20 @@ function script2510(int0: number, int1: number): [number, number] {
     };
     script20387();
     if ((DB_GETFIELDCOUNT(int3, 127024) == 0)) {
-        switch (dbrow_getfield(int3, 127040, 0)) {
-            case 1: {
-                if ((varbitplayer_38842 == 1)) {
-                    return script2511();
-                };
-                break;
-            }
-            case 2: {
-                if ((varbitplayer_38842 == 0)) {
-                    return script2511();
-                };
-                break;
-            }
-            case 4: {
-                if ((CLIENTTYPE() != 8)) {
-                    return script2511();
-                };
-                break;
-            }
-            case 3: {
-                if ((PLATFORMTYPE() != 1)) {
-                    return script2511();
-                };
-                break;
-            }
-            case 5: {
-                if ((script19316() == 0)) {
-                    return script2511();
-                };
-                break;
-            }
-            case 6: {
-                if ((varplayer_12314 <= 0)) {
-                    return script2511();
-                };
-                break;
-            }
+        if ((script18934(int3) == 0)) {
+            return script2511();
         };
         return [script2512(int2, int3, int0), int1];
     };
-    int3 = dbrow_getfield(int3, 127024, 0);
-    return [int1, enum_getreverseindex(74, 0, 14569 as cs2enum, int3, 0)];
+    var int4 = 0;
+    var int5 = DB_GETFIELDCOUNT(int3, 127024);
+    var int6 = -1;
+    while ((int4 < int5)) {
+        int6 = dbrow_getfield(int3, 127024, int4);
+        if ((script18934(int6) == 1)) {
+            return [int1, enum_getreverseindex(74, 0, 14569 as cs2enum, int6, 0)];
+        };
+        int4 = (int4 + 1);
+    };
+    return script2511();
 }

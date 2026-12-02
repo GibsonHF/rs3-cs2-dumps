@@ -1,6 +1,6 @@
 //
 function script12013(int0: number, int1: number, int2: number): void {
-    var string0 = "Your prayer points, which are needed to keep prayers active.<br>You can restore these by praying at an altar<br>or by drinking a prayer restore potion.";
+    var string0 = "Your prayer points, which are needed to keep prayers active.<br>You can restore these by praying at an altar or by drinking a prayer restore potion.";
     var string1 = "";
     if ((varbitplayer_45116 == 1)) {
         switch (varbitplayer_16789) {

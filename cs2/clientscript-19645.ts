@@ -1,6 +1,10 @@
 //
 function script19645(): void {
-    IF_SETHIDE(true, comp(641, 30));  // xmas2019_advent:preview_layer
-    script19649(0, 0);
+    var int1 = dbrow_getfield(int0, 1613952, 0);
+    if (((int1 != -1 as dbrow) && (DB_GETROWTABLE(int1) == 393))) {
+        stack(int1);
+        return;
+    };
+    stack(-1);
     return;
 }

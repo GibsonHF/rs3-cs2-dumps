@@ -1,13 +1,26 @@
 //
 function script14437(int0: number, int1: number): number {
-    if ((int1 == 0)) {
-        if ((script13621(int0) == 0)) {
-            return 0;
-        };
-    } else if ((script13793(int0) == 0)) {
+    if (((int1 == 2) && (varbitplayer_42064 == 0))) {
         return 0;
     };
+    switch (int1) {
+        case 1: {
+            if ((script13793(int0) == 0)) {
+                return 0;
+            };
+            break;
+        }
+        default: {
+            if ((script13621(int0) == 0)) {
+                return 0;
+            };
+            break;
+        }
+    };
     switch (varclient_4741) {
+        case 6: {
+            return enum_hasoutput(33, 14535 as cs2enum, int0);
+        }
         case 1: {
             if ((item_getparam(int0, 4901) == 1)) {
                 return 1;

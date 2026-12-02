@@ -6,13 +6,13 @@ function script9048(int0: number): void {
         script7997();
     };
     script1306(int0, 0);
-    IF_SETHIDE(int0, comp(1477, 578));  // toplevel_v2:combat_mode_icon_window
-    IF_SETHIDE(int0, comp(1477, 797));  // toplevel_v2:context_sub_menu_layer
-    IF_SETHIDE(int0, comp(1477, 828));  // toplevel_v2:fixed_overlay_windows
-    IF_SETHIDE(int0, comp(1477, 896));  // toplevel_v2:hover_text_listener
-    IF_SETHIDE(int0, comp(1477, 923));  // toplevel_v2:tooltips_ragdoll_bounding_layer
-    IF_SETHIDE(int0, comp(1477, 817));  // toplevel_v2:escape_menu
-    IF_SETHIDE(int0, comp(1477, 891));  // toplevel_v2:confirm_save_popup_layer
-    IF_SETHIDE(int0, comp(1477, 610));  // toplevel_v2:maindebug_window_border
+    IF_SETHIDE(int0, comp(1477, 600));  // toplevel_v2:com_target_window_content
+    IF_SETHIDE(int0, comp(1477, 830));  // toplevel_v2:state_change_notifications
+    IF_SETHIDE(int0, comp(1477, 861));  // toplevel_v2:flash_white_5
+    IF_SETHIDE(int0, comp(1477, 929));
+    IF_SETHIDE(int0, comp(1477, 956));
+    IF_SETHIDE(int0, comp(1477, 850));  // toplevel_v2:if_highlight_3
+    IF_SETHIDE(int0, comp(1477, 924));
+    IF_SETHIDE(int0, comp(1477, 632));  // toplevel_v2:task_hintarrow
     return;
 }

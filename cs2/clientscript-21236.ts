@@ -3,7 +3,7 @@ function script21236(): void {
     stack(int0);
     stack(150);
     stack(-1);
-    unk11539();
+    unk11899();
     var int1 = [];
     stack(int0);
     script21233();
@@ -16,7 +16,7 @@ function script21236(): void {
         stack(int0);
         stack(152);
         stack(int3);
-        unk11539();
+        unk11899();
         int5 = [];
         stack(int0);
         stack(int5);

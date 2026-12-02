@@ -7,6 +7,7 @@ function script15748(string0: string): void {
     };
     if ((dbrow_getfield(int0, 500048, 0) == 1)) {
         varclient_6911 = 1;
+        varclient_8608 = true;
     };
     switch (int0) {
         case 3916: {
@@ -117,6 +118,12 @@ function script15748(string0: string): void {
         case 17081:
         case 17082: {
             varclient_8340 = 1;
+            break;
+        }
+        case 2014:
+        case 2015:
+        case 2016: {
+            varclient_8609 = 1;
             break;
         }
     };

@@ -223,6 +223,26 @@ function script15322(int0: number): [number, number] {
             int2 = 4;
             break;
         }
+        case 5184: {
+            int1 = varbitplayer_62542;
+            int2 = 1000;
+            break;
+        }
+        case 5200: {
+            int1 = varbitplayer_62535;
+            int2 = 10;
+            break;
+        }
+        case 5202: {
+            int1 = varbitplayer_62537;
+            int2 = 10;
+            break;
+        }
+        case 5152: {
+            int1 = varbitplayer_62529;
+            int2 = 5;
+            break;
+        }
     };
     if ((int1 > int2)) {
         int1 = int2;

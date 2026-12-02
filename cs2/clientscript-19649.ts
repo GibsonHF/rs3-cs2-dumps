@@ -1,42 +1,97 @@
 //
 function script19649(int0: number, int1: number): number {
-    var int2 = 13333 as graphic;
-    var int3 = true;
-    if ((int1 == 1)) {
-        if ((varbitplayer_45588 >= 15)) {
-            int2 = 13332 as graphic;
-            if ((int0 == 1)) {
-                if ((varbitplayer_56778 == 1)) {
-                    int3 = false;
-                } else if (((int0 == 0) && (varbitplayer_56777 == 1))) {
-                    int3 = false;
+    if ((varbitplayer_44834 == int0)) {
+        if ((varbitplayer_44835 == int1)) {
+            return 1;
+        } else if ((varbitplayer_44836 == int0)) {
+            if ((varbitplayer_44837 == int1)) {
+                return 1;
+            } else if ((varbitplayer_44838 == int0)) {
+                if ((varbitplayer_44839 == int1)) {
+                    return 1;
+                } else if ((varbitplayer_44840 == int0)) {
+                    if ((varbitplayer_44841 == int1)) {
+                        return 1;
+                    } else if (((varbitplayer_44842 == int0) && (varbitplayer_44843 == int1))) {
+                        return 1;
+                    };
+                } else if (((varbitplayer_44842 == int0) && (varbitplayer_44843 == int1))) {
+                    return 1;
                 };
-            } else if (((int0 == 0) && (varbitplayer_56777 == 1))) {
-                int3 = false;
+            } else if ((varbitplayer_44840 == int0)) {
+                if ((varbitplayer_44841 == int1)) {
+                    return 1;
+                } else if (((varbitplayer_44842 == int0) && (varbitplayer_44843 == int1))) {
+                    return 1;
+                };
+            } else if (((varbitplayer_44842 == int0) && (varbitplayer_44843 == int1))) {
+                return 1;
             };
-        } else {
-            int2 = 19187 as graphic;
-        };
-    } else if ((varbitplayer_45588 >= 15)) {
-        int2 = 13331 as graphic;
-        if ((int0 == 1)) {
-            if ((varbitplayer_56778 == 1)) {
-                int3 = false;
-            } else if (((int0 == 0) && (varbitplayer_56777 == 1))) {
-                int3 = false;
+        } else if ((varbitplayer_44838 == int0)) {
+            if ((varbitplayer_44839 == int1)) {
+                return 1;
+            } else if ((varbitplayer_44840 == int0)) {
+                if ((varbitplayer_44841 == int1)) {
+                    return 1;
+                } else if (((varbitplayer_44842 == int0) && (varbitplayer_44843 == int1))) {
+                    return 1;
+                };
+            } else if (((varbitplayer_44842 == int0) && (varbitplayer_44843 == int1))) {
+                return 1;
             };
-        } else if (((int0 == 0) && (varbitplayer_56777 == 1))) {
-            int3 = false;
+        } else if ((varbitplayer_44840 == int0)) {
+            if ((varbitplayer_44841 == int1)) {
+                return 1;
+            } else if (((varbitplayer_44842 == int0) && (varbitplayer_44843 == int1))) {
+                return 1;
+            };
+        } else if (((varbitplayer_44842 == int0) && (varbitplayer_44843 == int1))) {
+            return 1;
         };
-    } else {
-        int2 = 13333 as graphic;
+    } else if ((varbitplayer_44836 == int0)) {
+        if ((varbitplayer_44837 == int1)) {
+            return 1;
+        } else if ((varbitplayer_44838 == int0)) {
+            if ((varbitplayer_44839 == int1)) {
+                return 1;
+            } else if ((varbitplayer_44840 == int0)) {
+                if ((varbitplayer_44841 == int1)) {
+                    return 1;
+                } else if (((varbitplayer_44842 == int0) && (varbitplayer_44843 == int1))) {
+                    return 1;
+                };
+            } else if (((varbitplayer_44842 == int0) && (varbitplayer_44843 == int1))) {
+                return 1;
+            };
+        } else if ((varbitplayer_44840 == int0)) {
+            if ((varbitplayer_44841 == int1)) {
+                return 1;
+            } else if (((varbitplayer_44842 == int0) && (varbitplayer_44843 == int1))) {
+                return 1;
+            };
+        } else if (((varbitplayer_44842 == int0) && (varbitplayer_44843 == int1))) {
+            return 1;
+        };
+    } else if ((varbitplayer_44838 == int0)) {
+        if ((varbitplayer_44839 == int1)) {
+            return 1;
+        } else if ((varbitplayer_44840 == int0)) {
+            if ((varbitplayer_44841 == int1)) {
+                return 1;
+            } else if (((varbitplayer_44842 == int0) && (varbitplayer_44843 == int1))) {
+                return 1;
+            };
+        } else if (((varbitplayer_44842 == int0) && (varbitplayer_44843 == int1))) {
+            return 1;
+        };
+    } else if ((varbitplayer_44840 == int0)) {
+        if ((varbitplayer_44841 == int1)) {
+            return 1;
+        } else if (((varbitplayer_44842 == int0) && (varbitplayer_44843 == int1))) {
+            return 1;
+        };
+    } else if (((varbitplayer_44842 == int0) && (varbitplayer_44843 == int1))) {
+        return 1;
     };
-    if ((int0 == 1)) {
-        IF_SETGRAPHIC(int2, comp(641, 15));  // xmas2019_advent:progress_members_present
-        IF_SETHIDE(int3, comp(641, 19));  // xmas2019_advent:progress_members_tick
-    } else {
-        IF_SETGRAPHIC(int2, comp(641, 14));  // xmas2019_advent:progress_f2p_present
-        IF_SETHIDE(int3, comp(641, 18));  // xmas2019_advent:progress_f2p_tick
-    };
-    return -1;
+    return 0;
 }

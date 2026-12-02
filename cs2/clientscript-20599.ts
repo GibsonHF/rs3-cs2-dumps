@@ -1,6 +1,9 @@
 //
 function script20599(int0: number, int1: number, int2: number, int3: number): void {
     IF_SETHIDE(true, int1);
+    if ((dbrow_getfield(int0, 1417568, 0) == 1)) {
+        return;
+    };
     var int4 = dbrow_getfield(int0, 1417360, 0);
     var int5 = -1 as graphic;
     var int6 = -1;

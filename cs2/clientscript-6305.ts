@@ -120,11 +120,7 @@ function script6305(int0: number, string0: string): [number, number, string] {
                 }
             };
         } else if ((TESTBIT(int1, 8) == 1)) {
-            string0 = `${string0}<br>Veterans world.`;
-        } else if ((TESTBIT(int1, 18) == 1)) {
-            string0 = `${string0}<br>High level only (2000).`;
-        } else if ((TESTBIT(int1, 19) == 1)) {
-            string0 = `${string0}<br>High level only (2600).`;
+            string0 = `${string0}<br>Speedrunning world.`;
         };
         if ((TESTBIT(int1, 22) == 1)) {
             string0 = `${string0}<br>Classic Combat Mode only.`;

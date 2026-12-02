@@ -8,8 +8,8 @@ function script10075(): number {
             break;
         }
         default: {
-            return 96797595;
+            return 96797628;
         }
     };
-    return 48759156;
+    return 48759157;
 }

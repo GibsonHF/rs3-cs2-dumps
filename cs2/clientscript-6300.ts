@@ -54,12 +54,12 @@ function script6300(int0: number): [number, number] {
                 };
                 int8 = (int8 + 1);
             };
-            if (((int1 < 0) || (int2 <= 0))) {
+            if (((int1 < 0) || (int2 < 0))) {
                 return [-1, -1];
             };
             return [int1, int2];
         };
-        if (((int1 < 0) || (int2 <= 0))) {
+        if (((int1 < 0) || (int2 < 0))) {
             return [-1, -1];
         };
         return [int1, int2];
@@ -89,12 +89,12 @@ function script6300(int0: number): [number, number] {
             };
             int8 = (int8 + 1);
         };
-        if (((int1 < 0) || (int2 <= 0))) {
+        if (((int1 < 0) || (int2 < 0))) {
             return [-1, -1];
         };
         return [int1, int2];
     };
-    if (((int1 < 0) || (int2 <= 0))) {
+    if (((int1 < 0) || (int2 < 0))) {
         return [-1, -1];
     };
     return [int1, int2];

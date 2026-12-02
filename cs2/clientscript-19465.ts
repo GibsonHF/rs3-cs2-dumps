@@ -1,7 +1,7 @@
 //
 function script19465(): void {
-    var int0 = (IF_GETWIDTH(comp(1302, 51)) - 10);  // group_ironman_parent:rules_scrolling_right
-    CC_DELETEALL(comp(1302, 51));  // group_ironman_parent:rules_scrolling_right
+    var int0 = (IF_GETWIDTH(comp(1652, 9)) - 10);
+    CC_DELETEALL(comp(1652, 9));
     var int1 = 0;
     var int2 = ENUM_GETOUTPUTCOUNT(5975 as cs2enum);
     var int3 = 0;
@@ -13,7 +13,7 @@ function script19465(): void {
     while ((int1 < int2)) {
         int3 = enum_getvalue(0, 0, 5975 as cs2enum, int1);
         int8 = script19336(int3);
-        script15938(85327923, int3, 0, 0, int4, 0, 0, 0, 0, 1, 0);
+        script15938(108265481, int3, 0, 0, int4, 0, 0, 0, 0, 1, 0);
         int6 = script19466(int3, int8, enum_getvalue(0, 36, 5976 as cs2enum, int3));
         int5 = 0;
         if ((int8 == 0)) {
@@ -52,6 +52,6 @@ function script19465(): void {
         int4 = ((int4 + 10) + int5);
         int1 = (int1 + 1);
     };
-    script19620(85327924, 85327923, int4, -1, -1, 0, -1, -1);
+    script19620(108265482, 108265481, int4, -1, -1, 0, -1, -1);
     return;
 }

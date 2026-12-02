@@ -1,5 +1,11 @@
 //
 function script13177(): void {
+    script21784();
+    if (BRANCH_EQUALS(0)) {
+        stack(21785);
+        IF_SETONTIMER("", 120783111);
+        return;
+    };
     var int0 = -1;
     var int1 = -1;
     var int2 = -1;

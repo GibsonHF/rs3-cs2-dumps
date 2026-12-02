@@ -1,17 +1,17 @@
 //
 function script10442(): void {
-    var int0 = comp(1477, 905);  // toplevel_v2:dropdown_border
+    var int0 = comp(1477, 938);
     switch (IF_GETTOP()) {
         case 906: {
             int0 = comp(906, 159);  // lobbyscreen:dropdown_panel
             break;
         }
         case 744: {
-            int0 = comp(744, 363);  // loginscreen:com_363
+            int0 = comp(744, 364);  // loginscreen:popup_content_layer_8
             break;
         }
         default: {
-            int0 = comp(1477, 905);  // toplevel_v2:dropdown_border
+            int0 = comp(1477, 938);
             break;
         }
     };

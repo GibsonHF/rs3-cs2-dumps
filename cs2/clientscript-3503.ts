@@ -11,7 +11,7 @@ function script3503(int0: number, int1: number, int2: number, int3: number, int4
     } else {
         int10 = (300 + int0);
         if ((varclient_1963 != 5)) {
-            int1 = (100 + int1);
+            int1 = (85 + int1);
         } else {
             int1 = (60 + int1);
         };

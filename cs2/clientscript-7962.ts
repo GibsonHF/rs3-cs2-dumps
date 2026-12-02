@@ -74,359 +74,353 @@ function script7962(): void {
             }
             case 3: {
                 int7 = 1;
-                int4 = varbitplayer_1915;
-                int5 = 14690;
-                break;
-            }
-            case 4: {
-                int7 = 1;
                 int4 = varbitplayer_1916;
                 int5 = 14710;
                 break;
             }
-            case 5: {
+            case 4: {
                 int7 = 1;
                 int4 = varbitplayer_1917;
                 int5 = 14711;
                 break;
             }
-            case 6: {
+            case 5: {
                 int7 = 1;
                 int4 = varbitplayer_1919;
                 int5 = 14713;
                 break;
             }
-            case 7: {
+            case 6: {
                 int7 = 1;
                 int4 = varbitplayer_1920;
                 int5 = 14714;
                 break;
             }
-            case 8: {
+            case 7: {
                 int7 = 1;
                 int4 = varbitplayer_1921;
                 int5 = 14716;
                 break;
             }
-            case 9: {
+            case 8: {
                 int7 = 0;
                 int4 = varbitplayer_1922;
                 int5 = 14717;
                 break;
             }
-            case 10: {
+            case 9: {
                 int7 = 1;
                 int4 = varbitplayer_1923;
                 int5 = 3636;
                 break;
             }
-            case 11: {
+            case 10: {
                 int7 = 1;
                 int4 = varbitplayer_1924;
                 int5 = 14719;
                 break;
             }
-            case 12: {
+            case 11: {
                 int7 = 1;
                 int4 = varbitplayer_1925;
                 int5 = 14720;
                 break;
             }
-            case 13: {
+            case 12: {
                 int7 = 1;
                 int4 = varbitplayer_1926;
                 int5 = 14721;
                 break;
             }
-            case 14: {
+            case 13: {
                 int7 = 0;
                 int4 = varbitplayer_1927;
                 int5 = 44244;
                 break;
             }
-            case 15: {
+            case 14: {
                 int7 = 1;
                 int4 = varbitplayer_1928;
                 int5 = script8247(14701);
                 break;
             }
-            case 16: {
+            case 15: {
                 int7 = 1;
                 int4 = varbitplayer_1929;
                 int5 = 14706;
                 break;
             }
-            case 17: {
+            case 16: {
                 int7 = 1;
                 int4 = varbitplayer_1930;
                 int5 = 14707;
                 break;
             }
-            case 18: {
+            case 17: {
                 int7 = 1;
                 int4 = varbitplayer_1931;
                 int5 = 14708;
                 break;
             }
-            case 19: {
+            case 18: {
                 int7 = 0;
                 int4 = varbitplayer_58053;
                 int5 = 51665;
                 break;
             }
-            case 20: {
+            case 19: {
                 int7 = 0;
                 int4 = varbitplayer_1933;
                 int5 = 14729;
                 break;
             }
-            case 21: {
+            case 20: {
                 int7 = 1;
                 int4 = varbitplayer_1934;
                 int5 = 14732;
                 break;
             }
-            case 22: {
+            case 21: {
                 int7 = 1;
                 int4 = varbitplayer_1935;
                 int5 = 14734;
                 break;
             }
-            case 23: {
+            case 22: {
                 int7 = 1;
                 int4 = varbitplayer_2036;
                 int5 = 14731;
                 break;
             }
-            case 24: {
+            case 23: {
                 int7 = 0;
                 int4 = varbitplayer_1936;
                 int5 = 14739;
                 string1 = "Reduces the target's chance to hit by 5%.";
                 break;
             }
-            case 25: {
+            case 24: {
                 int7 = 0;
                 int4 = varbitplayer_1937;
                 int5 = 14745;
                 string1 = "Reduces the target's damage dealt by 5%.";
                 break;
             }
-            case 26: {
+            case 25: {
                 int7 = 0;
                 int4 = varbitplayer_1938;
                 int5 = 14749;
                 string1 = "Increases the target's damage received by 5%.";
                 break;
             }
-            case 27: {
+            case 26: {
                 int7 = 0;
                 int4 = varbitplayer_1939;
                 int5 = 14784;
                 string1 = "Increases the target's damage received by 10%.";
                 break;
             }
-            case 28: {
+            case 27: {
                 int7 = 0;
                 int4 = varbitplayer_1940;
                 int5 = 14787;
                 string1 = "Reduces the target's damage dealt by 10%.";
                 break;
             }
-            case 29: {
+            case 28: {
                 int7 = 0;
                 int4 = varbitplayer_1941;
                 int5 = 14792;
                 string1 = "Reduces the target's chance to hit by 10%.";
                 break;
             }
-            case 30: {
+            case 29: {
                 int7 = 0;
                 int4 = varbitplayer_1943;
                 int5 = 14667;
                 break;
             }
-            case 31: {
+            case 30: {
                 int7 = 0;
                 int4 = varbitplayer_1944;
                 int5 = 14672;
                 break;
             }
-            case 32: {
+            case 31: {
                 int7 = 1;
                 int4 = varbitplayer_1945;
                 int5 = 14673;
                 break;
             }
-            case 33: {
+            case 32: {
                 int7 = 0;
                 int4 = varbitplayer_1946;
                 int5 = 14674;
                 break;
             }
-            case 34: {
+            case 33: {
                 int7 = 0;
                 int4 = varbitplayer_1918;
                 int5 = 14712;
                 break;
             }
-            case 35: {
+            case 34: {
                 int7 = 1;
                 int4 = varbitplayer_1947;
                 int5 = 14704;
                 break;
             }
-            case 36: {
+            case 35: {
                 int7 = 1;
                 int4 = varbitplayer_1948;
                 int5 = script8247(14684);
                 break;
             }
-            case 37: {
+            case 36: {
                 int7 = 1;
                 int4 = varbitplayer_1949;
                 int5 = 14666;
                 break;
             }
-            case 38: {
+            case 37: {
                 int7 = 1;
                 int4 = varbitplayer_1950;
                 int5 = 14670;
                 break;
             }
-            case 39: {
+            case 38: {
                 int7 = 0;
                 int4 = varbitplayer_1951;
                 int5 = 39030;
                 break;
             }
-            case 40: {
+            case 39: {
                 int7 = 0;
                 int4 = varbitplayer_1910;
                 int5 = 14883;
                 break;
             }
-            case 41: {
+            case 40: {
                 int7 = 1;
                 int4 = varbitplayer_1952;
                 int5 = 14691;
                 break;
             }
-            case 42: {
+            case 41: {
                 int7 = 1;
                 int4 = varbitplayer_1962;
                 int5 = 14572;
                 break;
             }
-            case 43: {
+            case 42: {
                 int7 = 1;
                 int4 = varbitplayer_1963;
                 int5 = 14573;
                 break;
             }
-            case 44: {
+            case 43: {
                 int7 = 1;
                 int4 = varbitplayer_1964;
                 int5 = 14575;
                 break;
             }
-            case 45: {
+            case 44: {
                 int7 = 1;
                 int4 = script7703(2);
                 int5 = 21176;
                 break;
             }
-            case 46: {
+            case 45: {
                 int7 = 1;
                 int4 = script7703(1);
                 int5 = 21177;
                 break;
             }
-            case 47: {
+            case 46: {
                 int7 = 1;
                 int4 = script7703(0);
                 int5 = 36801;
                 break;
             }
-            case 48: {
+            case 47: {
                 int7 = 1;
                 int4 = varbitplayer_1968;
                 int5 = 14580;
                 break;
             }
-            case 49: {
+            case 48: {
                 int7 = 1;
                 int4 = varbitplayer_1969;
                 int5 = 14581;
                 break;
             }
-            case 50: {
+            case 49: {
                 int7 = 1;
                 int4 = varbitplayer_1970;
                 int5 = 14582;
                 break;
             }
-            case 51: {
+            case 50: {
                 int7 = 1;
                 int4 = varbitplayer_1983;
                 int5 = 14579;
                 break;
             }
-            case 52: {
+            case 51: {
                 int7 = 1;
                 int4 = varbitplayer_1984;
                 int5 = 14568;
                 break;
             }
-            case 53: {
+            case 52: {
                 int7 = 1;
                 int4 = varbitplayer_1985;
                 int5 = 14569;
                 break;
             }
-            case 54: {
+            case 53: {
                 int7 = 1;
                 int4 = varbitplayer_1986;
                 int5 = 14574;
                 break;
             }
-            case 55: {
+            case 54: {
                 int7 = 1;
                 int4 = varbitplayer_1987;
                 int5 = 14570;
                 break;
             }
-            case 56: {
+            case 55: {
                 int7 = 1;
                 int4 = varbitplayer_1988;
                 int5 = 14571;
                 break;
             }
-            case 57: {
+            case 56: {
                 int7 = 1;
                 int4 = varbitplayer_2017;
                 int5 = 14608;
                 break;
             }
-            case 58: {
+            case 57: {
                 int7 = 1;
                 int4 = varbitplayer_1996;
                 int5 = 14609;
                 break;
             }
-            case 59: {
+            case 58: {
                 int7 = 1;
                 int4 = varbitplayer_1997;
                 int5 = 14610;
                 break;
             }
-            case 60: {
+            case 59: {
                 int7 = 1;
                 int4 = varbitplayer_1998;
                 int5 = 14583;
                 break;
             }
-            case 61: {
+            case 60: {
                 if (((((varbitplayer_1984 == 1) || (varbitplayer_1985 == 1)) || (varbitplayer_2017 == 1)) || (varbitplayer_34863 == 1))) {
                     int4 = 0;
                 } else if ((varbitplayer_2038 == 1)) {
@@ -462,7 +456,7 @@ function script7962(): void {
                 };
                 break;
             }
-            case 62: {
+            case 61: {
                 if ((((varbitplayer_1988 == 1) || (varbitplayer_1997 == 1)) || (varbitplayer_34864 == 1))) {
                     int4 = 0;
                 } else if ((varbitplayer_2042 == 1)) {
@@ -498,7 +492,7 @@ function script7962(): void {
                 };
                 break;
             }
-            case 63: {
+            case 62: {
                 if ((((varbitplayer_1987 == 1) || (varbitplayer_1996 == 1)) || (varbitplayer_34865 == 1))) {
                     int4 = 0;
                 } else if ((varbitplayer_2046 == 1)) {
@@ -534,7 +528,7 @@ function script7962(): void {
                 };
                 break;
             }
-            case 64: {
+            case 63: {
                 if (((((((((((varbitplayer_1984 == 1) || (varbitplayer_1985 == 1)) || (varbitplayer_1988 == 1)) || (varbitplayer_1987 == 1)) || (varbitplayer_2017 == 1)) || (varbitplayer_1997 == 1)) || (varbitplayer_1996 == 1)) || (varbitplayer_34865 == 1)) || (varbitplayer_34863 == 1)) || (varbitplayer_34864 == 1))) {
                     int4 = 0;
                 } else if ((varbitplayer_2050 == 1)) {
@@ -570,7 +564,7 @@ function script7962(): void {
                 };
                 break;
             }
-            case 65: {
+            case 64: {
                 if (((((varbitplayer_1984 == 1) || (varbitplayer_1985 == 1)) || (varbitplayer_2017 == 1)) || (varbitplayer_34863 == 1))) {
                     int4 = 0;
                 } else if ((varbitplayer_2040 == 1)) {
@@ -606,7 +600,7 @@ function script7962(): void {
                 };
                 break;
             }
-            case 66: {
+            case 65: {
                 if ((((varbitplayer_1988 == 1) || (varbitplayer_1997 == 1)) || (varbitplayer_34864 == 1))) {
                     int4 = 0;
                 } else if ((varbitplayer_2044 == 1)) {
@@ -642,7 +636,7 @@ function script7962(): void {
                 };
                 break;
             }
-            case 67: {
+            case 66: {
                 if ((((varbitplayer_1987 == 1) || (varbitplayer_1996 == 1)) || (varbitplayer_34865 == 1))) {
                     int4 = 0;
                 } else if ((varbitplayer_2048 == 1)) {
@@ -678,67 +672,67 @@ function script7962(): void {
                 };
                 break;
             }
-            case 68: {
+            case 67: {
                 int7 = 1;
                 int4 = varbitplayer_2002;
                 int5 = 14589;
                 break;
             }
-            case 69: {
+            case 68: {
                 int7 = 1;
                 int4 = varbitplayer_2003;
                 int5 = 14592;
                 break;
             }
-            case 70: {
+            case 69: {
                 int7 = 1;
                 int4 = varbitplayer_2004;
                 int5 = 14593;
                 break;
             }
-            case 71: {
+            case 70: {
                 int7 = 1;
                 int4 = script7703(7);
                 int5 = 36802;
                 break;
             }
-            case 72: {
+            case 71: {
                 int7 = 1;
                 int4 = script7703(6);
                 int5 = 36861;
                 break;
             }
-            case 73: {
+            case 72: {
                 int7 = 1;
                 int4 = script7703(5);
                 int5 = 36862;
                 break;
             }
-            case 74: {
+            case 73: {
                 int7 = 1;
                 int4 = varbitplayer_2013;
                 int5 = 14604;
                 break;
             }
-            case 75: {
+            case 74: {
                 int7 = 1;
                 int4 = varbitplayer_2014;
                 int5 = 14605;
                 break;
             }
-            case 76: {
+            case 75: {
                 int7 = 1;
                 int4 = script7703(4);
                 int5 = 14606;
                 break;
             }
-            case 77: {
+            case 76: {
                 int7 = 1;
                 int4 = script7703(3);
                 int5 = 14607;
                 break;
             }
-            case 78: {
+            case 77: {
                 if ((varbitplayer_2018 == 1)) {
                     int4 = 1;
                     int5 = 14885;
@@ -752,7 +746,7 @@ function script7962(): void {
                 };
                 break;
             }
-            case 79: {
+            case 78: {
                 if ((varbitplayer_2020 == 1)) {
                     int4 = 1;
                     int5 = 14887;
@@ -766,7 +760,7 @@ function script7962(): void {
                 };
                 break;
             }
-            case 80: {
+            case 79: {
                 if ((varbitplayer_2022 == 1)) {
                     int4 = 1;
                     int5 = 14889;
@@ -780,7 +774,7 @@ function script7962(): void {
                 };
                 break;
             }
-            case 81: {
+            case 80: {
                 if ((varbitplayer_2024 == 1)) {
                     int4 = 1;
                     int5 = 14891;
@@ -794,7 +788,7 @@ function script7962(): void {
                 };
                 break;
             }
-            case 82: {
+            case 81: {
                 if ((varbitplayer_2026 == 1)) {
                     int4 = 1;
                     int5 = 14895;
@@ -808,7 +802,7 @@ function script7962(): void {
                 };
                 break;
             }
-            case 83: {
+            case 82: {
                 if ((varbitplayer_2029 == 1)) {
                     int4 = 1;
                     int5 = 14898;
@@ -818,7 +812,7 @@ function script7962(): void {
                 };
                 break;
             }
-            case 84: {
+            case 83: {
                 if ((varbitplayer_2031 == 1)) {
                     int4 = 1;
                     int5 = 14894;
@@ -828,7 +822,7 @@ function script7962(): void {
                 };
                 break;
             }
-            case 85: {
+            case 84: {
                 if ((varbitplayer_2032 == 1)) {
                     int4 = 1;
                     int5 = 14899;
@@ -842,7 +836,7 @@ function script7962(): void {
                 };
                 break;
             }
-            case 86: {
+            case 85: {
                 if ((varbitplayer_2034 == 1)) {
                     int4 = 1;
                     int5 = 14903;
@@ -856,19 +850,19 @@ function script7962(): void {
                 };
                 break;
             }
-            case 87: {
+            case 86: {
                 int4 = varbitplayer_2037;
                 int5 = 14905;
                 int7 = 1;
                 break;
             }
-            case 88: {
+            case 87: {
                 int4 = varbitplayer_1911;
                 int5 = 14884;
                 int7 = 0;
                 break;
             }
-            case 89: {
+            case 88: {
                 int7 = 1;
                 int4 = 1;
                 switch (varbitplayer_2052) {
@@ -891,25 +885,25 @@ function script7962(): void {
                 };
                 break;
             }
-            case 90: {
+            case 89: {
                 int7 = 1;
                 int4 = varbitplayer_2054;
                 int5 = 14901;
                 break;
             }
-            case 91: {
+            case 90: {
                 int7 = 1;
                 int4 = varbitplayer_2055;
                 int5 = 14920;
                 break;
             }
-            case 92: {
+            case 91: {
                 int7 = 1;
                 int4 = varbitplayer_18549;
                 int5 = 19828;
                 break;
             }
-            case 93: {
+            case 92: {
                 if ((varbitplayer_20383 == 1)) {
                     int4 = 1;
                     int5 = 23129;
@@ -919,162 +913,162 @@ function script7962(): void {
                 };
                 break;
             }
-            case 94: {
+            case 93: {
                 int7 = 0;
                 int4 = varbitplayer_22458;
                 int5 = 28178;
                 break;
             }
-            case 95: {
+            case 94: {
                 int7 = 1;
                 int4 = varbitplayer_22457;
                 int5 = 28180;
                 break;
             }
-            case 96: {
+            case 95: {
                 int7 = 0;
                 int4 = varbitplayer_23303;
                 int5 = 24374;
                 break;
             }
-            case 97: {
+            case 96: {
                 [int7, int4, int5] = [1, varbitplayer_25842, 29605];
                 break;
             }
-            case 98: {
+            case 97: {
                 [int7, int4, int5] = [1, varbitplayer_25843, 29606];
                 break;
             }
-            case 99: {
+            case 98: {
                 [int7, int4, int5] = [1, varbitplayer_25844, 29607];
                 break;
             }
-            case 100: {
+            case 99: {
                 int7 = 1;
                 int4 = varbitplayer_26431;
                 int5 = 14865;
                 break;
             }
-            case 101: {
+            case 100: {
                 int7 = 0;
                 int4 = varbitplayer_28637;
                 int5 = 31986;
                 break;
             }
-            case 102: {
+            case 101: {
                 int7 = 0;
                 int4 = varbitplayer_28638;
                 int5 = 31985;
                 break;
             }
-            case 103: {
+            case 102: {
                 int7 = 0;
                 int4 = varbitplayer_28639;
                 int5 = 31982;
                 break;
             }
-            case 104: {
+            case 103: {
                 int7 = 0;
                 int4 = varbitplayer_29797;
                 int5 = 30956;
                 break;
             }
-            case 105: {
+            case 104: {
                 int7 = 1;
                 int4 = varbitplayer_32613;
                 int5 = 33650;
                 break;
             }
-            case 106: {
+            case 105: {
                 int7 = 1;
                 int4 = varbitplayer_32614;
                 int5 = 33658;
                 break;
             }
-            case 107: {
+            case 106: {
                 int7 = 1;
                 int4 = varbitplayer_34308;
                 int5 = 34984;
                 break;
             }
-            case 108: {
+            case 107: {
                 int7 = 1;
                 int4 = varbitplayer_34309;
                 int5 = 34985;
                 break;
             }
-            case 109: {
+            case 108: {
                 int7 = 0;
                 int4 = varbitplayer_34310;
                 int5 = 34986;
                 break;
             }
-            case 110: {
+            case 109: {
                 int7 = 1;
                 int4 = varbitplayer_34863;
                 int5 = 35360;
                 break;
             }
-            case 111: {
+            case 110: {
                 int7 = 1;
                 int4 = varbitplayer_34865;
                 int5 = 35362;
                 break;
             }
-            case 112: {
+            case 111: {
                 int7 = 1;
                 int4 = varbitplayer_34864;
                 int5 = 35361;
                 break;
             }
-            case 113: {
+            case 112: {
                 int7 = 0;
                 int4 = varbitplayer_35308;
                 int5 = 35798;
                 break;
             }
-            case 114: {
+            case 113: {
                 int7 = 0;
                 int4 = varbitplayer_35397;
                 int5 = 37401;
                 break;
             }
-            case 115: {
+            case 114: {
                 int7 = 0;
                 int4 = varbitplayer_35399;
                 int5 = 37403;
                 break;
             }
-            case 116: {
+            case 115: {
                 int7 = 0;
                 int4 = varbitplayer_35398;
                 int5 = 37402;
                 break;
             }
-            case 117: {
+            case 116: {
                 [int7, int4, int5] = [0, MIN(1, varbitplayer_55117), 1489];
                 string1 = `Total damage applied: <col=ffffff>${TOSTRING_LOCALISED(varplayer_11614, 1)}</col>.`;
                 break;
             }
-            case 118: {
+            case 117: {
                 int7 = 1;
                 int4 = varbitplayer_36804;
                 int5 = 37659;
                 break;
             }
-            case 119: {
+            case 118: {
                 int7 = 1;
                 int4 = varbitplayer_38913;
                 int5 = 39040;
                 break;
             }
-            case 120: {
+            case 119: {
                 int7 = 1;
                 int4 = varbitplayer_38914;
                 int5 = 39041;
                 break;
             }
-            case 121: {
+            case 120: {
                 int7 = 0;
                 if ((varbitplayer_38966 > 0)) {
                     int4 = 1;
@@ -1084,79 +1078,79 @@ function script7962(): void {
                 int5 = 39140;
                 break;
             }
-            case 122: {
+            case 121: {
                 int7 = 0;
                 int4 = varbitplayer_39314;
                 int5 = 39242;
                 break;
             }
-            case 123: {
+            case 122: {
                 int7 = 0;
                 int4 = varbitplayer_39315;
                 int5 = 39243;
                 break;
             }
-            case 124: {
+            case 123: {
                 int7 = 0;
                 int4 = varbitplayer_39316;
                 int5 = 39244;
                 break;
             }
-            case 125: {
+            case 124: {
                 int7 = 0;
                 int4 = varbitplayer_40076;
                 int5 = 39784;
                 break;
             }
-            case 126: {
+            case 125: {
                 int7 = 0;
                 int4 = varbitplayer_41440;
                 int5 = 14684;
                 break;
             }
-            case 127: {
+            case 126: {
                 int7 = 0;
                 int4 = varbitplayer_41441;
                 int5 = 40936;
                 break;
             }
-            case 128: {
+            case 127: {
                 int7 = 0;
                 int4 = varbitplayer_41442;
                 int5 = 14704;
                 break;
             }
-            case 129: {
+            case 128: {
                 int7 = 0;
                 int4 = varbitplayer_41443;
                 int5 = 14706;
                 break;
             }
-            case 130: {
+            case 129: {
                 int7 = 0;
                 int4 = varbitplayer_41444;
                 int5 = 14708;
                 break;
             }
-            case 131: {
+            case 130: {
                 int7 = 0;
                 int4 = varbitplayer_41445;
                 int5 = 14701;
                 break;
             }
-            case 132: {
+            case 131: {
                 int7 = 0;
                 int4 = varbitplayer_41573;
                 int5 = 41143;
                 break;
             }
-            case 133: {
+            case 132: {
                 int7 = 0;
                 int4 = varbitplayer_41574;
                 int5 = 41144;
                 break;
             }
-            case 134: {
+            case 133: {
                 int7 = 0;
                 if ((varbitplayer_43412 > 0)) {
                     int4 = 1;
@@ -1166,7 +1160,7 @@ function script7962(): void {
                 int5 = 4550;
                 break;
             }
-            case 135: {
+            case 134: {
                 if ((script7454() == 1)) {
                     int7 = 0;
                     int4 = varbitplayer_44123;
@@ -1176,85 +1170,85 @@ function script7962(): void {
                 };
                 break;
             }
-            case 136: {
+            case 135: {
                 int7 = 0;
                 int4 = varbitplayer_44230;
                 int5 = 30521;
                 break;
             }
-            case 137: {
+            case 136: {
                 [int7, int4, int5] = [1, varbitplayer_45316, 29607];
                 break;
             }
-            case 138: {
+            case 137: {
                 [int7, int4, int5] = [1, varbitplayer_46014, 35992];
                 break;
             }
-            case 139: {
+            case 138: {
                 [int7, int4, int5] = [1, varbitplayer_46015, 35993];
                 break;
             }
-            case 140: {
+            case 139: {
                 [int7, int4, int5] = [1, varbitplayer_46016, 36000];
                 break;
             }
-            case 141: {
+            case 140: {
                 [int7, int4, int5] = [1, varbitplayer_46017, 36001];
                 break;
             }
-            case 142: {
+            case 141: {
                 [int7, int4, int5] = [0, varbitplayer_46018, 35898];
                 break;
             }
-            case 143: {
+            case 142: {
                 [int7, int4, int5] = [1, varbitplayer_48028, 44875];
                 break;
             }
-            case 144: {
+            case 143: {
                 [int7, int4, int5] = [0, varbitplayer_48686, 45047];
                 break;
             }
-            case 145: {
+            case 144: {
                 [int7, int4, int5] = [1, varbitplayer_48685, 45045];
                 break;
             }
-            case 146: {
+            case 145: {
                 [int7, int4, int5, string1] = [0, varbitplayer_49448, 44912, "Increases the target's damage received from critical strikes by <col=ffffff>15%</col>.<br>- The damage cap against the target when landing a critical strike is increased by <col=ffffff>12%</col>.<br>- <col=ffffff>120s</col> duration."];
                 break;
             }
-            case 147: {
+            case 146: {
                 [int7, int4, int5] = [1, varbitplayer_49449, 44946];
                 break;
             }
-            case 148: {
+            case 147: {
                 [int7, int4, int5] = [0, varbitplayer_49723, 45400];
                 break;
             }
-            case 149: {
+            case 148: {
                 [int7, int4, int5] = [0, varbitplayer_41541, 45605];
                 break;
             }
-            case 150: {
+            case 149: {
                 [int7, int4, int5] = [0, varbitplayer_21556, 45117];
                 break;
             }
-            case 151: {
+            case 150: {
                 [int7, int4, int5] = [1, varbitplayer_50328, 45797];
                 break;
             }
-            case 152: {
+            case 151: {
                 [int7, int4, int5] = [0, varbitplayer_58068, 51672];
                 break;
             }
-            case 153: {
+            case 152: {
                 [int7, int4, int5] = [0, varbitplayer_50329, 45567];
                 break;
             }
-            case 154: {
+            case 153: {
                 [int7, int4, int5] = [0, varbitplayer_51063, 3694];
                 break;
             }
-            case 155: {
+            case 154: {
                 int7 = 0;
                 if ((varbitplayer_4332 > 0)) {
                     int4 = 1;
@@ -1264,47 +1258,47 @@ function script7962(): void {
                 int5 = 43673;
                 break;
             }
-            case 156: {
+            case 155: {
                 [int7, int4, int5] = [1, varbitplayer_58067, 51672];
                 break;
             }
-            case 157: {
+            case 156: {
                 [int7, int4, int5] = [0, varbitplayer_51434, 41807];
                 break;
             }
-            case 158: {
+            case 157: {
                 [int7, int4, int5] = [1, varbitplayer_51435, 46211];
                 break;
             }
-            case 159: {
+            case 158: {
                 [int7, int4, int5] = [1, varbitplayer_51436, 41808];
                 break;
             }
-            case 160: {
+            case 159: {
                 [int7, int4, int5] = [1, varbitplayer_51431, 46279];
                 break;
             }
-            case 161: {
+            case 160: {
                 [int7, int4, int5] = [1, varbitplayer_51432, 46272];
                 break;
             }
-            case 162: {
+            case 161: {
                 [int7, int4, int5] = [1, varbitplayer_51437, 41810];
                 break;
             }
-            case 163: {
+            case 162: {
                 [int7, int4, int5] = [1, varbitplayer_51438, 41811];
                 break;
             }
-            case 164: {
+            case 163: {
                 [int7, int4, int5] = [0, varbitplayer_51704, 46377];
                 break;
             }
-            case 165: {
+            case 164: {
                 [int7, int4, int5] = [1, varbitplayer_52819, 47202];
                 break;
             }
-            case 166: {
+            case 165: {
                 if ((((varbitplayer_53229 == 1) || (varbitplayer_53239 == 1)) || (varbitplayer_53240 == 1))) {
                     int4 = 0;
                 } else if ((varbitplayer_53232 == 1)) {
@@ -1326,7 +1320,7 @@ function script7962(): void {
                 };
                 break;
             }
-            case 167: {
+            case 166: {
                 if ((((varbitplayer_53229 == 1) || (varbitplayer_53239 == 1)) || (varbitplayer_53240 == 1))) {
                     int4 = 0;
                 } else if ((varbitplayer_53236 == 1)) {
@@ -1348,31 +1342,31 @@ function script7962(): void {
                 };
                 break;
             }
-            case 168: {
+            case 167: {
                 [int7, int4, int5] = [1, varbitplayer_53229, 48368];
                 break;
             }
-            case 169: {
+            case 168: {
                 [int7, int4, int5] = [1, script7703(8), 48377];
                 break;
             }
-            case 170: {
+            case 169: {
                 [int7, int4, int5] = [1, varbitplayer_53239, 48375];
                 break;
             }
-            case 171: {
+            case 170: {
                 [int7, int4, int5] = [1, varbitplayer_53240, 48376];
                 break;
             }
-            case 172: {
+            case 171: {
                 [int7, int4, int5] = [1, script7703(9), 48378];
                 break;
             }
-            case 173: {
+            case 172: {
                 [int7, int4, int5] = [0, varbitplayer_53244, 48288];
                 break;
             }
-            case 174: {
+            case 173: {
                 if ((varbitplayer_53242 == 1)) {
                     [int7, int4, int5] = [1, 1, 48289];
                 } else if ((varbitplayer_53243 == 1)) {
@@ -1382,132 +1376,132 @@ function script7962(): void {
                 };
                 break;
             }
-            case 175: {
+            case 174: {
                 [int7, int4, int5] = [0, varbitplayer_53245, 48338];
                 break;
             }
-            case 176: {
+            case 175: {
                 [int7, int4, int5] = [0, varbitplayer_53246, 48344];
                 if ((varplayer_11504 > 0)) {
                     string1 = `- Takes up to <col=ffffff>${inttostring(varplayer_11504, 10)}%</col> bonus damage from all attacks, capped at <col=ffffff>${TOSTRING_LOCALISED(varplayer_11304, 1)}</col> damage.`;
                 };
                 break;
             }
-            case 177: {
+            case 176: {
                 [int7, int4, int5] = [0, varbitplayer_53247, 48345];
                 if ((varplayer_11305 > 0)) {
                     string1 = `- <col=ffffff>Necromancy abilities</col> will execute the mark for fatal damage if life points drop below <col=ffffff>${TOSTRING_LOCALISED(varplayer_11305, 1)}</col>.`;
                 };
                 break;
             }
-            case 178: {
+            case 177: {
                 [int7, int4, int5, string1] = [0, varbitplayer_53248, 48346, "Increases the target's damage received by 15%."];
                 break;
             }
-            case 179: {
+            case 178: {
                 [int7, int4, int5] = [1, varbitplayer_53249, 48283];
                 break;
             }
-            case 180: {
+            case 179: {
                 [int7, int4, int5] = [1, varbitplayer_53250, 52776];
                 break;
             }
-            case 181: {
+            case 180: {
                 [int7, int4, int5] = [1, varbitplayer_53251, 48285];
                 break;
             }
-            case 182: {
+            case 181: {
                 [int7, int4, int5] = [0, varbitplayer_54672, 49074];
                 if ((varplayer_11545 > 0)) {
                     string1 = `- Armour reduced by <col=ffffff>${script7653((varplayer_11545 * 2), 1, 1, 1, 1)}%</col>.`;
                 };
                 break;
             }
-            case 183: {
+            case 182: {
                 [int7, int4, int5] = [0, MIN(1, varplayer_11534), 49071];
                 break;
             }
-            case 184: {
+            case 183: {
                 [int7, int4, int5] = [0, varbitplayer_55118, 49552];
                 break;
             }
-            case 185: {
+            case 184: {
                 int7 = 1;
                 int4 = varbitplayer_55725;
                 int5 = 50077;
                 break;
             }
-            case 186: {
+            case 185: {
                 [int7, int4, int5] = [1, varbitplayer_55726, 50067];
                 break;
             }
-            case 187: {
+            case 186: {
                 [int7, int4, int5] = [0, varbitplayer_55727, 50069];
                 break;
             }
-            case 188: {
+            case 187: {
                 [int7, int4, int5] = [0, varbitplayer_55728, 50068];
                 break;
             }
-            case 189: {
+            case 188: {
                 int7 = 1;
                 int4 = varbitplayer_55985;
                 int5 = 50228;
                 break;
             }
-            case 190: {
+            case 189: {
                 [int7, int4, int5] = [0, varbitplayer_56288, 50696];
                 break;
             }
-            case 191: {
+            case 190: {
                 [int7, int4, int5] = [1, varbitplayer_58177, 51849];
                 break;
             }
-            case 192: {
+            case 191: {
                 [int7, int4, int5] = [1, varbitplayer_58179, 51851];
                 break;
             }
-            case 193: {
+            case 192: {
                 [int7, int4, int5] = [1, varbitplayer_58181, 51852];
                 break;
             }
-            case 194: {
+            case 193: {
                 [int7, int4, int5] = [1, varbitplayer_58182, 51854];
                 break;
             }
-            case 195: {
+            case 194: {
                 [int7, int4, int5] = [1, varbitplayer_58183, 51857];
                 break;
             }
-            case 196: {
+            case 195: {
                 [int7, int4, int5] = [1, varbitplayer_58184, 51853];
                 break;
             }
-            case 197: {
+            case 196: {
                 [int7, int4, int5] = [1, varbitplayer_58185, 51855];
                 break;
             }
-            case 198: {
+            case 197: {
                 int7 = 0;
                 int4 = varbitplayer_33456;
                 int5 = 52788;
                 break;
             }
-            case 199: {
+            case 198: {
                 int7 = 0;
                 int4 = varbitplayer_60218;
                 int5 = 52789;
                 break;
             }
-            case 200: {
+            case 199: {
                 [int7, int4, int5] = [1, varbitplayer_60616, 53004];
                 break;
             }
-            case 201: {
+            case 200: {
                 [int7, int4, int5] = [1, varbitplayer_60906, 53079];
                 break;
             }
-            case 202: {
+            case 201: {
                 [int7, int4, int5] = [1, varbitplayer_60907, 53080];
                 break;
             }

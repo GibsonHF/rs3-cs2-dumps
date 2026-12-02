@@ -95,7 +95,7 @@ function script8443(int0: number): number {
             break;
         }
         case 95485968:
-        case 95551528: {
+        case 95551529: {
             if ((varbitplayer_16789 == 1)) {
                 return 6760;
             };

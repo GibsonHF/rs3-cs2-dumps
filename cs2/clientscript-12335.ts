@@ -9,7 +9,7 @@ function script12335(int0: number, int1: number, int2: number, int3: number, int
     var int3 = -1;
     var int4 = 0;
     var int5 = 0;
-    [int3, int4, int4, int5, int4] = script12343(33123, script12293(1736));
+    [int3, int4, int4, int5, int4, int4, int4, int4, int4] = script12343(33123, script12293(1736));
     stack(int0);
     stack(4);
     stack(int2);

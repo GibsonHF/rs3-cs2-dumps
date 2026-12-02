@@ -1,8 +1,8 @@
 //
 function script16742(int0: number): void {
     var int1 = script2948();
-    var int2 = comp(744, 139);  // loginscreen:continue_text
-    var int3 = comp(744, 349);  // loginscreen:options_firstrun
+    var int2 = comp(744, 140);  // loginscreen:login_social_build
+    var int3 = comp(744, 350);  // loginscreen:create
     switch (int1) {
         case 49: {
             if ((varclient_1100 != 49)) {
@@ -131,7 +131,7 @@ function script16742(int0: number): void {
     };
     script2954(0);
     IF_SETONCLICK(callback(script2944), int2);
-    IF_SETONTIMER(callback(), comp(744, 349));  // loginscreen:options_firstrun
+    IF_SETONTIMER(callback(), comp(744, 350));  // loginscreen:create
     var string2 = "";
     var int6 = 1;
     var int7 = 0;
@@ -471,9 +471,9 @@ function script16742(int0: number): void {
         }
         case 48: {
             if ((script13749() == 1)) {
-                string2 = "Your game session has now ended.<br><br>To play again, please close the app and wait 5 minutes before reloading it. ";
+                string2 = "Your game session has now ended.<br><br>To play again, please close the app and reload the game.";
             } else {
-                string2 = "Your game session has now ended.<br><br>To play again, please close your game client and wait 5 minutes before reloading the game. ";
+                string2 = "Your game session has now ended.<br><br>To play again, please close your game client and reload the game.";
             };
             break;
         }
@@ -482,7 +482,7 @@ function script16742(int0: number): void {
             varclient_200 = [];
             [int13, int14, int15] = script6716(varclient_200);
             string2 = `Your ban will be lifted in<br>${inttostring(int13, 10)} hours, ${inttostring(int14, 10)} minutes, ${inttostring(int15, 10)} seconds`;
-            IF_SETONTIMER(callback(script6715), comp(744, 349));  // loginscreen:options_firstrun
+            IF_SETONTIMER(callback(script6715), comp(744, 350));  // loginscreen:create
             string3 = "More info";
             break;
         }
@@ -517,7 +517,8 @@ function script16742(int0: number): void {
             string2 = "Single Sign on timed out. Please try again in a few moments.";
             break;
         }
-        case 65: {
+        case 65:
+        case 1502: {
             string2 = "Single Sign on failed. Please try again in a few moments.";
             break;
         }
@@ -559,6 +560,18 @@ function script16742(int0: number): void {
         }
         case 1410: {
             string2 = "Linking accounts failed as the browser was unable to open. Please check your internet connection or try again later.";
+            break;
+        }
+        case 1500: {
+            script21469();
+            script15687(13);
+            script1594();
+            varclient_1100 = 1500;
+            LOGIN_RESETREPLY();
+            return;
+        }
+        case 1501: {
+            string2 = "We could not find the Runescape account associated with that Jagex Account. Please try again.";
             break;
         }
         default: {

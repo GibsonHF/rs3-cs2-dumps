@@ -1,6 +1,7 @@
 //
 function script13812(int0: number): void {
     if ((varbitclient_38832 == 0)) {
+        varbitclient_62461 = CLIENTOPTION_GET(38);
         varbitclient_38833 = CLIENTOPTION_GET(23);
         varbitclient_38834 = CLIENTOPTION_GET(22);
         varbitclient_38835 = CLIENTOPTION_GET(24);

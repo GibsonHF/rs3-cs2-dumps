@@ -1,9 +1,14 @@
 //
 function script1934(): void {
-    if ((CC_FIND(comp(267, 57), 0) == 0)) {  // qps:info_panel_build
+    if ((((int0 < 1) || (int0 > 12)) || (varplayer_13848 == -1 as cs2enum))) {
+        stack(-1);
         return;
     };
-    script14093(17498155, -1, 1, 0, 0, 1, 15, 2);
-    IF_SETONTIMER(callback(script1935, 15), comp(267, 59));  // qps:info_panel_close
+    var int1 = enum_getvalue(0, 73, varplayer_13848, (int0 - 1));
+    if ((int1 == -1 as struct)) {
+        stack(-1);
+        return;
+    };
+    stack(script8247(int1));
     return;
 }

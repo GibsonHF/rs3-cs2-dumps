@@ -5,7 +5,7 @@ function script11491(int0: number, int1: number): void {
             script11497(int0);
         };
     } else if ((int0 == 1)) {
-        script12646(96797373, 1);
+        script12646(96797395, 1);
     };
     return;
 }

@@ -1,6 +1,6 @@
 //
 function script13155(int0: number, int1: number, int2: number): void {
-    var int3 = 38666248;
+    var int3 = 38666246;
     if ((int2 == 1)) {
         switch (varbitplayer_54611) {
             case 0: {

@@ -10,10 +10,6 @@ function script10521(int0: number, int1: number): void {
                 script9853();
                 break;
             }
-            case 102301715: {
-                script10787();
-                break;
-            }
             case 36438037: {
                 IF_SETHIDE(true, comp(556, 18));  // investigate:input_confirm_instructions
                 break;

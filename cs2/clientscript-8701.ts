@@ -384,6 +384,14 @@ function script8701(int0: number, int1: number): [number, number, number, number
                     [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varbitclient_36242, varbitclient_36243, varbitclient_36238, varbitclient_36239, varbitclient_36240, varbitclient_36244, varbitclient_36241, varbitclient_36245, 1];
                     break;
                 }
+                case 48: {
+                    [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varbitclient_36539, varbitclient_36540, varbitclient_36535, varbitclient_36536, varbitclient_36537, varbitclient_36541, varbitclient_36538, varbitclient_36542, 1];
+                    break;
+                }
+                case 49: {
+                    [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varbitclient_36547, varbitclient_36548, varbitclient_36543, varbitclient_36544, varbitclient_36545, varbitclient_36549, varbitclient_36546, varbitclient_36550, 1];
+                    break;
+                }
                 case 33: {
                     [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varbitclient_36555, varbitclient_36556, varbitclient_36551, varbitclient_36552, varbitclient_36553, varbitclient_36557, varbitclient_36554, varbitclient_36558, 1];
                     break;
@@ -470,6 +478,10 @@ function script8701(int0: number, int1: number): [number, number, number, number
                 }
                 case 47: {
                     [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varbitclient_62229, varbitclient_62230, varbitclient_62225, varbitclient_62226, varbitclient_62227, varbitclient_62231, varbitclient_62228, varbitclient_62232, 1];
+                    break;
+                }
+                case 1056: {
+                    [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varbitclient_62610, varbitclient_62611, varbitclient_62606, varbitclient_62607, varbitclient_62608, varbitclient_62612, varbitclient_62609, varbitclient_62613, 1];
                     break;
                 }
             };
@@ -755,6 +767,14 @@ function script8701(int0: number, int1: number): [number, number, number, number
                     [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varbitclient_36250, varbitclient_36251, varbitclient_36246, varbitclient_36247, varbitclient_36248, varbitclient_36252, varbitclient_36249, varbitclient_36253, 1];
                     break;
                 }
+                case 48: {
+                    [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varbitclient_36603, varbitclient_36604, varbitclient_36599, varbitclient_36600, varbitclient_36601, varbitclient_36605, varbitclient_36602, varbitclient_36606, 1];
+                    break;
+                }
+                case 49: {
+                    [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varbitclient_36611, varbitclient_36612, varbitclient_36607, varbitclient_36608, varbitclient_36609, varbitclient_36613, varbitclient_36610, varbitclient_36614, 1];
+                    break;
+                }
                 case 33: {
                     [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varbitclient_36619, varbitclient_36620, varbitclient_36615, varbitclient_36616, varbitclient_36617, varbitclient_36621, varbitclient_36618, varbitclient_36622, 1];
                     break;
@@ -841,6 +861,10 @@ function script8701(int0: number, int1: number): [number, number, number, number
                 }
                 case 47: {
                     [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varbitclient_62237, varbitclient_62238, varbitclient_62233, varbitclient_62234, varbitclient_62235, varbitclient_62239, varbitclient_62236, varbitclient_62240, 1];
+                    break;
+                }
+                case 1056: {
+                    [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varbitclient_62618, varbitclient_62619, varbitclient_62614, varbitclient_62615, varbitclient_62616, varbitclient_62620, varbitclient_62617, varbitclient_62621, 1];
                     break;
                 }
             };
@@ -1126,6 +1150,14 @@ function script8701(int0: number, int1: number): [number, number, number, number
                     [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varbitclient_36258, varbitclient_36259, varbitclient_36254, varbitclient_36255, varbitclient_36256, varbitclient_36260, varbitclient_36257, varbitclient_36261, 1];
                     break;
                 }
+                case 48: {
+                    [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varbitclient_36667, varbitclient_36668, varbitclient_36663, varbitclient_36664, varbitclient_36665, varbitclient_36669, varbitclient_36666, varbitclient_36670, 1];
+                    break;
+                }
+                case 49: {
+                    [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varbitclient_36675, varbitclient_36676, varbitclient_36671, varbitclient_36672, varbitclient_36673, varbitclient_36677, varbitclient_36674, varbitclient_36678, 1];
+                    break;
+                }
                 case 33: {
                     [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varbitclient_36683, varbitclient_36684, varbitclient_36679, varbitclient_36680, varbitclient_36681, varbitclient_36685, varbitclient_36682, varbitclient_36686, 1];
                     break;
@@ -1212,6 +1244,10 @@ function script8701(int0: number, int1: number): [number, number, number, number
                 }
                 case 47: {
                     [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varbitclient_62245, varbitclient_62246, varbitclient_62241, varbitclient_62242, varbitclient_62243, varbitclient_62247, varbitclient_62244, varbitclient_62248, 1];
+                    break;
+                }
+                case 1056: {
+                    [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varbitclient_62626, varbitclient_62627, varbitclient_62622, varbitclient_62623, varbitclient_62624, varbitclient_62628, varbitclient_62625, varbitclient_62629, 1];
                     break;
                 }
             };
@@ -1497,6 +1533,14 @@ function script8701(int0: number, int1: number): [number, number, number, number
                     [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varbitclient_36266, varbitclient_36267, varbitclient_36262, varbitclient_36263, varbitclient_36264, varbitclient_36268, varbitclient_36265, varbitclient_36269, 1];
                     break;
                 }
+                case 48: {
+                    [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varbitclient_36731, varbitclient_36732, varbitclient_36727, varbitclient_36728, varbitclient_36729, varbitclient_36733, varbitclient_36730, varbitclient_36734, 1];
+                    break;
+                }
+                case 49: {
+                    [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varbitclient_36739, varbitclient_36740, varbitclient_36735, varbitclient_36736, varbitclient_36737, varbitclient_36741, varbitclient_36738, varbitclient_36742, 1];
+                    break;
+                }
                 case 33: {
                     [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varbitclient_36747, varbitclient_36748, varbitclient_36743, varbitclient_36744, varbitclient_36745, varbitclient_36749, varbitclient_36746, varbitclient_36750, 1];
                     break;
@@ -1583,6 +1627,10 @@ function script8701(int0: number, int1: number): [number, number, number, number
                 }
                 case 47: {
                     [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varbitclient_62253, varbitclient_62254, varbitclient_62249, varbitclient_62250, varbitclient_62251, varbitclient_62255, varbitclient_62252, varbitclient_62256, 1];
+                    break;
+                }
+                case 1056: {
+                    [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varbitclient_62634, varbitclient_62635, varbitclient_62630, varbitclient_62631, varbitclient_62632, varbitclient_62636, varbitclient_62633, varbitclient_62637, 1];
                     break;
                 }
             };
@@ -1868,6 +1916,14 @@ function script8701(int0: number, int1: number): [number, number, number, number
                     [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varbitclient_36234, varbitclient_36235, varbitclient_36230, varbitclient_36231, varbitclient_36232, varbitclient_36236, varbitclient_36233, varbitclient_36237, 1];
                     break;
                 }
+                case 48: {
+                    [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varbitclient_36475, varbitclient_36476, varbitclient_36471, varbitclient_36472, varbitclient_36473, varbitclient_36477, varbitclient_36474, varbitclient_36478, 1];
+                    break;
+                }
+                case 49: {
+                    [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varbitclient_36483, varbitclient_36484, varbitclient_36479, varbitclient_36480, varbitclient_36481, varbitclient_36485, varbitclient_36482, varbitclient_36486, 1];
+                    break;
+                }
                 case 33: {
                     [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varbitclient_36491, varbitclient_36492, varbitclient_36487, varbitclient_36488, varbitclient_36489, varbitclient_36493, varbitclient_36490, varbitclient_36494, 1];
                     break;
@@ -1954,6 +2010,10 @@ function script8701(int0: number, int1: number): [number, number, number, number
                 }
                 case 47: {
                     [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varbitclient_62221, varbitclient_62222, varbitclient_62217, varbitclient_62218, varbitclient_62219, varbitclient_62223, varbitclient_62220, varbitclient_62224, 1];
+                    break;
+                }
+                case 1056: {
+                    [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varbitclient_62602, varbitclient_62603, varbitclient_62598, varbitclient_62599, varbitclient_62600, varbitclient_62604, varbitclient_62601, varbitclient_62605, 1];
                     break;
                 }
             };
@@ -2241,6 +2301,14 @@ function script8701(int0: number, int1: number): [number, number, number, number
                     [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varclient_6052, varclient_6053, varclient_6048, varclient_6049, varclient_6050, varclient_6054, varclient_6051, varclient_6055, 1];
                     break;
                 }
+                case 48: {
+                    [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varclient_6124, varclient_6125, varclient_6120, varclient_6121, varclient_6122, varclient_6126, varclient_6123, varclient_6127, 1];
+                    break;
+                }
+                case 49: {
+                    [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varclient_6132, varclient_6133, varclient_6128, varclient_6129, varclient_6130, varclient_6134, varclient_6131, varclient_6135, 1];
+                    break;
+                }
                 case 33: {
                     [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varclient_6140, varclient_6141, varclient_6136, varclient_6137, varclient_6138, varclient_6142, varclient_6139, varclient_6143, 1];
                     break;
@@ -2327,6 +2395,10 @@ function script8701(int0: number, int1: number): [number, number, number, number
                 }
                 case 47: {
                     [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varclient_8520, varclient_8521, varclient_8516, varclient_8517, varclient_8518, varclient_8522, varclient_8519, varclient_8523, 1];
+                    break;
+                }
+                case 1056: {
+                    [int2, int3, int4, int5, int6, int7, int8, int9, int10] = [varclient_8592, varclient_8593, varclient_8588, varclient_8589, varclient_8590, varclient_8594, varclient_8591, varclient_8595, 1];
                     break;
                 }
             };

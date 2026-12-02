@@ -1,12 +1,12 @@
 //
 function script9908(): number {
-    var int0 = script10405(17);
-    if ((int0 == -1)) {
-        return -1;
+    script21735();
+    var int0 = [];
+    if ((IF_FIND(int0) == 0)) {
+        return 0;
     };
-    var int1 = struct_getparam(int0, 3505);
-    if ((int1 == comp(-1, 65535))) {
-        return -1;
+    if ((IF_HASSUB(int0) == 1)) {
+        return 1;
     };
-    return IF_HASSUB(int1);
+    return 0;
 }

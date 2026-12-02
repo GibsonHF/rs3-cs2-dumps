@@ -1,15 +1,26 @@
 //
 function script7230(int0: number, int1: number): number {
-    var int2 = -1;
-    var int3 = 1;
-    while ((int3 < 28)) {
-        if ((push_array(int3) == 1)) {
-        } else if ((int2 == -1)) {
-            int2 = int3;
-        } else if ((script7231(enum_getvalue(0, 17, 681 as cs2enum, int3), enum_getvalue(0, 17, 681 as cs2enum, int2), int1) == 1)) {
-            int2 = int3;
-        };
-        int3 = (int3 + 1);
+    if (((int0 == -1) || (int1 < 0))) {
+        return -1;
     };
-    return int2;
+    var int2 = 0;
+    var int3 = 0;
+    var int4 = 0;
+    var int5 = 0;
+    var int6 = -1;
+    while ((int2 <= int1)) {
+        [int4, int5, int5, int5, int5, int5, int5, int6] = dbrow_getfield(int0, 1605776, int2);
+        if ((int4 != 0)) {
+            stack(int6);
+            script6769();
+            if (BRANCH_EQUALS(1)) {
+                if ((int2 == int1)) {
+                    return int3;
+                };
+                int3 = (int3 + 1);
+            };
+        };
+        int2 = (int2 + 1);
+    };
+    return -1;
 }

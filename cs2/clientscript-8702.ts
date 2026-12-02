@@ -92,6 +92,16 @@ function script8702(int0: number, int1: number): void {
     } else {
         return;
     };
+    if ((int1 == 8)) {
+        switch (int0) {
+            case 15:
+            case 16:
+            case 17: {
+                varbitclient_62597 = 0;
+                break;
+            }
+        };
+    };
     script8700(int1, 1);
     return;
 }

@@ -3614,6 +3614,39 @@ function script2476(int0: number, int1: number): number {
         case 885: {
             return varbitplayer_14789;
         }
+        case 888: {
+            return varbitplayer_27913;
+        }
+        case 889: {
+            return varbitplayer_31034;
+        }
+        case 890: {
+            return varbitplayer_31036;
+        }
+        case 891: {
+            return varbitplayer_31038;
+        }
+        case 892: {
+            return varbitplayer_31040;
+        }
+        case 893: {
+            return varbitplayer_31042;
+        }
+        case 894: {
+            return varbitplayer_31044;
+        }
+        case 895: {
+            return varbitplayer_62448;
+        }
+        case 896: {
+            return varbitplayer_62450;
+        }
+        case 897: {
+            return varbitplayer_62452;
+        }
+        case 898: {
+            return varbitplayer_14883;
+        }
     };
     return 1;
 }

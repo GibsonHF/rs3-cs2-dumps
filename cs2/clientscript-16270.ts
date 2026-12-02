@@ -1,6 +1,6 @@
 //
 function script16270(int0: number, int1: number): number {
-    if (((int0 != -1) && (struct_getparam(int0, 2219) == true))) {
+    if (((int0 != -1) && (struct_getparam(int0, 2560) == true))) {
         return 1;
     };
     if ((int1 != -1 as dbrow)) {

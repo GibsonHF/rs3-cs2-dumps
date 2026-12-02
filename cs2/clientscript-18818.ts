@@ -1,15 +1,43 @@
 //
 function script18818(): void {
-    var int0 = script11882(varplayer_10448, 40);
-    var string0 = TOSTRING_LOCALISED(int0, 1);
-    if ((int0 >= 500)) {
-        string0 = `<col=FF00>${TOSTRING_LOCALISED(int0, 1)}</col>`;
+    var int2 = 0;
+    var int3 = 0;
+    var int4 = 0;
+    var int5 = 0;
+    [int2, int3, int4, int5] = script17429(int0);
+    var int6 = 0;
+    var int7 = 0;
+    switch (int1) {
+        case 0: {
+            int6 = int4;
+            int7 = int5;
+            break;
+        }
+        case 1: {
+            int6 = int2;
+            int7 = int3;
+            break;
+        }
+        case 2: {
+            int6 = (int4 + int2);
+            int7 = (int5 + int3);
+            break;
+        }
+        default: {
+            script12478(`Unexpected mode: ${inttostring(int1, 10)} - returning as combined.`);
+            int6 = (int4 + int2);
+            int7 = (int5 + int3);
+            break;
+        }
     };
-    IF_SETGRAPHIC(19536 as graphic, comp(1253, 313));  // wheel_of_fortune:reward_layer_additional_prize_object
-    IF_SETPOSITION(0, 15, 1, 2, comp(1253, 314));  // wheel_of_fortune:reward_layer_additional_prize_text
-    IF_SETTEXT(`${inttostring(40, 10)}x ${OC_NAME(53206 as obj)}<br><br><br>Total: ${string0}`, comp(1253, 314));  // wheel_of_fortune:reward_layer_additional_prize_text
-    IF_SETPOSITION(0, 25, 1, 0, comp(1253, 313));  // wheel_of_fortune:reward_layer_additional_prize_object
-    IF_SETSIZE(75, 75, 0, 0, comp(1253, 313));  // wheel_of_fortune:reward_layer_additional_prize_object
-    IF_SETHIDE(true, comp(1253, 312));  // wheel_of_fortune:reward_layer_additional_prize_rarity_gem
+    if ((int7 <= 0)) {
+        stack(0);
+        stack(0);
+        stack(0);
+        return;
+    };
+    stack(int6);
+    stack(int7);
+    stack(SCALE(int6, int7, 100));
     return;
 }

@@ -5,11 +5,11 @@ function script13851(int0: number, int1: number, int2: number): void {
     };
     var int3 = 0;
     var int4 = 0;
-    var int5 = 37;
+    var int5 = 32;
     var int6 = 2;
     var int7 = ENUM_GETOUTPUTCOUNT(13320 as cs2enum);
     if ((varbitplayer_22875 == 1)) {
-        int4 = -75;
+        int4 = -90;
         int5 = 30;
         int6 = 1;
     };

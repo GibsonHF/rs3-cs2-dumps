@@ -16,6 +16,7 @@ function script9378(): void {
     CC_DELETEALL(int1);
     var int2 = IF_GETWIDTH(int0);
     var string0 = "";
+    var string1 = "";
     var int3 = 0;
     var int4 = 0;
     var int5 = script8224((varplayer_8741 - 1));
@@ -29,7 +30,7 @@ function script9378(): void {
     CC_CREATE(int0, 5, IF_GETNEXTSUBID(int0));
     CC_SETPOSITION(0, 0, 0, 0);
     CC_SETSIZE(40, 40, 0, 0);
-    CC_SETGRAPHIC(script9408(int5, int6, int7));
+    script9082(int5, int6, int7, 0);
     CC_CREATE(int0, 5, IF_GETNEXTSUBID(int0));
     CC_SETPOSITION(0, 0, 0, 0);
     CC_SETSIZE(40, 40, 0, 0);
@@ -49,7 +50,7 @@ function script9378(): void {
     CC_SETTEXTALIGN(0, 1, 0);
     script2731(int0, CC_GETID(), 19);
     script9389(int0, int5, int6, int7);
-    string0 = script9533(int5, int6, 1, int7);
+    [string0, string1] = script9533(int5, int6, 1, int7);
     int4 = script7593(string0, int2, 26, 0);
     CC_SETSIZE(0, int4, 1, 0);
     CC_SETTEXT(string0);
@@ -75,7 +76,7 @@ function script9378(): void {
             CC_SETPOSITION((15 + 2), (int3 + 1), 0, 0);
             CC_SETGRAPHIC(31696 as graphic);
             script9131(int0, int9, int5, int6, int7);
-            script9129(int0, int9, int5, int6, int7);
+            script9129(int5, int6, int7);
             int3 = (int3 + (5 + 5));
         };
         if ((TESTBIT(int8, 1) == 1)) {
@@ -91,40 +92,46 @@ function script9378(): void {
             int3 = (int3 + (CC_GETHEIGHT() + 5));
         };
     };
-    var string1 = "";
     var string2 = "";
+    var string3 = "";
     switch (int5) {
         case 1: {
-            string1 = "Overview";
-            string2 = "Journal";
+            string2 = "Overview";
+            string3 = "Journal";
             break;
         }
         case 2: {
-            string1 = "Achievements";
+            string2 = "Achievements";
             break;
         }
         case 3: {
-            string1 = "Paths";
+            string2 = "Paths";
             break;
         }
         case 4: {
-            string1 = "Challenges";
+            string2 = "Challenges";
             break;
         }
         case 5: {
-            string1 = "Skill Guide";
+            string2 = "Skill Guide";
             break;
         }
         case 6: {
-            string1 = "Minigames";
+            string2 = "Minigames";
             break;
         }
         case 9: {
-            string1 = "Yak Track";
+            string2 = "Yak Track";
             break;
         }
         case 10: {
-            string1 = "Hero Pass";
+            string2 = "Hero Pass";
+            break;
+        }
+        case 11:
+        case 12:
+        case 13: {
+            string2 = "Adventure Guide";
             break;
         }
     };
@@ -135,19 +142,19 @@ function script9378(): void {
     var int14 = 0;
     var int15 = 0;
     var int16 = 0;
-    if ((strcmp(string1, "") != 0)) {
+    if ((strcmp(string2, "") != 0)) {
         int10 = (int2 / 2);
         int11 = (int10 - (150 / 2));
-        int12 = (script7593(string1, 150, 26, 0) + 12);
+        int12 = (script7593(string2, 150, 26, 0) + 12);
         int15 = int12;
-        if ((strcmp(string2, "") != 0)) {
-            int14 = (script7593(string2, 150, 26, 0) + 12);
+        if ((strcmp(string3, "") != 0)) {
+            int14 = (script7593(string3, 150, 26, 0) + 12);
             int15 = MAX(int12, int14);
             int11 = (int10 - (((150 * 2) + 12) / 2));
             int13 = ((int11 + 150) + 12);
         };
-        int16 = script10410(int0, int1, 28556, int11, int3, 150, int12, int16, 0, string1);
-        int16 = script10410(int0, int1, 28556, int13, int3, 150, int14, int16, 0, string2);
+        int16 = script10410(int0, int1, 28556, int11, int3, 150, int12, int16, 0, string2);
+        int16 = script10410(int0, int1, 28556, int13, int3, 150, int14, int16, 0, string3);
         int3 = (int3 + (int15 + 5));
     };
     int3 = script9391(int0, int3, int5, int6, int7);

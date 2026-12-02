@@ -681,7 +681,7 @@ function script7164(int0: number): string {
         }
         case 187: {
             if ((varplayer_8334 == -1 as loc)) {
-                return "You must be use a normal anvil or forge";
+                return "You must use a normal anvil or forge";
             };
             if ((lc_getparam(varplayer_8334, 7803) != 0)) {
                 return "You are using a normal anvil or forge";
@@ -948,6 +948,45 @@ function script7164(int0: number): string {
                 return "You must have learnt how to make Bog 'n' Hog stew from Waterface in Linbog.";
             };
             break;
+        }
+        case 336: {
+            return "Must be planted in an allotment patch.";
+        }
+        case 337: {
+            return "Must be planted in a flower patch.";
+        }
+        case 338: {
+            return "Must be planted in a herb patch.";
+        }
+        case 339: {
+            return "Must be planted in a hops patch.";
+        }
+        case 340: {
+            return "Must be planted in a bush patch.";
+        }
+        case 341: {
+            return "Must be planted in a tree patch.";
+        }
+        case 342: {
+            return "Must be planted in a fruit tree patch.";
+        }
+        case 343: {
+            return "Must be planted in a spirit tree patch.";
+        }
+        case 344: {
+            return "Must be planted in a cactus patch.";
+        }
+        case 345: {
+            return "Must be planted in a belladonna patch.";
+        }
+        case 346: {
+            return "Must be planted in a mushroom patch.";
+        }
+        case 347: {
+            return "Must be planted in a calquat patch.";
+        }
+        case 348: {
+            return "Must be planted in an elder tree patch.";
         }
         default: {
             return "No requirement";

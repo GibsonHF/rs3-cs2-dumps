@@ -1,0 +1,5 @@
+//
+function script21272(): void {
+    stack(script6392(quest_getparam(int0, 949), quest_getparam(int0, 887), quest_getparam(int0, 3822), quest_getparam(int0, 950), quest_getparam(int0, 888), quest_getparam(int0, 4061), quest_getparam(int0, 951), quest_getparam(int0, 889), quest_getparam(int0, 4472), quest_getparam(int0, 952), quest_getparam(int0, 890), quest_getparam(int0, 4812), quest_getparam(int0, 1212), quest_getparam(int0, 891), quest_getparam(int0, 4867), quest_getparam(int0, 1270), quest_getparam(int0, 892), quest_getparam(int0, 5481), quest_getparam(int0, 1330), quest_getparam(int0, 893), quest_getparam(int0, 6529), quest_getparam(int0, 1360), quest_getparam(int0, 894), quest_getparam(int0, 6532), quest_getparam(int0, 1361), quest_getparam(int0, 895), quest_getparam(int0, 6830), quest_getparam(int0, 1362), quest_getparam(int0, 896), quest_getparam(int0, 6831), quest_getparam(int0, 1363), quest_getparam(int0, 898), quest_getparam(int0, 6850), quest_getparam(int0, 3291), quest_getparam(int0, 948), quest_getparam(int0, 6851), quest_getparam(int0, 7815), "None.", ", "));
+    return;
+}

@@ -244,9 +244,9 @@ function script4704(): void {
         }
         case 48: {
             if ((script13749() == 1)) {
-                printmessage("Your game session has now ended.<br><br>To play again, please close the app and wait 5 minutes before reloading it.");
+                printmessage("Your game session has now ended.<br><br>To play again, please close the app and reload the game.");
             } else {
-                printmessage("Your game session has now ended.<br><br>To play again, please close your browser tab/window and wait 5 minutes before reloading the game.");
+                printmessage("Your game session has now ended.<br><br>To play again, please close your game client and reload the game.");
             };
             break;
         }

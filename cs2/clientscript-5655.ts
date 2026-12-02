@@ -7,22 +7,22 @@ function script5655(int0: number, int1: number, int2: number, int3: number): voi
     };
     if ((int2 <= 50)) {
         IF_SETSIZE(IF_GETWIDTH(int1), 0, 0, 0, int1);
-        if ((IF_GETHEIGHT(int0) > MAX(1, SCALE(int2, 50, 45)))) {
+        if ((IF_GETHEIGHT(int0) > MAX(1, SCALE(int2, 50, 49)))) {
             IF_SETSIZE(IF_GETWIDTH(int0), 0, 0, 0, int0);
         };
-        if ((IF_GETHEIGHT(int0) == MAX(1, SCALE(int2, 50, 45)))) {
+        if ((IF_GETHEIGHT(int0) == MAX(1, SCALE(int2, 50, 49)))) {
             IF_SETONTIMER(callback(), int0);
         } else {
             IF_SETSIZE(IF_GETWIDTH(int0), (IF_GETHEIGHT(int0) + 1), 0, 0, int0);
         };
-    } else if ((IF_GETHEIGHT(int0) < 45)) {
+    } else if ((IF_GETHEIGHT(int0) < 49)) {
         IF_SETSIZE(IF_GETWIDTH(int0), (IF_GETHEIGHT(int0) + 1), 0, 0, int0);
     } else {
         var int2 = (int2 - 50);
-        if ((IF_GETHEIGHT(int1) > MAX(1, SCALE(int2, 50, 45)))) {
+        if ((IF_GETHEIGHT(int1) > MAX(1, SCALE(int2, 50, 49)))) {
             IF_SETSIZE(IF_GETWIDTH(int1), 0, 0, 0, int1);
         };
-        if ((IF_GETHEIGHT(int1) == MAX(1, SCALE(int2, 50, 45)))) {
+        if ((IF_GETHEIGHT(int1) == MAX(1, SCALE(int2, 50, 49)))) {
             IF_SETONTIMER(callback(), int0);
         } else {
             IF_SETSIZE(IF_GETWIDTH(int1), (IF_GETHEIGHT(int1) + 1), 0, 0, int1);

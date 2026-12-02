@@ -7,7 +7,7 @@ function script9628(int0: number, int1: number, int2: number): void {
     if ((CC_FIND(int0, int1) == 1)) {
         int3 = cc_getparam(3430);
         int4 = enum_getvalue(0, 73, 1805 as cs2enum, int3);
-        if (((int4 != -1 as struct) && (enum_getreversecount(73, 8586 as cs2enum, int4) == 1))) {
+        if (((int4 != -1 as struct) && (enum_getreversecount(73, 8586 as cs2enum, int4) > 0))) {
             int5 = enum_getreverseindex(73, 41, 8586 as cs2enum, int4, 0);
         };
         int6 = script9635(int3);
@@ -17,8 +17,10 @@ function script9628(int0: number, int1: number, int2: number): void {
         if ((int6 == 0)) {
             CC_SETGRAPHIC(20326 as graphic);
             if ((int5 != -1)) {
-                WORLDMAP_DISABLEELEMENTCATEGORY(int5, 0);
-                WORLDMAP_FLASHELEMENTCATEGORY(int5);
+                stack(int4);
+                stack(0);
+                stack(1);
+                script21783();
             };
             if (((CC_FIND(int0, (int1 + 3)) == 1) && (CC_FIND[1](int0, (int1 + 2)) == 1))) {
                 if ((int2 != -1)) {
@@ -29,7 +31,10 @@ function script9628(int0: number, int1: number, int2: number): void {
         } else if ((int6 == 1)) {
             CC_SETGRAPHIC(20268 as graphic);
             if ((int5 != -1)) {
-                WORLDMAP_DISABLEELEMENTCATEGORY(int5, 1);
+                stack(int4);
+                stack(1);
+                stack(0);
+                script21783();
             };
             if (((CC_FIND(int0, (int1 + 3)) == 1) && (CC_FIND[1](int0, (int1 + 2)) == 1))) {
                 if ((int2 != -1)) {

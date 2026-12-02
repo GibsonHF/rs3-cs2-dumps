@@ -27,13 +27,13 @@ function script828(int0: number, int1: number, int2: number, int3: number, int4:
         int17 = push_array(int18);
         if (((CC_FIND(int1, (int17 * 2)) == 1) && (CC_FIND[1](int1, ((int17 * 2) + 1)) == 1))) {
             if (((enum_getvalue(0, 11, 1351 as cs2enum, int17) != 2167 as midi) && (enum_getvalue(0, 0, 1350 as cs2enum, int17) == 0))) {
-                CC_SETTEXTALIGN(0, 1, 0);
+                CC_SETTEXTALIGN(0, 0, 0);
                 CC_SETTEXT(enum_getstring(1345, int17));
                 CC_SETSIZE(15, 15, 1, 0);
                 CC_SETOPBASE(enum_getstring(1345, int17));
                 CC_SETOPBASE[1](enum_getstring(1345, int17));
                 CC_SETTEXTSHADOW(false);
-                CC_SETTEXTFONT(66 as fontmetrics);
+                CC_SETTEXTFONT(207 as fontmetrics);
                 CC_SETONMOUSEOVER(callback(script1356, -2147483645, -2147483643, 16777215));
                 CC_SETSIZE[1](12, 12, 0, 0);
                 CC_SETMAXLINES(1);

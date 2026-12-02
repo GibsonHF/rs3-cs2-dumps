@@ -245,11 +245,6 @@ function script6583(int0: number, int1: number): void {
             varclient_6866 = (varclient_6866 + int1);
             break;
         }
-        case 14690: {
-            varclient_2166 = (varclient_2166 + int1);
-            varclient_2165 = (varclient_2165 + int1);
-            break;
-        }
         case 19253: {
             varclient_2718 = (varclient_2718 + int1);
             varclient_2717 = (varclient_2717 + int1);
@@ -258,11 +253,6 @@ function script6583(int0: number, int1: number): void {
         case 24188: {
             varclient_3896 = (varclient_3896 + int1);
             varclient_3895 = (varclient_3895 + int1);
-            break;
-        }
-        case 24189: {
-            varclient_3898 = (varclient_3898 + int1);
-            varclient_3897 = (varclient_3897 + int1);
             break;
         }
         case 24190: {

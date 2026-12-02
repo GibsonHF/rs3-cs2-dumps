@@ -1,6 +1,6 @@
 //
 function script21213(): void {
     stack(int0);
-    unk11382();
+    unk11939();
     return;
 }

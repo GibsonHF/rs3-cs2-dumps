@@ -59,7 +59,8 @@ function script3118(int0: number, int1: number, int2: number): void {
             int16 = 1;
         };
         int10 = 23793;
-        script20333(int1, 0, int17, 0, int16);
+        stack(int1);
+        script20333(0, int17, 0, int16, int13);
         script10066(int1, 1, 0, 21, 0, 0, 15777401, 1, 0);
         CC_SETSIZE(0, int17, 1, 0);
         CC_SETFILL(0);
@@ -83,7 +84,8 @@ function script3118(int0: number, int1: number, int2: number): void {
     if ((int0 == varclient_999)) {
         int16 = 1;
     };
-    script20333(int1, 0, int17, 0, int16);
+    stack(int1);
+    script20333(0, int17, 0, int16, int13);
     script10066(int1, 1, 0, 21, 0, 0, 15777401, 1, 0);
     CC_SETSIZE(0, int17, 1, 0);
     CC_SETFILL(0);

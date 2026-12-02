@@ -2,7 +2,7 @@
 function script21178(): void {
     stack(0);
     script21167();
-    unk11863();
+    unk11794();
     stack(27);
     stack(varbitplayer_62195);
     stack(-1);

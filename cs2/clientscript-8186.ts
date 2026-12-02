@@ -4,7 +4,9 @@ function script8186(int0: number): void {
     if ((int1 == -1)) {
         return;
     };
-    var int2 = script8418(21301, 0);
+    stack(varbitplayer_18994);
+    script21759();
+    var int2 = script8418(0);
     var int3 = 28;
     var int4 = 18;
     var int5 = 18;
@@ -70,7 +72,7 @@ function script8186(int0: number): void {
                 break;
             }
         };
-        if ((((varbitplayer_38842 == 1) && (int8 != -1)) && (struct_getparam(int8, 7130) != -1 as struct))) {
+        if ((((varbitplayer_38842 == 1) && (int8 != -1)) && (struct_getparam(int8, 7130) != -1))) {
             int8 = struct_getparam(int8, 7130);
         };
         [int20, int21, int22, int23, int24, int25] = script8190(int6);
@@ -82,7 +84,7 @@ function script8186(int0: number): void {
             int36 = 0;
         };
         if ((int8 != -1)) {
-            if (((struct_getparam(int8, 5327) == false) || (int36 == 1))) {
+            if (((struct_getparam(int8, 5327) == 0) || (int36 == 1))) {
                 if ((varbitplayer_38842 == 0)) {
                     if ((varbitplayer_27169 == 0)) {
                         if (((1 + int6) == int37)) {
@@ -158,7 +160,7 @@ function script8186(int0: number): void {
                         script17046(1, int25, int0, int6, int15, int35);
                         int29 = (int29 + int11);
                     } else if ((varbitplayer_27169 == 1)) {
-                        if ((struct_getparam(int8, 8266) == false)) {
+                        if ((struct_getparam(int8, 8266) == 0)) {
                             if (((1 + int6) == int37)) {
                                 int38 = int8;
                             };
@@ -278,7 +280,7 @@ function script8186(int0: number): void {
                         };
                     };
                 } else if ((varbitplayer_38842 == 1)) {
-                    if ((struct_getparam(int8, 8265) == false)) {
+                    if ((struct_getparam(int8, 8265) == 0)) {
                         if ((varbitplayer_27169 == 0)) {
                             if (((1 + int6) == int37)) {
                                 int38 = int8;
@@ -353,7 +355,7 @@ function script8186(int0: number): void {
                             script17046(1, int25, int0, int6, int15, int35);
                             int29 = (int29 + int11);
                         } else if ((varbitplayer_27169 == 1)) {
-                            if ((struct_getparam(int8, 8266) == false)) {
+                            if ((struct_getparam(int8, 8266) == 0)) {
                                 if (((1 + int6) == int37)) {
                                     int38 = int8;
                                 };
@@ -567,6 +569,8 @@ function script8186(int0: number): void {
         int6 = (int6 + 1);
     };
     script8282(int38);
+    stack(1);
+    script21755();
     if ((script8284(varbitplayer_18994, int37) == 0)) {
         script8187(int0, (6 + 1));
     } else {

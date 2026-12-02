@@ -14,7 +14,7 @@ function script16400(int0: number, int1: number, int2: number, int3: number, int
     IF_SETHIDE(true, comp(955, 27));  // uitutorial:arrow_left
     IF_SETHIDE(true, comp(955, 25));  // uitutorial:arrow_right
     if ((varplayer_8745 == 4338 as dbrow)) {
-        if ((((IF_HASSUBMODAL(script8072(), 1316) == 1) || (IF_GETHIDE(comp(1477, 757)) == false)) || (IF_HASSUBMODAL(script8072(), 847) == 1))) {  // toplevel_v2:npc_chat_holder
+        if ((((IF_HASSUBMODAL(script8072(), 1316) == 1) || (IF_GETHIDE(comp(1477, 790)) == false)) || (IF_HASSUBMODAL(script8072(), 847) == 1))) {  // toplevel_v2:com_791
             if ((script6431() == 1)) {
                 IF_SETHIDE(true, comp(673, 0));  // tut5_spotlight:content_layer
                 return;
@@ -40,24 +40,28 @@ function script16400(int0: number, int1: number, int2: number, int3: number, int
             if (((script6353() == 0) || (script6375() == 0))) {
                 IF_SETHIDE(false, comp(955, 6));  // uitutorial:main_container
                 IF_SETPOSITION(0, (int7 + 33), 1, 0, comp(955, 8));  // uitutorial:box_container
+                IF_SETHIDE(true, comp(673, 0));  // tut5_spotlight:content_layer
                 return;
             };
             [int10, int11, int13, int12] = script13137();
         } else {
             IF_SETHIDE(false, comp(955, 6));  // uitutorial:main_container
             IF_SETPOSITION(0, (int7 + 33), 1, 0, comp(955, 8));  // uitutorial:box_container
+            IF_SETHIDE(true, comp(673, 0));  // tut5_spotlight:content_layer
             return;
         };
     } else if ((CC_FIND(int4, int5) == 1)) {
         if (((script6353() == 0) || (script6375() == 0))) {
             IF_SETHIDE(false, comp(955, 6));  // uitutorial:main_container
             IF_SETPOSITION(0, (int7 + 33), 1, 0, comp(955, 8));  // uitutorial:box_container
+            IF_SETHIDE(true, comp(673, 0));  // tut5_spotlight:content_layer
             return;
         };
         [int10, int11, int13, int12] = script13137();
     } else {
         IF_SETHIDE(false, comp(955, 6));  // uitutorial:main_container
         IF_SETPOSITION(0, (int7 + 33), 1, 0, comp(955, 8));  // uitutorial:box_container
+        IF_SETHIDE(true, comp(673, 0));  // tut5_spotlight:content_layer
         return;
     };
     IF_SETHIDE(false, comp(955, 6));  // uitutorial:main_container
@@ -139,6 +143,7 @@ function script16400(int0: number, int1: number, int2: number, int3: number, int
             script8056(int4, int5, 1);
             script16401(int4, int5);
             varclient_7047 = 0;
+            IF_SETHIDE(true, comp(673, 0));  // tut5_spotlight:content_layer
             return;
         };
         if ((int3 == 0)) {
@@ -158,6 +163,7 @@ function script16400(int0: number, int1: number, int2: number, int3: number, int
         script8056(int4, int5, 1);
         script16401(int4, int5);
         varclient_7047 = 0;
+        IF_SETHIDE(true, comp(673, 0));  // tut5_spotlight:content_layer
         return;
     };
     if ((int3 == 0)) {

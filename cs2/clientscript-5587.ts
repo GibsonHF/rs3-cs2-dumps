@@ -3,23 +3,23 @@ function script5587(int0: number): void {
     var int1 = -1;
     switch (int0) {
         case 1: {
-            int1 = script2390(0);
-            break;
-        }
-        case 2: {
-            int1 = script2390(1);
-            break;
-        }
-        case 3: {
             int1 = script2390(3);
             break;
         }
+        case 2: {
+            int1 = script2390(22);
+            break;
+        }
+        case 3: {
+            int1 = script2390(17);
+            break;
+        }
         case 4: {
-            int1 = script2390(2);
+            int1 = script2390(21);
             break;
         }
         case 5: {
-            int1 = script2390(4);
+            int1 = script2390(1);
             break;
         }
         case 6: {
@@ -27,8 +27,8 @@ function script5587(int0: number): void {
             break;
         }
         case 7: {
-            int1 = script2390(8);
-            break;
+            script20343(13, -1);
+            return;
         }
         case 8: {
             int1 = script2390(12);

@@ -6,6 +6,9 @@ function script8203(int0: number, int1: number, int2: number, int3: number): voi
             return;
         };
         [int0, int4, int1] = script8215(int2, int3);
+        if (((int0 == comp(-1, 65535)) || (int1 == comp(-1, 65535)))) {
+            return;
+        };
     };
     var string0 = IF_GETTEXT(int1);
     var string1 = "";

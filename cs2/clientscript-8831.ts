@@ -57,25 +57,25 @@ function script8831(int0: number, int1: number): [number, number] {
         }
         case 2: {
             switch (int1) {
-                case 0: {
+                case 3: {
                     return [1, 0];
                 }
-                case 1: {
+                case 22: {
                     return [2, 0];
                 }
-                case 3: {
+                case 17: {
                     return [3, 0];
                 }
-                case 2: {
+                case 21: {
                     return [4, 0];
                 }
-                case 4: {
+                case 1: {
                     return [5, 0];
                 }
                 case 7: {
                     return [6, 0];
                 }
-                case 8: {
+                case 13: {
                     return [7, 0];
                 }
                 case 12: {
@@ -225,6 +225,12 @@ function script8831(int0: number, int1: number): [number, number] {
                 }
                 case 83: {
                     return [89, 0];
+                }
+                case 96: {
+                    return [83, 0];
+                }
+                case 102: {
+                    return [83, 3];
                 }
             };
             break;

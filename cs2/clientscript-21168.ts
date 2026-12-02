@@ -52,7 +52,7 @@ function script21168(): void {
             stack(-2147483647);
             stack("i");
             stack(int7);
-            unk11865();
+            unk11576();
             IF_SETGRAPHIC(30018 as graphic, comp(1578, 13));  // plugin_hub_parent_install:install_spinner
             script9077(int7, 1, 1, 0, 255);
             IF_SETHIDE(false, int6);
@@ -92,7 +92,7 @@ function script21168(): void {
             stack(-2147483647);
             stack("i");
             stack(int7);
-            unk11865();
+            unk11576();
             script9077(int7, 1, 1, 0, 5);
             IF_SETHIDE(false, int6);
             script16747(int8, 17062);

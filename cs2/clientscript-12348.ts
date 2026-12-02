@@ -1,14 +1,10 @@
 //
 function script12348(int0: number): void {
-    if (((int0 != -1) && (script12278() == 0))) {
-        var int0 = 1;
-    };
-    if ((script8292(8, -1) == 1)) {
-        if ((script8292(8, int0) == 0)) {
-            script8287(8, int0);
-        };
-        return;
-    };
-    script5588(script2390(8), int0);
+    stack(int0);
+    script21702();
+    var int1 = [];
+    var int2 = enum_getreverseindex(74, 0, 14569 as cs2enum, int1, 0);
+    script2514(int2);
+    script20343(9, 1);
     return;
 }

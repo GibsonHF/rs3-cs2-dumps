@@ -1,14 +1,17 @@
 //
 function script8331(int0: number): void {
     var int1 = script10405(int0);
-    var int2 = struct_getparam(int1, 3511);
+    stack(int1);
+    stack(int0);
+    script21769();
+    var int2 = [];
     var int3 = struct_getparam(int1, 3499);
     var int4 = struct_getparam(int1, 3500);
     [int3, int4] = script8333(int0);
     if (((int3 == 0) && (int4 == 0))) {
         return;
     };
-    if ((int2 == comp(-1, 65535))) {
+    if ((int2 == -1)) {
         return;
     };
     CC_DELETEALL(int2);
@@ -107,7 +110,10 @@ function script8331(int0: number): void {
     CC_SETHIDE(true);
     CC_SETONHOLD(callback(script8348, int0, 1));
     IF_SETONSCROLLWHEEL(callback(script8347, int0, -2147483646), int2);
-    var int5 = struct_getparam(int1, 3505);
+    stack(int1);
+    stack(int0);
+    script21770();
+    var int5 = [];
     var int6 = int3;
     int6 = MAX(int6, 1);
     int6 = MAX(int6, IF_GETWIDTH(int5));

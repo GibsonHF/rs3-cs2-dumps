@@ -486,9 +486,6 @@ function script11073(int0: number): number {
         case 25028: {
             return varclient_3901;
         }
-        case 24189: {
-            return varclient_3903;
-        }
         case 24190: {
             return varclient_3904;
         }

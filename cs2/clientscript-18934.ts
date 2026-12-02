@@ -34,6 +34,12 @@ function script18934(int0: number): number {
             };
             break;
         }
+        case 7: {
+            if (((PLATFORMTYPE() != 1) && (varplayer_12314 <= 0))) {
+                return 0;
+            };
+            break;
+        }
         case 6: {
             if ((varplayer_12314 <= 0)) {
                 return 0;

@@ -1,11 +1,11 @@
 //
 function script11431(int0: number): void {
     switch (int0) {
-        case 93061313: {
+        case 93061309: {
             CC_SETONBUTTONCLICK(callback(script7880));
             break;
         }
-        case 93061314: {
+        case 93061310: {
             CC_SETONBUTTONCLICK(callback(script7881));
             break;
         }

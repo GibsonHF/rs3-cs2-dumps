@@ -3,14 +3,8 @@ function script7090(int0: number): number {
     switch (OC_CATEGORY(int0)) {
         case 35: {
             if ((item_getparam(int0, 1047) == 0)) {
-                if ((int0 == 1351)) {
+                if ((((enum_hasoutput(33, 6397 as cs2enum, int0) == 1) && (varbitplayer_2985 == 1)) && (varbitplayer_18522 >= enum_getreverseindex(33, 0, 6397 as cs2enum, int0, 0)))) {
                     return 1;
-                };
-                if ((enum_hasoutput(33, 6397 as cs2enum, int0) == 1)) {
-                    if ((varbitplayer_18522 == enum_getreverseindex(33, 0, 6397 as cs2enum, int0, 0))) {
-                        return 1;
-                    };
-                    return 0;
                 };
                 return 0;
             };
@@ -18,14 +12,8 @@ function script7090(int0: number): number {
         }
         case 67: {
             if ((item_getparam(int0, 1047) == 0)) {
-                if ((int0 == 1265)) {
+                if ((((enum_hasoutput(33, 2433 as cs2enum, int0) == 1) && (varbitplayer_2983 == 1)) && (varbitplayer_18521 >= enum_getreverseindex(33, 0, 2433 as cs2enum, int0, 0)))) {
                     return 1;
-                };
-                if ((enum_hasoutput(33, 2433 as cs2enum, int0) == 1)) {
-                    if ((varbitplayer_18521 == enum_getreverseindex(33, 0, 2433 as cs2enum, int0, 0))) {
-                        return 1;
-                    };
-                    return 0;
                 };
                 return 0;
             };
@@ -349,7 +337,10 @@ function script7090(int0: number): number {
             break;
         }
         case 47718: {
-            return 1;
+            if ((varbitplayer_43690 == 1)) {
+                return 1;
+            };
+            break;
         }
         case 53443: {
             if ((varbitplayer_52348 == 1)) {
@@ -555,7 +546,8 @@ function script7090(int0: number): number {
             };
             break;
         }
-        case 32644: {
+        case 32644:
+        case 11749: {
             if ((varbitplayer_28224 == 1)) {
                 return 1;
             };
@@ -623,7 +615,7 @@ function script7090(int0: number): number {
             break;
         }
         case 49533: {
-            if ((varbitplayer_46463 > 0)) {
+            if ((varbitplayer_46463 > 1)) {
                 return 1;
             };
             break;

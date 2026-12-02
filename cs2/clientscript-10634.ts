@@ -5,12 +5,12 @@ function script10634(int0: number, int1: number): void {
             script2990(int1);
             break;
         }
-        case 48759022:
-        case 48759005: {
+        case 48759023:
+        case 48759006: {
             script15708(int1);
             break;
         }
-        case 93061297: {
+        case 93061293: {
             script15562(int1);
             break;
         }

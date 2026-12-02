@@ -10,7 +10,7 @@ function script7819(int0: number): void {
             script1237(int0, 37672);
             break;
         }
-        case 95551528: {
+        case 95551529: {
             script1237(int0, 37670);
             break;
         }

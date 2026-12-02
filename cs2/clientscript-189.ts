@@ -13,6 +13,9 @@ function script189(int0: number, int1: number): void {
                     break;
                 }
                 case 1: {
+                    if ((varclient_8581 > 0)) {
+                        script8820(1);
+                    };
                     script8841(11, 0);
                     break;
                 }
@@ -62,30 +65,47 @@ function script189(int0: number, int1: number): void {
             };
             break;
         }
+        case 16: {
+            switch (int1) {
+                case 1: {
+                    script3123();
+                    break;
+                }
+            };
+            break;
+        }
         case 0: {
             switch (int1) {
                 case 1: {
                     script3123();
                     break;
                 }
+            };
+            break;
+        }
+        case 19: {
+            switch (int1) {
+                case 1:
+                case 2:
                 case 3: {
-                    script3123();
+                    script19424();
                     break;
                 }
-                case 2: {
-                    varclient_6483 = 0;
-                    varclient_6484 = 0;
-                    break;
-                }
+            };
+            break;
+        }
+        case 22: {
+            switch (int1) {
+                case 1:
+                case 2:
+                case 3:
                 case 4: {
                     if ((IF_GETSCROLLY(comp(1851, 40)) > 0)) {  // achievements_sub:build_layer
                         varclient_6917 = IF_GETSCROLLY(comp(1851, 40));  // achievements_sub:build_layer
                     };
-                    script7944();
-                    break;
-                }
-                case 5: {
-                    script19424();
+                    if ((varplayer_9607 == -1 as achievement)) {
+                        script7944();
+                    };
                     break;
                 }
             };

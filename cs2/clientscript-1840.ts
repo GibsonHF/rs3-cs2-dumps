@@ -10,7 +10,7 @@ function script1840(int0: number, int1: number, int2: number, int3: number, int4
     };
     var string0 = struct_getparam(int7, 596);
     var int8 = -1;
-    if ((enum_getreversecount(73, 8586 as cs2enum, int7) == 1)) {
+    if ((enum_getreversecount(73, 8586 as cs2enum, int7) > 0)) {
         int8 = enum_getreverseindex(73, 41, 8586 as cs2enum, int7, 0);
     };
     var int9 = script9635(int1);
@@ -56,11 +56,17 @@ function script1840(int0: number, int1: number, int2: number, int3: number, int4
     CC_SETTRANS(255);
     if ((int8 != -1)) {
         if ((int9 == 1)) {
-            WORLDMAP_DISABLEELEMENTCATEGORY(int8, 0);
+            stack(int7);
+            stack(0);
+            stack(0);
+            script21783();
             CC_SETCOLOUR[1](script10495(4));
             CC_SETONMOUSELEAVE(callback(script9624, int0, CC_GETID[1](), script10495(4)));
         } else {
-            WORLDMAP_DISABLEELEMENTCATEGORY(int8, 1);
+            stack(int7);
+            stack(1);
+            stack(0);
+            script21783();
             CC_SETCOLOUR[1](script10495(5));
             CC_SETONMOUSELEAVE(callback(script9624, int0, CC_GETID[1](), script10495(5)));
         };

@@ -3,7 +3,7 @@ function script454(int0: number, int1: number, int2: number, int3: number, strin
     var string2 = "";
     CC_SETPOSITION(0, int1, 0, 0);
     if ((script6431() == 0)) {
-        CC_SETSIZE(int0, 19, 0, 0);
+        CC_SETSIZE(int0, 18, 0, 0);
     } else {
         CC_SETSIZE(int0, 27, 0, 0);
     };

@@ -9,6 +9,6 @@ function script2935(): void {
     script13994(93913159, 93913160, 28556, "Logout", int0);
     script13994(93913130, 93913131, 28556, "Report Issue", int0);
     script13994(93913122, 93913123, 28556, "Ribbon Setup", int0);
-    script13994(93913109, 93913110, 28556, "Edit Layout Mode", int0);
+    script13994(93913109, 93913110, 28556, "Edit Interface Layout", int0);
     return;
 }

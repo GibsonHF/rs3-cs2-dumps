@@ -7,7 +7,7 @@ function script21201(): void {
     IF_SETTEXT("Installation complete", comp(1589, 17));
     var string0 = "The plugin has been installed and enabled. Use the 'manage' tab to change the settings of your new plugins, or close this window and install another plugin.";
     stack(int0);
-    unk12105();
+    unk12195();
     if (BRANCH_EQUALS(0)) {
         string0 = "Use the 'manage' tab to enable and change the settings of your new plugins, or close this window and install another plugin.";
     };

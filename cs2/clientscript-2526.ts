@@ -5,6 +5,9 @@ function script2526(int0: number): number {
             script12478("Received a null struct");
             return 0;
         }
+        case 34194: {
+            return varbitplayer_1893;
+        }
         case 41497: {
             return varbitplayer_29138;
         }
@@ -25,9 +28,6 @@ function script2526(int0: number): number {
         }
         case 41509: {
             return varbitplayer_22843;
-        }
-        case 4107: {
-            return varbitplayer_3626;
         }
         case 41510: {
             return varbitplayer_22131;
@@ -287,6 +287,12 @@ function script2526(int0: number): number {
         case 41540: {
             return script2590(20);
         }
+        case 40706: {
+            return enum_getvalue(126, 0, 11379, varplayer_5884);
+        }
+        case 44599: {
+            return (varbitplayer_30616 - 1);
+        }
         case 41542: {
             return varbitplayer_27639;
         }
@@ -296,14 +302,11 @@ function script2526(int0: number): number {
         case 41544: {
             return varbitplayer_27659;
         }
-        case 41545: {
-            return varbitplayer_27942;
-        }
         case 41546: {
             return varbitplayer_27943;
         }
-        case 44944: {
-            return varbitplayer_48240;
+        case 34335: {
+            return varbitplayer_14851;
         }
         case 41548: {
             return varbitplayer_27945;
@@ -479,14 +482,17 @@ function script2526(int0: number): number {
         case 41597: {
             return varbitplayer_19929;
         }
-        case 41598: {
-            return varbitplayer_21685;
-        }
-        case 41599: {
-            return varbitplayer_21685;
-        }
-        case 6371: {
-            return varbitplayer_27168;
+        case 48951: {
+            if ((script1931() == 1)) {
+                return 0;
+            };
+            if ((varbitplayer_27168 == 1)) {
+                return 3;
+            };
+            if ((varbitplayer_21685 == 0)) {
+                return 2;
+            };
+            return 1;
         }
         case 41601:
         case 41603: {
@@ -887,7 +893,8 @@ function script2526(int0: number): number {
         case 41732: {
             return varbitplayer_26696;
         }
-        case 48907: {
+        case 48907:
+        case 48952: {
             return MIN(varbitplayer_26696, 1);
         }
         case 48908: {
@@ -902,7 +909,8 @@ function script2526(int0: number): number {
         case 41734: {
             return varbitplayer_28385;
         }
-        case 41735: {
+        case 41735:
+        case 48954: {
             return varbitplayer_28385;
         }
         case 41737: {
@@ -956,9 +964,6 @@ function script2526(int0: number): number {
         case 41747: {
             return varbitplayer_24833;
         }
-        case 41748: {
-            return varbitplayer_30673;
-        }
         case 41749: {
             return varplayer_4879;
         }
@@ -973,12 +978,6 @@ function script2526(int0: number): number {
         }
         case 41753: {
             return varbitplayer_19009;
-        }
-        case 41754: {
-            return varbitplayer_19010;
-        }
-        case 41755: {
-            return varbitplayer_19011;
         }
         case 41756: {
             return varbitplayer_39478;
@@ -1201,13 +1200,13 @@ function script2526(int0: number): number {
         }
         case 25701: {
             if ((enum_hasoutput(0, 8461 as cs2enum, varbitplayer_28964) == 0)) {
-                varbitplayer_28964 = enum_getvalue(0, 0, 8461 as cs2enum, 0);
+                varbitplayer_28964 = enum_getvalue(0, 0, 8461, 0);
             };
             return enum_getreverseindex(0, 0, 8461 as cs2enum, varbitplayer_28964, 0);
         }
         case 25702: {
             if ((enum_hasoutput(0, 8462 as cs2enum, varbitplayer_28965) == 0)) {
-                varbitplayer_28965 = enum_getvalue(0, 0, 8462 as cs2enum, 0);
+                varbitplayer_28965 = enum_getvalue(0, 0, 8462, 0);
             };
             return enum_getreverseindex(0, 0, 8462 as cs2enum, varbitplayer_28965, 0);
         }
@@ -1335,7 +1334,7 @@ function script2526(int0: number): number {
             return varbitplayer_54463;
         }
         case 49801: {
-            return enum_getvalue(0, 0, 17455 as cs2enum, script2832());
+            return enum_getvalue(0, 0, 17455, script2832());
         }
         case 49802: {
             return script182();
@@ -1405,7 +1404,7 @@ function script2526(int0: number): number {
         };
         return 0;
     };
-    if ((struct_getparam(int0, 7536) == false)) {
+    if ((struct_getparam(int0, 7536) == 0)) {
         switch (struct_getparam(int0, 7513)) {
             case 11:
             case 10:
@@ -1413,7 +1412,7 @@ function script2526(int0: number): number {
                 return 0;
             }
         };
-        if (((int0 != -1) && (struct_getparam(int0, 8966) != -1 as var_reference))) {
+        if (((int0 != -1) && (struct_getparam(int0, 8966) != -1))) {
             return WORLDMAP_GETDISPLAYCOORD(struct_getparam(int0, 8966));
         };
         script12478(`GET: The struct for '${struct_getparam(int0, 7527)}' does not have an entry, and doesn't use settings_var_reference`);

@@ -8,8 +8,8 @@ function script10441(int0: number, int1: number, int2: number): void {
     define_array((int4 + 1));
     var int5 = 0;
     var int6 = 0;
-    var int7 = comp(1477, 910);  // toplevel_v2:dropdown_blocking
-    var int8 = comp(1477, 911);  // toplevel_v2:bespoke_window_background
+    var int7 = comp(1477, 943);
+    var int8 = comp(1477, 944);
     switch (IF_GETTOP()) {
         case 906: {
             int7 = comp(906, 164);  // lobbyscreen:dropdown_list
@@ -17,13 +17,13 @@ function script10441(int0: number, int1: number, int2: number): void {
             break;
         }
         case 744: {
-            int7 = comp(744, 368);  // loginscreen:32bit_warning_okay
-            int8 = comp(744, 369);  // loginscreen:32bit_warning_border
+            int7 = comp(744, 369);  // loginscreen:32bit_warning_border
+            int8 = comp(744, 370);  // loginscreen:sso_play_graphic
             break;
         }
         default: {
-            int7 = comp(1477, 910);  // toplevel_v2:dropdown_blocking
-            int8 = comp(1477, 911);  // toplevel_v2:bespoke_window_background
+            int7 = comp(1477, 943);
+            int8 = comp(1477, 944);
             break;
         }
     };

@@ -6,6 +6,6 @@ function script21136(): void {
     if ((int0 == 1)) {
         script21139();
     };
-    script16559(106364938, 47);
+    script16559(106364939, 47);
     return;
 }

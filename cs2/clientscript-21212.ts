@@ -9,7 +9,7 @@ function script21212(): void {
         stack(int0);
         script21261();
         stack(int0);
-        unk12105();
+        unk12195();
         if (BRANCH_EQUALS(0)) {
             script426("This plugin could not be enabled. Please try updating if out of date or try again later.", int2, int3, 1);
         };

@@ -16,7 +16,7 @@ function script21194(): void {
     stack(int0);
     IF_SETONOP("i", comp(1589, 21));
     stack(int1);
-    unk11540();
+    unk11966();
     if ((TESTBIT(0) == 0)) {
         stack(21196);
         stack(int1);
@@ -24,7 +24,7 @@ function script21194(): void {
         IF_SETONTIMER("ii", comp(1589, 25));
         stack(int1);
         stack(0);
-        unk11451();
+        unk12056();
         return;
     };
     stack(int1);

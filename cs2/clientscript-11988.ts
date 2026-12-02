@@ -34,11 +34,11 @@ function script11988(int0: number, int1: number, int2: number, int3: number, str
             script14202(int3);
             break;
         }
-        case 79823108: {
+        case 79823107: {
             script11070(int3);
             break;
         }
-        case 79823105: {
+        case 79823104: {
             script11436(int3);
             break;
         }

@@ -10,5 +10,5 @@ function script12105(int0: number, int1: number, int2: number, string0: string, 
     if ((STRING_LENGTH(string3) == 0)) {
         return [string0, string1];
     };
-    return [`${string0}${string1}${TOSTRING_LOCALISED(int2, 1)} x ${string3}`, string2];
+    return [`${string0}${string1}${TOSTRING_LOCALISED(int2, 1)} ${string3}`, string2];
 }

@@ -21,7 +21,7 @@ function script10523(int0: number, int1: number): number {
                 };
                 break;
             }
-            case 102301715: {
+            case 102301709: {
                 if ((STRING_INDEXOF_CHAR("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!#$%&'\"£*+-/=?^_., ()[]:;|\\{}~@öäüÖÄÜßÁéíóúàçãõêôâèûÉÊÈÇÔåÅ", int1, 0) == -1)) {
                     int1 = -1;
                 };

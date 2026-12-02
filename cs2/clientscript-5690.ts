@@ -1,5 +1,7 @@
 //
 function script5690(): void {
+    stack(21564);
+    IF_SETONRESIZE("", comp(1218, 250));  // skillguide:tooltip_text
     if ((varclient_1753 <= 0)) {
         if ((varbitplayer_3264 > 0)) {
             varclient_1753 = varbitplayer_3264;
@@ -7,17 +9,18 @@ function script5690(): void {
             varclient_1753 = 8;
         };
     };
-    IF_SETHIDE(false, comp(1218, 262));  // skillguide:members_filter_wrapper
-    CC_DELETEALL(comp(1218, 246));  // skillguide:content_layer
+    IF_SETHIDE(false, comp(1218, 271));
+    IF_SETHIDE(false, comp(1218, 261));  // skillguide:filter_click
+    CC_DELETEALL(comp(1218, 249));  // skillguide:info_holder_active_1
+    CC_DELETEALL(comp(1218, 251));  // skillguide:members_locked_tooltip
     CC_DELETEALL(comp(1218, 247));  // skillguide:image_layer
-    CC_DELETEALL(comp(1218, 245));  // skillguide:background_layer
     var int0 = 0;
     var int1 = 0;
     var string0 = "";
     var int2 = -1;
     var int3 = 0;
     var int4 = 0;
-    var int5 = enum_getvalue(0, 26, 5420 as cs2enum, varclient_1753);
+    var int5 = enum_getvalue(0, 26, 5420, varclient_1753);
     var int6 = ENUM_GETOUTPUTCOUNT(int5);
     var int7 = -1;
     var int8 = 0;
@@ -159,32 +162,39 @@ function script5690(): void {
     var int17 = 0;
     var int18 = 0;
     var int19 = enum_getvalue(0, 17, 681 as cs2enum, varclient_1753);
-    var int20 = -1 as quest;
+    var int20 = -1;
     var int21 = 0;
-    var int22 = 36;
-    var int23 = 0;
-    var int24 = -1;
-    var int25 = script3981();
+    var int22 = 44;
+    var int23 = -1;
+    var int24 = script3981();
     if ((int13 > int12)) {
-        while ((int1 <= int25)) {
-            int20 = enum_getvalue(0, 3, 2252 as cs2enum, int1);
-            if ((int20 != -1 as quest)) {
+        while ((int1 <= int24)) {
+            int20 = enum_getvalue(0, 3, 2252, int1);
+            if ((int20 != -1)) {
                 int18 = (int18 + 1);
-                [string0, int0] = script8584(int19, int12, int20);
+                stack(int19);
+                stack(int12);
+                stack(int20);
+                script21607();
+                [string0, int0] = [];
                 if ((int0 == 1)) {
-                    if ((quest_getparam(int20, 7829) == -1 as graphic)) {
-                        int24 = 2270;
+                    if ((quest_getparam(int20, 7829) == -1)) {
+                        int23 = 2270;
                     } else {
-                        int24 = script2107(int20);
+                        int23 = script2107(int20);
                     };
-                    int3 = script8790(int3, string0, int24);
+                    stack(int3);
+                    stack(string0);
+                    stack(int23);
+                    script21571();
+                    int3 = [];
                 };
             };
             int1 = (int1 + 1);
         };
         int1 = 0;
         while ((int11 < int6)) {
-            [int3, int21] = script16268(int11, int10, int3, int21, enum_getvalue(0, 73, int5, int11), -1, int12, int13, 0);
+            [int3, int21] = script16268((int11 + 1), int10, int3, int21, enum_getvalue(0, 73, int5, int11), -1, int12, int13, 0);
             int11 = (int11 + 1);
         };
         if (((int7 != -1) && (int8 > 0))) {
@@ -193,7 +203,7 @@ function script5690(): void {
                     unk11023(int7, 1515520, 1);
                     int9 = dbrow_findnext();
                     while ((int9 != -1)) {
-                        [int3, int21] = script16268(int11, int10, int3, int21, -1, int9, int12, int13, 0);
+                        [int3, int21] = script16268((int11 + 1), int10, int3, int21, -1, int9, int12, int13, 0);
                         int11 = (int11 + 1);
                         int9 = dbrow_findnext();
                     };
@@ -202,76 +212,54 @@ function script5690(): void {
             };
         };
         if ((int3 > 0)) {
-            IF_SETHIDE(true, comp(1218, 262));  // skillguide:members_filter_wrapper
-            IF_SETHIDE(true, comp(1218, 256));  // skillguide:sort_by_dropdown
-            IF_SETHIDE(true, comp(1218, 259));  // skillguide:filter_by_dropdown
-            IF_SETHIDE(false, comp(1218, 240));  // skillguide:new_unlocks_layer
-            IF_SETHIDE(true, comp(1218, 242));  // skillguide:loading_text
-            if ((int3 < IF_GETHEIGHT(comp(1218, 255)))) {  // skillguide:main_content_scrollbar_layer
-                IF_SETSCROLLSIZE(0, 0, comp(1218, 244));  // skillguide:main_content_layer
+            script21569();
+            script21576();
+            IF_SETHIDE(true, comp(1218, 261));  // skillguide:filter_click
+            IF_SETHIDE(true, comp(1218, 255));  // skillguide:main_content_scrollbar_layer
+            IF_SETHIDE(true, comp(1218, 258));  // skillguide:sort_click
+            IF_SETHIDE(true, comp(1218, 263));  // skillguide:members_filter_label
+            IF_SETHIDE(false, comp(1218, 241));  // skillguide:com_241
+            IF_SETHIDE(true, comp(1218, 243));  // skillguide:members_filter_text
+            if ((int3 < IF_GETHEIGHT(comp(1218, 248)))) {  // skillguide:tooltip_layer
+                IF_SETSCROLLSIZE(0, 0, comp(1218, 246));  // skillguide:content_layer
             } else {
-                IF_SETSCROLLSIZE(0, int3, comp(1218, 244));  // skillguide:main_content_layer
+                IF_SETSCROLLSIZE(0, int3, comp(1218, 246));  // skillguide:content_layer
             };
-            IF_SETSCROLLPOS(0, 0, comp(1218, 244));  // skillguide:main_content_layer
-            IF_SETSIZE(590, int3, 0, 0, comp(1218, 246));  // skillguide:content_layer
-            IF_SETSIZE(590, int3, 0, 0, comp(1218, 247));  // skillguide:image_layer
-            script7791(79823103, 79823092);
+            IF_SETSCROLLPOS(0, 0, comp(1218, 246));  // skillguide:content_layer
+            IF_SETSIZE(0, int3, 1, 0, comp(1218, 249));  // skillguide:info_holder_active_1
+            IF_SETSIZE(0, int3, 1, 0, comp(1218, 251));  // skillguide:members_locked_tooltip
+            script7791(79823096, 79823094);
             return;
         };
-    };
-    IF_SETHIDE(false, comp(1218, 255));  // skillguide:main_content_scrollbar_layer
-    int11 = 0;
-    int3 = script6346(varclient_1753, varclient_1754, int3);
-    IF_SETHIDE(true, comp(1218, 240));  // skillguide:new_unlocks_layer
-    while ((int11 < int6)) {
-        [int3, int21] = script16268(int11, int10, int3, int21, enum_getvalue(0, 73, int5, int11), -1, 0, 120, varbitplayer_41394);
-        pop_array(int11, int11);
-        int11 = (int11 + 1);
-    };
-    if (((int7 != -1) && (int8 > 0))) {
-        switch (varclient_1753) {
-            case 22: {
-                unk11023(int7, 1515520, 1);
-                int9 = dbrow_findnext();
-                while ((int9 != -1)) {
-                    [int3, int21] = script16268(int11, int10, int3, int21, -1, int9, 0, 120, varbitplayer_41394);
-                    pop_array(int11, int11);
-                    int11 = (int11 + 1);
-                    int9 = dbrow_findnext();
-                };
-                break;
-            }
+        if ((varclient_1754 == 0)) {
+            varclient_1754 = 1;
+            script10428(79823107, 79823108, enum_getvalue(0, 26, 5421, varclient_1753), -1, "", varclient_1754, 0);
         };
     };
-    varclient_1754 = script12842(varclient_1753);
-    pop_array(int10, -1);
-    script17567(0, 79823094, 0, (int10 - 1));
-    int11 = 0;
-    IF_SETPARAM_INT(2221, push_array(int11), comp(1218, 246));  // skillguide:content_layer
-    IF_SETPARAM_INT(2222, push_array((int10 - 1)), comp(1218, 246));  // skillguide:content_layer
-    while ((int11 < int10)) {
-        if ((CC_FIND(comp(1218, 246), push_array(int11)) == 1)) {  // skillguide:content_layer
-            CC_SETPARAM_INT(2221, push_array((int11 + 1)));
-            if ((int11 > 0)) {
-                CC_SETPARAM_INT(2222, push_array((int11 - 1)));
+    IF_SETHIDE(false, comp(1218, 248));  // skillguide:tooltip_layer
+    stack(varclient_1753);
+    stack(varclient_1754);
+    stack(int3);
+    script21572();
+    int3 = [];
+    IF_SETONBUTTONCLICK(callback(script7808, enum_getvalue(0, 36, 108, varclient_1753)), 79823114);
+    stack(varclient_1753);
+    script21565();
+    stack(varclient_1753);
+    script21568();
+    if ((varclient_1754 == 0)) {
+        if ((int13 <= int12)) {
+            script21573();
+            if (BRANCH_EQUALS(0)) {
+                script21567();
+            } else {
+                script21569();
             };
+        } else {
+            script21569();
         };
-        int11 = (int11 + 1);
+    } else {
+        script21569();
     };
-    int11 = 0;
-    script17568(0, 79823094, 0, (int10 - 1));
-    IF_SETPARAM_INT(2223, push_array((int10 - 1)), comp(1218, 246));  // skillguide:content_layer
-    IF_SETPARAM_INT(2224, push_array(int11), comp(1218, 246));  // skillguide:content_layer
-    while ((int11 < int10)) {
-        if ((CC_FIND(comp(1218, 246), push_array(int11)) == 1)) {  // skillguide:content_layer
-            CC_SETPARAM_INT(2224, push_array((int11 + 1)));
-            if ((int11 > 0)) {
-                CC_SETPARAM_INT(2223, push_array((int11 - 1)));
-            };
-        };
-        int11 = (int11 + 1);
-    };
-    IF_SETSCROLLPOS(0, 0, comp(1218, 244));  // skillguide:main_content_layer
-    script5691(varclient_1753);
     return;
 }

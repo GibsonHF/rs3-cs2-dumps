@@ -5,23 +5,28 @@ function script8333(int0: number): [number, number] {
     var int3 = struct_getparam(int1, 3499);
     var int4 = struct_getparam(int1, 3500);
     if ((int0 == 17)) {
+        script21735();
+        int2 = [];
+        if (((IF_FIND(int2) == 0) || (IF_HASSUB(int2) == 0))) {
+            return [0, 0];
+        };
         if ((IF_HASSUBOVERLAY(int2, 1759 as overlayinterface) == 1)) {
             int4 = 0;
         } else if ((IF_HASSUBOVERLAY(int2, 1117 as overlayinterface) == 1)) {
             int3 = 190;
-            if ((IF_GETHIDE(comp(1117, 6)) == false)) {  // clan_stronghold_skill_plot_overlay:selection_box_woodcutting
+            if ((IF_GETHIDE(comp(1117, 6)) == 0)) {  // clan_stronghold_skill_plot_overlay:selection_box_woodcutting
                 int4 = 147;
-            } else if ((IF_GETHIDE(comp(1117, 7)) == false)) {  // clan_stronghold_skill_plot_overlay:selection_box_mining
+            } else if ((IF_GETHIDE(comp(1117, 7)) == 0)) {  // clan_stronghold_skill_plot_overlay:selection_box_mining
                 int4 = 261;
-            } else if ((IF_GETHIDE(comp(1117, 8)) == false)) {  // clan_stronghold_skill_plot_overlay:selection_box_firemaking
+            } else if ((IF_GETHIDE(comp(1117, 8)) == 0)) {  // clan_stronghold_skill_plot_overlay:selection_box_firemaking
                 int4 = 147;
-            } else if ((IF_GETHIDE(comp(1117, 9)) == false)) {  // clan_stronghold_skill_plot_overlay:selection_box_smithing
+            } else if ((IF_GETHIDE(comp(1117, 9)) == 0)) {  // clan_stronghold_skill_plot_overlay:selection_box_smithing
                 int4 = 261;
-            } else if ((IF_GETHIDE(comp(1117, 10)) == false)) {  // clan_stronghold_skill_plot_overlay:selection_box_crafting
+            } else if ((IF_GETHIDE(comp(1117, 10)) == 0)) {  // clan_stronghold_skill_plot_overlay:selection_box_crafting
                 int4 = 147;
-            } else if ((IF_GETHIDE(comp(1117, 11)) == false)) {  // clan_stronghold_skill_plot_overlay:selection_box_summoning
+            } else if ((IF_GETHIDE(comp(1117, 11)) == 0)) {  // clan_stronghold_skill_plot_overlay:selection_box_summoning
                 int4 = 147;
-            } else if ((IF_GETHIDE(comp(1117, 14)) == false)) {  // clan_stronghold_skill_plot_overlay:selection_box_cooking
+            } else if ((IF_GETHIDE(comp(1117, 14)) == 0)) {  // clan_stronghold_skill_plot_overlay:selection_box_cooking
                 int4 = 147;
             };
         } else if ((((IF_HASSUBOVERLAY(int2, 953 as overlayinterface) == 1) || (IF_HASSUBOVERLAY(int2, 946 as overlayinterface) == 1)) || (IF_HASSUBOVERLAY(int2, 936 as overlayinterface) == 1))) {
@@ -64,7 +69,11 @@ function script8333(int0: number): [number, number] {
             int4 = 261;
         } else if ((IF_HASSUBOVERLAY(int2, 1223 as overlayinterface) == 1)) {
             int3 = 190;
-            int4 = 375;
+            if ((IF_FIND(comp(1223, 15)) == 1)) {  // necro_ritual_information:options_layer
+                int4 = (((IF_GETY(comp(1223, 2) /*necro_ritual_information:content_layer*/) + IF_GETY(comp(1223, 15) /*necro_ritual_information:options_layer*/)) + IF_GETHEIGHT(comp(1223, 15) /*necro_ritual_information:options_layer*/)) + 8);
+            } else {
+                int4 = 375;
+            };
         } else if ((IF_HASSUBOVERLAY(int2, 1300 as overlayinterface) == 1)) {
             int3 = 190;
             int4 = 330;

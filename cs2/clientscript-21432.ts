@@ -1,0 +1,78 @@
+//
+function script21432(): void {
+    stack(int0);
+    script21331();
+    if (BRANCH_EQUALS(0)) {
+        stack(int1);
+        stack(0);
+        return;
+    };
+    if (((PLAYERMEMBER() == 1) && (varclient_6689 == 1))) {
+        stack(int1);
+        stack(0);
+        return;
+    };
+    var string0 = "Membership required";
+    var string1 = "This content is members only.";
+    var string2 = "Explore membership";
+    var int3 = MAX(0, (4 - 2));
+    var int4 = 6;
+    var int5 = 24;
+    var int6 = ((int4 + int5) + 4);
+    var int7 = MAX(1, ((int2 - int6) - int4));
+    var int8 = MAX(script20478(string0, int7, 17467, 0), script20478("Members content", int7, 17467, 0));
+    var int9 = MAX(script20478(string1, int7, 2100, 0), script20478("Free membership ends December 12th.", int7, 2100, 0));
+    var int10 = MAX(int5, (int8 + int9));
+    var int11 = 23;
+    var int12 = ((int4 + int10) + 4);
+    var int13 = ((int12 + int11) + int4);
+    if (((PLAYERMEMBER() == 1) && (varclient_6689 == 0))) {
+        string0 = "Members content";
+        string1 = "Free membership ends December 12th.";
+        string2 = "Keep membership";
+    };
+    stack(0);
+    stack(int1);
+    var int1 = (int1 + 1);
+    script15937(0, 0, 0, 0, 0, (int3 + int13), 1, 0);
+    stack(0);
+    stack(int1);
+    int1 = (int1 + 1);
+    script17601(0, int3, 0, 0, 0, int13, 1, 0, 21326, "");
+    CC_GETDYNAMICLAYER();
+    stack(0);
+    stack(int1);
+    int1 = (int1 + 1);
+    script7918(int4, (int3 + int4), 0, 0, int5, int5, 0, 0, 21354);
+    CC_GETDYNAMICLAYER();
+    stack(0);
+    stack(int1);
+    int1 = (int1 + 1);
+    script20481(int6, (int3 + int4), 0, 0, int7, int8, 0, 0, 17467, string0, 15777401, 0, 0);
+    CC_GETDYNAMICLAYER();
+    stack(0);
+    stack(int1);
+    int1 = (int1 + 1);
+    script20481(int6, ((int3 + int4) + int8), 0, 0, int7, int9, 0, 0, 2100, string1, -1, 0, 0);
+    CC_GETDYNAMICLAYER();
+    stack(1);
+    stack(0);
+    stack(int4);
+    stack((int3 + int12));
+    stack(0);
+    stack(0);
+    stack((int4 * 2));
+    stack(int11);
+    stack(1);
+    stack(0);
+    stack(4476);
+    stack(string2);
+    script21378();
+    script7862(script12585(), 1, 0, 0);
+    CC_SETOP(1, string2);
+    CC_GETDYNAMICLAYER();
+    CC_GETDYNAMICLAYER();
+    stack(int1);
+    stack((int3 + int13));
+    return;
+}

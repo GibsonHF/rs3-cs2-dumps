@@ -40,7 +40,7 @@ function script1221(int0: number, int1: number): void {
                     script315();
                     varclient_175 = CLIENTCLOCK();
                     varclient_1099 = STRING_LENGTH(script2949(varclient_2577));
-                    script3237(48758917, 48758918, 48758919, script2949(varclient_2577), 101, 212);
+                    script3237(48758918, 48758919, 48758920, script2949(varclient_2577), 101, 212);
                     return;
                 }
                 case 96:
@@ -50,7 +50,7 @@ function script1221(int0: number, int1: number): void {
                 case 102:
                 case 103: {
                     varclient_1099 = script1553(int0, varclient_1099, varclient_2576);
-                    script3237(48758894, 48758895, 48758896, varclient_2576, 100, 212);
+                    script3237(48758895, 48758896, 48758897, varclient_2576, 100, 212);
                     return;
                 }
             };
@@ -96,7 +96,7 @@ function script1221(int0: number, int1: number): void {
                     script15651(100);
                     varclient_175 = CLIENTCLOCK();
                     varclient_1099 = STRING_LENGTH(varclient_2576);
-                    script3237(48758894, 48758895, 48758896, varclient_2576, 100, 212);
+                    script3237(48758895, 48758896, 48758897, varclient_2576, 100, 212);
                     return;
                 }
                 case 96:
@@ -106,7 +106,7 @@ function script1221(int0: number, int1: number): void {
                 case 102:
                 case 103: {
                     varclient_1099 = script1553(int0, varclient_1099, script2949(varclient_2577));
-                    script3237(48758917, 48758918, 48758919, script2949(varclient_2577), 101, 212);
+                    script3237(48758918, 48758919, 48758920, script2949(varclient_2577), 101, 212);
                     return;
                 }
             };
@@ -146,7 +146,7 @@ function script1221(int0: number, int1: number): void {
                 case 102:
                 case 103: {
                     varclient_1099 = script1553(int0, varclient_1099, varclient_4192);
-                    script3237(48758948, 48758949, 48758950, varclient_4192, 114, 212);
+                    script3237(48758949, 48758950, 48758951, varclient_4192, 114, 212);
                     return;
                 }
                 case 13: {
@@ -158,8 +158,8 @@ function script1221(int0: number, int1: number): void {
                 return;
             };
             [varclient_4192, varclient_1099] = script802(varclient_1099, varclient_4192, 1, int0, int1);
-            IF_SETTEXT(varclient_4192, 48758949);
-            script3237(48758948, 48758949, 48758950, varclient_4192, 114, 212);
+            IF_SETTEXT(varclient_4192, 48758950);
+            script3237(48758949, 48758950, 48758951, varclient_4192, 114, 212);
             script15700();
             return;
         }
@@ -197,7 +197,7 @@ function script1221(int0: number, int1: number): void {
                 case 102:
                 case 103: {
                     varclient_1099 = script1553(int0, varclient_1099, varclient_6896);
-                    script3237(48759124, 48759125, 48759126, varclient_6896, 113, 212);
+                    script3237(48759125, 48759126, 48759127, varclient_6896, 113, 212);
                     return;
                 }
             };
@@ -242,9 +242,9 @@ function script1221(int0: number, int1: number): void {
         }
         case 18: {
             if ((int0 == 13)) {
-                if ((IF_GETHIDE(comp(744, 303)) == 1)) {  // loginscreen:right_top_flurish_2
+                if ((IF_GETHIDE(comp(744, 304)) == 1)) {  // loginscreen:left_bottom_flurish_2
                     script3131();
-                } else if ((IF_GETHIDE(comp(744, 303)) == 0)) {  // loginscreen:right_top_flurish_2
+                } else if ((IF_GETHIDE(comp(744, 304)) == 0)) {  // loginscreen:left_bottom_flurish_2
                     script2465();
                 } else {
                     script3133(0);

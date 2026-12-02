@@ -21,7 +21,7 @@ function script12235(int0: number, int1: number, int2: number): [number, number,
             IF_SETHIDE(false, struct_getparam(int1, 8123));
             IF_SETSIZE(0, IF_GETHEIGHT(struct_getparam(int1, 8122)), 1, 0, struct_getparam(int1, 8123));
         } else {
-            IF_SETPOSITION((16 / 2), int10, 0, 0, struct_getparam(int1, 8122));
+            IF_SETPOSITION(0, int10, 0, 0, struct_getparam(int1, 8122));
             IF_SETSIZE(16, int9, 1, 1, struct_getparam(int1, 8122));
             IF_SETHIDE(false, struct_getparam(int1, 8123));
             IF_SETSIZE(0, IF_GETHEIGHT(struct_getparam(int1, 8122)), 1, 0, struct_getparam(int1, 8123));
@@ -47,6 +47,7 @@ function script12235(int0: number, int1: number, int2: number): [number, number,
         IF_SETSIZE(16, IF_GETHEIGHT(struct_getparam(int1, 8122)), 0, 0, struct_getparam(int1, 8123));
     } else {
         CC_DELETEALL(struct_getparam(int1, 8123));
+        IF_SETSIZE(0, IF_GETHEIGHT(struct_getparam(int1, 8122)), 1, 0, struct_getparam(int1, 8122));
     };
     int11 = IF_GETWIDTH(struct_getparam(int1, 8122));
     int12 = IF_GETHEIGHT(struct_getparam(int1, 8122));

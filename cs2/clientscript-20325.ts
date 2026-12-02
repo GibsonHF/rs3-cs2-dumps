@@ -3,11 +3,11 @@ function script20325(int0: number, int1: number, string0: string, string1: strin
     stack(string0);
     stack(int0);
     stack(int1);
-    unk11395();
+    unk12005();
     stack("profile");
     stack(string1);
-    unk12231();
+    unk12119();
     stack(1);
-    unk12139();
+    unk12064();
     return;
 }

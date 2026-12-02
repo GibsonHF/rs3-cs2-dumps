@@ -71,9 +71,6 @@ function script6553(int0: number, int1: number, int2: number, int3: number, int4
         if ((int7 < int8)) {
             script12478(`Set effect ${inttostring(int7, 10)} is lower then set effect ${inttostring(int8, 10)}`);
         };
-        if ((int8 == 0)) {
-            var int2 = script13258(1, struct_getparam(int4, 4205), int5, int6, int2);
-        };
         if ((int1 >= int7)) {
             string4 = string0;
         } else {
@@ -87,7 +84,7 @@ function script6553(int0: number, int1: number, int2: number, int3: number, int4
                 string4 = string1;
             };
         };
-        int2 = script7235(`Set Bonus (${inttostring(int7, 10)}) ${string3}: ${string2}`, string4, int4, int5, int6, int2);
+        var int2 = script7235(`Set Bonus (${inttostring(int7, 10)}) ${string3}: ${string2}`, string4, int4, int5, int6, int2);
     };
     return int2;
 }

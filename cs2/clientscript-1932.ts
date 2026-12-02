@@ -1,24 +1,21 @@
 //
 function script1932(): void {
-    IF_SETHIDE(false, comp(267, 43));  // qps:info_panel
-    script14093(17498155, -1, 227, 0, 0, 1, 15, 2);
-    switch (RANDOM(4)) {
-        case 0: {
-            SOUND_VORBIS_VOLUME(33971 as vorbis, 1, 0, 250);
-            break;
-        }
-        case 1: {
-            SOUND_VORBIS_VOLUME(33972 as vorbis, 1, 0, 250);
-            break;
-        }
-        case 2: {
-            SOUND_VORBIS_VOLUME(33976 as vorbis, 1, 0, 250);
-            break;
-        }
-        case 3: {
-            SOUND_VORBIS_VOLUME(33977 as vorbis, 1, 0, 250);
-            break;
-        }
+    if ((script1931() == 0)) {
+        stack(varbitplayer_38639);
+        return;
     };
+    if ((varplayer_13848 == -1)) {
+        stack(0);
+        return;
+    };
+    var int0 = MIN(12, 14);
+    while ((int0 > 0)) {
+        if ((enum_getvalue(0, 73, varplayer_13848, (int0 - 1)) != -1)) {
+            stack(int0);
+            return;
+        };
+        int0 = (int0 - 1);
+    };
+    stack(0);
     return;
 }

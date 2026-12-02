@@ -1,7 +1,7 @@
 //
 function script19977(int0: number, int1: number, int2: number): void {
     script6876(1);
-    CC_DELETEALL(comp(1311, 697));  // mtxmgt:hair_recolour_buttons
+    CC_DELETEALL(comp(1311, 529));  // mtxmgt:bluebronze_tab_text_4
     var int3 = -1 as dbrow;
     var int4 = -1 as struct;
     if ((int0 == -1 as struct)) {
@@ -28,7 +28,7 @@ function script19977(int0: number, int1: number, int2: number): void {
         } else {
             [int7, int8, string0, int9] = dbrow_getfield(int3, 1142800, (int10 - int5));
         };
-        script15938(85918393, int10, 0, ((int10 / 8) * 26), (MODULO(int10, 8) * 26), 2, 0, 24, 24, 0, 0);
+        script15938(85918225, int10, 0, ((int10 / 8) * 26), (MODULO(int10, 8) * 26), 2, 0, 24, 24, 0, 0);
         script7858(int10, 1, 0, 0, 1, 1, 0, 0, 1, 1, 4479, "");
         CC_SETOP(1, "Select");
         CC_SETOPCURSOR(1, 46);

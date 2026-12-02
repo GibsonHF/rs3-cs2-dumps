@@ -1,5 +1,9 @@
 //
 function script15385(int0: number, int1: number): void {
+    if ((int0 == 0)) {
+        script15384(1);
+        script15386(1, 1);
+    };
     if ((int0 == 50)) {
         if ((varclient_6857 > 1)) {
             script15386(2, varclient_6856);

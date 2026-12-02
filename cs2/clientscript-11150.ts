@@ -4,7 +4,7 @@ function script11150(int0: number): void {
     IF_SETONTIMER(callback(), comp(1387, 4));  // diango_items:text_input_box
     IF_SETTEXT("Search...", comp(1387, 9));  // diango_items:text_input_display
     varclient_4741 = int0;
-    script7470(90898470);
+    script7470(90898471);
     script14436();
     return;
 }

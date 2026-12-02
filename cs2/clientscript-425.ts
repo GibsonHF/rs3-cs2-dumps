@@ -7,5 +7,6 @@ function script425(int0: number, int1: number, int2: number, int3: number): void
     IF_SETHIDE(int2, struct_getparam(int4, 7331));
     IF_SETHIDE(int3, struct_getparam(int4, 7333));
     IF_SETHIDE(int3, struct_getparam(int4, 7339));
+    script392(int4);
     return;
 }

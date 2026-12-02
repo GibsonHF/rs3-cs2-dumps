@@ -57,11 +57,35 @@ function script7590(int0: number): void {
                 };
                 break;
             }
-            case 5699: {
+            case 5882:
+            case 5698: {
                 int3 = mec_getparam(int0, 4147);
                 if ((int3 != -1)) {
                     script20705(mec_getparam(int0, 478), mec_getparam(int0, 7781), mec_getparam(int0, 4147), mec_getparam(int0, 7774), mec_getparam(int0, 7775), mec_getparam(int0, 7776), mec_getparam(int0, 7777), mec_getparam(int0, 7778), mec_getparam(int0, 7779), mec_getparam(int0, 7780), mec_getparam(int0, 4149), 93192196, 0, 21);
                     return;
+                };
+                break;
+            }
+            case 5879: {
+                int3 = mec_getparam(int0, 4147);
+                if ((int3 != -1)) {
+                    script13730(int3, 22, 93192196, 0);
+                    return;
+                };
+                if ((strcmp(string1, "null") != 0)) {
+                    string0 = string1;
+                };
+                break;
+            }
+            case 1226:
+            case 1188: {
+                int3 = mec_getparam(int0, 4147);
+                if ((int3 != -1)) {
+                    script13730(int3, 23, 93192196, 0);
+                    return;
+                };
+                if ((strcmp(string1, "null") != 0)) {
+                    string0 = string1;
                 };
                 break;
             }
@@ -101,7 +125,14 @@ function script7590(int0: number): void {
             case 4551: {
                 int3 = mec_getparam(int0, 4147);
                 if ((int3 != -1)) {
-                    script20706(int3, mec_getparam(int0, 478), mec_getparam(int0, 4149), 93192196, 0);
+                    stack(int3);
+                    stack(mec_getparam(int0, 7774));
+                    stack(mec_getparam(int0, 7775));
+                    stack(mec_getparam(int0, 7776));
+                    stack(mec_getparam(int0, 7777));
+                    stack(mec_getparam(int0, 7778));
+                    stack(mec_getparam(int0, 7779));
+                    script20706(mec_getparam(int0, 7780), mec_getparam(int0, 478), mec_getparam(int0, 4149), 93192196, 0);
                     return;
                 };
                 break;
@@ -119,6 +150,15 @@ function script7590(int0: number): void {
                 if ((int3 != -1)) {
                     script14731(int3, 93192196, 0);
                     return;
+                };
+                break;
+            }
+            case 1206: {
+                int5 = mec_getparam(int0, 4148);
+                if ((int5 != -1)) {
+                    string0 = `Transport link<br>To ${WORLDMAP_GETMAPNAME(WORLDMAP_GETMAP(int5))}`;
+                } else if ((strcmp(string1, "null") != 0)) {
+                    string0 = string1;
                 };
                 break;
             }
@@ -145,7 +185,6 @@ function script7590(int0: number): void {
                 };
                 break;
             }
-            case 1199:
             case 4383:
             case 4384:
             case 4385:

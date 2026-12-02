@@ -2,9 +2,9 @@
 function script13831(int0: number): void {
     var int1 = script6431();
     if ((int1 == 1)) {
-        IF_SETNOCLICKTHROUGH(1, comp(1477, 821));  // toplevel_v2:escape_menu_close_button
+        IF_SETNOCLICKTHROUGH(1, comp(1477, 854));  // toplevel_v2:if_highlight_4
         IF_SETSIZE(0, 0, 1, 1, comp(274, 0));  // escape_menu_mobile:root
-        IF_SETOP(1, "", comp(1477, 822));  // toplevel_v2:advent_calendar
+        IF_SETOP(1, "", comp(1477, 855));  // toplevel_v2:if_highlight_4_display
         if ((IF_FIND(comp(274, 0)) == 1)) {  // escape_menu_mobile:root
             stack(9537);
             unk11040("");
@@ -15,8 +15,8 @@ function script13831(int0: number): void {
             IF_SETHIDE(true, comp(274, 25));  // escape_menu_mobile:runecoins_layer
         };
     } else {
-        IF_SETNOCLICKTHROUGH(0, comp(1477, 821));  // toplevel_v2:escape_menu_close_button
-        IF_SETOP(1, "", comp(1477, 822));  // toplevel_v2:advent_calendar
+        IF_SETNOCLICKTHROUGH(0, comp(1477, 854));  // toplevel_v2:if_highlight_4
+        IF_SETOP(1, "", comp(1477, 855));  // toplevel_v2:if_highlight_4_display
         IF_SETSIZE(470, 234, 0, 0, comp(1433, 0));  // escape_menu:root
         IF_SETTEXTFONT(26 as fontmetrics, comp(1433, 4));  // escape_menu:parent_buttons_title
         IF_SETTEXTFONT(26 as fontmetrics, comp(1433, 23));  // escape_menu:quick_switch_text
@@ -50,7 +50,7 @@ function script13831(int0: number): void {
     var int9 = 5;
     var int10 = -1;
     if ((int1 == 0)) {
-        int8 = script13832(93913091, int2, int8, int9);
+        int8 = script13832(93913091, int2, int8, (int9 - 2));
         int8 = script13832(93913097, int4, int8, int9);
         if ((varbitplayer_22875 == 1)) {
             int8 = (int8 - 5);
@@ -67,7 +67,7 @@ function script13831(int0: number): void {
     int8 = (int8 + 40);
     if ((int2 == 0)) {
         script13836(93913094, 93913095);
-        IF_SETSIZE(220, 63, 0, 0, comp(1433, 3));  // escape_menu:parents_layer
+        IF_SETSIZE(224, 63, 0, 0, comp(1433, 3));  // escape_menu:parents_layer
     };
     if ((int3 == 0)) {
         if (((((varbitclient_19036 + varbitclient_19628) + varbitclient_31443) + varbitclient_31921) == 0)) {

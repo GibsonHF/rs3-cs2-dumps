@@ -15,7 +15,8 @@ function script3451(int0: number, int1: number, int2: number, int3: number): voi
         varclient_178 = 0;
     };
     script10428(99155989, 99155990, 13254, callback(), varclient_178, 0);
-    script7794(99155976, 21361);
+    CC_DELETEALL(comp(1513, 8));  // graphics_options_v2_client:manual_setup_bg
+    script2996(99155976, 0, 0, 0, 0, 0, 0, 0, 1, 1, 4128);
     IF_SETHIDE(false, comp(1513, 32));  // graphics_options_v2_client:manual_setup_ultra
     IF_SETHIDE(false, comp(1513, 34));  // graphics_options_v2_client:manual_setup_ultra_plus
     var int4 = (IF_GETWIDTH(comp(1513, 24)) / 7);  // graphics_options_v2_client:manual_setup_buttons_layer
@@ -46,7 +47,8 @@ function script3451(int0: number, int1: number, int2: number, int3: number): voi
     script10079(int3, 6, 99156093, 99156097, 99156098, 99156101, "ULTRA+", -1);
     script10013(99156053, 99156054, 99156055, 99156056, 99156057, 99156058, 99156060);
     script10079(int3, 0, 99156004, 99156056, 99156057, 99156060, "CUSTOM", -1);
-    script7794(99155983, 21361);
+    CC_DELETEALL(comp(1513, 15));  // graphics_options_v2_client:auto_setup_bg
+    script2996(99155983, 0, 0, 0, 0, 0, 0, 0, 1, 1, 4128);
     script13969(99155985, -1, 28554, "Re-run Auto Setup");
     IF_SETONCLICK(callback(script3383, int3), comp(1513, 17));  // graphics_options_v2_client:auto_setup_button
     return;

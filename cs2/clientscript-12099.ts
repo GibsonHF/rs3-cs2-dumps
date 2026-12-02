@@ -4,8 +4,8 @@ function script12099(int0: number, int1: number): number {
     var int3 = -1 as struct;
     if ((int0 != -1)) {
         int2 = struct_getparam(int0, 2214);
-        var int1 = struct_getparam(int0, 6569);
-        int3 = struct_getparam(int0, 8877);
+        var int1 = struct_getparam(int0, 2568);
+        int3 = struct_getparam(int0, 2569);
     };
     if ((int1 != -1 as dbrow)) {
         switch (DB_GETROWTABLE(int1)) {

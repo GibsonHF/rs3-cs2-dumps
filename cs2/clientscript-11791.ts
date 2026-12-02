@@ -1,8 +1,17 @@
 //
 function script11791(int0: number, int1: number, int2: number, int3: number): void {
+    if ((int0 >= 1)) {
+        if (((int0 <= 18) || (int0 == 1000000))) {
+            script11794(int0, int1, int2, int3);
+            return;
+        };
+    } else if ((int0 == 1000000)) {
+        script11794(int0, int1, int2, int3);
+        return;
+    };
     switch (int0) {
         case 1003: {
-            script11794(varbitplayer_1893, int1, int2, int3);
+            script11794(script11800(1003), int1, int2, int3);
             break;
         }
         case 1032: {

@@ -188,7 +188,8 @@ function script20332(): void {
                                             } else {
                                                 int39 = int38;
                                             };
-                                            script20333(int16, int45, int1, int46, int45);
+                                            stack(int16);
+                                            script20333(int45, int1, int46, int45, int37);
                                             script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                             CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                             script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -248,7 +249,8 @@ function script20332(): void {
                                         } else {
                                             int39 = int38;
                                         };
-                                        script20333(int16, int45, int1, int46, int45);
+                                        stack(int16);
+                                        script20333(int45, int1, int46, int45, int37);
                                         script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                         CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                         script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -308,7 +310,8 @@ function script20332(): void {
                                     } else {
                                         int39 = int38;
                                     };
-                                    script20333(int16, int45, int1, int46, int45);
+                                    stack(int16);
+                                    script20333(int45, int1, int46, int45, int37);
                                     script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                     CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                     script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -372,7 +375,8 @@ function script20332(): void {
                                         } else {
                                             int39 = int38;
                                         };
-                                        script20333(int16, int45, int1, int46, int45);
+                                        stack(int16);
+                                        script20333(int45, int1, int46, int45, int37);
                                         script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                         CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                         script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -432,7 +436,8 @@ function script20332(): void {
                                     } else {
                                         int39 = int38;
                                     };
-                                    script20333(int16, int45, int1, int46, int45);
+                                    stack(int16);
+                                    script20333(int45, int1, int46, int45, int37);
                                     script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                     CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                     script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -492,7 +497,8 @@ function script20332(): void {
                                 } else {
                                     int39 = int38;
                                 };
-                                script20333(int16, int45, int1, int46, int45);
+                                stack(int16);
+                                script20333(int45, int1, int46, int45, int37);
                                 script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                 CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                 script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -556,7 +562,8 @@ function script20332(): void {
                                     } else {
                                         int39 = int38;
                                     };
-                                    script20333(int16, int45, int1, int46, int45);
+                                    stack(int16);
+                                    script20333(int45, int1, int46, int45, int37);
                                     script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                     CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                     script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -616,7 +623,8 @@ function script20332(): void {
                                 } else {
                                     int39 = int38;
                                 };
-                                script20333(int16, int45, int1, int46, int45);
+                                stack(int16);
+                                script20333(int45, int1, int46, int45, int37);
                                 script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                 CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                 script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -676,7 +684,8 @@ function script20332(): void {
                             } else {
                                 int39 = int38;
                             };
-                            script20333(int16, int45, int1, int46, int45);
+                            stack(int16);
+                            script20333(int45, int1, int46, int45, int37);
                             script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                             CC_SETPOSITION(0, (int46 + int5), 1, 0);
                             script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -746,7 +755,8 @@ function script20332(): void {
                                         } else {
                                             int39 = int38;
                                         };
-                                        script20333(int16, int45, int1, int46, int45);
+                                        stack(int16);
+                                        script20333(int45, int1, int46, int45, int37);
                                         script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                         CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                         script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -806,7 +816,8 @@ function script20332(): void {
                                     } else {
                                         int39 = int38;
                                     };
-                                    script20333(int16, int45, int1, int46, int45);
+                                    stack(int16);
+                                    script20333(int45, int1, int46, int45, int37);
                                     script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                     CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                     script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -866,7 +877,8 @@ function script20332(): void {
                                 } else {
                                     int39 = int38;
                                 };
-                                script20333(int16, int45, int1, int46, int45);
+                                stack(int16);
+                                script20333(int45, int1, int46, int45, int37);
                                 script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                 CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                 script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -930,7 +942,8 @@ function script20332(): void {
                                     } else {
                                         int39 = int38;
                                     };
-                                    script20333(int16, int45, int1, int46, int45);
+                                    stack(int16);
+                                    script20333(int45, int1, int46, int45, int37);
                                     script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                     CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                     script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -990,7 +1003,8 @@ function script20332(): void {
                                 } else {
                                     int39 = int38;
                                 };
-                                script20333(int16, int45, int1, int46, int45);
+                                stack(int16);
+                                script20333(int45, int1, int46, int45, int37);
                                 script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                 CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                 script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -1050,7 +1064,8 @@ function script20332(): void {
                             } else {
                                 int39 = int38;
                             };
-                            script20333(int16, int45, int1, int46, int45);
+                            stack(int16);
+                            script20333(int45, int1, int46, int45, int37);
                             script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                             CC_SETPOSITION(0, (int46 + int5), 1, 0);
                             script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -1114,7 +1129,8 @@ function script20332(): void {
                                 } else {
                                     int39 = int38;
                                 };
-                                script20333(int16, int45, int1, int46, int45);
+                                stack(int16);
+                                script20333(int45, int1, int46, int45, int37);
                                 script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                 CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                 script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -1174,7 +1190,8 @@ function script20332(): void {
                             } else {
                                 int39 = int38;
                             };
-                            script20333(int16, int45, int1, int46, int45);
+                            stack(int16);
+                            script20333(int45, int1, int46, int45, int37);
                             script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                             CC_SETPOSITION(0, (int46 + int5), 1, 0);
                             script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -1234,7 +1251,8 @@ function script20332(): void {
                         } else {
                             int39 = int38;
                         };
-                        script20333(int16, int45, int1, int46, int45);
+                        stack(int16);
+                        script20333(int45, int1, int46, int45, int37);
                         script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                         CC_SETPOSITION(0, (int46 + int5), 1, 0);
                         script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -1307,7 +1325,8 @@ function script20332(): void {
                                         } else {
                                             int39 = int38;
                                         };
-                                        script20333(int16, int45, int1, int46, int45);
+                                        stack(int16);
+                                        script20333(int45, int1, int46, int45, int37);
                                         script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                         CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                         script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -1367,7 +1386,8 @@ function script20332(): void {
                                     } else {
                                         int39 = int38;
                                     };
-                                    script20333(int16, int45, int1, int46, int45);
+                                    stack(int16);
+                                    script20333(int45, int1, int46, int45, int37);
                                     script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                     CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                     script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -1427,7 +1447,8 @@ function script20332(): void {
                                 } else {
                                     int39 = int38;
                                 };
-                                script20333(int16, int45, int1, int46, int45);
+                                stack(int16);
+                                script20333(int45, int1, int46, int45, int37);
                                 script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                 CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                 script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -1491,7 +1512,8 @@ function script20332(): void {
                                     } else {
                                         int39 = int38;
                                     };
-                                    script20333(int16, int45, int1, int46, int45);
+                                    stack(int16);
+                                    script20333(int45, int1, int46, int45, int37);
                                     script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                     CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                     script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -1551,7 +1573,8 @@ function script20332(): void {
                                 } else {
                                     int39 = int38;
                                 };
-                                script20333(int16, int45, int1, int46, int45);
+                                stack(int16);
+                                script20333(int45, int1, int46, int45, int37);
                                 script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                 CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                 script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -1611,7 +1634,8 @@ function script20332(): void {
                             } else {
                                 int39 = int38;
                             };
-                            script20333(int16, int45, int1, int46, int45);
+                            stack(int16);
+                            script20333(int45, int1, int46, int45, int37);
                             script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                             CC_SETPOSITION(0, (int46 + int5), 1, 0);
                             script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -1675,7 +1699,8 @@ function script20332(): void {
                                 } else {
                                     int39 = int38;
                                 };
-                                script20333(int16, int45, int1, int46, int45);
+                                stack(int16);
+                                script20333(int45, int1, int46, int45, int37);
                                 script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                 CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                 script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -1735,7 +1760,8 @@ function script20332(): void {
                             } else {
                                 int39 = int38;
                             };
-                            script20333(int16, int45, int1, int46, int45);
+                            stack(int16);
+                            script20333(int45, int1, int46, int45, int37);
                             script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                             CC_SETPOSITION(0, (int46 + int5), 1, 0);
                             script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -1795,7 +1821,8 @@ function script20332(): void {
                         } else {
                             int39 = int38;
                         };
-                        script20333(int16, int45, int1, int46, int45);
+                        stack(int16);
+                        script20333(int45, int1, int46, int45, int37);
                         script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                         CC_SETPOSITION(0, (int46 + int5), 1, 0);
                         script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -1865,7 +1892,8 @@ function script20332(): void {
                                     } else {
                                         int39 = int38;
                                     };
-                                    script20333(int16, int45, int1, int46, int45);
+                                    stack(int16);
+                                    script20333(int45, int1, int46, int45, int37);
                                     script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                     CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                     script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -1925,7 +1953,8 @@ function script20332(): void {
                                 } else {
                                     int39 = int38;
                                 };
-                                script20333(int16, int45, int1, int46, int45);
+                                stack(int16);
+                                script20333(int45, int1, int46, int45, int37);
                                 script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                 CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                 script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -1985,7 +2014,8 @@ function script20332(): void {
                             } else {
                                 int39 = int38;
                             };
-                            script20333(int16, int45, int1, int46, int45);
+                            stack(int16);
+                            script20333(int45, int1, int46, int45, int37);
                             script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                             CC_SETPOSITION(0, (int46 + int5), 1, 0);
                             script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -2049,7 +2079,8 @@ function script20332(): void {
                                 } else {
                                     int39 = int38;
                                 };
-                                script20333(int16, int45, int1, int46, int45);
+                                stack(int16);
+                                script20333(int45, int1, int46, int45, int37);
                                 script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                 CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                 script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -2109,7 +2140,8 @@ function script20332(): void {
                             } else {
                                 int39 = int38;
                             };
-                            script20333(int16, int45, int1, int46, int45);
+                            stack(int16);
+                            script20333(int45, int1, int46, int45, int37);
                             script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                             CC_SETPOSITION(0, (int46 + int5), 1, 0);
                             script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -2169,7 +2201,8 @@ function script20332(): void {
                         } else {
                             int39 = int38;
                         };
-                        script20333(int16, int45, int1, int46, int45);
+                        stack(int16);
+                        script20333(int45, int1, int46, int45, int37);
                         script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                         CC_SETPOSITION(0, (int46 + int5), 1, 0);
                         script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -2233,7 +2266,8 @@ function script20332(): void {
                             } else {
                                 int39 = int38;
                             };
-                            script20333(int16, int45, int1, int46, int45);
+                            stack(int16);
+                            script20333(int45, int1, int46, int45, int37);
                             script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                             CC_SETPOSITION(0, (int46 + int5), 1, 0);
                             script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -2293,7 +2327,8 @@ function script20332(): void {
                         } else {
                             int39 = int38;
                         };
-                        script20333(int16, int45, int1, int46, int45);
+                        stack(int16);
+                        script20333(int45, int1, int46, int45, int37);
                         script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                         CC_SETPOSITION(0, (int46 + int5), 1, 0);
                         script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -2353,7 +2388,8 @@ function script20332(): void {
                     } else {
                         int39 = int38;
                     };
-                    script20333(int16, int45, int1, int46, int45);
+                    stack(int16);
+                    script20333(int45, int1, int46, int45, int37);
                     script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                     CC_SETPOSITION(0, (int46 + int5), 1, 0);
                     script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -2429,7 +2465,8 @@ function script20332(): void {
                                         } else {
                                             int39 = int38;
                                         };
-                                        script20333(int16, int45, int1, int46, int45);
+                                        stack(int16);
+                                        script20333(int45, int1, int46, int45, int37);
                                         script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                         CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                         script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -2489,7 +2526,8 @@ function script20332(): void {
                                     } else {
                                         int39 = int38;
                                     };
-                                    script20333(int16, int45, int1, int46, int45);
+                                    stack(int16);
+                                    script20333(int45, int1, int46, int45, int37);
                                     script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                     CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                     script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -2549,7 +2587,8 @@ function script20332(): void {
                                 } else {
                                     int39 = int38;
                                 };
-                                script20333(int16, int45, int1, int46, int45);
+                                stack(int16);
+                                script20333(int45, int1, int46, int45, int37);
                                 script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                 CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                 script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -2613,7 +2652,8 @@ function script20332(): void {
                                     } else {
                                         int39 = int38;
                                     };
-                                    script20333(int16, int45, int1, int46, int45);
+                                    stack(int16);
+                                    script20333(int45, int1, int46, int45, int37);
                                     script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                     CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                     script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -2673,7 +2713,8 @@ function script20332(): void {
                                 } else {
                                     int39 = int38;
                                 };
-                                script20333(int16, int45, int1, int46, int45);
+                                stack(int16);
+                                script20333(int45, int1, int46, int45, int37);
                                 script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                 CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                 script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -2733,7 +2774,8 @@ function script20332(): void {
                             } else {
                                 int39 = int38;
                             };
-                            script20333(int16, int45, int1, int46, int45);
+                            stack(int16);
+                            script20333(int45, int1, int46, int45, int37);
                             script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                             CC_SETPOSITION(0, (int46 + int5), 1, 0);
                             script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -2797,7 +2839,8 @@ function script20332(): void {
                                 } else {
                                     int39 = int38;
                                 };
-                                script20333(int16, int45, int1, int46, int45);
+                                stack(int16);
+                                script20333(int45, int1, int46, int45, int37);
                                 script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                 CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                 script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -2857,7 +2900,8 @@ function script20332(): void {
                             } else {
                                 int39 = int38;
                             };
-                            script20333(int16, int45, int1, int46, int45);
+                            stack(int16);
+                            script20333(int45, int1, int46, int45, int37);
                             script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                             CC_SETPOSITION(0, (int46 + int5), 1, 0);
                             script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -2917,7 +2961,8 @@ function script20332(): void {
                         } else {
                             int39 = int38;
                         };
-                        script20333(int16, int45, int1, int46, int45);
+                        stack(int16);
+                        script20333(int45, int1, int46, int45, int37);
                         script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                         CC_SETPOSITION(0, (int46 + int5), 1, 0);
                         script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -2987,7 +3032,8 @@ function script20332(): void {
                                     } else {
                                         int39 = int38;
                                     };
-                                    script20333(int16, int45, int1, int46, int45);
+                                    stack(int16);
+                                    script20333(int45, int1, int46, int45, int37);
                                     script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                     CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                     script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -3047,7 +3093,8 @@ function script20332(): void {
                                 } else {
                                     int39 = int38;
                                 };
-                                script20333(int16, int45, int1, int46, int45);
+                                stack(int16);
+                                script20333(int45, int1, int46, int45, int37);
                                 script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                 CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                 script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -3107,7 +3154,8 @@ function script20332(): void {
                             } else {
                                 int39 = int38;
                             };
-                            script20333(int16, int45, int1, int46, int45);
+                            stack(int16);
+                            script20333(int45, int1, int46, int45, int37);
                             script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                             CC_SETPOSITION(0, (int46 + int5), 1, 0);
                             script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -3171,7 +3219,8 @@ function script20332(): void {
                                 } else {
                                     int39 = int38;
                                 };
-                                script20333(int16, int45, int1, int46, int45);
+                                stack(int16);
+                                script20333(int45, int1, int46, int45, int37);
                                 script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                 CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                 script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -3231,7 +3280,8 @@ function script20332(): void {
                             } else {
                                 int39 = int38;
                             };
-                            script20333(int16, int45, int1, int46, int45);
+                            stack(int16);
+                            script20333(int45, int1, int46, int45, int37);
                             script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                             CC_SETPOSITION(0, (int46 + int5), 1, 0);
                             script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -3291,7 +3341,8 @@ function script20332(): void {
                         } else {
                             int39 = int38;
                         };
-                        script20333(int16, int45, int1, int46, int45);
+                        stack(int16);
+                        script20333(int45, int1, int46, int45, int37);
                         script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                         CC_SETPOSITION(0, (int46 + int5), 1, 0);
                         script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -3355,7 +3406,8 @@ function script20332(): void {
                             } else {
                                 int39 = int38;
                             };
-                            script20333(int16, int45, int1, int46, int45);
+                            stack(int16);
+                            script20333(int45, int1, int46, int45, int37);
                             script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                             CC_SETPOSITION(0, (int46 + int5), 1, 0);
                             script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -3415,7 +3467,8 @@ function script20332(): void {
                         } else {
                             int39 = int38;
                         };
-                        script20333(int16, int45, int1, int46, int45);
+                        stack(int16);
+                        script20333(int45, int1, int46, int45, int37);
                         script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                         CC_SETPOSITION(0, (int46 + int5), 1, 0);
                         script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -3475,7 +3528,8 @@ function script20332(): void {
                     } else {
                         int39 = int38;
                     };
-                    script20333(int16, int45, int1, int46, int45);
+                    stack(int16);
+                    script20333(int45, int1, int46, int45, int37);
                     script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                     CC_SETPOSITION(0, (int46 + int5), 1, 0);
                     script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -3548,7 +3602,8 @@ function script20332(): void {
                                     } else {
                                         int39 = int38;
                                     };
-                                    script20333(int16, int45, int1, int46, int45);
+                                    stack(int16);
+                                    script20333(int45, int1, int46, int45, int37);
                                     script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                     CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                     script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -3608,7 +3663,8 @@ function script20332(): void {
                                 } else {
                                     int39 = int38;
                                 };
-                                script20333(int16, int45, int1, int46, int45);
+                                stack(int16);
+                                script20333(int45, int1, int46, int45, int37);
                                 script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                 CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                 script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -3668,7 +3724,8 @@ function script20332(): void {
                             } else {
                                 int39 = int38;
                             };
-                            script20333(int16, int45, int1, int46, int45);
+                            stack(int16);
+                            script20333(int45, int1, int46, int45, int37);
                             script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                             CC_SETPOSITION(0, (int46 + int5), 1, 0);
                             script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -3732,7 +3789,8 @@ function script20332(): void {
                                 } else {
                                     int39 = int38;
                                 };
-                                script20333(int16, int45, int1, int46, int45);
+                                stack(int16);
+                                script20333(int45, int1, int46, int45, int37);
                                 script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                 CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                 script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -3792,7 +3850,8 @@ function script20332(): void {
                             } else {
                                 int39 = int38;
                             };
-                            script20333(int16, int45, int1, int46, int45);
+                            stack(int16);
+                            script20333(int45, int1, int46, int45, int37);
                             script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                             CC_SETPOSITION(0, (int46 + int5), 1, 0);
                             script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -3852,7 +3911,8 @@ function script20332(): void {
                         } else {
                             int39 = int38;
                         };
-                        script20333(int16, int45, int1, int46, int45);
+                        stack(int16);
+                        script20333(int45, int1, int46, int45, int37);
                         script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                         CC_SETPOSITION(0, (int46 + int5), 1, 0);
                         script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -3916,7 +3976,8 @@ function script20332(): void {
                             } else {
                                 int39 = int38;
                             };
-                            script20333(int16, int45, int1, int46, int45);
+                            stack(int16);
+                            script20333(int45, int1, int46, int45, int37);
                             script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                             CC_SETPOSITION(0, (int46 + int5), 1, 0);
                             script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -3976,7 +4037,8 @@ function script20332(): void {
                         } else {
                             int39 = int38;
                         };
-                        script20333(int16, int45, int1, int46, int45);
+                        stack(int16);
+                        script20333(int45, int1, int46, int45, int37);
                         script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                         CC_SETPOSITION(0, (int46 + int5), 1, 0);
                         script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -4036,7 +4098,8 @@ function script20332(): void {
                     } else {
                         int39 = int38;
                     };
-                    script20333(int16, int45, int1, int46, int45);
+                    stack(int16);
+                    script20333(int45, int1, int46, int45, int37);
                     script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                     CC_SETPOSITION(0, (int46 + int5), 1, 0);
                     script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -4106,7 +4169,8 @@ function script20332(): void {
                                 } else {
                                     int39 = int38;
                                 };
-                                script20333(int16, int45, int1, int46, int45);
+                                stack(int16);
+                                script20333(int45, int1, int46, int45, int37);
                                 script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                 CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                 script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -4166,7 +4230,8 @@ function script20332(): void {
                             } else {
                                 int39 = int38;
                             };
-                            script20333(int16, int45, int1, int46, int45);
+                            stack(int16);
+                            script20333(int45, int1, int46, int45, int37);
                             script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                             CC_SETPOSITION(0, (int46 + int5), 1, 0);
                             script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -4226,7 +4291,8 @@ function script20332(): void {
                         } else {
                             int39 = int38;
                         };
-                        script20333(int16, int45, int1, int46, int45);
+                        stack(int16);
+                        script20333(int45, int1, int46, int45, int37);
                         script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                         CC_SETPOSITION(0, (int46 + int5), 1, 0);
                         script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -4290,7 +4356,8 @@ function script20332(): void {
                             } else {
                                 int39 = int38;
                             };
-                            script20333(int16, int45, int1, int46, int45);
+                            stack(int16);
+                            script20333(int45, int1, int46, int45, int37);
                             script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                             CC_SETPOSITION(0, (int46 + int5), 1, 0);
                             script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -4350,7 +4417,8 @@ function script20332(): void {
                         } else {
                             int39 = int38;
                         };
-                        script20333(int16, int45, int1, int46, int45);
+                        stack(int16);
+                        script20333(int45, int1, int46, int45, int37);
                         script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                         CC_SETPOSITION(0, (int46 + int5), 1, 0);
                         script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -4410,7 +4478,8 @@ function script20332(): void {
                     } else {
                         int39 = int38;
                     };
-                    script20333(int16, int45, int1, int46, int45);
+                    stack(int16);
+                    script20333(int45, int1, int46, int45, int37);
                     script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                     CC_SETPOSITION(0, (int46 + int5), 1, 0);
                     script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -4474,7 +4543,8 @@ function script20332(): void {
                         } else {
                             int39 = int38;
                         };
-                        script20333(int16, int45, int1, int46, int45);
+                        stack(int16);
+                        script20333(int45, int1, int46, int45, int37);
                         script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                         CC_SETPOSITION(0, (int46 + int5), 1, 0);
                         script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -4534,7 +4604,8 @@ function script20332(): void {
                     } else {
                         int39 = int38;
                     };
-                    script20333(int16, int45, int1, int46, int45);
+                    stack(int16);
+                    script20333(int45, int1, int46, int45, int37);
                     script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                     CC_SETPOSITION(0, (int46 + int5), 1, 0);
                     script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -4594,7 +4665,8 @@ function script20332(): void {
                 } else {
                     int39 = int38;
                 };
-                script20333(int16, int45, int1, int46, int45);
+                stack(int16);
+                script20333(int45, int1, int46, int45, int37);
                 script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                 CC_SETPOSITION(0, (int46 + int5), 1, 0);
                 script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -4670,7 +4742,8 @@ function script20332(): void {
                                     } else {
                                         int39 = int38;
                                     };
-                                    script20333(int16, int45, int1, int46, int45);
+                                    stack(int16);
+                                    script20333(int45, int1, int46, int45, int37);
                                     script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                     CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                     script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -4730,7 +4803,8 @@ function script20332(): void {
                                 } else {
                                     int39 = int38;
                                 };
-                                script20333(int16, int45, int1, int46, int45);
+                                stack(int16);
+                                script20333(int45, int1, int46, int45, int37);
                                 script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                 CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                 script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -4790,7 +4864,8 @@ function script20332(): void {
                             } else {
                                 int39 = int38;
                             };
-                            script20333(int16, int45, int1, int46, int45);
+                            stack(int16);
+                            script20333(int45, int1, int46, int45, int37);
                             script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                             CC_SETPOSITION(0, (int46 + int5), 1, 0);
                             script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -4854,7 +4929,8 @@ function script20332(): void {
                                 } else {
                                     int39 = int38;
                                 };
-                                script20333(int16, int45, int1, int46, int45);
+                                stack(int16);
+                                script20333(int45, int1, int46, int45, int37);
                                 script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                 CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                 script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -4914,7 +4990,8 @@ function script20332(): void {
                             } else {
                                 int39 = int38;
                             };
-                            script20333(int16, int45, int1, int46, int45);
+                            stack(int16);
+                            script20333(int45, int1, int46, int45, int37);
                             script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                             CC_SETPOSITION(0, (int46 + int5), 1, 0);
                             script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -4974,7 +5051,8 @@ function script20332(): void {
                         } else {
                             int39 = int38;
                         };
-                        script20333(int16, int45, int1, int46, int45);
+                        stack(int16);
+                        script20333(int45, int1, int46, int45, int37);
                         script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                         CC_SETPOSITION(0, (int46 + int5), 1, 0);
                         script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -5038,7 +5116,8 @@ function script20332(): void {
                             } else {
                                 int39 = int38;
                             };
-                            script20333(int16, int45, int1, int46, int45);
+                            stack(int16);
+                            script20333(int45, int1, int46, int45, int37);
                             script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                             CC_SETPOSITION(0, (int46 + int5), 1, 0);
                             script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -5098,7 +5177,8 @@ function script20332(): void {
                         } else {
                             int39 = int38;
                         };
-                        script20333(int16, int45, int1, int46, int45);
+                        stack(int16);
+                        script20333(int45, int1, int46, int45, int37);
                         script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                         CC_SETPOSITION(0, (int46 + int5), 1, 0);
                         script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -5158,7 +5238,8 @@ function script20332(): void {
                     } else {
                         int39 = int38;
                     };
-                    script20333(int16, int45, int1, int46, int45);
+                    stack(int16);
+                    script20333(int45, int1, int46, int45, int37);
                     script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                     CC_SETPOSITION(0, (int46 + int5), 1, 0);
                     script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -5228,7 +5309,8 @@ function script20332(): void {
                                 } else {
                                     int39 = int38;
                                 };
-                                script20333(int16, int45, int1, int46, int45);
+                                stack(int16);
+                                script20333(int45, int1, int46, int45, int37);
                                 script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                 CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                 script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -5288,7 +5370,8 @@ function script20332(): void {
                             } else {
                                 int39 = int38;
                             };
-                            script20333(int16, int45, int1, int46, int45);
+                            stack(int16);
+                            script20333(int45, int1, int46, int45, int37);
                             script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                             CC_SETPOSITION(0, (int46 + int5), 1, 0);
                             script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -5348,7 +5431,8 @@ function script20332(): void {
                         } else {
                             int39 = int38;
                         };
-                        script20333(int16, int45, int1, int46, int45);
+                        stack(int16);
+                        script20333(int45, int1, int46, int45, int37);
                         script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                         CC_SETPOSITION(0, (int46 + int5), 1, 0);
                         script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -5412,7 +5496,8 @@ function script20332(): void {
                             } else {
                                 int39 = int38;
                             };
-                            script20333(int16, int45, int1, int46, int45);
+                            stack(int16);
+                            script20333(int45, int1, int46, int45, int37);
                             script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                             CC_SETPOSITION(0, (int46 + int5), 1, 0);
                             script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -5472,7 +5557,8 @@ function script20332(): void {
                         } else {
                             int39 = int38;
                         };
-                        script20333(int16, int45, int1, int46, int45);
+                        stack(int16);
+                        script20333(int45, int1, int46, int45, int37);
                         script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                         CC_SETPOSITION(0, (int46 + int5), 1, 0);
                         script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -5532,7 +5618,8 @@ function script20332(): void {
                     } else {
                         int39 = int38;
                     };
-                    script20333(int16, int45, int1, int46, int45);
+                    stack(int16);
+                    script20333(int45, int1, int46, int45, int37);
                     script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                     CC_SETPOSITION(0, (int46 + int5), 1, 0);
                     script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -5596,7 +5683,8 @@ function script20332(): void {
                         } else {
                             int39 = int38;
                         };
-                        script20333(int16, int45, int1, int46, int45);
+                        stack(int16);
+                        script20333(int45, int1, int46, int45, int37);
                         script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                         CC_SETPOSITION(0, (int46 + int5), 1, 0);
                         script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -5656,7 +5744,8 @@ function script20332(): void {
                     } else {
                         int39 = int38;
                     };
-                    script20333(int16, int45, int1, int46, int45);
+                    stack(int16);
+                    script20333(int45, int1, int46, int45, int37);
                     script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                     CC_SETPOSITION(0, (int46 + int5), 1, 0);
                     script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -5716,7 +5805,8 @@ function script20332(): void {
                 } else {
                     int39 = int38;
                 };
-                script20333(int16, int45, int1, int46, int45);
+                stack(int16);
+                script20333(int45, int1, int46, int45, int37);
                 script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                 CC_SETPOSITION(0, (int46 + int5), 1, 0);
                 script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -5789,7 +5879,8 @@ function script20332(): void {
                                 } else {
                                     int39 = int38;
                                 };
-                                script20333(int16, int45, int1, int46, int45);
+                                stack(int16);
+                                script20333(int45, int1, int46, int45, int37);
                                 script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                                 CC_SETPOSITION(0, (int46 + int5), 1, 0);
                                 script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -5849,7 +5940,8 @@ function script20332(): void {
                             } else {
                                 int39 = int38;
                             };
-                            script20333(int16, int45, int1, int46, int45);
+                            stack(int16);
+                            script20333(int45, int1, int46, int45, int37);
                             script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                             CC_SETPOSITION(0, (int46 + int5), 1, 0);
                             script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -5909,7 +6001,8 @@ function script20332(): void {
                         } else {
                             int39 = int38;
                         };
-                        script20333(int16, int45, int1, int46, int45);
+                        stack(int16);
+                        script20333(int45, int1, int46, int45, int37);
                         script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                         CC_SETPOSITION(0, (int46 + int5), 1, 0);
                         script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -5973,7 +6066,8 @@ function script20332(): void {
                             } else {
                                 int39 = int38;
                             };
-                            script20333(int16, int45, int1, int46, int45);
+                            stack(int16);
+                            script20333(int45, int1, int46, int45, int37);
                             script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                             CC_SETPOSITION(0, (int46 + int5), 1, 0);
                             script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -6033,7 +6127,8 @@ function script20332(): void {
                         } else {
                             int39 = int38;
                         };
-                        script20333(int16, int45, int1, int46, int45);
+                        stack(int16);
+                        script20333(int45, int1, int46, int45, int37);
                         script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                         CC_SETPOSITION(0, (int46 + int5), 1, 0);
                         script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -6093,7 +6188,8 @@ function script20332(): void {
                     } else {
                         int39 = int38;
                     };
-                    script20333(int16, int45, int1, int46, int45);
+                    stack(int16);
+                    script20333(int45, int1, int46, int45, int37);
                     script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                     CC_SETPOSITION(0, (int46 + int5), 1, 0);
                     script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -6157,7 +6253,8 @@ function script20332(): void {
                         } else {
                             int39 = int38;
                         };
-                        script20333(int16, int45, int1, int46, int45);
+                        stack(int16);
+                        script20333(int45, int1, int46, int45, int37);
                         script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                         CC_SETPOSITION(0, (int46 + int5), 1, 0);
                         script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -6217,7 +6314,8 @@ function script20332(): void {
                     } else {
                         int39 = int38;
                     };
-                    script20333(int16, int45, int1, int46, int45);
+                    stack(int16);
+                    script20333(int45, int1, int46, int45, int37);
                     script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                     CC_SETPOSITION(0, (int46 + int5), 1, 0);
                     script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -6277,7 +6375,8 @@ function script20332(): void {
                 } else {
                     int39 = int38;
                 };
-                script20333(int16, int45, int1, int46, int45);
+                stack(int16);
+                script20333(int45, int1, int46, int45, int37);
                 script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                 CC_SETPOSITION(0, (int46 + int5), 1, 0);
                 script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -6347,7 +6446,8 @@ function script20332(): void {
                             } else {
                                 int39 = int38;
                             };
-                            script20333(int16, int45, int1, int46, int45);
+                            stack(int16);
+                            script20333(int45, int1, int46, int45, int37);
                             script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                             CC_SETPOSITION(0, (int46 + int5), 1, 0);
                             script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -6407,7 +6507,8 @@ function script20332(): void {
                         } else {
                             int39 = int38;
                         };
-                        script20333(int16, int45, int1, int46, int45);
+                        stack(int16);
+                        script20333(int45, int1, int46, int45, int37);
                         script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                         CC_SETPOSITION(0, (int46 + int5), 1, 0);
                         script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -6467,7 +6568,8 @@ function script20332(): void {
                     } else {
                         int39 = int38;
                     };
-                    script20333(int16, int45, int1, int46, int45);
+                    stack(int16);
+                    script20333(int45, int1, int46, int45, int37);
                     script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                     CC_SETPOSITION(0, (int46 + int5), 1, 0);
                     script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -6531,7 +6633,8 @@ function script20332(): void {
                         } else {
                             int39 = int38;
                         };
-                        script20333(int16, int45, int1, int46, int45);
+                        stack(int16);
+                        script20333(int45, int1, int46, int45, int37);
                         script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                         CC_SETPOSITION(0, (int46 + int5), 1, 0);
                         script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -6591,7 +6694,8 @@ function script20332(): void {
                     } else {
                         int39 = int38;
                     };
-                    script20333(int16, int45, int1, int46, int45);
+                    stack(int16);
+                    script20333(int45, int1, int46, int45, int37);
                     script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                     CC_SETPOSITION(0, (int46 + int5), 1, 0);
                     script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -6651,7 +6755,8 @@ function script20332(): void {
                 } else {
                     int39 = int38;
                 };
-                script20333(int16, int45, int1, int46, int45);
+                stack(int16);
+                script20333(int45, int1, int46, int45, int37);
                 script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                 CC_SETPOSITION(0, (int46 + int5), 1, 0);
                 script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -6715,7 +6820,8 @@ function script20332(): void {
                     } else {
                         int39 = int38;
                     };
-                    script20333(int16, int45, int1, int46, int45);
+                    stack(int16);
+                    script20333(int45, int1, int46, int45, int37);
                     script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                     CC_SETPOSITION(0, (int46 + int5), 1, 0);
                     script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -6775,7 +6881,8 @@ function script20332(): void {
                 } else {
                     int39 = int38;
                 };
-                script20333(int16, int45, int1, int46, int45);
+                stack(int16);
+                script20333(int45, int1, int46, int45, int37);
                 script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
                 CC_SETPOSITION(0, (int46 + int5), 1, 0);
                 script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);
@@ -6835,7 +6942,8 @@ function script20332(): void {
             } else {
                 int39 = int38;
             };
-            script20333(int16, int45, int1, int46, int45);
+            stack(int16);
+            script20333(int45, int1, int46, int45, int37);
             script7924(int17, int45, int9, int9, 0, int46, int36, 0, 0, 0, 0);
             CC_SETPOSITION(0, (int46 + int5), 1, 0);
             script10629(int18, int45, (IF_GETWIDTH(int18) - 6), int1, 3, int46, inttostring(int31, 10), int38, int15, 0, 1, 0, 1);

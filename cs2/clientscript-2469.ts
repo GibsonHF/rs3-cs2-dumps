@@ -4,9 +4,9 @@ function script2469(int0: number, string0: string): void {
         return;
     };
     if ((strcmp(string0, "") == 0)) {
-        IF_SETTEXT(`Friends List<br>RuneScape ${inttostring(MAP_WORLD(), 10)}`, script10587(int0));
+        IF_SETTEXT(`World ${inttostring(MAP_WORLD(), 10)}`, script10587(int0));
     } else {
-        IF_SETTEXT(`Friends List<br>Filter: ${string0}`, script10587(int0));
+        IF_SETTEXT(`Search Filter: ${string0}`, script10587(int0));
     };
     var int1 = FRIEND_COUNT();
     var int2 = 0;

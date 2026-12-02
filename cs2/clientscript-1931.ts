@@ -1,15 +1,7 @@
 //
 function script1931(int0: number, int1: number): number {
-    switch (int1) {
-        case 0: {
-            return ((1 + int0) - BITCOUNT(varplayer_8160));
-        }
-        case 1: {
-            return ((1 + int0) - BITCOUNT(varplayer_8161));
-        }
-        case 2: {
-            return ((1 + int0) - BITCOUNT(varplayer_8162));
-        }
+    if ((((((varplayer_13846 == 1) && (varbitplayer_21685 == 1)) && (varbitplayer_27168 == 0)) && (varbitplayer_38842 == 0)) && (varbitplayer_1893 != 31))) {
+        return 1;
     };
     return 0;
 }

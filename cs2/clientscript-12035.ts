@@ -6,7 +6,7 @@ function script12035(int0: number, string0: string): void {
     if ((strcmp(string0, "") == 0)) {
         IF_SETTEXT("Ignore List", script12029(int0));
     } else {
-        IF_SETTEXT(`Ignore List<br>Filter: ${string0}`, script12029(int0));
+        IF_SETTEXT(`Ignore List<br>Search Filter: ${string0}`, script12029(int0));
     };
     var int1 = script12023(int0);
     var int2 = script12024(int0);

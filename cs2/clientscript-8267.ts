@@ -19,6 +19,7 @@ function script8267(): void {
         int2 = (int2 + 1);
     };
     script8268(1001, 0);
+    script8268(1056, 0);
     script8256(varplayer_7624);
     return;
 }

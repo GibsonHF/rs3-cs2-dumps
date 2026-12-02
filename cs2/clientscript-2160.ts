@@ -70,7 +70,7 @@ function script2160(int0: number, int1: number): void {
     while ((int6 < (varclient_273 + 80))) {
         CC_CREATE(int4, 4, int6);
         CC_SETTEXTFONT(int14);
-        CC_SETSIZE(0, int13, 1, 0);
+        CC_SETSIZE(6, int13, 1, 0);
         CC_SETTEXTALIGN(0, 1, 0);
         CC_SETTEXT("");
         CC_SETCOLOUR(script10495(1));

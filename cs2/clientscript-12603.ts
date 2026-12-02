@@ -1,7 +1,7 @@
 //
 function script12603(): void {
     var int0 = struct_getparam(script10405(28), 3503);
-    IF_SETPOSITION((275 + 30), 0, 2, 0, int0);
+    IF_SETPOSITION((275 + 4), 0, 2, 0, int0);
     var int1 = struct_getparam(script10405(28), 3505);
     var int2 = (IF_GETWIDTH(int0) - IF_GETWIDTH(int1));
     var int3 = (IF_GETHEIGHT(int0) - IF_GETHEIGHT(int1));
@@ -16,16 +16,32 @@ function script12603(): void {
         int6 = int4;
     };
     int0 = struct_getparam(script10405(1005), 3503);
-    IF_SETPOSITION(0, 0, 0, 0, int0);
+    stack(0);
+    stack(0);
+    stack(int0);
+    script21749();
     if ((varbitplayer_27168 == 1)) {
-        IF_SETSIZE((275 + int6), (189 + 35), 1, 1, int0);
+        stack((275 + int6));
+        stack((189 + 35));
+        script21748();
+        IF_SETSIZE(ADD(), 1, 1, int0);
     } else {
-        IF_SETSIZE((275 + int6), ((189 + 35) + 76), 1, 1, int0);
+        stack((275 + int6));
+        stack(((189 + 35) + 76));
+        script21748();
+        IF_SETSIZE(ADD(), 1, 1, int0);
     };
     int0 = struct_getparam(script10405(1014), 3503);
     IF_SETPOSITION((275 + int6), 0, 2, 0, int0);
     int0 = struct_getparam(script10405(1036), 3503);
-    IF_SETPOSITION(0, 0, 0, 0, int0);
-    IF_SETSIZE((275 + int6), 189, 1, 1, int0);
+    stack(0);
+    stack(0);
+    stack(int0);
+    script21749();
+    stack((275 + int6));
+    stack(189);
+    script21748();
+    IF_SETSIZE(ADD(), 1, 1, int0);
+    script21751();
     return;
 }

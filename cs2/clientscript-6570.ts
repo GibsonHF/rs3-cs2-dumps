@@ -499,15 +499,6 @@ function script6570(int0: number, int1: number, int2: number, int3: number, int4
                 };
                 break;
             }
-            case 14690: {
-                if ((int3 == 1)) {
-                    varclient_2165 = CLIENTCLOCK();
-                };
-                if ((int4 == 1)) {
-                    varclient_2166 = (((int2 - int1) * 30) + CLIENTCLOCK());
-                };
-                break;
-            }
             case 19253: {
                 if ((int3 == 1)) {
                     varclient_2717 = CLIENTCLOCK();
@@ -525,15 +516,6 @@ function script6570(int0: number, int1: number, int2: number, int3: number, int4
                 if ((int4 == 1)) {
                     varclient_3896 = (((int2 - int1) * 30) + CLIENTCLOCK());
                     varclient_3902 = (CLIENTCLOCK() + (struct_getparam(int0, 3740) * 30));
-                };
-                break;
-            }
-            case 24189: {
-                if ((int3 == 1)) {
-                    varclient_3897 = CLIENTCLOCK();
-                };
-                if ((int4 == 1)) {
-                    varclient_3898 = (((int2 - int1) * 30) + CLIENTCLOCK());
                 };
                 break;
             }

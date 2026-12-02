@@ -1,11 +1,13 @@
 //
 function script8184(int0: number, int1: number): void {
-    var int2 = 28 as fontmetrics;
+    var int2 = 28;
     var int3 = 16777215;
     if ((int1 == 1)) {
         IF_SETONVARTRANSMIT(callback(script8185, -2147483645, 3708, 3709, 3711, 4334, 689, 5), int0);
     };
-    var int4 = script8418(21301, 0);
+    stack(varbitplayer_18994);
+    script21759();
+    var int4 = script8418(0);
     var int5 = struct_getparam(int4, 3612);
     var int6 = struct_getparam(int4, 3614);
     var int7 = struct_getparam(int4, 3613);

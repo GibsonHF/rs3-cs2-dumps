@@ -1,6 +1,6 @@
 //
 function script7937(): void {
-    IF_SETHIDE(false, comp(1420, 195));  // acc_create:fade_layer
+    IF_SETHIDE(false, comp(1420, 191));  // acc_create:content_panel_blue
     IF_SETONRESIZE(callback(script7931), comp(1420, 0));  // acc_create:base
     varclient_3687 = GENDER();
     varclient_2563 = "";
@@ -19,7 +19,7 @@ function script7937(): void {
     unk11064();
     IF_SETMODELZOOM(950, comp(1420, 47));  // acc_create:avatar_head
     IF_SETMODELANGLE(0, 130, 0, 0, 0, 160, comp(1420, 46));  // acc_create:avatar_paperdoll
-    IF_SETMODELANGLE(-70, 0, 0, 0, 0, 950, comp(1420, 47));  // acc_create:avatar_head
+    IF_SETMODELANGLE(0, 0, 0, 0, 0, 950, comp(1420, 47));  // acc_create:avatar_head
     script8154();
     IF_SETONKEY(callback(script7833, -2147483640, -2147483639), comp(1420, 9));  // acc_create:keyboard_listener
     if ((script13749() == 1)) {

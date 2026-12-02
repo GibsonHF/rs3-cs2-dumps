@@ -12,8 +12,8 @@ function script5560(long0: bigint): void {
     if (LONG_BRANCH_EQUALS(long0, 1n)) {
         string1 = `You currently have<br>${TOSTRING_LOCALISED_LONG(varclient_6480, 1)} coin.`;
     };
-    script16559(96534537, 2);
-    script16559(96600076, 2);
+    script16559(96534538, 2);
+    script16559(96600077, 2);
     IF_SETCOLOUR(int0, comp(1920, 12));  // toplevel_v2_minimap_legacy:money_pouch_output
     IF_SETCOLOUR(int0, comp(1666, 2));  // exchange_moneypouch:money_pouch_output
     IF_SETTEXT(string0, comp(1920, 12));  // toplevel_v2_minimap_legacy:money_pouch_output

@@ -4,15 +4,9 @@ function script8815(int0: number): number {
         case -1:
         case 81:
         case 82:
-        case 83:
-        case 84:
-        case 85:
         case 86:
+        case 84:
         case 13:
-        case 9:
-        case 10:
-        case 11:
-        case 12:
         case 96:
         case 97:
         case 98:

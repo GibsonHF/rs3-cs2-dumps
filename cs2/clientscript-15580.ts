@@ -1,7 +1,7 @@
 //
 function script15580(): void {
-    IF_OPENSUBCLIENT(comp(1420, 183), 882);  // acc_create:graphics_options
+    IF_OPENSUBCLIENT(comp(1420, 179), 882);  // acc_create:graphics_btn
     script2595(4);
-    IF_SETHIDE(false, comp(1420, 183));  // acc_create:graphics_options
+    IF_SETHIDE(false, comp(1420, 179));  // acc_create:graphics_btn
     return;
 }

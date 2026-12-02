@@ -528,10 +528,6 @@ function script3111(int0: number, int1: number, int2: number, string0: string): 
             string0 = script17729(int0);
             break;
         }
-        case 14690: {
-            string0 = script18587(int0, string0, int1);
-            break;
-        }
         case 14691: {
             string0 = script18588(int0, string0, int1);
             break;
@@ -542,10 +538,6 @@ function script3111(int0: number, int1: number, int2: number, string0: string): 
         }
         case 24188: {
             string0 = script18590(int0, string0, int1);
-            break;
-        }
-        case 24189: {
-            string0 = script18591(int0, string0, int1);
             break;
         }
         case 28179: {

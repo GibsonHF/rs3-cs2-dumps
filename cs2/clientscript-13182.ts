@@ -11,6 +11,9 @@ function script13182(): void {
     int3 = (int3 - int2);
     var int4 = (MODULO(int3, 2) + int2);
     int3 = (int3 / 2);
+    if (((int1 <= (2 * 2)) || (int3 <= (2 * 2)))) {
+        return;
+    };
     var int5 = -1;
     stack(0);
     stack(73);

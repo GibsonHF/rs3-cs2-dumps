@@ -61,7 +61,7 @@ function script4589(int0: number): void {
     };
     IF_SETGRAPHIC(6256 as graphic, int16);
     IF_SETHIDE(true, int18);
-    var int23 = 19;
+    var int23 = 18;
     if ((script6431() == 1)) {
         int23 = 27;
     };
@@ -69,7 +69,7 @@ function script4589(int0: number): void {
     varclient_1518 = -1;
     varclient_2353 = "";
     IF_SETTEXT("", int20);
-    var string0 = "Join your clan chat channel";
+    var string0 = "Join Clan Chat channel";
     IF_SETONMOUSEREPEAT(callback(script8799, string0, -2147483645, -2147483643), int17);
     IF_SETONMOUSELEAVE(callback(script8805), int17);
     IF_SETOP(1, "Join Clan Chat channel", int17);

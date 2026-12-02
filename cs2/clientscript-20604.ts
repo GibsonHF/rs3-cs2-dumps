@@ -23,14 +23,16 @@ function script20604(int0: number, int1: number, int2: number, int3: number, int
         IF_SETHIDE(true, int16);
     };
     IF_SETHIDE(true, int17);
+    IF_SETPOSITION(1, 1, 0, 0, int17);
     IF_SETONTIMER(callback(), comp(1495, 15));  // marketplace_preview:ragdoll_model
-    var int18 = -1;
+    var int18 = -1 as npc;
     var int19 = -1 as dbrow;
     var int20 = 170;
     var int21 = 170;
     var int22 = 0;
     var int23 = 30;
-    if ((int0 != -1)) {
+    var int24 = -1 as struct;
+    if ((int0 != -1 as struct)) {
         int19 = struct_getparam(int0, 9254);
         if (((struct_getparam(int0, 1331) == true) && (int5 == 1))) {
             IF_SETHIDE(false, int15);
@@ -40,23 +42,32 @@ function script20604(int0: number, int1: number, int2: number, int3: number, int
     switch (int1) {
         case 2: {
             script17960(int0, -1, -1, int7, int8, int9, int10, int7, int19);
-            if (((int0 != -1) && (struct_getparam(int0, 3234) != -1 as dbrow))) {
-                script19714(2, int0, int19, struct_getparam(int0, 5166));
+            if (((int0 != -1 as struct) && (struct_getparam(int0, 3234) != -1 as dbrow))) {
+                stack(2);
+                script19714(-1, int0, int19, struct_getparam(int0, 5166));
             };
             break;
         }
         case 5: {
-            int18 = script17962(int0);
+            if ((struct_getparam(int0, 2532) == 1)) {
+                stack(5);
+                script19714(1, int0, int19, -1);
+                int24 = enum_getvalue(73, 73, 7225 as cs2enum, int0);
+                int18 = struct_getparam(int24, 3148);
+            } else {
+                int18 = script17962(int0);
+            };
             script17958(int0, int18, script17961(int18, int0), int7, int8, int11, int10, int7, 50, int19);
-            if (((int0 != -1) && (struct_getparam(int0, 1331) == true))) {
+            if (((int0 != -1 as struct) && (struct_getparam(int0, 1331) == true))) {
                 script19031(int4, int11);
             };
             break;
         }
         case 4: {
             script18695(int0, int7, int8, int13, int10, int7, 0, int19, 0);
-            if (((int0 != -1) && (struct_getparam(int0, 5166) != -1 as cs2enum))) {
-                script19714(4, int0, int19, struct_getparam(int0, 5166));
+            if (((int0 != -1 as struct) && (struct_getparam(int0, 5166) != -1 as cs2enum))) {
+                stack(4);
+                script19714(-1, int0, int19, struct_getparam(int0, 5166));
             };
             break;
         }
@@ -88,7 +99,7 @@ function script20604(int0: number, int1: number, int2: number, int3: number, int
         }
     };
     var string0 = "";
-    if ((int0 != -1)) {
+    if ((int0 != -1 as struct)) {
         string0 = struct_getparam(int0, 2533);
     };
     if ((int3 == 1)) {

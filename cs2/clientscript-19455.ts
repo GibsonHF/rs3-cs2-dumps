@@ -1,6 +1,6 @@
 //
 function script19455(): void {
-    var int0 = comp(1302, 68);  // group_ironman_parent:overview_details_panel
+    var int0 = comp(1648, 24);
     CC_DELETEALL(int0);
     var int1 = 0;
     var int2 = 0;

@@ -17,17 +17,8 @@ function script2973(int0: number): number {
         case 41750: {
             return MAX(30000, int1);
         }
-        case 41598: {
-            if ((varbitplayer_27168 == 1)) {
-                return 0;
-            };
-            return script9670(varbitplayer_21685, 0);
-        }
-        case 41599: {
-            if ((varbitplayer_27168 == 1)) {
-                return 0;
-            };
-            return script9670(varbitplayer_21685, 1);
+        case 48951: {
+            return int1;
         }
         case 41734: {
             if ((varbitplayer_28385 == 0)) {
@@ -55,6 +46,33 @@ function script2973(int0: number): number {
         }
         case 4195: {
             return varclient_6565;
+        }
+        case 39494: {
+            return varbitclient_2053;
+        }
+        case 40104: {
+            return varbitclient_32703;
+        }
+        case 40156: {
+            return script12608(28);
+        }
+        case 44653: {
+            return varbitclient_30624;
+        }
+        case 45691: {
+            return varbitclient_30628;
+        }
+        case 46192: {
+            return varbitclient_30626;
+        }
+        case 47460: {
+            return varbitclient_30627;
+        }
+        case 48948: {
+            return varbitclient_30630;
+        }
+        case 48949: {
+            return varbitclient_30629;
         }
         case 41493: {
             return CLIENTOPTION_GET(5);
@@ -139,17 +157,11 @@ function script2973(int0: number): number {
         case 52415: {
             return CLIENTOPTION_GET(42);
         }
-        case 45811: {
-            return script11748(2292);
-        }
-        case 45812: {
-            return script11748(2293);
-        }
-        case 45813: {
-            return script11748(2294);
-        }
-        case 45814: {
-            return script11748(2295);
+        case 48955: {
+            if (((((script11748(2292) == 1) || (script11748(2293) == 1)) || (script11748(2294) == 1)) || (script11748(2295) == 1))) {
+                return 1;
+            };
+            return 0;
         }
         case 45815: {
             return script11748(2296);

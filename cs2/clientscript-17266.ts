@@ -147,6 +147,12 @@ function script17266(int0: number): number {
             };
             return 1;
         }
+        case 955: {
+            if (((PLAYERMEMBER() == true) && (varbitplayer_1915 == 0))) {
+                return 0;
+            };
+            break;
+        }
     };
     return 1;
 }

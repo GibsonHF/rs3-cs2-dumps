@@ -1,5 +1,12 @@
 //
 function script11793(int0: number, int1: number, int2: number, int3: number): void {
+    if ((int0 == 1000000)) {
+        stack(int1);
+        stack(int2);
+        stack(int3);
+        script1947();
+        return;
+    };
     switch (int0) {
         case 0: {
             return;

@@ -53,8 +53,10 @@ function script18529(int0: number): [string, string] {
             break;
         }
         default: {
-            string0 = script2103(int0);
-            script12478(`${string0} has param=quest_suggested_special,^true but no special case in [proc,ql4_suggested_special].`);
+            if ((quest_getparam(int0, 7852) == true)) {
+                string0 = script2103(int0);
+                script12478(`${string0} has param=quest_suggested_special,^true but no special case in [proc,ql4_suggested_special].`);
+            };
             break;
         }
     };

@@ -1,11 +1,11 @@
 //
 function script19438(): void {
-    script20486(85327967, 17514, 0, 1, 2, `Complete all tier ${inttostring(varbitplayer_56570, 10)} tasks to unlock these rewards:`);
+    script20486(107479067, 17514, 0, 1, 2, `Complete all tier ${inttostring(varbitplayer_56570, 10)} tasks to unlock these rewards:`);
     stack(1253376);
     stack(varbitplayer_56570);
     DB_FIND(0);
     var int0 = dbrow_findnext();
-    var int1 = 85327966;
+    var int1 = 107479069;
     if ((((IF_FIND(int1) == 1) && (cc_getparam(5946) == varbitplayer_56570)) && (cc_getparam(5947) == varbitplayer_56571))) {
         return;
     };
@@ -23,10 +23,10 @@ function script19438(): void {
         return;
     };
     if ((int5 == 1)) {
-        IF_SETSIZE(0, 0, 1, 1, comp(1302, 86));  // group_ironman_parent:reward_selected_area
+        IF_SETSIZE(0, 0, 1, 1, comp(1640, 19));
         IF_SETHIDE(true, int1);
     } else {
-        IF_SETSIZE(40, 0, 1, 1, comp(1302, 86));  // group_ironman_parent:reward_selected_area
+        IF_SETSIZE(40, 0, 1, 1, comp(1640, 19));
         IF_SETHIDE(false, int1);
     };
     var int6 = ((40 * int5) + ((int5 - 1) * 4));

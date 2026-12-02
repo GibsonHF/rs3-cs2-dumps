@@ -60,5 +60,6 @@ function script8784(): void {
         };
     };
     script7698();
+    script21807();
     return;
 }

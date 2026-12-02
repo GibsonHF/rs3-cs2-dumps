@@ -1,7 +1,7 @@
 //
 function script13824(): void {
     if (((varbitplayer_42094 == 1) || (script6431() == 1))) {
-        IF_SETONTIMER(callback(), comp(1477, 896));  // toplevel_v2:hover_text_listener
+        IF_SETONTIMER(callback(), comp(1477, 929));
         return;
     };
     var int0 = 0;
@@ -79,7 +79,7 @@ function script13824(): void {
                     if ((varbitplayer_3028 == 0)) {
                         if (((strcmp(string1, "Attack") == 0) || (npc_getparam(unk11077(), 9321) == 1))) {
                             if ((unk11103() == 0)) {
-                                script8876(REMOVETAGS(string0), npc_getparam(unk11077(), 2848), npc_getparam(unk11077(), 26));
+                                script8880();
                                 script7234(string5);
                             } else {
                                 script8880();

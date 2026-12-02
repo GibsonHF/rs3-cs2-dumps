@@ -25,14 +25,17 @@ function script8291(int0: number, int1: number, int2: number): void {
     IF_SETSIZE(IF_GETWIDTH(int0), IF_GETHEIGHT(int0), 0, 0, int4);
     script8361(int1);
     script8705(int1);
-    var int10 = struct_getparam(21301, 3503);
+    stack(varbitplayer_18994);
+    script21759();
+    var int10 = [];
+    var int11 = struct_getparam(int10, 3503);
     IF_SETHIDE(false, int4);
-    IF_SETHIDE(true, int10);
+    IF_SETHIDE(true, int11);
     script8792();
     script6739(0);
     script8390(int1);
     script13842(int1);
-    if (((int7 != comp(-1, 65535)) && (CC_FIND(int7, 0) == 1))) {
+    if (((int7 != -1) && (CC_FIND(int7, 0) == 1))) {
         CC_SETONDRAGCOMPLETE(callback(script8304, int1, int2));
         CC_DRAGPICKUP((IF_GETWIDTH(int7) / 2), (CC_GETHEIGHT() / 2));
         FORCE_INTERFACE_DRAG();

@@ -5,8 +5,8 @@ function script2553(int0: number, int1: number): number {
         if ((struct_getparam(int0, 2217) == true)) {
             return 1;
         };
-        var int1 = struct_getparam(int0, 6569);
-        int2 = struct_getparam(int0, 8877);
+        var int1 = struct_getparam(int0, 2568);
+        int2 = struct_getparam(int0, 2569);
     };
     if ((int1 != -1 as dbrow)) {
         switch (DB_GETROWTABLE(int1)) {

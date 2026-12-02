@@ -9,12 +9,12 @@ function script7986(int0: number, int1: number): void {
     };
     var int3 = 0;
     var int4 = 40;
-    var int5 = 21361;
+    var int5 = 4128;
     if ((MODULO(int1, 2) == 0)) {
         int3 = 2;
     };
     if (((MODULO(int1, 4) == 0) || (MODULO((int1 - 1), 4) == 0))) {
-        int5 = 21362;
+        int5 = 4127;
     };
     int4 = (int4 + (((int1 - 1) / 2) * 35));
     IF_SETPOSITION(0, int4, int3, 0, int2);
@@ -24,6 +24,7 @@ function script7986(int0: number, int1: number): void {
         CC_SETSIZE(0, (CC_GETY[1]() + CC_GETHEIGHT[1]()), 1, 0);
         script7987(int6);
     };
-    script7794(int0, int5);
+    CC_DELETEALL(int0);
+    script2996(int0, 0, 0, 0, 0, 0, 0, 0, 1, 1, int5);
     return;
 }

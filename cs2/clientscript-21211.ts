@@ -9,7 +9,7 @@ function script21211(): void {
     if ((int3 == 0)) {
         stack(int1);
         stack(1);
-        unk11451();
+        unk12056();
         return;
     };
     var int4 = ((2500 * 4) + int2);

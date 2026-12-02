@@ -16,7 +16,10 @@ function script15747(int0: number, int1: number): number {
         switch (int1) {
             case 7081:
             case 7082:
-            case 7083: {
+            case 7083:
+            case 2014:
+            case 2015:
+            case 2016: {
                 if ((varclient_6911 == 1)) {
                     return 0;
                 };
@@ -242,6 +245,19 @@ function script15747(int0: number, int1: number): number {
         case 17082: {
             if ((varclient_8340 == 1)) {
                 return 0;
+            };
+            break;
+        }
+        case 2014:
+        case 2015:
+        case 2016: {
+            if ((varclient_8609 == 1)) {
+                return 0;
+            } else {
+                script1929();
+                if (BRANCH_EQUALS(0)) {
+                    return 0;
+                };
             };
             break;
         }

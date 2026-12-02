@@ -15,7 +15,7 @@ function script21176(): void {
         script21261();
         stack(1);
         stack(string0);
-        unk12154();
+        unk11242();
         stack(6);
         script21167();
     };

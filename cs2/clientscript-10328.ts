@@ -23,6 +23,10 @@ function script10328(int0: number, int1: number): void {
     IF_SETHIDE(true, int14);
     IF_SETHIDE(true, int13);
     var int15 = 3;
+    script21460();
+    if ((int0 != 100139014)) {
+        int15 = script10329(int15, int0, int14);
+    };
     int15 = script10329(int15, int0, int11);
     int15 = script10329(int15, int0, int6);
     int15 = (int15 + 3);

@@ -110,7 +110,7 @@ function script19826(int0: number, string0: string): string {
             break;
         }
         case 3751: {
-            string0 = `Defeat Nex, Angel of Death in a team of 7 or fewer in less than ${script19827(250)}.`;
+            string0 = `Defeat Nex, Angel of Death, in a team of 7 or fewer in less than ${script19827(250)}.`;
             break;
         }
         case 3752: {
@@ -118,23 +118,23 @@ function script19826(int0: number, string0: string): string {
             break;
         }
         case 3753: {
-            string0 = `Defeat Nex, Angel of Death in a team of 7 or fewer in less than ${script19827(110)}.`;
+            string0 = `Defeat Nex, Angel of Death, in a team of 7 or fewer in less than ${script19827(110)}.`;
             break;
         }
         case 3767: {
-            string0 = "Defeat Nex, Angel of Death in a team of 7 or fewer after she absorbs 5 reavers in phase 1.";
+            string0 = "Defeat Nex, Angel of Death, in a team of 7 or fewer after she absorbs 5 reavers in phase 1.";
             break;
         }
         case 3761: {
-            string0 = "Defeat Nex, Angel of Death in a team of 5 or fewer without anyone dying while completing the listed achievements.";
+            string0 = "Defeat Nex, Angel of Death, in a team of 5 or fewer without anyone dying while completing the listed achievements.";
             break;
         }
         case 3769: {
-            string0 = "Defeat Nex, Angel of Death in a team of 5 or fewer without anyone dying while completing the listed achievements.";
+            string0 = "Defeat Nex, Angel of Death, in a team of 5 or fewer without anyone dying while completing the listed achievements.";
             break;
         }
         case 3646: {
-            string0 = `Defeat Raksha, the Shadow Colossus in less than ${script19827(275)}.`;
+            string0 = `Defeat Raksha, the Shadow Colossus, in less than ${script19827(275)}.`;
             break;
         }
         case 3647: {
@@ -142,11 +142,11 @@ function script19826(int0: number, string0: string): string {
             break;
         }
         case 3648: {
-            string0 = `Defeat Raksha, the Shadow Colossus in less than ${script19827(125)}.`;
+            string0 = `Defeat Raksha, the Shadow Colossus, in less than ${script19827(125)}.`;
             break;
         }
         case 3805: {
-            string0 = `Defeat Solak, Guardian of the Grove in less than ${script19827(600)}.`;
+            string0 = `Defeat Solak, Guardian of the Grove, in less than ${script19827(600)}.`;
             break;
         }
         case 3806: {
@@ -154,7 +154,7 @@ function script19826(int0: number, string0: string): string {
             break;
         }
         case 3807: {
-            string0 = `Defeat Solak, Guardian of the Grove in less than ${script19827(260)}.`;
+            string0 = `Defeat Solak, Guardian of the Grove, in less than ${script19827(260)}.`;
             break;
         }
         case 3821: {
@@ -226,15 +226,15 @@ function script19826(int0: number, string0: string): string {
             break;
         }
         case 4016: {
-            string0 = `Defeat Vermyx, Brood Mother in less than ${script19827(350)}.`;
+            string0 = `Defeat Vermyx, Brood Mother, in less than ${script19827(350)}.`;
             break;
         }
         case 4017: {
-            string0 = `Defeat Vermyx, Brood Mother in less than ${script19827(225)}.`;
+            string0 = `Defeat Vermyx, Brood Mother, in less than ${script19827(225)}.`;
             break;
         }
         case 4018: {
-            string0 = `Defeat Vermyx, Brood Mother in hard mode in less than ${script19827(250)}.`;
+            string0 = `Defeat Vermyx, Brood Mother, in hard mode in less than ${script19827(250)}.`;
             break;
         }
         case 4019: {
@@ -254,7 +254,7 @@ function script19826(int0: number, string0: string): string {
             break;
         }
         case 3825: {
-            string0 = `Defeat Telos, the Warden at ${inttostring(300, 10)}% or higher enrage in less than ${script19827(400)}.`;
+            string0 = `Defeat Telos, the Warden, at ${inttostring(300, 10)}% or higher enrage in less than ${script19827(400)}.`;
             break;
         }
         case 3826: {
@@ -262,7 +262,7 @@ function script19826(int0: number, string0: string): string {
             break;
         }
         case 3827: {
-            string0 = `Defeat Telos, the Warden at ${inttostring(4000, 10)}% enrage in less than ${script19827(250)}.`;
+            string0 = `Defeat Telos, the Warden, at ${inttostring(4000, 10)}% enrage in less than ${script19827(250)}.`;
             break;
         }
         case 3971: {
@@ -298,15 +298,15 @@ function script19826(int0: number, string0: string): string {
             break;
         }
         case 3667: {
-            string0 = `Defeat Kerapac, the bound solo in less than ${script19827(300)}.`;
+            string0 = `Defeat Kerapac, the bound, solo in less than ${script19827(300)}.`;
             break;
         }
         case 3668: {
-            string0 = `Defeat Kerapac, the bound solo in less than ${script19827(150)}.`;
+            string0 = `Defeat Kerapac, the bound, solo in less than ${script19827(150)}.`;
             break;
         }
         case 3669: {
-            string0 = `Defeat Kerapac, the bound in hard mode, solo, in less than ${script19827(600)}.`;
+            string0 = `Defeat Kerapac, the bound, in hard mode, solo, in less than ${script19827(600)}.`;
             break;
         }
         case 3670: {
@@ -314,11 +314,11 @@ function script19826(int0: number, string0: string): string {
             break;
         }
         case 3671: {
-            string0 = `Defeat Kerapac, the bound in hard mode, solo, in less than ${script19827(225)}.`;
+            string0 = `Defeat Kerapac, the bound, in hard mode, solo, in less than ${script19827(225)}.`;
             break;
         }
         case 3674: {
-            string0 = `Defeat Kerapac, the bound after being hit by all 3 waves of his 'Lightning Strike' attack within ${script14945(5, 1)} of each other.`;
+            string0 = `Defeat Kerapac, the bound, after being hit by all 3 waves of his 'Lightning Strike' attack within ${script14945(5, 1)} of each other.`;
             break;
         }
         case 3678: {
@@ -490,7 +490,7 @@ function script19826(int0: number, string0: string): string {
             break;
         }
         case 3689: {
-            string0 = `Defeat Zamorak, Lord of Chaos at ${inttostring(500, 10)}% or higher enrage in less than ${script19827(650)}.`;
+            string0 = `Defeat Zamorak, Lord of Chaos, at ${inttostring(500, 10)}% or higher enrage in less than ${script19827(650)}.`;
             break;
         }
         case 3690: {
@@ -498,7 +498,7 @@ function script19826(int0: number, string0: string): string {
             break;
         }
         case 3691: {
-            string0 = `Defeat Zamorak, Lord of Chaos at ${inttostring(2000, 10)}% or higher enrage in less than ${script19827(520)}.`;
+            string0 = `Defeat Zamorak, Lord of Chaos, at ${inttostring(2000, 10)}% or higher enrage in less than ${script19827(520)}.`;
             break;
         }
         case 3918: {
@@ -522,15 +522,15 @@ function script19826(int0: number, string0: string): string {
             break;
         }
         case 3993: {
-            string0 = `Defeat Kezalam, the Wanderer in less than ${script19827(450)}.`;
+            string0 = `Defeat Kezalam, the Wanderer, in less than ${script19827(450)}.`;
             break;
         }
         case 3994: {
-            string0 = `Defeat Kezalam, the Wanderer in less than ${script19827(350)}.`;
+            string0 = `Defeat Kezalam, the Wanderer, in less than ${script19827(350)}.`;
             break;
         }
         case 3995: {
-            string0 = `Defeat Kezalam, the Wanderer in hard mode in less than ${script19827(400)}.`;
+            string0 = `Defeat Kezalam, the Wanderer, in hard mode in less than ${script19827(400)}.`;
             break;
         }
         case 3996: {
@@ -538,15 +538,15 @@ function script19826(int0: number, string0: string): string {
             break;
         }
         case 4003: {
-            string0 = `Defeat Nakatra, Devourer Eternal in less than ${script19827(600)}.`;
+            string0 = `Defeat Nakatra, Devourer Eternal, in less than ${script19827(600)}.`;
             break;
         }
         case 4004: {
-            string0 = `Defeat Nakatra, Devourer Eternal in less than ${script19827(450)}.`;
+            string0 = `Defeat Nakatra, Devourer Eternal, in less than ${script19827(450)}.`;
             break;
         }
         case 4005: {
-            string0 = `Defeat Nakatra, Devourer Eternal in hard mode in less than ${script19827(500)}.`;
+            string0 = `Defeat Nakatra, Devourer Eternal, in hard mode in less than ${script19827(500)}.`;
             break;
         }
         case 4006: {
@@ -554,23 +554,23 @@ function script19826(int0: number, string0: string): string {
             break;
         }
         case 4007: {
-            string0 = `Defeat Nakatra, Devourer Eternal in hard mode in less than ${script19827(240)}.`;
+            string0 = `Defeat Nakatra, Devourer Eternal, in hard mode in less than ${script19827(240)}.`;
             break;
         }
         case 3712: {
-            string0 = `Defeat Hermod, the Spirit of War solo in less than ${script19827(325)}.`;
+            string0 = `Defeat Hermod, the Spirit of War, solo in less than ${script19827(325)}.`;
             break;
         }
         case 3713: {
-            string0 = `Defeat Hermod, the Spirit of War solo in less than ${script19827(75)}.`;
+            string0 = `Defeat Hermod, the Spirit of War, solo in less than ${script19827(75)}.`;
             break;
         }
         case 3778: {
-            string0 = `Defeat Rasial, the First Necromancer in less than ${script19827(250)}.`;
+            string0 = `Defeat Rasial, the First Necromancer, in less than ${script19827(250)}.`;
             break;
         }
         case 3779: {
-            string0 = `Defeat Rasial, the First Necromancer in less than ${script19827(150)}.`;
+            string0 = `Defeat Rasial, the First Necromancer, in less than ${script19827(150)}.`;
             break;
         }
         case 3780: {
@@ -642,7 +642,7 @@ function script19826(int0: number, string0: string): string {
             break;
         }
         case 4823: {
-            string0 = `Defeat Amascut, the Devourer at ${inttostring(500, 10)}% or higher enrage in less than ${script19827(1000)}.`;
+            string0 = `Defeat Amascut, the Devourer, at ${inttostring(500, 10)}% or higher enrage in less than ${script19827(1000)}.`;
             break;
         }
         case 4824: {
@@ -650,7 +650,7 @@ function script19826(int0: number, string0: string): string {
             break;
         }
         case 4825: {
-            string0 = `Defeat Amascut, the Devourer at ${inttostring(2000, 10)}% or higher enrage in less than ${script19827(785)}.`;
+            string0 = `Defeat Amascut, the Devourer, at ${inttostring(2000, 10)}% or higher enrage in less than ${script19827(785)}.`;
             break;
         }
         case 5136: {
@@ -670,7 +670,7 @@ function script19826(int0: number, string0: string): string {
             break;
         }
         case 5128: {
-            string0 = `Defeat the Ghrazi Blood Knights without anyone gaining more than ${inttostring(12, 10)} ${struct_getparam(53509, 2794)} or ${struct_getparam(53508, 2794)} stacks in duo mode at ${inttostring(1000, 10)}% or higher enrage.`;
+            string0 = `Defeat the Ghrazi Blood Knights without anyone gaining more than ${inttostring(2, 10)} ${struct_getparam(53509, 2794)} or ${struct_getparam(53508, 2794)} stacks in duo mode at ${inttostring(1000, 10)}% or higher enrage.`;
             break;
         }
         case 5129: {
@@ -690,11 +690,11 @@ function script19826(int0: number, string0: string): string {
             break;
         }
         case 4836: {
-            string0 = `Defeat Amascut, the Devourer at ${inttostring(2000, 10)}% or higher enrage while completing the listed achievements.`;
+            string0 = `Defeat Amascut, the Devourer, at ${inttostring(2000, 10)}% or higher enrage while completing the listed achievements.`;
             break;
         }
         case 4844: {
-            string0 = `Defeat Amascut, the Devourer at ${inttostring(2000, 10)}% or higher enrage while completing the listed achievements.`;
+            string0 = `Defeat Amascut, the Devourer, at ${inttostring(2000, 10)}% or higher enrage while completing the listed achievements.`;
             break;
         }
         case 5120: {

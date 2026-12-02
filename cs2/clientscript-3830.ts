@@ -1,6 +1,9 @@
 //
 function script3830(): void {
-    script8844(1, 13, 8, 42008613, -1);
-    IF_SETOPKEY(1, 0, 0, comp(641, 132));  // xmas2019_advent:close_button_desktop_layer
+    if (((int0 == -1 as dbrow) || (int1 >= DB_GETFIELDCOUNT(int0, 1609872)))) {
+        stack(-1);
+        return;
+    };
+    stack(dbrow_getfield(int0, 1609876, int1));
     return;
 }

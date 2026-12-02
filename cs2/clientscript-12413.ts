@@ -1,56 +1,33 @@
 //
 function script12413(int0: number): void {
-    if ((varbitplayer_31038 == 1)) {
-        if ((int0 == comp(870, 5))) {  // trh56_dragon_pendant_metalic_abilities:ability_icon1
-            if ((varbitplayer_31035 == 1)) {
-                IF_SETGRAPHIC(9232 as graphic, int0);
-            } else {
-                IF_SETGRAPHIC(9234 as graphic, int0);
+    var int1 = 0;
+    var int2 = -1;
+    var int3 = 0;
+    var int4 = 0;
+    var int5 = 0;
+    var int6 = -1;
+    var int7 = -1;
+    var int8 = -1;
+    while ((int1 <= 12)) {
+        stack(974848);
+        stack(int1);
+        DB_FIND(0);
+        int2 = dbrow_findnext();
+        if ((int2 != -1)) {
+            int3 = dbrow_getfield(int2, 974880, 0);
+            int5 = DB_GETFIELDCOUNT(int2, 974896);
+            int4 = 0;
+            while ((int4 < int5)) {
+                [int6, int7, int8] = dbrow_getfield(int2, 974896, int4);
+                if ((int6 == int0)) {
+                    stack((int3 + int4));
+                    return;
+                };
+                int4 = (int4 + 1);
             };
         };
-        if ((int0 == comp(870, 9))) {  // trh56_dragon_pendant_metalic_abilities:ability_icon2
-            if ((varbitplayer_31036 == 1)) {
-                IF_SETGRAPHIC(9244 as graphic, int0);
-            } else {
-                IF_SETGRAPHIC(9246 as graphic, int0);
-            };
-        };
-        if ((int0 == comp(870, 13))) {  // trh56_dragon_pendant_metalic_abilities:ability_icon3
-            if ((varbitplayer_31037 == 1)) {
-                IF_SETGRAPHIC(9241 as graphic, int0);
-            } else {
-                IF_SETGRAPHIC(9243 as graphic, int0);
-            };
-        };
-    } else {
-        if ((int0 == comp(1750, 6))) {  // trh56_dragon_pendant_abilities:ability_icon1
-            if ((varbitplayer_31039 == 1)) {
-                IF_SETGRAPHIC(9232 as graphic, int0);
-            } else {
-                IF_SETGRAPHIC(9234 as graphic, int0);
-            };
-        };
-        if ((int0 == comp(1750, 19))) {  // trh56_dragon_pendant_abilities:ability_icon4
-            if ((varbitplayer_31043 == 1)) {
-                IF_SETGRAPHIC(9235 as graphic, int0);
-            } else {
-                IF_SETGRAPHIC(9237 as graphic, int0);
-            };
-        };
-        if ((int0 == comp(1750, 10))) {  // trh56_dragon_pendant_abilities:ability_icon2
-            if ((varbitplayer_31040 == 1)) {
-                IF_SETGRAPHIC(9244 as graphic, int0);
-            } else {
-                IF_SETGRAPHIC(9246 as graphic, int0);
-            };
-        };
-        if ((int0 == comp(1750, 14))) {  // trh56_dragon_pendant_abilities:ability_icon3
-            if ((varbitplayer_31041 == 1)) {
-                IF_SETGRAPHIC(9241 as graphic, int0);
-            } else {
-                IF_SETGRAPHIC(9243 as graphic, int0);
-            };
-        };
+        int1 = (int1 + 1);
     };
+    stack(-1);
     return;
 }

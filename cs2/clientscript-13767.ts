@@ -1,12 +1,12 @@
 //
 function script13767(int0: number): void {
-    var int1 = ((36 * MODULO(varbitplayer_38639, (14 / 2))) - 2);
+    var int1 = (MULTIPLY(MODULO(script2117(36), (14 / 2))) - 2);
     var int2 = 0;
     var int3 = 2;
     IF_SETHIDE(false, comp(1430, 250));  // toplevel_v2_combat_bar:mid_vert_edge
     IF_SETHIDE(false, comp(1430, 251));  // toplevel_v2_combat_bar:mid_hor_edge
     if ((int0 == 0)) {
-        int1 = ((36 * (varbitplayer_38639 - (14 / 2))) - 2);
+        int1 = (MULTIPLY((script2117(36) - (14 / 2))) - 2);
         IF_SETPOSITION(0, 0, 0, 0, comp(1430, 247));  // toplevel_v2_combat_bar:left_edge
         IF_SETSIZE(int3, 0, 0, 1, comp(1430, 247));  // toplevel_v2_combat_bar:left_edge
         IF_SETPOSITION(0, 0, 2, 0, comp(1430, 249));  // toplevel_v2_combat_bar:right_edge
@@ -20,8 +20,8 @@ function script13767(int0: number): void {
         IF_SETPOSITION(0, (36 - 2), 2, 0, comp(1430, 251));  // toplevel_v2_combat_bar:mid_hor_edge
         IF_SETSIZE((245 - int1), int3, 0, 0, comp(1430, 251));  // toplevel_v2_combat_bar:mid_hor_edge
     } else if ((int0 == 1)) {
-        int1 = (((36 - 1) * (varbitplayer_38639 - (14 / 2))) - 2);
-        int2 = (((36 - 1) * (14 - varbitplayer_38639)) + 2);
+        int1 = (MULTIPLY((script2117((36 - 1)) - (14 / 2))) - 2);
+        int2 = (MULTIPLY(SUB(script2117((36 - 1), 14))) + 2);
         IF_SETPOSITION(0, 0, 0, 0, comp(1430, 247));  // toplevel_v2_combat_bar:left_edge
         IF_SETSIZE(int3, 0, 0, 1, comp(1430, 247));  // toplevel_v2_combat_bar:left_edge
         IF_SETPOSITION(0, 0, 2, 0, comp(1430, 249));  // toplevel_v2_combat_bar:right_edge

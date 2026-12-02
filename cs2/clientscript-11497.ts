@@ -203,7 +203,7 @@ function script11497(int0: number): void {
                                         CC_SETTEXTALIGN(0, 1, 0);
                                         int18 = TELEMETRY_GET_GRID_VALUE(int5, int12, int8);
                                         int2 = script12285(int6, int13);
-                                        if (((((int0 == 1) && (int9 == 1)) && (varbitclient_2053 == 1)) && (CC_FIND[1](comp(1477, 701), int2) == 1))) {  // toplevel_v2:ribbon_context_wrapper
+                                        if (((((int0 == 1) && (int9 == 1)) && (varbitclient_2053 == 1)) && (CC_FIND[1](comp(1477, 723), int2) == 1))) {  // toplevel_v2:parent_window_banner_overlay
                                             cc_setparam[1](5945, CLIENTCLOCK());
                                             CC_SETHIDE[1](false);
                                             cc_setparam[1](5848, int1);
@@ -605,6 +605,7 @@ function script11497(int0: number): void {
         } else {
             IF_SETOP(2, "Toggle lightweight mode", comp(1588, 72));  // telemetry:open_parent_button_active_layer
         };
+        IF_SETONOP(callback(script11857, 1), comp(1588, 72));  // telemetry:open_parent_button_active_layer
         script11825(int0, int25, int14, int15, int39, int40, int41, 104071169, 104071199, varclient_5072, varclient_5073);
         IF_SETNOCLICKTHROUGH(1, int39);
         IF_SETNOCLICKTHROUGH(1, int40);
@@ -622,7 +623,7 @@ function script11497(int0: number): void {
         IF_SETHIDE(true, comp(1681, 43));  // toplevel_v2_parent_suboverlay_telemetry:stopwatch_layer
     };
     if ((int0 == 1)) {
-        script12646(96797373, 0);
+        script12646(96797395, 0);
     };
     return;
 }

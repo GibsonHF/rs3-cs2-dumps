@@ -70,10 +70,6 @@ function script4063(int0: number, int1: number): void {
             script13673(int0, int1, 2, -1, 0);
             return;
         }
-        case 32: {
-            int2 = script2244();
-            break;
-        }
         case 33: {
             int2 = script12422(script12377(varbitplayer_42027, 1, 16), 16, 65536);
             break;

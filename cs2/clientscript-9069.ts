@@ -3,25 +3,25 @@ function script9069(int0: number): void {
     switch (int0) {
         case 100: {
             if ((varclient_174 == 100)) {
-                IF_SENDTOFRONT(comp(744, 98));  // loginscreen:username_input_group_graphic_hover
+                IF_SENDTOFRONT(comp(744, 99));  // loginscreen:username_bg_left_5
             } else {
-                IF_SENDTOFRONT(comp(744, 106));  // loginscreen:username_layer
+                IF_SENDTOFRONT(comp(744, 107));  // loginscreen:username
             };
             break;
         }
         case 101: {
             if ((varclient_174 == 101)) {
-                IF_SENDTOFRONT(comp(744, 121));  // loginscreen:password_input_group_graphic_hover
+                IF_SENDTOFRONT(comp(744, 122));  // loginscreen:username_bg_left_3
             } else {
-                IF_SENDTOFRONT(comp(744, 129));  // loginscreen:password_layer
+                IF_SENDTOFRONT(comp(744, 130));  // loginscreen:password
             };
             break;
         }
         case 114: {
             if ((varclient_174 == 114)) {
-                IF_SENDTOFRONT(comp(744, 152));  // loginscreen:auth_input_group_graphic_hover
+                IF_SENDTOFRONT(comp(744, 153));  // loginscreen:com_153
             } else {
-                IF_SENDTOFRONT(comp(744, 160));  // loginscreen:auth_input_layer
+                IF_SENDTOFRONT(comp(744, 161));  // loginscreen:auth_input_text
             };
             break;
         }

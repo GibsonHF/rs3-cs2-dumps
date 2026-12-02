@@ -10,7 +10,7 @@ function script4553(int0: number, int1: number, int2: number, int3: number, int4
         IF_SETHIDE(false, int4);
         script4551(int3);
         script129(int3);
-        IF_SETTEXT(`Friends List<br>RuneScape ${inttostring(MAP_WORLD(), 10)}`, script10587(int1));
+        IF_SETTEXT(`World ${inttostring(MAP_WORLD(), 10)}`, script10587(int1));
     } else {
         IF_SETHIDE(true, int3);
         IF_SETHIDE(false, int1);

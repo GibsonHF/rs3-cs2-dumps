@@ -10,6 +10,6 @@ function script21261(): void {
     script21262();
     stack(CLIENTTYPE());
     stack(581);
-    unk11961();
+    unk11836();
     return;
 }

@@ -8,6 +8,11 @@ function script13819(int0: number, int1: number, int2: number, int3: number, int
     int3 = MAX(int3, 0);
     int3 = MIN(int3, int6);
     switch (int4) {
+        case -1: {
+            varbitclient_62461 = SCALE(int3, int6, 255);
+            int7 = SCALE(varbitclient_62461, 255, int6);
+            break;
+        }
         case 0: {
             varbitclient_38833 = SCALE(int3, int6, 255);
             int7 = SCALE(varbitclient_38833, 255, int6);

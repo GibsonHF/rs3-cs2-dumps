@@ -83,6 +83,6 @@ function script17209(int0: number): number {
             return 0;
         }
     };
-    script12478(`title=${dbrow_getfield(int0, 901136, 0)} desc=${dbrow_getfield(int0, 901280, 0)} origin=${dbrow_getfield(int0, 901312, 0)} note=${dbrow_getfield(int0, 901296, 0)} is missing an unlock condition.`);
+    script12478(`title=${dbrow_getfield(int0, 901136, 0)} desc=${dbrow_getfield(int0, 901264, 0)} origin=${dbrow_getfield(int0, 901296, 0)} note=${dbrow_getfield(int0, 901280, 0)} is missing an unlock condition.`);
     return 0;
 }

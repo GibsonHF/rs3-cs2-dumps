@@ -7,6 +7,12 @@ function script2991(int0: number, int1: number, int2: number): void {
     var int4 = dbrow_getfield(int3, 127008, int1);
     if (((struct_getparam(int4, 7537) == false) && (struct_getparam(int4, 9208) == -1))) {
         switch (int4) {
+            case 48953: {
+                varbitplayer_62462 = (1 - int2);
+                stack(varbitplayer_62462);
+                script21740();
+                break;
+            }
             case 1451: {
                 if ((int2 == 1)) {
                     varclient_6785 = 3;
@@ -28,19 +34,55 @@ function script2991(int0: number, int1: number, int2: number): void {
                 CLIENTOPTION_SET(35, int2);
                 break;
             }
-            case 45811: {
+            case 40104: {
+                script12607(int2);
+                break;
+            }
+            case 40156: {
+                if (((varbitplayer_27169 == 0) && (script12608(28) != int2))) {
+                    script12614(28);
+                };
+                break;
+            }
+            case 39494: {
+                varbitclient_2053 = int2;
+                script21559();
+                break;
+            }
+            case 44653: {
+                varbitclient_30624 = int2;
+                script21561();
+                break;
+            }
+            case 45691: {
+                varbitclient_30628 = int2;
+                script21561();
+                break;
+            }
+            case 46192: {
+                varbitclient_30626 = int2;
+                script21561();
+                break;
+            }
+            case 47460: {
+                varbitclient_30627 = int2;
+                script21561();
+                break;
+            }
+            case 48948: {
+                varbitclient_30630 = int2;
+                script21561();
+                break;
+            }
+            case 48949: {
+                varbitclient_30629 = int2;
+                script21561();
+                break;
+            }
+            case 48955: {
                 script11756(2292, int2);
-                break;
-            }
-            case 45812: {
                 script11756(2293, int2);
-                break;
-            }
-            case 45813: {
                 script11756(2294, int2);
-                break;
-            }
-            case 45814: {
                 script11756(2295, int2);
                 break;
             }

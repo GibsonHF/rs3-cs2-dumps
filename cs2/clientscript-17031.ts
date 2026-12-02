@@ -5,15 +5,6 @@ function script17031(int0: number): [number, number] {
     };
     var int1 = 0;
     switch (int0) {
-        case 13573: {
-            return [varbitplayer_16573, 0];
-        }
-        case 3467: {
-            if ((varbitplayer_52284 > 0)) {
-                int1 = MAX(0, (varbitplayer_52284 - varbitplayer_52285));
-            };
-            return [((int1 + varbitplayer_52285) + varbitplayer_50444), 0];
-        }
         case 9646: {
             return [varbitplayer_52285, 0];
         }
@@ -41,9 +32,6 @@ function script17031(int0: number): [number, number] {
         }
         case 13574: {
             return [varbitplayer_16573, 0];
-        }
-        case 7367: {
-            return [varbitplayer_52957, 0];
         }
         case 8358: {
             return [BITCOUNT(varbitplayer_40570), 0];

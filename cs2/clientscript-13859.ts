@@ -4,13 +4,18 @@ function script13859(int0: number, int1: number, int2: number, int3: number): nu
         return 1;
     };
     if ((varbitplayer_27169 == 1)) {
+        stack(int0);
+        script21715();
+        if (BRANCH_NOT(-1)) {
+            return 4;
+        };
         if ((int1 == 1)) {
-            if ((((int0 == 32) && (script20117(-1) != -1)) && (IF_GETHIDE(struct_getparam(37398, 3503)) == false))) {
+            if ((((int0 == 32) && (script20117(-1) != -1)) && (IF_GETHIDE(struct_getparam(37398, 3503)) == 0))) {
                 return 4;
             };
             return 1;
         } else if ((((varbitclient_22877 - 1) != int0) && ((varbitclient_60444 - 1) != int0))) {
-            if ((((int0 == 32) && (script20117(-1) != -1)) && (IF_GETHIDE(struct_getparam(37398, 3503)) == false))) {
+            if ((((int0 == 32) && (script20117(-1) != -1)) && (IF_GETHIDE(struct_getparam(37398, 3503)) == 0))) {
                 return 4;
             };
             return 1;

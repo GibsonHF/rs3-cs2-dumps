@@ -1,24 +1,78 @@
 //
 function script1937(int0: number, int1: number, int2: number, int3: number): void {
-    SOUND_VORBIS_VOLUME(33966 as vorbis, 1, 0, 250);
-    var int4 = script1931(int0, int1);
-    var int5 = (int4 * 25);
-    var string0 = "null";
-    if ((int2 == 0)) {
-        if ((int3 > 0)) {
-            string0 = script4583(int3, `You have to wait ${inttostring(int3, 10)} day before you can reset your unlocks again.`, `You have to wait ${inttostring(int3, 10)} days before you can reset your unlocks again.`);
-            script13971(17498181, 17498182, 28553, "Accept", 1);
-        } else {
-            string0 = `This will reset all unlocks. You will have to allocate your quest points again and wait ${inttostring(7, 10)} days before resetting again.`;
-        };
-        IF_SETTEXT(string0, comp(267, 65));  // qps:confirmation_text
-    } else if ((int2 == 1)) {
-        if ((int5 <= 0)) {
+    switch (int0) {
+        case 1: {
+            stack(varplayer_13850);
+            stack(varplayer_13851);
             return;
-        };
-        IF_SETTEXT(`Do you wish to allocate ${inttostring(int5, 10)} points to this track?`, comp(267, 65));  // qps:confirmation_text
+        }
+        case 2: {
+            stack(varplayer_13852);
+            stack(varplayer_13853);
+            return;
+        }
+        case 3: {
+            stack(varplayer_13854);
+            stack(varplayer_13855);
+            return;
+        }
+        case 4: {
+            stack(varplayer_13856);
+            stack(varplayer_13857);
+            return;
+        }
+        case 5: {
+            stack(varplayer_13858);
+            stack(varplayer_13859);
+            return;
+        }
+        case 6: {
+            stack(varplayer_13860);
+            stack(varplayer_13861);
+            return;
+        }
+        case 7: {
+            stack(varplayer_13862);
+            stack(varplayer_13863);
+            return;
+        }
+        case 8: {
+            stack(varplayer_13864);
+            stack(varplayer_13865);
+            return;
+        }
+        case 9: {
+            stack(varplayer_13866);
+            stack(varplayer_13867);
+            return;
+        }
+        case 10: {
+            stack(varplayer_13868);
+            stack(varplayer_13869);
+            return;
+        }
+        case 11: {
+            stack(varplayer_13870);
+            stack(varplayer_13871);
+            return;
+        }
+        case 12: {
+            stack(varplayer_13872);
+            stack(varplayer_13873);
+            return;
+        }
+        case 13: {
+            stack(varplayer_13874);
+            stack(varplayer_13875);
+            return;
+        }
+        case 14: {
+            stack(varplayer_13876);
+            stack(varplayer_13877);
+            return;
+        }
     };
-    IF_SETHIDE(false, comp(267, 6));  // qps:confirmation_window
-    IF_SETHIDE(false, comp(267, 4));  // qps:confirmation_mask
+    stack(0);
+    stack(-1);
     return;
 }

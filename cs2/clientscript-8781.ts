@@ -10,7 +10,7 @@ function script8781(int0: number): void {
     IF_SETHIDE(true, comp(276, 16));  // toplevel_v2_mobile:settings_mobile
     script8306();
     script8792();
-    if ((varbitplayer_38842 == 1)) {
+    if ((script6431() == 1)) {
         varbitclient_32705 = 0;
         IF_SETCOLOUR(0, comp(1477, 27));  // toplevel_v2:background_colour
         script8352();
@@ -38,37 +38,85 @@ function script8781(int0: number): void {
     var int11 = 0;
     var int12 = 0;
     var int13 = 0;
-    var int14 = -1;
-    var int15 = comp(-1, 65535);
-    var int16 = comp(-1, 65535);
+    var int14 = 0;
+    var int15 = 0;
+    var int16 = 0;
+    var int17 = -1;
+    var int18 = -1;
+    var int19 = -1;
     varclient_3474 = 0;
     IF_SETCOLOUR(0, comp(1477, 27));  // toplevel_v2:background_colour
     script8352();
-    int12 = (ENUM_GETOUTPUTCOUNT(7717 as cs2enum) - 1);
-    var int17 = int0;
+    int15 = (ENUM_GETOUTPUTCOUNT(7717 as cs2enum) - 1);
+    var int20 = int0;
     if ((((int0 == 8) && (varclient_3477 == false)) && (script20475() == 0))) {
         switch (varclient_8372) {
             case 15:
             case 16:
             case 17: {
                 int0 = script16635(15, 0);
-                int17 = 8;
+                int20 = 8;
                 break;
             }
         };
     };
-    while ((int12 >= 0)) {
-        int13 = enum_getvalue(0, 0, 7717 as cs2enum, int12);
-        int14 = script10405(int13);
-        if ((int14 != -1)) {
-            int15 = struct_getparam(int14, 3503);
-            if ((int15 != comp(-1, 65535))) {
-                [int1, int2, int3, int4, int5, int6, int7, int8, int9, int10, int11] = script8701(int0, int13);
-                int9 = script20525(int13, int0, int17, int9);
-                if (((struct_getparam(int14, 3526) == true) || (script20451(int14) != 0))) {
-                    int16 = script1886(int13);
-                    script16000(int0, int13);
-                    switch (int13) {
+    script21742();
+    int14 = [];
+    if (((int0 == 8) && (varclient_3477 == 0))) {
+        switch (varclient_8372) {
+            case 15:
+            case 16:
+            case 17: {
+                int13 = 1;
+                break;
+            }
+        };
+    };
+    while ((int15 >= 0)) {
+        int16 = enum_getvalue(0, 0, 7717, int15);
+        int17 = script10405(int16);
+        if ((int17 != -1)) {
+            int18 = struct_getparam(int17, 3503);
+            if ((int18 != -1)) {
+                [int1, int2, int3, int4, int5, int6, int7, int8, int9, int10, int11] = script8701(int0, int16);
+                if ((int14 == 1)) {
+                    switch (int16) {
+                        case 1003: {
+                            if ((int14 == 1)) {
+                                [int1, int2, int3, int4, int5, int6, int7, int8, int12, int12, int12] = script8701(varclient_8372, int16);
+                            };
+                            break;
+                        }
+                        case 1032:
+                        case 1033:
+                        case 1034:
+                        case 1035: {
+                            [int1, int2, int3, int4, int5, int6, int7, int8, int12, int12, int12] = script8701(varclient_8372, int16);
+                            break;
+                        }
+                    };
+                } else if ((((int13 == 1) && (int1 == 2048)) && (int2 == 4095))) {
+                    switch (int16) {
+                        case 1003: {
+                            if ((int14 == 1)) {
+                                [int1, int2, int3, int4, int5, int6, int7, int8, int12, int12, int12] = script8701(varclient_8372, int16);
+                            };
+                            break;
+                        }
+                        case 1032:
+                        case 1033:
+                        case 1034:
+                        case 1035: {
+                            [int1, int2, int3, int4, int5, int6, int7, int8, int12, int12, int12] = script8701(varclient_8372, int16);
+                            break;
+                        }
+                    };
+                };
+                int9 = script20525(int16, int0, int20, int9);
+                if (((struct_getparam(int17, 3526) == 1) || (script20451(int17) != 0))) {
+                    int19 = script1886(int16);
+                    script16000(int0, int16);
+                    switch (int16) {
                         case 1032: {
                             if ((((varbitplayer_27170 != 0) || (varbitplayer_29138 == 0)) || (varbitplayer_29138 > script11803()))) {
                                 int9 = 0;
@@ -101,43 +149,43 @@ function script8781(int0: number): void {
                             break;
                         }
                     };
-                    if (((int9 == 0) || (int13 == 1008))) {
-                        IF_SETHIDE(true, int15);
+                    if (((int9 == 0) || (int16 == 1008))) {
+                        IF_SETHIDE(true, int18);
                     } else {
-                        IF_SETHIDE(false, int15);
+                        IF_SETHIDE(false, int18);
                         varclient_3474 = (varclient_3474 + 1);
                     };
-                    if ((script8137(int13) == 0)) {
-                        int5 = MIN(int5, IF_GETWIDTH(int16));
-                        int6 = MIN(int6, IF_GETHEIGHT(int16));
+                    if ((script8137(int16) == 0)) {
+                        int5 = MIN(int5, IF_GETWIDTH(int19));
+                        int6 = MIN(int6, IF_GETHEIGHT(int19));
                     } else {
-                        [int5, int6] = script8140(int13, int7, int8);
+                        [int5, int6] = script8140(int16, int7, int8);
                     };
-                    int1 = script8711(int1, int3, int5, IF_GETWIDTH(int16));
-                    int2 = script8711(int2, int4, int6, IF_GETHEIGHT(int16));
-                    IF_SETPOSITION(int1, int2, 0, 0, int15);
-                    IF_SETSIZE(int5, int6, 0, 0, int15);
-                    if ((IF_GETTRANS(int15) != int10)) {
-                        IF_SETTRANS(int10, int15);
-                        script8411(int13, 0);
+                    int1 = script8711(int1, int3, int5, IF_GETWIDTH(int19));
+                    int2 = script8711(int2, int4, int6, IF_GETHEIGHT(int19));
+                    IF_SETPOSITION(int1, int2, 0, 0, int18);
+                    IF_SETSIZE(int5, int6, 0, 0, int18);
+                    if ((IF_GETTRANS(int18) != int10)) {
+                        IF_SETTRANS(int10, int18);
+                        script8411(int16, 0);
                     };
                     if ((int9 == 1)) {
-                        if ((struct_getparam(int14, 3521) == true)) {
+                        if ((struct_getparam(int17, 3521) == 1)) {
                             if ((int10 == 1)) {
-                                script8361(int13);
+                                script8361(int16);
                             } else {
-                                script8350(int17, int13, 1);
+                                script8350(int20, int16, 1);
                             };
                         };
-                        if ((int13 != 1008)) {
-                            IF_SETONRESIZE(callback(script8782, int13, (int12 - 1), -2147483645, IF_GETX(int15), IF_GETY(int15), IF_GETWIDTH(int15), IF_GETHEIGHT(int15), 0), int15);
-                            IF_CALLONRESIZE(int15);
+                        if ((int16 != 1008)) {
+                            IF_SETONRESIZE(callback(script8782, int16, (int15 - 1), -2147483645, IF_GETX(int18), IF_GETY(int18), IF_GETWIDTH(int18), IF_GETHEIGHT(int18), 0), int18);
+                            IF_CALLONRESIZE(int18);
                         };
-                    } else if ((struct_getparam(int14, 3521) == true)) {
-                        script8361(int13);
+                    } else if ((struct_getparam(int17, 3521) == 1)) {
+                        script8361(int16);
                     };
                 } else {
-                    switch (int13) {
+                    switch (int16) {
                         case 1042:
                         case 1043:
                         case 1044: {
@@ -146,17 +194,17 @@ function script8781(int0: number): void {
                         }
                     };
                     if ((int9 == 1)) {
-                        IF_SETHIDE(false, int15);
+                        IF_SETHIDE(false, int18);
                     } else {
-                        IF_SETHIDE(true, int15);
+                        IF_SETHIDE(true, int18);
                     };
                 };
-                if ((struct_getparam(int14, 3533) == true)) {
-                    script8393(int13, 0);
+                if ((struct_getparam(int17, 3533) == 1)) {
+                    script8393(int16, 0);
                 };
             };
         };
-        int12 = (int12 - 1);
+        int15 = (int15 - 1);
     };
     script20740();
     if ((script8785() == 1)) {

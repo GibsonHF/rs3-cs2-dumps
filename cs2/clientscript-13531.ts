@@ -95,11 +95,11 @@ function script13531(int0: number, int1: number, int2: number, int3: number): vo
     };
     if ((varclient_41 != -1)) {
         if ((script9913(int0) == 1)) {
-            IF_SETGRAPHIC(35463 as graphic, int5);
+            IF_SETGRAPHIC(34646 as graphic, int5);
         } else {
             int6 = script9921(int0);
             if (((int6 == 0) || (MODULO((int6 / 25), 2) == 1))) {
-                IF_SETGRAPHIC(35463 as graphic, int5);
+                IF_SETGRAPHIC(34646 as graphic, int5);
             } else {
                 IF_SETGRAPHIC(34645 as graphic, int5);
             };
@@ -107,7 +107,7 @@ function script13531(int0: number, int1: number, int2: number, int3: number): vo
     } else {
         int6 = script9921(int0);
         if (((int6 == 0) || (MODULO((int6 / 25), 2) == 1))) {
-            IF_SETGRAPHIC(35463 as graphic, int5);
+            IF_SETGRAPHIC(34646 as graphic, int5);
         } else {
             IF_SETGRAPHIC(34645 as graphic, int5);
         };

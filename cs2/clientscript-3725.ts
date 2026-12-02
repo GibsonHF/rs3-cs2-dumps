@@ -18,7 +18,8 @@ function script3725(int0: number): number {
             };
             break;
         }
-        case 2: {
+        case 2:
+        case 8: {
             int3 = script441(varbitplayer_18994);
             if (((dbrow_getfield(varplayer_8745, 290976, 0) != varbitplayer_18994) || (dbrow_getfield(varplayer_8745, 290992, 0) != int3))) {
                 return 1;

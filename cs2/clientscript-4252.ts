@@ -342,10 +342,6 @@ function script4252(int0: number, int1: number): void {
             varclient_2160 = int2;
             break;
         }
-        case 24189: {
-            varclient_3898 = int2;
-            break;
-        }
         case 35749: {
             varclient_5967 = int2;
             break;

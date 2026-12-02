@@ -261,6 +261,21 @@ function script7552(int0: number, int1: number): number {
         case 260: {
             return 30032 as graphic;
         }
+        case 336:
+        case 337:
+        case 338:
+        case 339:
+        case 340:
+        case 341:
+        case 342:
+        case 343:
+        case 344:
+        case 345:
+        case 346:
+        case 347:
+        case 348: {
+            return enum_getvalue(0, 23, 371 as cs2enum, 21);
+        }
         default: {
             return 13168 as graphic;
         }

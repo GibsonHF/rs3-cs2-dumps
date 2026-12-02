@@ -13,7 +13,7 @@ function script17226(int0: number, int1: number, int2: number, int3: number, int
     var int14 = script17209(int5);
     var int15 = 0;
     var string0 = "";
-    int15 = dbrow_getfield(int5, 901344, 0);
+    int15 = dbrow_getfield(int5, 901328, 0);
     if ((int15 == 1)) {
         if ((int14 == 1)) {
             string0 = "You have discovered this clue by linking evidence to it.";
@@ -42,7 +42,7 @@ function script17226(int0: number, int1: number, int2: number, int3: number, int
     };
     var string2 = "";
     if ((int14 == 1)) {
-        string2 = dbrow_getfield(int5, 901312, 0);
+        string2 = dbrow_getfield(int5, 901296, 0);
     };
     if ((STRING_LENGTH(string2) > 0)) {
         script2995(int0, IF_GETNEXTSUBID(int0), (int11 + int10), int12, 0, 0, int8, 16384, 0, 2, 2100, string2);
@@ -52,17 +52,16 @@ function script17226(int0: number, int1: number, int2: number, int3: number, int
         int12 = (int12 + script7593(CC_GETTEXT(), CC_GETWIDTH(), CC_GETFONTMETRICS(), 0));
     };
     var string3 = dbrow_getfield(int5, 901152, 0);
-    var string4 = dbrow_getfield(int5, 901168, 0);
-    var string5 = "";
+    var string4 = "";
     if ((int14 == 1)) {
-        string5 = dbrow_getfield(int5, 901280, 0);
+        string4 = dbrow_getfield(int5, 901264, 0);
     };
-    var int16 = dbrow_getfield(int5, 901184, 0);
-    var int17 = dbrow_getfield(int5, 901200, 0);
-    if (((STRING_LENGTH(string5) == 0) && (int16 != -1))) {
-        string5 = OC_DESC(int16);
+    var int16 = dbrow_getfield(int5, 901168, 0);
+    var int17 = dbrow_getfield(int5, 901184, 0);
+    if (((STRING_LENGTH(string4) == 0) && (int16 != -1))) {
+        string4 = OC_DESC(int16);
     };
-    var int18 = dbrow_getfield(int5, 901216, 0);
+    var int18 = dbrow_getfield(int5, 901200, 0);
     if ((int18 > -1)) {
         if ((varbitplayer_52689 >= int18)) {
             int18 = 1;
@@ -84,9 +83,9 @@ function script17226(int0: number, int1: number, int2: number, int3: number, int
         }
     };
     var int20 = -1;
-    var int21 = dbrow_getfield(int5, 901232, 0);
-    var int22 = dbrow_getfield(int5, 901248, 0);
-    var int23 = dbrow_getfield(int5, 901264, 0);
+    var int21 = dbrow_getfield(int5, 901216, 0);
+    var int22 = dbrow_getfield(int5, 901232, 0);
+    var int23 = dbrow_getfield(int5, 901248, 0);
     var int24 = ((int11 + int10) + 64);
     var int25 = 0;
     if (((int16 != -1) || (int17 != -1))) {
@@ -116,20 +115,11 @@ function script17226(int0: number, int1: number, int2: number, int3: number, int
                     if ((int14 == 0)) {
                         string3 = "";
                     };
-                    if ((STRING_LENGTH(string4) > 0)) {
-                        string3 = strconcat(string3, "<br>(");
-                        string3 = strconcat(string3, string4);
-                        string3 = strconcat(string3, ")");
-                        script2995(int0, IF_GETNEXTSUBID(int0), int24, int12, 0, 0, (int13 - 64), 16384, 0, 2, 2100, string3);
-                        CC_SETTEXTALIGN(0, 0, 0);
-                        CC_SETCOLOUR(0);
-                        CC_SETTEXTSHADOW(false);
-                    };
                     int25 = script7593(CC_GETTEXT(), CC_GETWIDTH(), CC_GETFONTMETRICS(), 0);
                 };
             };
-            if (((int16 != -1) && (STRING_LENGTH(string5) > 0))) {
-                script2995(int0, IF_GETNEXTSUBID(int0), int24, (int12 + int25), 0, 0, int13, 16384, 0, 2, 2100, string5);
+            if (((int16 != -1) && (STRING_LENGTH(string4) > 0))) {
+                script2995(int0, IF_GETNEXTSUBID(int0), int24, (int12 + int25), 0, 0, int13, 16384, 0, 2, 2100, string4);
                 CC_SETTEXTALIGN(0, 0, 0);
                 CC_SETCOLOUR(0);
                 CC_SETTEXTSHADOW(false);
@@ -145,17 +135,17 @@ function script17226(int0: number, int1: number, int2: number, int3: number, int
         };
         int12 = (int12 + 64);
     };
-    var int26 = dbrow_getfield(int5, 901360, 0);
-    var int27 = dbrow_getfield(int5, 901376, 0);
+    var int26 = dbrow_getfield(int5, 901344, 0);
+    var int27 = dbrow_getfield(int5, 901360, 0);
     if ((int14 == 0)) {
         int27 = 0;
     };
-    var int28 = dbrow_getfield(int5, 901328, 0);
+    var int28 = dbrow_getfield(int5, 901312, 0);
     var int29 = 0;
     if ((((int26 == 1) || (int27 == 1)) || (int28 != -1))) {
         int29 = dbrow_getfield(int5, 901120, 0);
         if ((int29 == -1)) {
-            script12478(`$title=${string1} $desc=${string5} has discuss, replay and/or links and needs a button_id!`);
+            script12478(`$title=${string1} $desc=${string4} has discuss, replay and/or links and needs a button_id!`);
             return int7;
         };
     };
@@ -185,20 +175,20 @@ function script17226(int0: number, int1: number, int2: number, int3: number, int
         script3537("Replay the conversation summarised in this testimony.");
     };
     var int32 = 0;
+    var string5 = "";
     var string6 = "";
-    var string7 = "";
     var int33 = 0;
-    var int34 = DB_GETFIELDCOUNT(int5, 901328);
+    var int34 = DB_GETFIELDCOUNT(int5, 901312);
     var int35 = 0;
     if ((int34 > 0)) {
         int34 = (int34 - 1);
         while ((int34 >= 0)) {
-            if (((dbrow_getfield(int5, 901328, int34) != -1) && (script17209(dbrow_getfield(int5, 901328, int34)) == 1))) {
+            if (((dbrow_getfield(int5, 901312, int34) != -1) && (script17209(dbrow_getfield(int5, 901312, int34)) == 1))) {
                 int35 = (int35 + 1);
             };
         };
     };
-    int34 = DB_GETFIELDCOUNT(int5, 901328);
+    int34 = DB_GETFIELDCOUNT(int5, 901312);
     if ((int27 == 0)) {
         if ((int30 > 0)) {
             int31 = ((int31 + int10) + (64 * 2));
@@ -213,492 +203,492 @@ function script17226(int0: number, int1: number, int2: number, int3: number, int
             if ((int15 == 1)) {
                 if ((int14 == 0)) {
                     int32 = 0;
-                    string6 = "Locked";
-                    string7 = "Discover this clue by linking another item of evidence to a suspect or scenery.";
+                    string5 = "Locked";
+                    string6 = "Discover this clue by linking another item of evidence to a suspect or scenery.";
                 } else if ((int14 == 0)) {
                     int32 = 0;
-                    string6 = "Not Found";
-                    string7 = "You must first discover this clue";
+                    string5 = "Not Found";
+                    string6 = "You must first discover this clue";
                 } else if ((varplayer_10788 != -1)) {
                     if ((int14 == 1)) {
                         if ((int35 < int34)) {
                             int32 = 1;
-                            string6 = "Link";
-                            string7 = "Show this evidence to this suspect.";
+                            string5 = "Link";
+                            string6 = "Show this evidence to this suspect.";
                         } else if ((varplayer_10789 != -1)) {
                             if ((int14 == 1)) {
                                 if ((int35 < int34)) {
                                     int32 = 1;
-                                    string6 = "Link";
-                                    string7 = "Use this evidence on this scenery.";
+                                    string5 = "Link";
+                                    string6 = "Use this evidence on this scenery.";
                                 } else if ((int14 == 1)) {
                                     if ((script17209(int28) == 0)) {
                                         int32 = 0;
-                                        string6 = "Link";
-                                        string7 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
+                                        string5 = "Link";
+                                        string6 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
                                     } else if ((int15 == 1)) {
                                         int32 = 0;
-                                        string6 = "Linked";
-                                        string7 = "You have correctly linked this evidence to another item of evidence.";
+                                        string5 = "Linked";
+                                        string6 = "You have correctly linked this evidence to another item of evidence.";
                                     } else if (((int14 == 1) && (script17209(int28) == 1))) {
                                         int32 = 0;
-                                        string6 = "Linked";
-                                        string7 = "You have correctly linked this evidence to another item of evidence.";
+                                        string5 = "Linked";
+                                        string6 = "You have correctly linked this evidence to another item of evidence.";
                                     };
                                 } else if ((int15 == 1)) {
                                     int32 = 0;
-                                    string6 = "Linked";
-                                    string7 = "You have correctly linked this evidence to another item of evidence.";
+                                    string5 = "Linked";
+                                    string6 = "You have correctly linked this evidence to another item of evidence.";
                                 } else if (((int14 == 1) && (script17209(int28) == 1))) {
                                     int32 = 0;
-                                    string6 = "Linked";
-                                    string7 = "You have correctly linked this evidence to another item of evidence.";
+                                    string5 = "Linked";
+                                    string6 = "You have correctly linked this evidence to another item of evidence.";
                                 };
                             } else if ((int14 == 1)) {
                                 if ((script17209(int28) == 0)) {
                                     int32 = 0;
-                                    string6 = "Link";
-                                    string7 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
+                                    string5 = "Link";
+                                    string6 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
                                 } else if ((int15 == 1)) {
                                     int32 = 0;
-                                    string6 = "Linked";
-                                    string7 = "You have correctly linked this evidence to another item of evidence.";
+                                    string5 = "Linked";
+                                    string6 = "You have correctly linked this evidence to another item of evidence.";
                                 } else if (((int14 == 1) && (script17209(int28) == 1))) {
                                     int32 = 0;
-                                    string6 = "Linked";
-                                    string7 = "You have correctly linked this evidence to another item of evidence.";
+                                    string5 = "Linked";
+                                    string6 = "You have correctly linked this evidence to another item of evidence.";
                                 };
                             } else if ((int15 == 1)) {
                                 int32 = 0;
-                                string6 = "Linked";
-                                string7 = "You have correctly linked this evidence to another item of evidence.";
+                                string5 = "Linked";
+                                string6 = "You have correctly linked this evidence to another item of evidence.";
                             } else if (((int14 == 1) && (script17209(int28) == 1))) {
                                 int32 = 0;
-                                string6 = "Linked";
-                                string7 = "You have correctly linked this evidence to another item of evidence.";
+                                string5 = "Linked";
+                                string6 = "You have correctly linked this evidence to another item of evidence.";
                             };
                         } else if ((int14 == 1)) {
                             if ((script17209(int28) == 0)) {
                                 int32 = 0;
-                                string6 = "Link";
-                                string7 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
+                                string5 = "Link";
+                                string6 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
                             } else if ((int15 == 1)) {
                                 int32 = 0;
-                                string6 = "Linked";
-                                string7 = "You have correctly linked this evidence to another item of evidence.";
+                                string5 = "Linked";
+                                string6 = "You have correctly linked this evidence to another item of evidence.";
                             } else if (((int14 == 1) && (script17209(int28) == 1))) {
                                 int32 = 0;
-                                string6 = "Linked";
-                                string7 = "You have correctly linked this evidence to another item of evidence.";
+                                string5 = "Linked";
+                                string6 = "You have correctly linked this evidence to another item of evidence.";
                             };
                         } else if ((int15 == 1)) {
                             int32 = 0;
-                            string6 = "Linked";
-                            string7 = "You have correctly linked this evidence to another item of evidence.";
+                            string5 = "Linked";
+                            string6 = "You have correctly linked this evidence to another item of evidence.";
                         } else if (((int14 == 1) && (script17209(int28) == 1))) {
                             int32 = 0;
-                            string6 = "Linked";
-                            string7 = "You have correctly linked this evidence to another item of evidence.";
+                            string5 = "Linked";
+                            string6 = "You have correctly linked this evidence to another item of evidence.";
                         };
                     } else if ((varplayer_10789 != -1)) {
                         if ((int14 == 1)) {
                             if ((int35 < int34)) {
                                 int32 = 1;
-                                string6 = "Link";
-                                string7 = "Use this evidence on this scenery.";
+                                string5 = "Link";
+                                string6 = "Use this evidence on this scenery.";
                             } else if ((int14 == 1)) {
                                 if ((script17209(int28) == 0)) {
                                     int32 = 0;
-                                    string6 = "Link";
-                                    string7 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
+                                    string5 = "Link";
+                                    string6 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
                                 } else if ((int15 == 1)) {
                                     int32 = 0;
-                                    string6 = "Linked";
-                                    string7 = "You have correctly linked this evidence to another item of evidence.";
+                                    string5 = "Linked";
+                                    string6 = "You have correctly linked this evidence to another item of evidence.";
                                 } else if (((int14 == 1) && (script17209(int28) == 1))) {
                                     int32 = 0;
-                                    string6 = "Linked";
-                                    string7 = "You have correctly linked this evidence to another item of evidence.";
+                                    string5 = "Linked";
+                                    string6 = "You have correctly linked this evidence to another item of evidence.";
                                 };
                             } else if ((int15 == 1)) {
                                 int32 = 0;
-                                string6 = "Linked";
-                                string7 = "You have correctly linked this evidence to another item of evidence.";
+                                string5 = "Linked";
+                                string6 = "You have correctly linked this evidence to another item of evidence.";
                             } else if (((int14 == 1) && (script17209(int28) == 1))) {
                                 int32 = 0;
-                                string6 = "Linked";
-                                string7 = "You have correctly linked this evidence to another item of evidence.";
+                                string5 = "Linked";
+                                string6 = "You have correctly linked this evidence to another item of evidence.";
                             };
                         } else if ((int14 == 1)) {
                             if ((script17209(int28) == 0)) {
                                 int32 = 0;
-                                string6 = "Link";
-                                string7 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
+                                string5 = "Link";
+                                string6 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
                             } else if ((int15 == 1)) {
                                 int32 = 0;
-                                string6 = "Linked";
-                                string7 = "You have correctly linked this evidence to another item of evidence.";
+                                string5 = "Linked";
+                                string6 = "You have correctly linked this evidence to another item of evidence.";
                             } else if (((int14 == 1) && (script17209(int28) == 1))) {
                                 int32 = 0;
-                                string6 = "Linked";
-                                string7 = "You have correctly linked this evidence to another item of evidence.";
+                                string5 = "Linked";
+                                string6 = "You have correctly linked this evidence to another item of evidence.";
                             };
                         } else if ((int15 == 1)) {
                             int32 = 0;
-                            string6 = "Linked";
-                            string7 = "You have correctly linked this evidence to another item of evidence.";
+                            string5 = "Linked";
+                            string6 = "You have correctly linked this evidence to another item of evidence.";
                         } else if (((int14 == 1) && (script17209(int28) == 1))) {
                             int32 = 0;
-                            string6 = "Linked";
-                            string7 = "You have correctly linked this evidence to another item of evidence.";
+                            string5 = "Linked";
+                            string6 = "You have correctly linked this evidence to another item of evidence.";
                         };
                     } else if ((int14 == 1)) {
                         if ((script17209(int28) == 0)) {
                             int32 = 0;
-                            string6 = "Link";
-                            string7 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
+                            string5 = "Link";
+                            string6 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
                         } else if ((int15 == 1)) {
                             int32 = 0;
-                            string6 = "Linked";
-                            string7 = "You have correctly linked this evidence to another item of evidence.";
+                            string5 = "Linked";
+                            string6 = "You have correctly linked this evidence to another item of evidence.";
                         } else if (((int14 == 1) && (script17209(int28) == 1))) {
                             int32 = 0;
-                            string6 = "Linked";
-                            string7 = "You have correctly linked this evidence to another item of evidence.";
+                            string5 = "Linked";
+                            string6 = "You have correctly linked this evidence to another item of evidence.";
                         };
                     } else if ((int15 == 1)) {
                         int32 = 0;
-                        string6 = "Linked";
-                        string7 = "You have correctly linked this evidence to another item of evidence.";
+                        string5 = "Linked";
+                        string6 = "You have correctly linked this evidence to another item of evidence.";
                     } else if (((int14 == 1) && (script17209(int28) == 1))) {
                         int32 = 0;
-                        string6 = "Linked";
-                        string7 = "You have correctly linked this evidence to another item of evidence.";
+                        string5 = "Linked";
+                        string6 = "You have correctly linked this evidence to another item of evidence.";
                     };
                 } else if ((varplayer_10789 != -1)) {
                     if ((int14 == 1)) {
                         if ((int35 < int34)) {
                             int32 = 1;
-                            string6 = "Link";
-                            string7 = "Use this evidence on this scenery.";
+                            string5 = "Link";
+                            string6 = "Use this evidence on this scenery.";
                         } else if ((int14 == 1)) {
                             if ((script17209(int28) == 0)) {
                                 int32 = 0;
-                                string6 = "Link";
-                                string7 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
+                                string5 = "Link";
+                                string6 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
                             } else if ((int15 == 1)) {
                                 int32 = 0;
-                                string6 = "Linked";
-                                string7 = "You have correctly linked this evidence to another item of evidence.";
+                                string5 = "Linked";
+                                string6 = "You have correctly linked this evidence to another item of evidence.";
                             } else if (((int14 == 1) && (script17209(int28) == 1))) {
                                 int32 = 0;
-                                string6 = "Linked";
-                                string7 = "You have correctly linked this evidence to another item of evidence.";
+                                string5 = "Linked";
+                                string6 = "You have correctly linked this evidence to another item of evidence.";
                             };
                         } else if ((int15 == 1)) {
                             int32 = 0;
-                            string6 = "Linked";
-                            string7 = "You have correctly linked this evidence to another item of evidence.";
+                            string5 = "Linked";
+                            string6 = "You have correctly linked this evidence to another item of evidence.";
                         } else if (((int14 == 1) && (script17209(int28) == 1))) {
                             int32 = 0;
-                            string6 = "Linked";
-                            string7 = "You have correctly linked this evidence to another item of evidence.";
+                            string5 = "Linked";
+                            string6 = "You have correctly linked this evidence to another item of evidence.";
                         };
                     } else if ((int14 == 1)) {
                         if ((script17209(int28) == 0)) {
                             int32 = 0;
-                            string6 = "Link";
-                            string7 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
+                            string5 = "Link";
+                            string6 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
                         } else if ((int15 == 1)) {
                             int32 = 0;
-                            string6 = "Linked";
-                            string7 = "You have correctly linked this evidence to another item of evidence.";
+                            string5 = "Linked";
+                            string6 = "You have correctly linked this evidence to another item of evidence.";
                         } else if (((int14 == 1) && (script17209(int28) == 1))) {
                             int32 = 0;
-                            string6 = "Linked";
-                            string7 = "You have correctly linked this evidence to another item of evidence.";
+                            string5 = "Linked";
+                            string6 = "You have correctly linked this evidence to another item of evidence.";
                         };
                     } else if ((int15 == 1)) {
                         int32 = 0;
-                        string6 = "Linked";
-                        string7 = "You have correctly linked this evidence to another item of evidence.";
+                        string5 = "Linked";
+                        string6 = "You have correctly linked this evidence to another item of evidence.";
                     } else if (((int14 == 1) && (script17209(int28) == 1))) {
                         int32 = 0;
-                        string6 = "Linked";
-                        string7 = "You have correctly linked this evidence to another item of evidence.";
+                        string5 = "Linked";
+                        string6 = "You have correctly linked this evidence to another item of evidence.";
                     };
                 } else if ((int14 == 1)) {
                     if ((script17209(int28) == 0)) {
                         int32 = 0;
-                        string6 = "Link";
-                        string7 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
+                        string5 = "Link";
+                        string6 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
                     } else if ((int15 == 1)) {
                         int32 = 0;
-                        string6 = "Linked";
-                        string7 = "You have correctly linked this evidence to another item of evidence.";
+                        string5 = "Linked";
+                        string6 = "You have correctly linked this evidence to another item of evidence.";
                     } else if (((int14 == 1) && (script17209(int28) == 1))) {
                         int32 = 0;
-                        string6 = "Linked";
-                        string7 = "You have correctly linked this evidence to another item of evidence.";
+                        string5 = "Linked";
+                        string6 = "You have correctly linked this evidence to another item of evidence.";
                     };
                 } else if ((int15 == 1)) {
                     int32 = 0;
-                    string6 = "Linked";
-                    string7 = "You have correctly linked this evidence to another item of evidence.";
+                    string5 = "Linked";
+                    string6 = "You have correctly linked this evidence to another item of evidence.";
                 } else if (((int14 == 1) && (script17209(int28) == 1))) {
                     int32 = 0;
-                    string6 = "Linked";
-                    string7 = "You have correctly linked this evidence to another item of evidence.";
+                    string5 = "Linked";
+                    string6 = "You have correctly linked this evidence to another item of evidence.";
                 };
             } else if ((int14 == 0)) {
                 int32 = 0;
-                string6 = "Not Found";
-                string7 = "You must first discover this clue";
+                string5 = "Not Found";
+                string6 = "You must first discover this clue";
             } else if ((varplayer_10788 != -1)) {
                 if ((int14 == 1)) {
                     if ((int35 < int34)) {
                         int32 = 1;
-                        string6 = "Link";
-                        string7 = "Show this evidence to this suspect.";
+                        string5 = "Link";
+                        string6 = "Show this evidence to this suspect.";
                     } else if ((varplayer_10789 != -1)) {
                         if ((int14 == 1)) {
                             if ((int35 < int34)) {
                                 int32 = 1;
-                                string6 = "Link";
-                                string7 = "Use this evidence on this scenery.";
+                                string5 = "Link";
+                                string6 = "Use this evidence on this scenery.";
                             } else if ((int14 == 1)) {
                                 if ((script17209(int28) == 0)) {
                                     int32 = 0;
-                                    string6 = "Link";
-                                    string7 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
+                                    string5 = "Link";
+                                    string6 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
                                 } else if ((int15 == 1)) {
                                     int32 = 0;
-                                    string6 = "Linked";
-                                    string7 = "You have correctly linked this evidence to another item of evidence.";
+                                    string5 = "Linked";
+                                    string6 = "You have correctly linked this evidence to another item of evidence.";
                                 } else if (((int14 == 1) && (script17209(int28) == 1))) {
                                     int32 = 0;
-                                    string6 = "Linked";
-                                    string7 = "You have correctly linked this evidence to another item of evidence.";
+                                    string5 = "Linked";
+                                    string6 = "You have correctly linked this evidence to another item of evidence.";
                                 };
                             } else if ((int15 == 1)) {
                                 int32 = 0;
-                                string6 = "Linked";
-                                string7 = "You have correctly linked this evidence to another item of evidence.";
+                                string5 = "Linked";
+                                string6 = "You have correctly linked this evidence to another item of evidence.";
                             } else if (((int14 == 1) && (script17209(int28) == 1))) {
                                 int32 = 0;
-                                string6 = "Linked";
-                                string7 = "You have correctly linked this evidence to another item of evidence.";
+                                string5 = "Linked";
+                                string6 = "You have correctly linked this evidence to another item of evidence.";
                             };
                         } else if ((int14 == 1)) {
                             if ((script17209(int28) == 0)) {
                                 int32 = 0;
-                                string6 = "Link";
-                                string7 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
+                                string5 = "Link";
+                                string6 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
                             } else if ((int15 == 1)) {
                                 int32 = 0;
-                                string6 = "Linked";
-                                string7 = "You have correctly linked this evidence to another item of evidence.";
+                                string5 = "Linked";
+                                string6 = "You have correctly linked this evidence to another item of evidence.";
                             } else if (((int14 == 1) && (script17209(int28) == 1))) {
                                 int32 = 0;
-                                string6 = "Linked";
-                                string7 = "You have correctly linked this evidence to another item of evidence.";
+                                string5 = "Linked";
+                                string6 = "You have correctly linked this evidence to another item of evidence.";
                             };
                         } else if ((int15 == 1)) {
                             int32 = 0;
-                            string6 = "Linked";
-                            string7 = "You have correctly linked this evidence to another item of evidence.";
+                            string5 = "Linked";
+                            string6 = "You have correctly linked this evidence to another item of evidence.";
                         } else if (((int14 == 1) && (script17209(int28) == 1))) {
                             int32 = 0;
-                            string6 = "Linked";
-                            string7 = "You have correctly linked this evidence to another item of evidence.";
+                            string5 = "Linked";
+                            string6 = "You have correctly linked this evidence to another item of evidence.";
                         };
                     } else if ((int14 == 1)) {
                         if ((script17209(int28) == 0)) {
                             int32 = 0;
-                            string6 = "Link";
-                            string7 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
+                            string5 = "Link";
+                            string6 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
                         } else if ((int15 == 1)) {
                             int32 = 0;
-                            string6 = "Linked";
-                            string7 = "You have correctly linked this evidence to another item of evidence.";
+                            string5 = "Linked";
+                            string6 = "You have correctly linked this evidence to another item of evidence.";
                         } else if (((int14 == 1) && (script17209(int28) == 1))) {
                             int32 = 0;
-                            string6 = "Linked";
-                            string7 = "You have correctly linked this evidence to another item of evidence.";
+                            string5 = "Linked";
+                            string6 = "You have correctly linked this evidence to another item of evidence.";
                         };
                     } else if ((int15 == 1)) {
                         int32 = 0;
-                        string6 = "Linked";
-                        string7 = "You have correctly linked this evidence to another item of evidence.";
+                        string5 = "Linked";
+                        string6 = "You have correctly linked this evidence to another item of evidence.";
                     } else if (((int14 == 1) && (script17209(int28) == 1))) {
                         int32 = 0;
-                        string6 = "Linked";
-                        string7 = "You have correctly linked this evidence to another item of evidence.";
+                        string5 = "Linked";
+                        string6 = "You have correctly linked this evidence to another item of evidence.";
                     };
                 } else if ((varplayer_10789 != -1)) {
                     if ((int14 == 1)) {
                         if ((int35 < int34)) {
                             int32 = 1;
-                            string6 = "Link";
-                            string7 = "Use this evidence on this scenery.";
+                            string5 = "Link";
+                            string6 = "Use this evidence on this scenery.";
                         } else if ((int14 == 1)) {
                             if ((script17209(int28) == 0)) {
                                 int32 = 0;
-                                string6 = "Link";
-                                string7 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
+                                string5 = "Link";
+                                string6 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
                             } else if ((int15 == 1)) {
                                 int32 = 0;
-                                string6 = "Linked";
-                                string7 = "You have correctly linked this evidence to another item of evidence.";
+                                string5 = "Linked";
+                                string6 = "You have correctly linked this evidence to another item of evidence.";
                             } else if (((int14 == 1) && (script17209(int28) == 1))) {
                                 int32 = 0;
-                                string6 = "Linked";
-                                string7 = "You have correctly linked this evidence to another item of evidence.";
+                                string5 = "Linked";
+                                string6 = "You have correctly linked this evidence to another item of evidence.";
                             };
                         } else if ((int15 == 1)) {
                             int32 = 0;
-                            string6 = "Linked";
-                            string7 = "You have correctly linked this evidence to another item of evidence.";
+                            string5 = "Linked";
+                            string6 = "You have correctly linked this evidence to another item of evidence.";
                         } else if (((int14 == 1) && (script17209(int28) == 1))) {
                             int32 = 0;
-                            string6 = "Linked";
-                            string7 = "You have correctly linked this evidence to another item of evidence.";
+                            string5 = "Linked";
+                            string6 = "You have correctly linked this evidence to another item of evidence.";
                         };
                     } else if ((int14 == 1)) {
                         if ((script17209(int28) == 0)) {
                             int32 = 0;
-                            string6 = "Link";
-                            string7 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
+                            string5 = "Link";
+                            string6 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
                         } else if ((int15 == 1)) {
                             int32 = 0;
-                            string6 = "Linked";
-                            string7 = "You have correctly linked this evidence to another item of evidence.";
+                            string5 = "Linked";
+                            string6 = "You have correctly linked this evidence to another item of evidence.";
                         } else if (((int14 == 1) && (script17209(int28) == 1))) {
                             int32 = 0;
-                            string6 = "Linked";
-                            string7 = "You have correctly linked this evidence to another item of evidence.";
+                            string5 = "Linked";
+                            string6 = "You have correctly linked this evidence to another item of evidence.";
                         };
                     } else if ((int15 == 1)) {
                         int32 = 0;
-                        string6 = "Linked";
-                        string7 = "You have correctly linked this evidence to another item of evidence.";
+                        string5 = "Linked";
+                        string6 = "You have correctly linked this evidence to another item of evidence.";
                     } else if (((int14 == 1) && (script17209(int28) == 1))) {
                         int32 = 0;
-                        string6 = "Linked";
-                        string7 = "You have correctly linked this evidence to another item of evidence.";
+                        string5 = "Linked";
+                        string6 = "You have correctly linked this evidence to another item of evidence.";
                     };
                 } else if ((int14 == 1)) {
                     if ((script17209(int28) == 0)) {
                         int32 = 0;
-                        string6 = "Link";
-                        string7 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
+                        string5 = "Link";
+                        string6 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
                     } else if ((int15 == 1)) {
                         int32 = 0;
-                        string6 = "Linked";
-                        string7 = "You have correctly linked this evidence to another item of evidence.";
+                        string5 = "Linked";
+                        string6 = "You have correctly linked this evidence to another item of evidence.";
                     } else if (((int14 == 1) && (script17209(int28) == 1))) {
                         int32 = 0;
-                        string6 = "Linked";
-                        string7 = "You have correctly linked this evidence to another item of evidence.";
+                        string5 = "Linked";
+                        string6 = "You have correctly linked this evidence to another item of evidence.";
                     };
                 } else if ((int15 == 1)) {
                     int32 = 0;
-                    string6 = "Linked";
-                    string7 = "You have correctly linked this evidence to another item of evidence.";
+                    string5 = "Linked";
+                    string6 = "You have correctly linked this evidence to another item of evidence.";
                 } else if (((int14 == 1) && (script17209(int28) == 1))) {
                     int32 = 0;
-                    string6 = "Linked";
-                    string7 = "You have correctly linked this evidence to another item of evidence.";
+                    string5 = "Linked";
+                    string6 = "You have correctly linked this evidence to another item of evidence.";
                 };
             } else if ((varplayer_10789 != -1)) {
                 if ((int14 == 1)) {
                     if ((int35 < int34)) {
                         int32 = 1;
-                        string6 = "Link";
-                        string7 = "Use this evidence on this scenery.";
+                        string5 = "Link";
+                        string6 = "Use this evidence on this scenery.";
                     } else if ((int14 == 1)) {
                         if ((script17209(int28) == 0)) {
                             int32 = 0;
-                            string6 = "Link";
-                            string7 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
+                            string5 = "Link";
+                            string6 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
                         } else if ((int15 == 1)) {
                             int32 = 0;
-                            string6 = "Linked";
-                            string7 = "You have correctly linked this evidence to another item of evidence.";
+                            string5 = "Linked";
+                            string6 = "You have correctly linked this evidence to another item of evidence.";
                         } else if (((int14 == 1) && (script17209(int28) == 1))) {
                             int32 = 0;
-                            string6 = "Linked";
-                            string7 = "You have correctly linked this evidence to another item of evidence.";
+                            string5 = "Linked";
+                            string6 = "You have correctly linked this evidence to another item of evidence.";
                         };
                     } else if ((int15 == 1)) {
                         int32 = 0;
-                        string6 = "Linked";
-                        string7 = "You have correctly linked this evidence to another item of evidence.";
+                        string5 = "Linked";
+                        string6 = "You have correctly linked this evidence to another item of evidence.";
                     } else if (((int14 == 1) && (script17209(int28) == 1))) {
                         int32 = 0;
-                        string6 = "Linked";
-                        string7 = "You have correctly linked this evidence to another item of evidence.";
+                        string5 = "Linked";
+                        string6 = "You have correctly linked this evidence to another item of evidence.";
                     };
                 } else if ((int14 == 1)) {
                     if ((script17209(int28) == 0)) {
                         int32 = 0;
-                        string6 = "Link";
-                        string7 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
+                        string5 = "Link";
+                        string6 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
                     } else if ((int15 == 1)) {
                         int32 = 0;
-                        string6 = "Linked";
-                        string7 = "You have correctly linked this evidence to another item of evidence.";
+                        string5 = "Linked";
+                        string6 = "You have correctly linked this evidence to another item of evidence.";
                     } else if (((int14 == 1) && (script17209(int28) == 1))) {
                         int32 = 0;
-                        string6 = "Linked";
-                        string7 = "You have correctly linked this evidence to another item of evidence.";
+                        string5 = "Linked";
+                        string6 = "You have correctly linked this evidence to another item of evidence.";
                     };
                 } else if ((int15 == 1)) {
                     int32 = 0;
-                    string6 = "Linked";
-                    string7 = "You have correctly linked this evidence to another item of evidence.";
+                    string5 = "Linked";
+                    string6 = "You have correctly linked this evidence to another item of evidence.";
                 } else if (((int14 == 1) && (script17209(int28) == 1))) {
                     int32 = 0;
-                    string6 = "Linked";
-                    string7 = "You have correctly linked this evidence to another item of evidence.";
+                    string5 = "Linked";
+                    string6 = "You have correctly linked this evidence to another item of evidence.";
                 };
             } else if ((int14 == 1)) {
                 if ((script17209(int28) == 0)) {
                     int32 = 0;
-                    string6 = "Link";
-                    string7 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
+                    string5 = "Link";
+                    string6 = "Show this evidence to a suspect or use it on scenery to discover another clue.";
                 } else if ((int15 == 1)) {
                     int32 = 0;
-                    string6 = "Linked";
-                    string7 = "You have correctly linked this evidence to another item of evidence.";
+                    string5 = "Linked";
+                    string6 = "You have correctly linked this evidence to another item of evidence.";
                 } else if (((int14 == 1) && (script17209(int28) == 1))) {
                     int32 = 0;
-                    string6 = "Linked";
-                    string7 = "You have correctly linked this evidence to another item of evidence.";
+                    string5 = "Linked";
+                    string6 = "You have correctly linked this evidence to another item of evidence.";
                 };
             } else if ((int15 == 1)) {
                 int32 = 0;
-                string6 = "Linked";
-                string7 = "You have correctly linked this evidence to another item of evidence.";
+                string5 = "Linked";
+                string6 = "You have correctly linked this evidence to another item of evidence.";
             } else if (((int14 == 1) && (script17209(int28) == 1))) {
                 int32 = 0;
-                string6 = "Linked";
-                string7 = "You have correctly linked this evidence to another item of evidence.";
+                string5 = "Linked";
+                string6 = "You have correctly linked this evidence to another item of evidence.";
             };
-            if ((STRING_LENGTH(string6) > 0)) {
-                script7853(int3, int29, int31, int12, 0, 0, (64 * 2), (64 / 2), 0, 0, 17062, string6, int32, 1, 0, 0);
+            if ((STRING_LENGTH(string5) > 0)) {
+                script7853(int3, int29, int31, int12, 0, 0, (64 * 2), (64 / 2), 0, 0, 17062, string5, int32, 1, 0, 0);
                 if ((int30 == 0)) {
                     int30 = (CC_GETHEIGHT() + int10);
                 };
                 if ((int32 == 0)) {
                     CC_CLEAROPS();
-                    script3537(string7);
+                    script3537(string6);
                 } else {
-                    script10631(string6);
+                    script10631(string5);
                     CC_SETOPBASE(string1);
                     CC_SETOPCURSOR(1, 176);
                     if ((script6431() == 0)) {
-                        script3537(string7);
+                        script3537(string6);
                     };
                 };
             };
@@ -707,22 +697,22 @@ function script17226(int0: number, int1: number, int2: number, int3: number, int
     if ((int30 > 0)) {
         int12 = (int12 + int30);
     };
-    if (((int16 == -1) && (STRING_LENGTH(string5) > 0))) {
-        script2995(int0, IF_GETNEXTSUBID(int0), (int11 + int10), int12, 0, 0, int8, 16384, 0, 2, 2100, string5);
+    if (((int16 == -1) && (STRING_LENGTH(string4) > 0))) {
+        script2995(int0, IF_GETNEXTSUBID(int0), (int11 + int10), int12, 0, 0, int8, 16384, 0, 2, 2100, string4);
         CC_SETTEXTALIGN(0, 0, 0);
         CC_SETCOLOUR(0);
         CC_SETTEXTSHADOW(false);
         int12 = (int12 + script7593(CC_GETTEXT(), CC_GETWIDTH(), CC_GETFONTMETRICS(), 0));
     };
-    var int36 = DB_GETFIELDCOUNT(int5, 901296);
-    var string8 = "";
+    var int36 = DB_GETFIELDCOUNT(int5, 901280);
+    var string7 = "";
     var int37 = -1;
     if (((int14 == 1) && (int36 > 0))) {
         int37 = (int37 + 1);
         while ((int37 < int36)) {
-            string8 = dbrow_getfield(int5, 901296, int37);
+            string7 = dbrow_getfield(int5, 901280, int37);
             script2994(int0, IF_GETNEXTSUBID(int0), (int11 + int10), int12, 0, 0, 15, 15, 0, 0, 21341);
-            script2995(int0, IF_GETNEXTSUBID(int0), ((int11 + int10) + 20), int12, 0, 0, (int8 - 20), 16384, 0, 2, 2100, string8);
+            script2995(int0, IF_GETNEXTSUBID(int0), ((int11 + int10) + 20), int12, 0, 0, (int8 - 20), 16384, 0, 2, 2100, string7);
             CC_SETTEXTALIGN(0, 0, 0);
             CC_SETCOLOUR(0);
             CC_SETTEXTSHADOW(false);

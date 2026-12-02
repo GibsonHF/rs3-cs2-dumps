@@ -1,0 +1,18 @@
+//
+function script21529(): void {
+    var int3 = 0;
+    var int4 = 0;
+    if ((IF_FIND(int0) == 1)) {
+        int3 = cc_getparam(6315);
+        int4 = cc_getparam(6316);
+        if ((int4 > 0)) {
+            var int2 = MAX(MIN(int2, int4), (0 - int4));
+        };
+    };
+    var int5 = (IF_GETSCROLLX(int1) + (int2 * int3));
+    script1702(int0, int1, int5, 1);
+    stack(int0);
+    stack(int1);
+    script21526();
+    return;
+}

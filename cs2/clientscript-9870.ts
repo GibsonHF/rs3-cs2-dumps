@@ -10,5 +10,6 @@ function script9870(int0: number): void {
     } else {
         IF_SETTEXT("Unarmed", int0);
     };
+    script2731(int0, -1, 0);
     return;
 }

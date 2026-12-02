@@ -2,7 +2,7 @@
 function script12097(int0: number, int1: number): number {
     var int2 = 0;
     if ((int0 != -1)) {
-        var int1 = struct_getparam(int0, 6569);
+        var int1 = struct_getparam(int0, 2568);
         int2 = struct_getparam(int0, 2215);
     };
     if ((int1 != -1 as dbrow)) {

@@ -2,8 +2,14 @@
 function script8349(int0: number, int1: number, int2: number): void {
     var int3 = 0;
     var int4 = script10405(int0);
-    var int5 = struct_getparam(int4, 3511);
-    var int6 = struct_getparam(int4, 3505);
+    stack(int4);
+    stack(int0);
+    script21769();
+    var int5 = [];
+    stack(int4);
+    stack(int0);
+    script21770();
+    var int6 = [];
     var int7 = 0;
     var int8 = 0;
     var int9 = 0;

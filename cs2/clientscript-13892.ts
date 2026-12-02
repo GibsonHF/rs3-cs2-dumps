@@ -130,6 +130,11 @@ function script13892(): void {
                                 CC_SETPOSITION(0, 0, 1, 1);
                                 break;
                             }
+                            case 1056: {
+                                CC_SETSIZE(0, 526, 1, 0);
+                                CC_SETPOSITION(0, 0, 1, 1);
+                                break;
+                            }
                             case 1037: {
                                 CC_SETPOSITION(0, 150, 0, 0);
                                 CC_SETSIZE(116, 75, 0, 0);
@@ -180,7 +185,19 @@ function script13892(): void {
                             }
                             case 2008: {
                                 CC_SETSIZE(CC_GETWIDTH(), 100, 0, 0);
-                                CC_SETPOSITION(0, (185 + 100), 0, 0);
+                                if ((script15532(0) == 1)) {
+                                    if ((script15536() == 6)) {
+                                        if ((varbitplayer_39917 > 30)) {
+                                            CC_SETPOSITION(0, 385, 0, 0);
+                                        } else {
+                                            CC_SETPOSITION(0, (185 + 100), 0, 0);
+                                        };
+                                    } else {
+                                        CC_SETPOSITION(0, (185 + 100), 0, 0);
+                                    };
+                                } else {
+                                    CC_SETPOSITION(0, (185 + 100), 0, 0);
+                                };
                                 break;
                             }
                             case 1041: {
@@ -312,8 +329,8 @@ function script13892(): void {
         };
         int1 = (int1 + 1);
     };
-    IF_SETPOSITION(int14, int15, 0, 0, comp(1477, 829));  // toplevel_v2:bond_overlays
-    IF_SETSIZE((int14 + int16), (int15 + int17), 1, 1, comp(1477, 829));  // toplevel_v2:bond_overlays
+    IF_SETPOSITION(int14, int15, 0, 0, comp(1477, 862));  // toplevel_v2:if_highlight_6
+    IF_SETSIZE((int14 + int16), (int15 + int17), 1, 1, comp(1477, 862));  // toplevel_v2:if_highlight_6
     if (((varbitclient_49616 == 0) && (script2384(0, 1) < 0))) {
         script1159();
     };
@@ -327,7 +344,7 @@ function script13892(): void {
         script8288(varbitplayer_18994);
     };
     script13893(int8);
-    IF_SETHIDE(true, comp(1477, 897));  // toplevel_v2:optext_bubble
+    IF_SETHIDE(true, comp(1477, 930));
     script8144();
     return;
 }

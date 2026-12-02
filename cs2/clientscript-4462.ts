@@ -9,7 +9,7 @@ function script4462(int0: number): void {
     var int7 = struct_getparam(int1, 7338);
     var int8 = struct_getparam(int1, 7340);
     var int9 = struct_getparam(int1, 7340);
-    var int10 = comp(1110, 4);  // clan_chat:clan_ignore_count_text
+    var int10 = comp(1110, 5);  // clan_chat:ignore_show_context_menu_button_layer
     var int11 = 0;
     var int12 = 0;
     var string0 = "";
@@ -17,7 +17,7 @@ function script4462(int0: number): void {
     var int14 = -1;
     if ((unk10986(0) == 1)) {
         int12 = unk11115();
-        IF_SETTEXT(`<col=EE7600>Clan Ban List</col> - ${inttostring(int12, 10)}/100`, int10);
+        IF_SETTEXT(`Clan Ban List<br><col=FFFFFF>${inttostring(int12, 10)}/100</col>`, int10);
         int13 = ACTIVECLANSETTINGS_GETAFFINEDSLOT(CHAT_PLAYERNAME_UNFILTERED());
         if ((int13 < 0)) {
             return;
@@ -49,7 +49,7 @@ function script4462(int0: number): void {
             };
         } else {
             IF_SETHIDE(false, int7);
-            IF_SETTEXT("Your rank does not have permission to<br>view the ban list.", int6);
+            IF_SETTEXT("Your rank does not have permission to view the ban list.", int6);
             while ((int11 < 100)) {
                 if ((CC_FIND(int2, int11) == 1)) {
                     CC_SETHIDE(true);
@@ -62,7 +62,7 @@ function script4462(int0: number): void {
         };
     } else {
         IF_SETHIDE(false, int7);
-        IF_SETTEXT("You must be part of a clan to<br>view the ban list.", int6);
+        IF_SETTEXT("You must be part of a clan to view the ban list.", int6);
         while ((int11 < 100)) {
             if ((CC_FIND(int2, int11) == 1)) {
                 CC_SETHIDE(true);
@@ -73,7 +73,7 @@ function script4462(int0: number): void {
             int11 = (int11 + 1);
         };
     };
-    var int15 = (19 * int12);
+    var int15 = (18 * int12);
     var int16 = MIN(IF_GETSCROLLY(int3), IF_GETSCROLLHEIGHT(int3));
     if ((int15 > IF_GETHEIGHT(int3))) {
         script7791(int4, int3);
@@ -89,7 +89,7 @@ function script4462(int0: number): void {
         IF_SETSCROLLPOS(0, 0, int3);
         script72(int4, int3, 0);
     };
-    if ((IF_GETWIDTH(int0) < 110)) {
+    if ((IF_GETWIDTH(int0) < 118)) {
         IF_SETHIDE(true, int8);
     } else {
         IF_SETHIDE(false, int8);

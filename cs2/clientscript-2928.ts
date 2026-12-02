@@ -8,14 +8,14 @@ function script2928(): void {
     if ((script6431() == 1)) {
         IF_SETPOSITION(5, 5, 0, 0, comp(1477, 61));  // toplevel_v2:plugin_build_layer_bottom
         IF_SETSIZE(10, 10, 1, 1, comp(1477, 61));  // toplevel_v2:plugin_build_layer_bottom
-        IF_SETPOSITION(5, 5, 0, 0, comp(1477, 578));  // toplevel_v2:combat_mode_icon_window
-        IF_SETSIZE(10, 10, 1, 1, comp(1477, 578));  // toplevel_v2:combat_mode_icon_window
+        IF_SETPOSITION(5, 5, 0, 0, comp(1477, 600));  // toplevel_v2:com_target_window_content
+        IF_SETSIZE(10, 10, 1, 1, comp(1477, 600));  // toplevel_v2:com_target_window_content
         IF_SETPOSITION(5, 5, 0, 0, comp(276, 8));  // toplevel_v2_mobile:viewport
         IF_SETSIZE(10, 10, 1, 1, comp(276, 8));  // toplevel_v2_mobile:viewport
-        IF_SETPOSITION(5, 5, 0, 0, comp(1477, 710));  // toplevel_v2:player_inspect_window
-        IF_SETSIZE(10, 10, 1, 1, comp(1477, 710));  // toplevel_v2:player_inspect_window
-        IF_SETPOSITION(5, 5, 0, 0, comp(1477, 895));  // toplevel_v2:hover_text_display
-        IF_SETSIZE(10, 10, 1, 1, comp(1477, 895));  // toplevel_v2:hover_text_display
+        IF_SETPOSITION(5, 5, 0, 0, comp(1477, 732));  // toplevel_v2:group_invite_window_content
+        IF_SETSIZE(10, 10, 1, 1, comp(1477, 732));  // toplevel_v2:group_invite_window_content
+        IF_SETPOSITION(5, 5, 0, 0, comp(1477, 928));
+        IF_SETSIZE(10, 10, 1, 1, comp(1477, 928));
         IF_SETHIDE(false, comp(1477, 55));  // toplevel_v2:mobile_border_blocker
         [int0, int1, int2, int3] = script2956();
         IF_SETSIZE(int0, 0, 0, 1, comp(1477, 56));  // toplevel_v2:mobile_block_left

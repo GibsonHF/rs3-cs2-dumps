@@ -24,7 +24,7 @@ function script7155(): number {
         if ((((int0 >= 50) && (int1 >= 1)) && (varbitplayer_9663 == 1))) {
             return 2;
         };
-        if ((((int0 >= 35) && (int1 >= 1)) && (varbitplayer_52844 >= 120))) {
+        if ((((int0 >= 110) && (int1 >= 75)) && (varbitplayer_52844 >= 120))) {
             return 9;
         };
         if (((int0 >= 30) && (int1 >= 1))) {

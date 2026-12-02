@@ -3,7 +3,7 @@ function script21227(): void {
     var int5 = 0;
     var int6 = 0;
     if ((CC_FIND(int0, int1) == 1)) {
-        unk11647();
+        unk12144();
         int5 = [];
         if ((int2 == 0)) {
             int5 = script12585(int5);
@@ -11,7 +11,7 @@ function script21227(): void {
         stack(int3);
         stack(int4);
         stack(script42(int5));
-        unk11914();
+        unk11978();
         int6 = [];
         stack(int3);
         stack(int4);

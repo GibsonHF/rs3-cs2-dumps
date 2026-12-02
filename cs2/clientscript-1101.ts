@@ -177,8 +177,11 @@ function script1101(int0: number, int1: number, int2: number, int3: number): voi
             int14 = 0;
         };
     };
+    if ((int14 == 0)) {
+        int14 = (int14 + 2);
+    };
     if ((CC_FIND(int6, int1) == 1)) {
-        CC_SETPOSITION((2 + int14), CC_GETY(), 0, 0);
+        CC_SETPOSITION(int14, CC_GETY(), 0, 0);
         CC_SETTEXTFONT(int17);
         CC_SETTEXTSHADOW(true);
         CC_SETTEXTALIGN(0, 0, 0);

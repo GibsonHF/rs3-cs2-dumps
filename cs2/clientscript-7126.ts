@@ -33,7 +33,7 @@ function script7126(int0: number, int1: number): void {
         [int8, int9] = script362(int7, 1);
         string0 = script361(int7, 1);
         if (((MAP_LANG() != 3) || (STRING_LENGTH(string0) <= 5))) {
-            string0 = strconcat(string0, "xp");
+            string0 = strconcat(string0, " XP");
         };
         if ((int9 > 0)) {
             string1 = `${TOSTRING_LOCALISED(int8, 1)}${script8002()}${inttostring(int9, 10)} ${enum_getvalue(0, 36, 108, int3)} Experience`;
@@ -44,7 +44,7 @@ function script7126(int0: number, int1: number): void {
         int5 = 1;
         int6 = -1;
         string0 = "-";
-        string1 = "No xp Gain";
+        string1 = "No XP Gain";
     };
     script2554(int0, 0, int6, string0, string1, int5, 1);
     int5 = 1;

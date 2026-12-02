@@ -21,7 +21,7 @@ function script4629(int0: number, int1: number, int2: number, int3: number): voi
             };
         };
         if ((int3 == 0)) {
-            CC_SETSIZE(int4, 19, 0, 0);
+            CC_SETSIZE(int4, 18, 0, 0);
         } else {
             CC_SETSIZE(int4, 27, 0, 0);
         };

@@ -11,7 +11,7 @@ function script4317(int0: number, int1: number, int2: number, int3: number): voi
         if (((int1 < 0) || (int1 >= ACTIVECLANCHANNEL_GETUSERCOUNT()))) {
             varclient_1518 = -1;
             varclient_2353 = "";
-            printmessage("That person isn't in your clan channel.");
+            printmessage("That person isn't in your Clan Chat channel.");
             return;
         };
         if ((CC_FIND(int0, int1) == 1)) {
@@ -21,7 +21,7 @@ function script4317(int0: number, int1: number, int2: number, int3: number): voi
         varclient_2353 = ACTIVECLANCHANNEL_GETUSERDISPLAYNAME(int1);
         if ((IF_FIND(int9) == 1)) {
             if ((int3 == 0)) {
-                CC_SETSIZE(1, 19, 0, 0);
+                CC_SETSIZE(1, 18, 0, 0);
             } else {
                 CC_SETSIZE(1, 27, 0, 0);
             };
@@ -32,7 +32,7 @@ function script4317(int0: number, int1: number, int2: number, int3: number): voi
         };
         script5395(int5, int6);
     } else {
-        printmessage("You must be in your clan channel to do that.");
+        printmessage("You must be in your Clan Chat channel to do that.");
     };
     return;
 }

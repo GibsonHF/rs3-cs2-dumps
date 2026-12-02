@@ -1,6 +1,6 @@
 //
 function script9064(): void {
-    IF_SETHIDE(true, comp(744, 321));  // loginscreen:forgot_password
+    IF_SETHIDE(true, comp(744, 322));  // loginscreen:com_322
     if ((IF_SET2DANGLE() == 1)) {
         script15660();
     };

@@ -7,7 +7,7 @@ function script13881(): void {
     stack(1);
     POP_INT_DISCARD();
     ACTIVECLANCHANNEL_FIND_AFFINED(0);
-    script3407(25);
+    script385(25);
     stack(500);
     IF_SETFEEDBACKMODE();
     varbitplayer_44849 = 0;

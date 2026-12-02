@@ -49,6 +49,15 @@ function script7149(int0: number): number {
             };
             break;
         }
+        case 21586: {
+            if ((varbitplayer_62672 == 0)) {
+                if (((((((((varbitplayer_48798 == 1) || (varbitplayer_48793 == 1)) || (varbitplayer_48796 == 1)) || (varbitplayer_48783 == 1)) || (varbitplayer_48805 == 1)) || (varbitplayer_48797 == 1)) || (varbitplayer_48794 == 1)) || (varbitplayer_48795 == 1))) {
+                    return 0;
+                };
+                return 1;
+            };
+            break;
+        }
         case 18198: {
             if ((varbitplayer_44630 == 0)) {
                 if (((varbitplayer_49388 == 1) || (varbitplayer_49408 == 1))) {
@@ -194,6 +203,24 @@ function script7149(int0: number): number {
             };
             break;
         }
+        case 21574: {
+            if (((((varbitplayer_62665 == 1) || (varbitplayer_62666 == 1)) || (varbitplayer_62664 == 1)) || (varbitplayer_62667 == 1))) {
+                return 0;
+            };
+            return 1;
+        }
+        case 21575: {
+            if (((((varbitplayer_35045 == 1) || (varbitplayer_35046 == 1)) || (varbitplayer_62662 == 1)) || (varbitplayer_62663 == 1))) {
+                return 0;
+            };
+            return 1;
+        }
+        case 21573: {
+            if ((((((((((varbitplayer_35044 == 1) || (varbitplayer_62665 == 1)) || (varbitplayer_62666 == 1)) || (varbitplayer_62664 == 1)) || (varbitplayer_62667 == 1)) || (varbitplayer_35045 == 1)) || (varbitplayer_35046 == 1)) || (varbitplayer_62662 == 1)) || (varbitplayer_62663 == 1))) {
+                return 0;
+            };
+            return 1;
+        }
         case 20453: {
             if (((((((((((varbitplayer_14770 == 1) || (varbitplayer_14771 == 1)) || (varbitplayer_14772 == 1)) || (varbitplayer_14773 == 1)) || (varbitplayer_14774 == 1)) || (varbitplayer_14775 == 1)) || (varbitplayer_14776 == 1)) || (varbitplayer_14777 == 1)) || (varbitplayer_14780 == 1)) || (varbitplayer_14781 == 1))) {
                 return 0;
@@ -214,6 +241,27 @@ function script7149(int0: number): number {
                 return 1;
             };
             break;
+        }
+        case 7365: {
+            if ((script15757() == 0)) {
+                return 0;
+            };
+            if ((varbitplayer_24939 == 1)) {
+                return 0;
+            } else if (((((varbitplayer_49099 == 1) && (varbitplayer_49083 == 1)) && (varbitplayer_30045 == 1)) && (varbitplayer_60973 == 1))) {
+                return 0;
+            };
+            return 1;
+        }
+        case 7366:
+        case 7367:
+        case 8353:
+        case 12326: {
+            script1930();
+            if ((BRANCH_EQUALS(0) || (script15757() == 1))) {
+                return 0;
+            };
+            return 1;
         }
     };
     return 1;

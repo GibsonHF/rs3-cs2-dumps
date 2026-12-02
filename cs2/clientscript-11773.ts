@@ -5,7 +5,7 @@ function script11773(int0: number, int1: number): [number, number] {
     var int4 = 0;
     switch (int0) {
         case 1003: {
-            [int3, int4, int2] = script11797(varbitplayer_1893, int1);
+            [int3, int4, int2] = script11797(script11800(1003), int1);
             break;
         }
         case 1032: {

@@ -161,17 +161,11 @@ function script6506(int0: number): [number, number] {
         case 45340: {
             return [varclient_6951, varclient_6952];
         }
-        case 14690: {
-            return [varclient_2165, varclient_2166];
-        }
         case 19253: {
             return [varclient_2717, varclient_2718];
         }
         case 24188: {
             return [varclient_3895, varclient_3896];
-        }
-        case 24189: {
-            return [varclient_3897, varclient_3898];
         }
         case 24190: {
             return [varclient_3899, varclient_3900];

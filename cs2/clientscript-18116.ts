@@ -13,11 +13,11 @@ function script18116(int0: number, int1: number, int2: number, int3: number, int
             var int3 = CC_GETMODELYOF();
         } else {
             int10 = (300 + int2);
-            int3 = (100 + int3);
+            int3 = (85 + int3);
         };
     } else {
         int10 = (300 + int2);
-        int3 = (100 + int3);
+        int3 = (85 + int3);
     };
     if ((int7 == 1)) {
         CC_DELETEALL(comp(1311, 343));  // mtxmgt:preview_pane

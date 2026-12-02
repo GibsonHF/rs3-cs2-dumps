@@ -216,6 +216,10 @@ function script8506(int0: number, int1: number, int2: number, int3: number, int4
                     CC_SETOP(4, "Set up Action Bar");
                     break;
                 }
+                case 13: {
+                    CC_SETOP(4, "Open Mobile Store");
+                    break;
+                }
             };
             break;
         }

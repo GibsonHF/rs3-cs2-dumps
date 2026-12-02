@@ -1,10 +1,11 @@
 //
 function script3816(int0: number): void {
-    if ((IF_GETGRAPHIC(int0) == 8892 as graphic)) {
-        IF_SETGRAPHIC(8891 as graphic, int0);
+    var int2 = dbrow_getfield(int0, 1601568, int1);
+    if ((int2 != -1)) {
+        stack(int2);
+        stack(int1);
+        return;
     };
-    if ((IF_GETGRAPHIC(int0) == 8888 as graphic)) {
-        IF_SETGRAPHIC(8887 as graphic, int0);
-    };
+    script3817(int0);
     return;
 }

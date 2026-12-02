@@ -46,7 +46,7 @@ function script15373(int0: number): void {
     while ((int1 < int2)) {
         int3 = enum_getvalue(0, 0, int0, int1);
         script2393(int3, int1);
-        script13842(int1);
+        script13842(int3);
         int1 = (int1 + 1);
     };
     script8144();

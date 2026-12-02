@@ -3,15 +3,15 @@ function script21253(): void {
     stack(int0);
     stack(3);
     stack(-1);
-    unk11539();
+    unk11899();
     if (BRANCH_EQUALS(1)) {
         stack(int0);
-        unk11541();
+        unk11777();
         if (BRANCH_EQUALS(0)) {
             stack(int0);
             stack(25);
             stack(-1);
-            unk11539();
+            unk11899();
             if (BRANCH_EQUALS(1)) {
                 stack(1);
                 return;

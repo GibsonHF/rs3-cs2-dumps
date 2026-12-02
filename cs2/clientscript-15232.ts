@@ -68,12 +68,6 @@ function script15232(int0: number, int1: number): void {
             };
             break;
         }
-        case 8: {
-            if (((PLATFORMTYPE() == 0) || (PLATFORMTYPE() == 5))) {
-                OPENURL("www", "welcome-back", 1);
-            };
-            break;
-        }
         case 9: {
             OPENURL("poll", "", 0);
             break;

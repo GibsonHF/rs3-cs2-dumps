@@ -1,0 +1,61 @@
+//
+function script21411(): void {
+    var int7 = comp(870, 6);  // trh56_dragon_pendant_metalic_abilities:ability_name1
+    var int8 = int1;
+    var int9 = (int1 + 2);
+    var int10 = MIN(int4, MAX(24, ((int5 * int4) / int6)));
+    var int11 = script9984(28551, -1);
+    if ((int11 == -1)) {
+        int11 = 28551;
+    };
+    stack(0);
+    stack(int1);
+    var int1 = (int1 + 1);
+    script15937(int2, int3, 0, 0, 16, int4, 0, 0);
+    stack(21410);
+    stack(-2147483646);
+    stack(int0);
+    stack(int8);
+    stack(int9);
+    CC_SETONSCROLLWHEEL("iiii");
+    stack(0);
+    stack(int1);
+    int1 = (int1 + 1);
+    script7918(0, 0, 0, 0, 0, 0, 1, 1, struct_getparam(int11, 1393));
+    CC_SETTILING(true);
+    stack(21413);
+    stack(-2147483646);
+    stack(int0);
+    stack(int8);
+    stack(int9);
+    CC_SETONCLICK("iiii");
+    CC_GETDYNAMICLAYER();
+    stack(0);
+    stack(int1);
+    int1 = (int1 + 1);
+    script7918(0, 0, 0, 0, 16, int10, 0, 0, struct_getparam(int11, 1395));
+    CC_SETTILING(true);
+    CC_SETDRAGGABLE(int7, int8);
+    CC_SETDRAGRENDERBEHAVIOUR(3);
+    CC_SETNOCLICKTHROUGH(true);
+    stack(21412);
+    stack(-2147483646);
+    stack(int0);
+    stack(int8);
+    stack(int9);
+    CC_SETONDRAG("iiii");
+    stack(21412);
+    stack(-2147483646);
+    stack(int0);
+    stack(int8);
+    stack(int9);
+    CC_SETONDRAGCOMPLETE("iiii");
+    stack(21410);
+    stack(-2147483646);
+    stack(int0);
+    stack(int8);
+    stack(int9);
+    CC_SETONSCROLLWHEEL("iiii");
+    stack(int1);
+    return;
+}

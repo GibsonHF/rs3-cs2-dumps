@@ -330,7 +330,7 @@
 			"quest_description": "Join Erjolf in his quest for a trophy, unravel the puzzling story behind a curious corpse, and discover the dark secrets of one of the most fearsome races ever to walk in Gielinor.", // 5968
 			"quest_achievement": 159, // 7158 chisel:quest_achieve_id
 			"quest_name_first_letter_no_accents": "T", // 7219 chisel:quest_sort_char
-			"quest_start_point": "Talk to Erjolf at the cave entrance half way up the mountain north-east of Rellekka.", // 7814
+			"quest_start_point": "Talk to Erjolf at the cave entrance halfway up the mountain north-east of Rellekka.", // 7814
 			"quest_req_items": "4 cut Sapphires and runes to enchant level 1 jewellery 8 times.", // 7815
 			"quest_rewards_xp": "500 Firemaking XP<br>1,000 Magic XP<br>800 Mining XP<br>800 Woodcutting XP", // 7818 chisel:quest_xp_lamp_1
 			"quest_icon_big": 17747, // 7829 chisel:quest_icon_small_sprite
@@ -1251,7 +1251,6 @@
 			"quest_series": 4, // 7836
 			"quest_series_number": 1, // 7837 chisel:quest_nth_in_series
 			"quest_length": 2, // 7855
-			"quest_release_note": "In 2014 this quest replaced 2001's 'Demon Slayer'.", // 7888 chisel:quest_replacement
 			"quest_start_location": 9 // 9393
 		},
 		"id": 51,
@@ -1260,6 +1259,9 @@
 		"quest_item_sprite": 25453,
 		"quest_list_name": "Demon Slayer",
 		"quest_points": 3,
+		"skill_requirements": {
+			"0": 12
+		},
 		"start_location_path": [
 			53251483
 		],
@@ -1310,7 +1312,6 @@
 		"extra": {
 			"quest_release_year": 2003, // 7834
 			"quest_release_number": 11, // 7835 chisel:quest_nth_in_release_year
-			"quest_release_note": "In 2012 this quest replaced 2003's 'Rune Mysteries'.", // 7888 chisel:quest_replacement
 			"extra_0024F6": 1 // 9462
 		},
 		"id": 55,
@@ -1390,7 +1391,7 @@
 	{
 		"extra": {
 			"quest_id": 83, // 1345 chisel:quest_create_req61_id
-			"quest_description": "A shadow of disease looms over Ardougne. Edmond's daughter, Elena, went missing in West Ardougne whilst help the plague victims. Find out what's happening.", // 5968
+			"quest_description": "A shadow of disease looms over Ardougne. Edmond's daughter, Elena, went missing in West Ardougne whilst helping the plague victims. Find out what's happening.", // 5968
 			"quest_achievement": 83, // 7158 chisel:quest_achieve_id
 			"quest_name_first_letter_no_accents": "P", // 7219 chisel:quest_sort_char
 			"quest_start_point": "Talk to Edmond in East Ardougne. (North of the castle, next to the wall surrounding West Ardougne.)", // 7814
@@ -1487,7 +1488,7 @@
 		"quest_list_name": "Pirate's Treasure",
 		"quest_points": 2,
 		"start_location_path": [
-			50023600
+			49958069
 		],
 		"varps": [
 			{
@@ -1500,7 +1501,7 @@
 	{
 		"extra": {
 			"quest_id": 126, // 1345 chisel:quest_create_req61_id
-			"quest_description": "Since, you discovered the murderer, life has been quiet at the Sinclair Mansion... too quiet. So quiet, in fact, the Sinclair family has vanished. Suspicion mounts that their departure is linked to the recent disappearance of King Arthur and his knights. Time is running out and clues are scarce. Can you crack the case in time?", // 5968
+			"quest_description": "Since you discovered the murderer, life has been quiet at the Sinclair Mansion... too quiet. So quiet, in fact, the Sinclair family has vanished. Suspicion mounts that their departure is linked to the recent disappearance of King Arthur and his knights. Time is running out and clues are scarce. Can you crack the case in time?", // 5968
 			"quest_achievement": 136, // 7158 chisel:quest_achieve_id
 			"quest_name_first_letter_no_accents": "K", // 7219 chisel:quest_sort_char
 			"quest_start_point": "Talk to the gossip outside Sinclair Mansion.", // 7814
@@ -1583,7 +1584,6 @@
 	},
 	{
 		"extra": {
-			"quest_combat_difficulty": 2, // 857 chisel:quest_combat
 			"quest_req_item1": 995, // 887
 			"quest_req_item1_qty": 20, // 949
 			"quest_id": 15, // 1345 chisel:quest_create_req61_id
@@ -1595,7 +1595,6 @@
 			"quest_timeline_index": 7, // 7160
 			"quest_name_first_letter_no_accents": "S", // 7219 chisel:quest_sort_char
 			"quest_start_point": "Talk to Reldo in the Varrock palace library.", // 7814
-			"quest_combat": "You will need to defeat a level 1 enemy.", // 7816 chisel:quest_combat_req
 			"quest_icon_big": 29382, // 7829 chisel:quest_icon_small_sprite
 			"quest_age": 1, // 7831 chisel:quest_age_period
 			"quest_release_year": 2001, // 7834
@@ -1603,7 +1602,6 @@
 			"quest_series": 34, // 7836
 			"quest_series_number": 1, // 7837 chisel:quest_nth_in_series
 			"quest_length": 4, // 7855
-			"quest_release_note": "In 2017 this quest replaced 2001's 'Shield of Arrav'.", // 7888 chisel:quest_replacement
 			"quest_start_location": 10 // 9393
 		},
 		"id": 63,
@@ -1653,7 +1651,7 @@
 			"quest_combat": "You will need to defeat a level 63 dragon, a level 56 demon, a level 39 mage, and various lesser foes. 50+ in combat skills and 37+ Prayer are recommended.", // 7816 chisel:quest_combat_req
 			"quest_rewards_xp": "18,650 Strength XP lamp", // 7818 chisel:quest_xp_lamp_1
 			"quest_rewards_xp_defence": "18,650 Defence XP lamp", // 7819 chisel:quest_xp_lamp_3
-			"quest_rewards_other": "A rune platebody<br>Anti-dragon shield<br>Access to Crandor, Melzar's Maze and the dragon crest on herald capes", // 7823 chisel:quest_reward
+			"quest_rewards_other": "A rune platebody<br>Anti-dragon shield<br>Access to Crandor, Melzar's Maze and the dragon crest on herald capes<br>Elvarg Jr. pet", // 7823 chisel:quest_reward
 			"quest_icon_big": 4428, // 7829 chisel:quest_icon_small_sprite
 			"quest_age": 1, // 7831 chisel:quest_age_period
 			"quest_release_year": 2001, // 7834
@@ -1842,7 +1840,6 @@
 			"quest_release_year": 2001, // 7834
 			"quest_release_number": 9, // 7835 chisel:quest_nth_in_release_year
 			"quest_length": 2, // 7855
-			"quest_release_note": "In 2017 this quest replaced 2001's 'Imp Catcher'.", // 7888 chisel:quest_replacement
 			"quest_start_location": 5 // 9393
 		},
 		"id": 72,
@@ -2940,7 +2937,6 @@
 			"quest_release_year": 2002, // 7834
 			"quest_release_number": 1, // 7835 chisel:quest_nth_in_release_year
 			"quest_length": 2, // 7855
-			"quest_release_note": "In 2012 this quest replaced 2002's 'Druidic Ritual'.", // 7888 chisel:quest_replacement
 			"quest_start_location": 22 // 9393
 		},
 		"id": 111,
@@ -3312,7 +3308,7 @@
 	{
 		"extra": {
 			"quest_id": 31, // 1345 chisel:quest_create_req61_id
-			"quest_description": "No one likes to miss a good ceremony; least of all a poor lowly monk who needs your assistance! Will you aid him and make his dreams come true?", // 5968
+			"quest_description": "No one likes to miss a good ceremony, least of all a poor lowly monk who needs your assistance! Will you aid him and make his dreams come true?", // 5968
 			"quest_achievement": 33, // 7158 chisel:quest_achieve_id
 			"quest_name_first_letter_no_accents": "D", // 7219 chisel:quest_sort_char
 			"quest_start_point": "Talk to the monk just outside Paterdomus (the temple on the Salve).", // 7814
@@ -3360,7 +3356,7 @@
 			"quest_achievement": 71, // 7158 chisel:quest_achieve_id
 			"quest_name_first_letter_no_accents": "M", // 7219 chisel:quest_sort_char
 			"quest_start_point": "Talk to Jorral in the outpost south of the Tree Gnome Stronghold, north-west of West Ardougne.", // 7814
-			"quest_req_items": "Spade (or the meerkats familiar), 2 ecto-tokens (or completion of Ghosts Ahoy), or 2,600gp (1,300gp after Cabin Fever) to charter ship to Port Phasmatys, an un-enchanted, strung sapphire amulet, a ghostspeak amulet or cramulet (if you haven't completed the Hard Morytania Achievements).", // 7815
+			"quest_req_items": "Spade (or the meerkats familiar), 2 ecto-tokens (or completion of Ghosts Ahoy), or 2,600gp (1,300gp after Cabin Fever) to charter a ship to Port Phasmatys, an un-enchanted, strung sapphire amulet, a ghostspeak amulet or cramulet (if you haven't completed the Hard Morytania Achievements).", // 7815
 			"quest_rewards_xp": "1,000 Crafting XP", // 7818 chisel:quest_xp_lamp_1
 			"quest_rewards_xp_prayer": "1,000 Prayer XP", // 7821 chisel:quest_xp_lamp_4
 			"quest_rewards_other": "750 coins<br>Enchanted key to use all over Gielinor! Visit the silver trader for help<br>Access to the museum in the Ardougne outpost<br>5 kudos from the Varrock museum if you talk to Historian Minas", // 7823 chisel:quest_reward
@@ -3383,7 +3379,7 @@
 			27
 		],
 		"start_location_path": [
-			39947540
+			39931155
 		],
 		"varbits": [
 			{
@@ -3579,7 +3575,7 @@
 			"quest_start_point": "Talk to King Narnode Shareen within the Grand Tree in the Gnome Stronghold.", // 7814
 			"quest_req_items": "Gold bar, ball of wool, monkey bones (or monkey corpse or monkey skull), 5 bananas.", // 7815
 			"quest_combat": "You will need to defeat a level 70 jungle demon.", // 7816 chisel:quest_combat_req
-			"quest_rewards_other": "Access to 110,000 XP (Strength and Constitution, Attack and Defence)<br>10,000 coins<br>3 cut diamonds<br>Access to Ape Atoll and its agility course<br>Ability to wield the dragon scimitar and monkey greegees<br>Monkey in your backpack", // 7823 chisel:quest_reward
+			"quest_rewards_other": "Access to 110,000 XP (Strength and Constitution, Attack and Defence)<br>10,000 coins<br>3 cut diamonds<br>Access to Ape Atoll<br>Ability to wield the dragon scimitar and monkey greegrees<br>Monkey in your backpack", // 7823 chisel:quest_reward
 			"quest_icon_big": 17187, // 7829 chisel:quest_icon_small_sprite
 			"quest_age": 1, // 7831 chisel:quest_age_period
 			"quest_release_year": 2004, // 7834
@@ -3636,7 +3632,7 @@
 		"extra": {
 			"quest_combat_difficulty": 9, // 857 chisel:quest_combat
 			"quest_id": 80, // 1345 chisel:quest_create_req61_id
-			"quest_description": "Having rescued Drezel, the holy man again seeks your aid. Brave the terrors of Mort Myre swamp in search of an implausibly named druid.", // 5968
+			"quest_description": "Having been rescued, Drezel again seeks your aid. Brave the terrors of Mort Myre swamp in search of an implausibly named druid.", // 5968
 			"quest_achievement": 80, // 7158 chisel:quest_achieve_id
 			"quest_name_first_letter_no_accents": "N", // 7219 chisel:quest_sort_char
 			"quest_start_point": "Talk to Drezel in the catacombs beneath the temple on the River Salve.", // 7814
@@ -3849,7 +3845,6 @@
 			"quest_series": 9, // 7836
 			"quest_series_number": 1, // 7837 chisel:quest_nth_in_series
 			"quest_length": 2, // 7855
-			"quest_release_note": "In 2012 this quest replaced 2004's 'Death Plateau'.", // 7888 chisel:quest_replacement
 			"quest_start_location": 22 // 9393
 		},
 		"id": 140,
@@ -3908,7 +3903,7 @@
 			"15": 3
 		},
 		"start_location_path": [
-			39947540
+			39931155
 		],
 		"varbits": [
 			{
@@ -4074,7 +4069,7 @@
 			"quest_req_items": "Raw tuna, 8 ropes.", // 7815
 			"quest_combat": "You will need to defeat 10 level 68 ice trolls and a level 91 ice troll king.", // 7816 chisel:quest_combat_req
 			"quest_rewards_xp": "5,000 Construction XP<br>5,000 Crafting XP<br>10,000 Woodcutting XP<br>10,000 XP in 2 combat skills", // 7818 chisel:quest_xp_lamp_1
-			"quest_rewards_other": "14,000 coins in assorted rewards during the quest<br>The Helm of Neitiznot<br>Access to arctic pines<br>Mining sites in Neitiznot and Jatizso<br>Ability to make yak hide armour<br>Access to the Contraband Yak Produce shop on Jatizso", // 7823 chisel:quest_reward
+			"quest_rewards_other": "14,000 coins in assorted rewards during the quest<br>The Helm of Neitiznot<br>Access to arctic pines<br>Mining sites in Neitiznot and Jatizso<br>Ability to make yakhide armour<br>Access to the Contraband Yak Produce shop on Jatizso", // 7823 chisel:quest_reward
 			"quest_icon_big": 9579, // 7829 chisel:quest_icon_small_sprite
 			"quest_age": 1, // 7831 chisel:quest_age_period
 			"quest_release_year": 2007, // 7834
@@ -4525,7 +4520,7 @@
 			"quest_req_item1_suffix": "(obtained during miniquest)", // 3822 chisel:quest_req_item1_postfix
 			"quest_description": "Fred the farmer seeks an adventurer to help with his sheep. Where there's wool, there's a way.", // 5968
 			"quest_rewards_item1": 995, // 6852 chisel:quest_reward_item1
-			"quest_rewards_item1_qty": 60, // 6864 chisel:quest_reward_item1_qty
+			"quest_rewards_item1_qty": 2000, // 6864 chisel:quest_reward_item1_qty
 			"quest_achievement": 263, // 7158 chisel:quest_achieve_id
 			"quest_timeline_category": 1, // 7159
 			"quest_timeline_index": 5, // 7160
@@ -5004,7 +4999,7 @@
 			"quest_name_first_letter_no_accents": "O", // 7219 chisel:quest_sort_char
 			"quest_start_point": "Talk to Sister Catherina outside the Citharede Abbey, east of Al Kharid.", // 7814
 			"quest_rewards_xp_prayer": "250 Prayer XP lamp", // 7821 chisel:quest_xp_lamp_4
-			"quest_rewards_other": "Citharede robes<br>Troubadour Dance emote<br>Ability to make illuminated god books (with 60 Prayer and 60 Crafting)<br>Access to the Devotion, Sacrifice, and Transfigure combat abilities.", // 7823 chisel:quest_reward
+			"quest_rewards_other": "Citharede robes<br>Troubadour Dance emote<br>Ability to make illuminated god books (with 60 Prayer and 60 Crafting)<br>Access to the Devotion (requires 37 Defence) and Sacrifice (requires 55 Constitution) combat abilities.", // 7823 chisel:quest_reward
 			"quest_icon_big": 25451, // 7829 chisel:quest_icon_small_sprite
 			"quest_age": 2, // 7831 chisel:quest_age_period
 			"quest_voice_acted": 2, // 7833
@@ -5718,7 +5713,7 @@
 			"quest_rewards_item2_qty": 3, // 7705 chisel:quest_reward_item2_qty
 			"quest_start_point": "Talk to the cook in the kitchen of Lumbridge Castle.", // 7814
 			"quest_rewards_xp": "300 Cooking XP", // 7818 chisel:quest_xp_lamp_1
-			"quest_rewards_other": "Access to the cook's range", // 7823 chisel:quest_reward
+			"quest_rewards_other": "Access to the cook's range<br>'Chef' title", // 7823 chisel:quest_reward
 			"quest_icon_big": 2379, // 7829 chisel:quest_icon_small_sprite
 			"quest_age": 1, // 7831 chisel:quest_age_period
 			"quest_release_year": 2001, // 7834
@@ -5758,6 +5753,7 @@
 			"quest_start_point": "Talk to Morgan in Draynor Village.", // 7814
 			"quest_combat": "You will need to defeat a level 28 enemy.", // 7816 chisel:quest_combat_req
 			"quest_rewards_xp": "4,825 combat XP lamp", // 7818 chisel:quest_xp_lamp_1
+			"quest_rewards_other": "Count Draynor's Cape", // 7823 chisel:quest_reward
 			"quest_icon_big": 8273, // 7829 chisel:quest_icon_small_sprite
 			"quest_age": 1, // 7831 chisel:quest_age_period
 			"quest_release_year": 2001, // 7834
@@ -5769,6 +5765,7 @@
 		"name": "Vampyre Slayer",
 		"quest_difficulty": 0,
 		"quest_list_name": "Vampyre Slayer",
+		"quest_point_req": 10,
 		"quest_points": 3,
 		"start_location_path": [
 			50744516
@@ -5945,7 +5942,7 @@
 			"quest_timeline_category": 4, // 7159
 			"quest_timeline_index": 1, // 7160
 			"quest_name_first_letter_no_accents": "H", // 7219 chisel:quest_sort_char
-			"quest_start_point": "Talk to Achiettes at the entrance to the Heroes' Guild in Burthorpe.", // 7814
+			"quest_start_point": "Talk to Achietties at the entrance to the Heroes' Guild in Burthorpe.", // 7814
 			"quest_req_items": "If you are in the Black Arm Gang, you will need a black full helm, black platebody and black platelegs. You will either need a player partner in the Phoenix Gang or a lockpick.<br>If you are in the Phoenix Gang, you will need a Ranged or Magic weapon and a player partner in the Black Arm Gang. Otherwise, you will need a lockpick and either 1,000 coins or a ring of Charos.<br>Fishing rod (and possibly bait), harralander potion (unfinished).<br>Ice gloves.", // 7815
 			"quest_combat": "You will need to defeat a level 77 enemy.", // 7816 chisel:quest_combat_req
 			"quest_rewards_xp": "Total of 29,232 XP over twelve skill lamps", // 7818 chisel:quest_xp_lamp_1
@@ -6108,7 +6105,7 @@
 		"extra": {
 			"quest_combat_difficulty": 13, // 857 chisel:quest_combat
 			"quest_id": 46, // 1345 chisel:quest_create_req61_id
-			"quest_description": "The notorious General Khazard has abducted tThe prosperous Servil family. He intends to force them to battle for his entertainment in the Fight Arena. Can you rescue the Servils before the tyrant slays these innocent (not to mention wealthy) civilians?", // 5968
+			"quest_description": "The notorious General Khazard has abducted the prosperous Servil family. He intends to force them to battle for his entertainment in the Fight Arena. Can you rescue the Servils before the tyrant slays these innocent (not to mention wealthy) civilians?", // 5968
 			"quest_achievement": 47, // 7158 chisel:quest_achieve_id
 			"quest_name_first_letter_no_accents": "F", // 7219 chisel:quest_sort_char
 			"quest_start_point": "Talk to Lady Servil, just north-west of the fight arena.", // 7814
@@ -6533,7 +6530,7 @@
 		"extra": {
 			"quest_combat_difficulty": 11, // 857 chisel:quest_combat
 			"quest_id": 89, // 1345 chisel:quest_create_req61_id
-			"quest_description": "Continuing the Plague City series, this quest takes you beyond the Well of Voyage to a new realm. King Lathas hires you for the grim task of deposing his brother. Travelling into Tirranwn, you'll encounter strange flora, fauna and even a new race. However, all is not as serene as it first appears.", // 5968
+			"quest_description": "Continuing the Plague City series, this quest takes you beyond the Well of Voyage to a new realm. King Lathas hires you for the grim task of deposing his brother. Travelling into Tirannwn, you'll encounter strange flora, fauna and even a new race. However, all is not as serene as it first appears.", // 5968
 			"quest_achievement": 99, // 7158 chisel:quest_achieve_id
 			"quest_name_first_letter_no_accents": "R", // 7219 chisel:quest_sort_char
 			"quest_start_point": "Receive a message from King Lathas after completing Underground Pass.", // 7814
@@ -6614,7 +6611,7 @@
 		"extra": {
 			"quest_combat_difficulty": 15, // 857 chisel:quest_combat
 			"quest_id": 49, // 1345 chisel:quest_create_req61_id
-			"quest_description": "Council workmen have finally repaired the footbridge connecting Kandarin and Rellekka. Impress the barbarians and earn their respect an honorary member of their clan.", // 5968
+			"quest_description": "Council workmen have finally repaired the footbridge connecting Kandarin and Rellekka. Impress the barbarians and earn their respect as an honorary member of their clan.", // 5968
 			"quest_achievement": 50, // 7158 chisel:quest_achieve_id
 			"quest_name_first_letter_no_accents": "F", // 7219 chisel:quest_sort_char
 			"quest_start_point": "Talk to Brundt the Chieftain in the longhall in Rellekka.", // 7814
@@ -6707,7 +6704,7 @@
 			"quest_name_first_letter_no_accents": "T", // 7219 chisel:quest_sort_char
 			"quest_start_point": "Talk to King Vargas in the castle on the island of Miscellania, accessed from a longboat on the north coast of Rellekka.", // 7814
 			"quest_req_items": "Iron bar, a log of any kind, a tradeable non-enchanted metal ring, flowers, cake (if you marry Prince Brand), bow (if you marry Princess Astrid).", // 7815
-			"quest_rewards_other": "Your Miscellanian subjects will collect resources for you<br>Ability to teleport to Miscellania with a ring of wealth<br>Ability to purchase Miscellania portait from Sir Renitee", // 7823 chisel:quest_reward
+			"quest_rewards_other": "Your Miscellanian subjects will collect resources for you<br>Ability to teleport to Miscellania with a ring of wealth<br>Ability to purchase a Miscellania portrait from Sir Renitee", // 7823 chisel:quest_reward
 			"quest_age": 1, // 7831 chisel:quest_age_period
 			"quest_release_year": 2004, // 7834
 			"quest_release_number": 13, // 7835 chisel:quest_nth_in_release_year
@@ -6834,7 +6831,7 @@
 		"extra": {
 			"quest_combat_difficulty": 11, // 857 chisel:quest_combat
 			"quest_id": 45, // 1345 chisel:quest_create_req61_id
-			"quest_description": "Ali Morrisane, Al Kharid's self proclaimed 'greatest merchant', is seemingly suffering from success, struggling to keep his stall stocked due to strong sales. He's seeking someone to recruit help from his home town, Pollnivneach.", // 5968
+			"quest_description": "Ali Morrisane, Al Kharid's self-proclaimed 'greatest merchant', is seemingly suffering from success, struggling to keep his stall stocked due to strong sales. He's seeking someone to recruit help from his home town, Pollnivneach.", // 5968
 			"quest_achievement": 46, // 7158 chisel:quest_achieve_id
 			"quest_name_first_letter_no_accents": "F", // 7219 chisel:quest_sort_char
 			"quest_start_point": "Talk to Ali Morrisane in Al Kharid.", // 7814
@@ -6872,7 +6869,7 @@
 	{
 		"extra": {
 			"quest_id": 55, // 1345 chisel:quest_create_req61_id
-			"quest_description": "In the desert ruins of the once great city of Uzer, a lone survivor - an ancient clay golem - paces forever. Badly damaged, its mind cannot rest until it has completed the task for which it was created. Uncover the Uzer's secret, and add the final chapter to a story begun in the violence of the Third Age.", // 5968
+			"quest_description": "In the desert ruins of the once great city of Uzer, a lone survivor - an ancient clay golem - paces forever. Badly damaged, its mind cannot rest until it has completed the task for which it was created. Uncover Uzer's secret, and add the final chapter to a story begun in the violence of the Third Age.", // 5968
 			"quest_achievement": 56, // 7158 chisel:quest_achieve_id
 			"quest_name_first_letter_no_accents": "G", // 7219 chisel:quest_sort_char
 			"quest_start_point": "Talk to the clay golem in the ruins of Uzer.", // 7814
@@ -8559,7 +8556,6 @@
 			"quest_release_year": 2008, // 7834
 			"quest_release_number": 2, // 7835 chisel:quest_nth_in_release_year
 			"quest_length": 3, // 7855
-			"quest_release_note": "In 2012 this quest replaced 2008's 'Wolf Whistle'.", // 7888 chisel:quest_replacement
 			"quest_start_location": 21 // 9393
 		},
 		"id": 324,
@@ -8802,7 +8798,7 @@
 		"extra": {
 			"quest_combat_difficulty": 15, // 857 chisel:quest_combat
 			"quest_id": 138, // 1345 chisel:quest_create_req61_id
-			"quest_description": "Pollnivneach has a new resident. Who is this mysterious stranger, and how did her sister become trapped in a Slayer dungeon Do you dare to venture into the depths beneath Pollnivneach, where lurking dangers conceal themselves in smoke and screams?", // 5968
+			"quest_description": "Pollnivneach has a new resident. Who is this mysterious stranger, and how did her sister become trapped in a Slayer dungeon? Do you dare to venture into the depths beneath Pollnivneach, where lurking dangers conceal themselves in smoke and screams?", // 5968
 			"quest_achievement": 148, // 7158 chisel:quest_achieve_id
 			"quest_name_first_letter_no_accents": "S", // 7219 chisel:quest_sort_char
 			"quest_start_point": "Talk to Sumona in her house in Pollnivneach.", // 7814
@@ -9042,7 +9038,7 @@
 			"quest_start_point": "Talk to Xenia in the graveyard of Lumbridge Church.", // 7814
 			"quest_combat": "Must be able to defeat three low-level enemies.", // 7816 chisel:quest_combat_req
 			"quest_rewards_xp_defence": "100 Attack, Strength, Defence, Ranged and Magic XP lamp", // 7819 chisel:quest_xp_lamp_3
-			"quest_rewards_other": "Reese's main-hand and off-hand sword<br>Kayle's chargebow (requires no arrows)<br>Caitlin's staff (requires no air runes)<br>Access to the Lumbridge Catacombs dungeon", // 7823 chisel:quest_reward
+			"quest_rewards_other": "Reese's main-hand and off-hand sword<br>Kayle's shortbow<br>Caitlin's staff<br>Access to the Lumbridge Catacombs dungeon", // 7823 chisel:quest_reward
 			"quest_icon_big": 3176, // 7829 chisel:quest_icon_small_sprite
 			"quest_age": 2, // 7831 chisel:quest_age_period
 			"quest_release_year": 2010, // 7834
@@ -9311,7 +9307,6 @@
 			"quest_release_year": 2010, // 7834
 			"quest_release_number": 14, // 7835 chisel:quest_nth_in_release_year
 			"quest_length": 3, // 7855
-			"quest_release_note": "This is a 2010 rework of 2001's 'Romeo and Juliet'.", // 7888 chisel:quest_replacement
 			"quest_start_location": 23 // 9393
 		},
 		"id": 341,
@@ -9496,7 +9491,7 @@
 	{
 		"extra": {
 			"quest_id": 182, // 1345 chisel:quest_create_req61_id
-			"quest_description": "A huge fish has been terrorising the northern seas. Help a fisherman end the horror stories by catching beast!", // 5968
+			"quest_description": "A huge fish has been terrorising the northern seas. Help a fisherman end the horror stories by catching the beast!", // 5968
 			"quest_achievement": 187, // 7158 chisel:quest_achieve_id
 			"quest_name_first_letter_no_accents": "D", // 7219 chisel:quest_sort_char
 			"quest_start_point": "Talk to Jones at the Fishing Guild.", // 7814
@@ -9909,7 +9904,6 @@
 			"quest_series": 24, // 7836
 			"quest_series_number": 1, // 7837 chisel:quest_nth_in_series
 			"quest_length": 5, // 7855
-			"quest_release_note": "In 2012 this quest replaced 2001's 'Prince Ali Rescue'.", // 7888 chisel:quest_replacement
 			"quest_start_location": 6 // 9393
 		},
 		"id": 355,
@@ -9952,7 +9946,6 @@
 			"quest_series": 24, // 7836
 			"quest_series_number": 2, // 7837 chisel:quest_nth_in_series
 			"quest_length": 5, // 7855
-			"quest_release_note": "In 2012 this quest replaced 2001's 'Prince Ali Rescue'.", // 7888 chisel:quest_replacement
 			"quest_start_location": 8 // 9393
 		},
 		"id": 356,
@@ -9994,7 +9987,6 @@
 			"quest_release_year": 2001, // 7834
 			"quest_release_number": 14, // 7835 chisel:quest_nth_in_release_year
 			"quest_length": 4, // 7855
-			"quest_release_note": "In 2012 this quest replaced 2001's 'Doric's Quest'.", // 7888 chisel:quest_replacement
 			"quest_start_location": 14 // 9393
 		},
 		"id": 357,
@@ -10036,7 +10028,6 @@
 			"quest_series": 23, // 7836
 			"quest_series_number": 1, // 7837 chisel:quest_nth_in_series
 			"quest_length": 5, // 7855
-			"quest_release_note": "In 2012 this quest replaced 2003's 'Rune Mysteries'.", // 7888 chisel:quest_replacement
 			"quest_start_location": 5 // 9393
 		},
 		"id": 358,
@@ -10076,7 +10067,6 @@
 			"quest_series": 23, // 7836
 			"quest_series_number": 2, // 7837 chisel:quest_nth_in_series
 			"quest_length": 6, // 7855
-			"quest_release_note": "In 2012 this quest replaced 2003's 'Rune Mysteries'.", // 7888 chisel:quest_replacement
 			"quest_start_location": 5 // 9393
 		},
 		"id": 359,
@@ -10151,7 +10141,7 @@
 		"extra": {
 			"quest_combat_difficulty": 16, // 857 chisel:quest_combat
 			"quest_id": 197, // 1345 chisel:quest_create_req61_id
-			"quest_description": "A museum archaelogist has made a potentially ground-breaking discovery. Join him to explore ancient caverns, fight legendary warriors, and become part of the most important event for thousands of years.", // 5968
+			"quest_description": "A museum archaeologist has made a potentially ground-breaking discovery. Join him to explore ancient caverns, fight legendary warriors, and become part of the most important event for thousands of years.", // 5968
 			"quest_achievement": 198, // 7158 chisel:quest_achieve_id
 			"quest_timeline_category": 7, // 7159
 			"quest_timeline_index": 1, // 7160
@@ -10259,7 +10249,6 @@
 			"quest_series_number": 2, // 7837 chisel:quest_nth_in_series
 			"quest_suggested_quest4": 197, // 7843 chisel:quest_suggested_req_4
 			"quest_length": 6, // 7855
-			"quest_release_note": "This is a 2013 rework of 2001's 'Black Knights' Fortress'.", // 7888 chisel:quest_replacement
 			"quest_start_location": 13 // 9393
 		},
 		"id": 363,
@@ -11610,7 +11599,7 @@
 		"extra": {
 			"quest_combat_difficulty": 17, // 857 chisel:quest_combat
 			"quest_id": 230, // 1345 chisel:quest_create_req61_id
-			"quest_description": "Hassan has another job for you, it looks like it's time for the sands to shift in the Golden City...", // 5968
+			"quest_description": "Hassan has another job for you. It looks like it's time for the sands to shift in the Golden City...", // 5968
 			"quest_achievement": 233, // 7158 chisel:quest_achieve_id
 			"quest_name_first_letter_no_accents": "P", // 7219 chisel:quest_sort_char
 			"quest_start_point": "Talk to Hassan in Menaphos.", // 7814
@@ -15457,7 +15446,6 @@
 			"quest_series": 36, // 7836
 			"quest_series_number": 5, // 7837 chisel:quest_nth_in_series
 			"quest_length": 2, // 7855
-			"quest_release_note": "In 2022, this quest replaced 2020's 'Lore Hunter I' Yak Track tasks.", // 7888 chisel:quest_replacement
 			"quest_start_location": 22 // 9393
 		},
 		"id": 488,
@@ -15487,7 +15475,7 @@
 			"quest_description": "King Roald is offering you a duchy and all the problems that come with it.", // 5968
 			"quest_achievement": 3260, // 7158 chisel:quest_achieve_id
 			"quest_name_first_letter_no_accents": "N", // 7219 chisel:quest_sort_char
-			"quest_start_point": "Outside the Varrock palace throne room.", // 7814
+			"quest_start_point": "Speak to the guard outside the Varrock Palace throne room.", // 7814
 			"quest_req_items": "20 planks, 88 stone wall segments (from 352 limestone bricks), 8 wooden frames (from 96 planks).", // 7815
 			"quest_combat": "A brief combat encounter.", // 7816 chisel:quest_combat_req
 			"quest_rewards_other": "Access to Fort Forinthry and its facilities<br>Unlocks the 'Duke', 'Duchess' and 'Dux' titles", // 7823 chisel:quest_reward
@@ -15526,7 +15514,7 @@
 			"quest_rewards_item2": 54592, // 6853 chisel:quest_reward_item2
 			"quest_achievement": 3262, // 7158 chisel:quest_achieve_id
 			"quest_name_first_letter_no_accents": "M", // 7219 chisel:quest_sort_char
-			"quest_start_point": "Speak to Aster in the Fort Forinthry townhall.", // 7814
+			"quest_start_point": "Speak to Aster in the Fort Forinthry town hall.", // 7814
 			"quest_req_items": "6 stone wall segments (from 24 limestone bricks), 12 willow frames (from 144 willow planks) to build first tier of kitchen.", // 7815
 			"quest_combat": "You will need to fight (not necessarily vanquish) one enemy that scales to your combat level. They are not weak to a specific combat style.", // 7816 chisel:quest_combat_req
 			"quest_rewards_other": "Ability to build all three tiers of the Fort Forinthry kitchen", // 7823 chisel:quest_reward
@@ -16405,7 +16393,7 @@
 			"quest_rewards_item3": 56770, // 6854 chisel:quest_reward_item3
 			"quest_achievement": 3432, // 7158 chisel:quest_achieve_id
 			"quest_name_first_letter_no_accents": "R", // 7219 chisel:quest_sort_char
-			"quest_start_point": "Speak to Aster in the Fort Forinthry townhall.", // 7814
+			"quest_start_point": "Speak to Aster in the Fort Forinthry town hall.", // 7814
 			"quest_req_items": "30 white marble, 30 white oak and 5 greater ensouled bars.<br>Ink and candles for two level 75 Necromancy rituals.", // 7815
 			"quest_combat": "You must defeat or evade several level 85 foes and fend off the spirit of Vengeance.", // 7816 chisel:quest_combat_req
 			"quest_rewards_other": "'Soulfarer' title<br>Access to the Ungael ritual site<br>Ungael Teleport incantation<br>Ability to teleport to the Ungael ritual site using Underworld Grimoire 2", // 7823 chisel:quest_reward
@@ -16779,7 +16767,7 @@
 		"id": 521,
 		"members": true,
 		"name": "Eclipse of the Heart",
-		"quest_difficulty": 2,
+		"quest_difficulty": 4,
 		"quest_item_sprite": 34953,
 		"quest_list_name": "Eclipse of the Heart",
 		"quest_points": 3,
@@ -16983,6 +16971,7 @@
 			"quest_combat": "You must defeat multiple level 1 juvenile boulder crabs.", // 7816 chisel:quest_combat_req
 			"quest_rewards_other": "Access to the Wendlewick lodestone", // 7823 chisel:quest_reward
 			"quest_icon_big": 35671, // 7829 chisel:quest_icon_small_sprite
+			"quest_age": 2, // 7831 chisel:quest_age_period
 			"quest_release_year": 2026, // 7834
 			"quest_series": 41, // 7836
 			"quest_series_number": 1, // 7837 chisel:quest_nth_in_series
@@ -17022,6 +17011,7 @@
 			"quest_combat": "You will need to complete a story-based boss encounter, using tools provided during the quest.", // 7816 chisel:quest_combat_req
 			"quest_rewards_other": "Access to Havensilver smithing<br>Ability to mix antisanguine potions (members)<br>Access to Silverquill, the Dreadhog (members)", // 7823 chisel:quest_reward
 			"quest_icon_big": 35672, // 7829 chisel:quest_icon_small_sprite
+			"quest_age": 2, // 7831 chisel:quest_age_period
 			"quest_release_year": 2026, // 7834
 			"quest_series": 41, // 7836
 			"quest_series_number": 2, // 7837 chisel:quest_nth_in_series
@@ -17062,6 +17052,7 @@
 			"quest_combat": "You will need to kill a number of low-level crabs.", // 7816 chisel:quest_combat_req
 			"quest_rewards_other": "Snippers", // 7823 chisel:quest_reward
 			"quest_icon_big": 31962, // 7829 chisel:quest_icon_small_sprite
+			"quest_age": 2, // 7831 chisel:quest_age_period
 			"quest_release_year": 2026, // 7834
 			"quest_length": 3, // 7855
 			"quest_start_location": 59 // 9393
@@ -17105,6 +17096,7 @@
 			"quest_req_items": "8 air runes, 6 water runes, 4 earth runes, 2 nature runes, 4 law runes.", // 7815
 			"quest_rewards_other": "Ability to cast Wendlewick Teleport to Marigold Farm", // 7823 chisel:quest_reward
 			"quest_icon_big": 31962, // 7829 chisel:quest_icon_small_sprite
+			"quest_age": 2, // 7831 chisel:quest_age_period
 			"quest_release_year": 2026, // 7834
 			"quest_length": 3, // 7855
 			"quest_start_location": 59 // 9393
@@ -17182,14 +17174,13 @@
 			"quest_rewards_item5": 61632, // 6856 chisel:quest_reward_item5
 			"quest_rewards_item6": 61634, // 6857 chisel:quest_reward_item6
 			"quest_achievement": 4994, // 7158 chisel:quest_achieve_id
-			"quest_timeline_category": 8, // 7159
 			"quest_name_first_letter_no_accents": "S", // 7219 chisel:quest_sort_char
 			"quest_start_point": "Speak to the ranger guarding the ruined bridge to Amberfell.", // 7814
 			"quest_req_items": "2 ropes, 10 logs (any kind), 20 nails (any kind), a butterfly net, a teasing stick or ferret, an empty vial, food, antisanguine potions, and combat gear, including a havensilver weapon.", // 7815
 			"quest_combat": "You must defeat several sanguine enemies over a number of waves.", // 7816 chisel:quest_combat_req
 			"quest_rewards_other": "Access to Amberfell and the Moonrise Temple", // 7823 chisel:quest_reward
 			"quest_icon_big": 35996, // 7829 chisel:quest_icon_small_sprite
-			"quest_age": 4, // 7831 chisel:quest_age_period
+			"quest_age": 2, // 7831 chisel:quest_age_period
 			"quest_release_year": 2026, // 7834
 			"quest_series": 41, // 7836
 			"quest_series_number": 3, // 7837 chisel:quest_nth_in_series
@@ -17267,14 +17258,13 @@
 			"quest_rewards_item4": 63958, // 6855 chisel:quest_reward_item4
 			"quest_rewards_item5": 63959, // 6856 chisel:quest_reward_item5
 			"quest_achievement": 4782, // 7158 chisel:quest_achieve_id
-			"quest_timeline_category": 8, // 7159
 			"quest_name_first_letter_no_accents": "H", // 7219 chisel:quest_sort_char
 			"quest_start_point": "Speak to Sorrel in Amberfell.", // 7814
 			"quest_req_items": "1 maple log, 4 havensilver bars, a kwuarm potion (unfinished), silver spines, sanguine spines, and combat gear (a havensilver weapon and antisanguine potions are recommended).", // 7815
 			"quest_combat": "You must defeat multiple level 78 sanguine werewolves and two high-level vampyres. Combat level of 110 or higher is recommended.", // 7816 chisel:quest_combat_req
 			"quest_rewards_other": "Ability to mix super and extreme antisanguine potions; ability to smith havensilver halberds; full access to the rest of Havenhythe; access to the Ghrazi Blood Knights boss fight", // 7823 chisel:quest_reward
 			"quest_icon_big": 36584, // 7829 chisel:quest_icon_small_sprite
-			"quest_age": 4, // 7831 chisel:quest_age_period
+			"quest_age": 2, // 7831 chisel:quest_age_period
 			"quest_voice_acted": 1, // 7833
 			"quest_release_year": 2026, // 7834
 			"quest_series": 41, // 7836
@@ -17380,6 +17370,35 @@
 				"endvalue": 98,
 				"startvalue": 4,
 				"varbit": 39917
+			}
+		]
+	},
+	{
+		"extra": {
+			"quest_id": 374, // 1345 chisel:quest_create_req61_id
+			"quest_description": "Join the Archaeology Guild as you learn how to uncover history across Gielinor.", // 5968
+			"quest_name_first_letter_no_accents": "A", // 7219 chisel:quest_sort_char
+			"quest_start_point": "Talk to Acting Guildmaster Reiniger in the Archaeology Guild, east of Varrock.", // 7814
+			"quest_rewards_other": "Archaeology journal<br>Soil box (stores 50 of each soil type)<br>Access to the Guildmaster's office<br>Access to Intern rewards in the Archaeology Guild Shop<br>'the Archaeology Intern' title", // 7823 chisel:quest_reward
+			"quest_icon_big": 37025, // 7829 chisel:quest_icon_small_sprite
+			"quest_age": 3, // 7831 chisel:quest_age_period
+			"quest_release_year": 2020, // 7834
+			"quest_length": 2, // 7855
+			"quest_start_location": 11 // 9393
+		},
+		"id": 536,
+		"name": "Archaeology 101",
+		"quest_difficulty": 0,
+		"quest_list_name": "Archaeology 101",
+		"quest_points": 1,
+		"start_location_path": [
+			55102772
+		],
+		"varbits": [
+			{
+				"endvalue": 100,
+				"startvalue": 1,
+				"varbit": 46463
 			}
 		]
 	}

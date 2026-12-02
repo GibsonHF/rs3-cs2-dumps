@@ -86,10 +86,6 @@ function script17732(int0: number, int1: number): string {
             string0 = script18750(49532, string0, int3);
             break;
         }
-        case 23042: {
-            string0 = script18751(49532, string0, int3);
-            break;
-        }
         case 8872: {
             string0 = script18752(49532, string0, int3);
             break;
@@ -204,10 +200,6 @@ function script17732(int0: number, int1: number): string {
             string0 = script18710(49543, string0, int3);
             break;
         }
-        case 23043: {
-            string0 = script18711(49543, string0, int3);
-            break;
-        }
         case 6724: {
             string0 = script18712(49543, string0, int3);
             break;
@@ -266,13 +258,6 @@ function script17732(int0: number, int1: number): string {
         }
         case 15438: {
             string0 = script18723(49542, string0, int3);
-            break;
-        }
-        case 23044:
-        case 23045:
-        case 23046:
-        case 23047: {
-            string0 = script18724(49542, string0, int3);
             break;
         }
         case 13867: {

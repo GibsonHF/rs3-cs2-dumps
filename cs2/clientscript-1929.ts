@@ -1,17 +1,15 @@
 //
 function script1929(int0: number, int1: number): void {
-    if ((IF_FIND(int0) == 1)) {
-        if ((int0 == comp(267, 33))) {  // qps:tab1_track_right_button
-            if ((int1 == 1)) {
-                CC_SETGRAPHIC(4705 as graphic);
-            } else {
-                CC_SETGRAPHIC(4704 as graphic);
-            };
-        } else if ((int1 == 1)) {
-            CC_SETGRAPHIC(2241 as graphic);
-        } else {
-            CC_SETGRAPHIC(2240 as graphic);
-        };
+    script1930();
+    if (BRANCH_EQUALS(1)) {
+        stack(0);
+        return;
     };
+    var int0 = script12477();
+    if (((int0 < 9044) || (int0 > 9073))) {
+        stack(0);
+        return;
+    };
+    stack(1);
     return;
 }

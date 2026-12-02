@@ -7,6 +7,7 @@ function script20344(): void {
         script13842(int0);
         int0 = (int0 + 1);
     };
+    script13842(139);
     script8144();
     if ((int2 == 1)) {
         IF_SETHIDE(true, comp(1431, 6));  // toplevel_v2_ribbon:extra_button

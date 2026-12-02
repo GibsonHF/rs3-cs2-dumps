@@ -1,13 +1,34 @@
 //
 function script1917(int0: number): void {
-    var int1 = -1;
-    IF_SETSIZE((84 + (180 * 6)), 0, 0, 1, comp(267, 55));  // qps:tab2_track_layer_build
-    IF_SETSIZE((84 + (180 * 6)), 0, 0, 1, comp(267, 56));  // qps:tab2_track_layer_click
-    IF_SETSCROLLSIZE((84 + (180 * 6)), 0, comp(267, 53));  // qps:tab2_track_layer
-    script11147(17498164, 17498165);
-    int1 = (int1 + 1);
-    while ((int1 < int0)) {
-        script1918(int1);
+    stack(int0);
+    stack(160);
+    stack(-1);
+    unk11899();
+    var int1 = [];
+    if ((int1 <= 0)) {
+        stack("");
+        return;
     };
+    var int2 = 0;
+    var string0 = "";
+    var string1 = "";
+    while ((int2 < int1)) {
+        stack(int0);
+        stack(161);
+        stack(int2);
+        unk11677();
+        string0 = [];
+        stack(int0);
+        stack(162);
+        stack(int2);
+        unk11677();
+        string1 = [];
+        if (((strcmp(string1, "ribbon") == 0) && (strcmp(string0, "png") == 0))) {
+            stack(string1);
+            return;
+        };
+        int2 = (int2 + 1);
+    };
+    stack("");
     return;
 }

@@ -1062,7 +1062,7 @@ function script7163(int0: number): number {
             if ((script1858(0) == 1)) {
                 return 1;
             };
-            if ((varplayer_8334 == -1 as loc)) {
+            if ((varplayer_8334 == -1)) {
                 return 0;
             };
             if ((lc_getparam(varplayer_8334, 7803) != 4)) {
@@ -1613,7 +1613,7 @@ function script7163(int0: number): number {
             if ((varbitplayer_60597 < 60)) {
                 return 0;
             };
-            if ((varplayer_8334 == -1 as loc)) {
+            if ((varplayer_8334 == -1)) {
                 return 0;
             };
             if ((lc_getparam(varplayer_8334, 7803) != 0)) {
@@ -1671,6 +1671,110 @@ function script7163(int0: number): number {
         }
         case 335: {
             if ((varbitplayer_62130 == 0)) {
+                return 0;
+            };
+            break;
+        }
+        case 336: {
+            stack(lc_getparam(varplayer_13844, 97));
+            script21295();
+            if (BRANCH_NOT(3)) {
+                return 0;
+            };
+            break;
+        }
+        case 337: {
+            stack(lc_getparam(varplayer_13844, 97));
+            script21295();
+            if (BRANCH_NOT(8)) {
+                return 0;
+            };
+            break;
+        }
+        case 338: {
+            stack(lc_getparam(varplayer_13844, 97));
+            script21295();
+            if (BRANCH_NOT(6)) {
+                return 0;
+            };
+            break;
+        }
+        case 339: {
+            stack(lc_getparam(varplayer_13844, 97));
+            script21295();
+            if (BRANCH_NOT(4)) {
+                return 0;
+            };
+            break;
+        }
+        case 340: {
+            stack(lc_getparam(varplayer_13844, 97));
+            script21295();
+            if (BRANCH_NOT(5)) {
+                return 0;
+            };
+            break;
+        }
+        case 341: {
+            stack(lc_getparam(varplayer_13844, 97));
+            script21295();
+            if (BRANCH_NOT(1)) {
+                return 0;
+            };
+            break;
+        }
+        case 342: {
+            stack(lc_getparam(varplayer_13844, 97));
+            script21295();
+            if (BRANCH_NOT(2)) {
+                return 0;
+            };
+            break;
+        }
+        case 343: {
+            stack(lc_getparam(varplayer_13844, 97));
+            script21295();
+            if (BRANCH_NOT(7)) {
+                return 0;
+            };
+            break;
+        }
+        case 344: {
+            stack(lc_getparam(varplayer_13844, 97));
+            script21295();
+            if (BRANCH_NOT(10)) {
+                return 0;
+            };
+            break;
+        }
+        case 345: {
+            stack(lc_getparam(varplayer_13844, 97));
+            script21295();
+            if (BRANCH_NOT(12)) {
+                return 0;
+            };
+            break;
+        }
+        case 346: {
+            stack(lc_getparam(varplayer_13844, 97));
+            script21295();
+            if (BRANCH_NOT(11)) {
+                return 0;
+            };
+            break;
+        }
+        case 347: {
+            stack(lc_getparam(varplayer_13844, 97));
+            script21295();
+            if (BRANCH_NOT(9)) {
+                return 0;
+            };
+            break;
+        }
+        case 348: {
+            stack(lc_getparam(varplayer_13844, 97));
+            script21295();
+            if (BRANCH_NOT(16)) {
                 return 0;
             };
             break;

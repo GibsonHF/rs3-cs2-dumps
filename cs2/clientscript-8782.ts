@@ -15,6 +15,9 @@ function script8782(int0: number, int1: number, int2: number, int3: number, int4
                 [int8, int9, int10, int11, int12] = script8382(int3, int4, int5, int6, int0, 0, 1);
                 if ((int12 == 1)) {
                     if (((int7 > 0) || (script8399(int3, int4, (int3 + int5), (int4 + int6), int8, int9, (int8 + int10), (int9 + int11)) >= ((int10 * int11) / 3)))) {
+                        if ((int0 == 1056)) {
+                            [int10, int11] = script8141(int0, script8175(int0, int10, int11));
+                        };
                         script8387(int8, int9, int10, int11, int0);
                     } else if (((int7 < 1) || (script12612(int13) == 0))) {
                         if ((int7 < 5)) {

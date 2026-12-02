@@ -1,6 +1,6 @@
 //
 function script8489(int0: number, int1: number, int2: number, int3: number, int4: number, int5: number, int6: number, int7: number, int8: number, int9: number, int10: number): void {
-    var int1 = 96797595;
+    var int1 = 96797628;
     CC_DELETEALL(int3);
     CC_DELETEALL(int4);
     CC_DELETEALL(int6);
@@ -218,18 +218,6 @@ function script8489(int0: number, int1: number, int2: number, int3: number, int4
         } else {
             CC_SETTEXT(inttostring(script11860(int36), 10));
             CC_SETONSTATTRANSMIT(callback(script532, -2147483645, CC_GETID(), int36, int36, 1));
-        };
-        CC_CREATE(int8, 5, int31);
-        CC_SETSIZE(14, 13, 0, 0);
-        CC_SETPOSITION((int34 + 43), (int35 + 1), 0, 0);
-        if ((int44 >= 200000000)) {
-            if ((varbitplayer_19011 == 0)) {
-                CC_SETGRAPHIC(enum_getvalue(0, 23, 10398 as cs2enum, varbitplayer_19010));
-            } else {
-                CC_SETGRAPHIC(enum_getvalue(0, 23, 10399 as cs2enum, varbitplayer_19011));
-            };
-        } else if ((int45 >= int40)) {
-            CC_SETGRAPHIC(enum_getvalue(0, 23, 10398 as cs2enum, varbitplayer_19010));
         };
         CC_CREATE(int9, 4, int31);
         CC_SETSIZE(60, 27, 0, 0);

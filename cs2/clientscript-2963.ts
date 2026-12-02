@@ -31,13 +31,9 @@ function script2963(int0: number, int1: number, int2: number): void {
     IF_SETPOSITION(int2, 0, 0, 1, int3);
     IF_SETSIZE(int21, 0, 0, 1, int6);
     IF_SETSIZE(int21, 0, 0, 1, int7);
-    var int22 = 155;
-    var int23 = 185;
-    if ((IF_GETWIDTH(int0) < int23)) {
-        IF_SETHIDE(true, int8);
-    } else {
-        IF_SETHIDE(false, int8);
-    };
+    var int22 = 125;
+    var int23 = 180;
+    IF_SETHIDE(false, int8);
     if ((IF_GETWIDTH(int0) < int22)) {
         IF_SETHIDE(true, int10);
         if ((int12 != comp(-1, 65535))) {
@@ -49,11 +45,7 @@ function script2963(int0: number, int1: number, int2: number): void {
             IF_SETHIDE(true, int12);
         };
     };
-    if ((IF_GETWIDTH(int1) < 155)) {
-        IF_SETHIDE(true, int9);
-    } else {
-        IF_SETHIDE(false, int9);
-    };
+    IF_SETHIDE(false, int9);
     if ((IF_GETWIDTH(int1) < 125)) {
         IF_SETHIDE(true, int13);
         if ((int14 != comp(-1, 65535))) {
@@ -77,7 +69,7 @@ function script2963(int0: number, int1: number, int2: number): void {
     var int24 = 0;
     var int25 = 0;
     var int26 = FRIEND_COUNT();
-    var int27 = (5 + (int18 * int26));
+    var int27 = (0 + (int18 * int26));
     while ((int24 < int26)) {
         if ((CC_FIND(int4, int24) == 1)) {
             [string0, string1] = FRIEND_GETNAME(int24);
@@ -113,5 +105,6 @@ function script2963(int0: number, int1: number, int2: number): void {
     };
     script3516(int27, script2968(int0), script3098(int0));
     script3516(int27, script12021(int1), script12022(int1));
+    script125(int0, -1);
     return;
 }

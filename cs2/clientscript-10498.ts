@@ -32,7 +32,7 @@ function script10498(int0: number, int1: number, int2: number, int3: number, int
     var string0 = "";
     if (((int3 == 28647) || (int3 == 28653))) {
         int8 = 0;
-        while ((int8 < 3)) {
+        while ((int8 < 2)) {
             switch (int8) {
                 case 0: {
                     int13 = 24188;
@@ -40,10 +40,6 @@ function script10498(int0: number, int1: number, int2: number, int3: number, int
                 }
                 case 1: {
                     int13 = 25028;
-                    break;
-                }
-                case 2: {
-                    int13 = 24189;
                     break;
                 }
             };

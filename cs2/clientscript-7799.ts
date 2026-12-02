@@ -35,7 +35,7 @@ function script7799(int0: number, int1: number): number {
             return 92864513;
         }
         case 2228240: {
-            return 92864525;
+            return 92864526;
         }
         case 2228226: {
             return 92864512;

@@ -1,11 +1,11 @@
 //
 function script21139(): void {
     stack(-1);
-    unk11541();
+    unk11777();
     if (BRANCH_EQUALS(1)) {
         return;
     };
-    unk11976();
+    unk12179();
     script21164();
     if (BRANCH_NOT(8)) {
         return;
@@ -14,7 +14,7 @@ function script21139(): void {
         return;
     };
     stack(varclient_8509);
-    unk11541();
+    unk11777();
     if (BRANCH_EQUALS(1)) {
         return;
     };

@@ -1,9 +1,21 @@
 //
 function script19646(): void {
-    IF_SETHIDE(false, comp(641, 30));  // xmas2019_advent:preview_layer
-    IF_TRIGGEROP(comp(641, 12), -1, 2);  // xmas2019_advent:progress_preview_fake_op
-    script19649(1, 1);
-    script19648(1);
-    script16663(7010, 60003, 1);
+    if ((int0 == -1)) {
+        stack(-1);
+        return;
+    };
+    stack(1613968);
+    stack(int0);
+    DB_FIND(0);
+    var int1 = dbrow_findnext();
+    while ((int1 != -1)) {
+        stack(int1);
+        script6769();
+        if (BRANCH_EQUALS(1)) {
+            stack(int1);
+            return;
+        };
+    };
+    stack(-1);
     return;
 }

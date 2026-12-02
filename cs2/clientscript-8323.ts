@@ -13,6 +13,10 @@ function script8323(int0: number, int1: number): void {
             script8290(1);
             break;
         }
+        case 53986: {
+            script8290(1);
+            break;
+        }
         case 21136: {
             script8746();
             return;

@@ -27,6 +27,15 @@ function script9534(int0: number): number {
             return SETBIT(int1, 0);
         }
         case 10: {
+            return SETBIT(int1, 0);
+        }
+        case 11: {
+            return SETBIT(int1, 0);
+        }
+        case 12: {
+            return SETBIT(int1, 0);
+        }
+        case 13: {
             break;
         }
         default: {

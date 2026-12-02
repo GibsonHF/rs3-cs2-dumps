@@ -6,7 +6,7 @@ function script15785(int0: number, int1: number, int2: number): void {
         return;
     };
     IF_SETHIDE(false, int1);
-    var string0 = "eg Talk to target";
+    var string0 = "e.g. Talk to target";
     switch (int2) {
         case 1: {
             script15382(int0, "<col=FFCB05>Pinch</col> to zoom camera", "<col=FFCB05>Use Scroll-wheel</col> to zoom camera");
@@ -39,7 +39,7 @@ function script15785(int0: number, int1: number, int2: number): void {
             break;
         }
         case 7: {
-            script15382(int0, "<col=FFCB05>Touch and Hold</col> target for action menu<br>eg Examine target", "<col=FFCB05>Right-click</col> target for action menu<br>eg Examine target");
+            script15382(int0, "<col=FFCB05>Touch and Hold</col> target for action menu<br>e.g. Examine target", "<col=FFCB05>Right-click</col> target for action menu<br>e.g. Examine target");
             script15383(int0, 11994, 12997);
             break;
         }

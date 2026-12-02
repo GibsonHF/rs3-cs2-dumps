@@ -1,14 +1,14 @@
 //
 function script9316(): void {
-    if ((IF_HASSUBMODAL(comp(1477, 706), 1387) == 1)) {  // toplevel_v2:bank_window_background
+    if ((IF_HASSUBMODAL(comp(1477, 728), 1387) == 1)) {  // toplevel_v2:parent_window_help_button
         script595(0);
         return;
     };
-    if ((IF_HASSUBMODAL(comp(1477, 706), 1621) == 1)) {  // toplevel_v2:bank_window_background
+    if ((IF_HASSUBMODAL(comp(1477, 728), 1621) == 1)) {  // toplevel_v2:parent_window_help_button
         script15069(0);
         return;
     };
-    if ((IF_HASSUBMODAL(comp(1477, 706), 1313) == 1)) {  // toplevel_v2:bank_window_background
+    if ((IF_HASSUBMODAL(comp(1477, 728), 1313) == 1)) {  // toplevel_v2:parent_window_help_button
         script19511();
         return;
     };

@@ -27,11 +27,13 @@ function script8824(int0: number, int1: number, int2: number): number {
             break;
         }
         case 2: {
-            int5 = 0;
-            while ((int5 <= 8)) {
-                [int3, int4] = script8825(int0, int5);
-                if (((int3 == int1) && (int4 == int2))) {
-                    return int5;
+            int5 = 1;
+            while ((int5 <= 22)) {
+                if (((((((((int5 == 3) || (int5 == 22)) || (int5 == 17)) || (int5 == 21)) || (int5 == 1)) || (int5 == 7)) || (int5 == 13)) || (int5 == 12))) {
+                    [int3, int4] = script8825(int0, int5);
+                    if (((int3 == int1) && (int4 == int2))) {
+                        return int5;
+                    };
                 };
                 int5 = (int5 + 1);
             };
@@ -39,7 +41,7 @@ function script8824(int0: number, int1: number, int2: number): number {
         }
         case 21: {
             int5 = 0;
-            while ((int5 <= 47)) {
+            while ((int5 <= 49)) {
                 [int3, int4] = script8825(int0, int5);
                 if (((int3 == int1) && (int4 == int2))) {
                     return int5;
@@ -66,7 +68,7 @@ function script8824(int0: number, int1: number, int2: number): number {
                 int5 = (int5 + 1);
             };
             int5 = 81;
-            while ((int5 <= 101)) {
+            while ((int5 <= 102)) {
                 [int3, int4] = script8825(int0, int5);
                 if (((int3 == int1) && (int4 == int2))) {
                     return int5;

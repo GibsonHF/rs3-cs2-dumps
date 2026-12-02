@@ -1,8 +1,12 @@
 //
 function script11797(int0: number, int1: number): [number, number, number] {
+    if ((int0 == 1000000)) {
+        script1935(int1);
+        return;
+    };
     switch (int0) {
         case 0: {
-            return [-1, -1, -1 as obj];
+            return [-1, -1, -1];
         }
         case 1: {
             switch (int1) {
@@ -898,5 +902,5 @@ function script11797(int0: number, int1: number): [number, number, number] {
             break;
         }
     };
-    return [-1, -1, -1 as obj];
+    return [-1, -1, -1];
 }

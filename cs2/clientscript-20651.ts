@@ -12,6 +12,9 @@ function script20651(int0: number): string {
         case 11: {
             return "<sprite=34366> Halloween <sprite=34366>";
         }
+        case 12: {
+            return "<sprite=25904> Christmas <sprite=25904>";
+        }
     };
     var int3 = DB_GETFIELDCOUNT(17540 as dbrow, 1421312);
     var int4 = -1;

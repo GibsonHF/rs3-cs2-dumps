@@ -131,7 +131,12 @@ function script6995(int0: number, int1: number, int2: number, int3: number, int4
             CC_SETPOSITION(0, 0, 1, 1);
             CC_SETTARGETVERB("");
             CC_SETONDRAG(callback(script7969, -2147483645, -2147483643));
-            CC_SETONDRAGCOMPLETE(callback(script7001, -2147483645, -2147483643, -2147483642));
+            stack(21794);
+            stack(-2147483645);
+            stack(-2147483643);
+            stack(-2147483642);
+            stack(-2147483641);
+            CC_SETONDRAGCOMPLETE("iiii");
             if ((int40 == 0)) {
                 CC_SETDRAGDEADZONE(10);
                 CC_SETDRAGDEADTIME(10);
@@ -180,7 +185,12 @@ function script6995(int0: number, int1: number, int2: number, int3: number, int4
             CC_SETPOSITION(3, 0, 1, 1);
             CC_SETHIDE(false);
             CC_SETONDRAG(callback(script7969, -2147483645, -2147483643));
-            CC_SETONDRAGCOMPLETE(callback(script7001, -2147483645, -2147483643, -2147483642));
+            stack(21794);
+            stack(-2147483645);
+            stack(-2147483643);
+            stack(-2147483642);
+            stack(-2147483641);
+            CC_SETONDRAGCOMPLETE("iiii");
             IF_SETONVARTRANSMIT(callback(), int31);
             IF_SETTRANS(255, int31);
             IF_SETONTIMER(callback(), int31);
@@ -226,7 +236,7 @@ function script6995(int0: number, int1: number, int2: number, int3: number, int4
                         string0 = struct_getparam(int20, 2794);
                         int9 = 30;
                         int10 = 30;
-                        IF_SETONVARTRANSMIT(callback(script7028, int29, int34, int20, 0, 1028, 3272, 3273, 3275, 5859, 12219, 6), int34);
+                        IF_SETONVARTRANSMIT(callback(script7028, int29, int34, int20, 0, 1028, 3272, 3273, 3275, 5859, 12219, 7053, 1769, 8), int34);
                         script7029(int29, int34, int20, 1);
                         break;
                     }
@@ -703,8 +713,21 @@ function script6995(int0: number, int1: number, int2: number, int3: number, int4
                     CC_SETONMOUSEREPEAT(callback());
                     CC_SETONMOUSELEAVE(callback());
                 };
-                CC_SETONDRAG(callback(script7969, -2147483645, -2147483643));
-                CC_SETONDRAGCOMPLETE(callback(script7001, -2147483645, -2147483643, -2147483642));
+                stack(script11798(int0));
+                stack(int1);
+                script1933();
+                if (BRANCH_EQUALS(1)) {
+                    CC_SETONDRAG(callback());
+                    CC_SETONDRAGCOMPLETE(callback());
+                } else {
+                    CC_SETONDRAG(callback(script7969, -2147483645, -2147483643));
+                    stack(21794);
+                    stack(-2147483645);
+                    stack(-2147483643);
+                    stack(-2147483642);
+                    stack(-2147483641);
+                    CC_SETONDRAGCOMPLETE("iiii");
+                };
             };
         };
         if (((int2 == 0) && (int24 == 1))) {
@@ -724,6 +747,67 @@ function script6995(int0: number, int1: number, int2: number, int3: number, int4
             CC_SETNOCLICKTHROUGH(true);
         };
         switch (int6) {
+            case 1000000: {
+                switch (int39) {
+                    case 1: {
+                        CC_SETONVARTRANSMIT(callback(script6994, int0, int1, 13850, 13851, 13849, 13846, 4));
+                        break;
+                    }
+                    case 2: {
+                        CC_SETONVARTRANSMIT(callback(script6994, int0, int1, 13852, 13853, 13849, 13846, 4));
+                        break;
+                    }
+                    case 3: {
+                        CC_SETONVARTRANSMIT(callback(script6994, int0, int1, 13854, 13855, 13849, 13846, 4));
+                        break;
+                    }
+                    case 4: {
+                        CC_SETONVARTRANSMIT(callback(script6994, int0, int1, 13856, 13857, 13849, 13846, 4));
+                        break;
+                    }
+                    case 5: {
+                        CC_SETONVARTRANSMIT(callback(script6994, int0, int1, 13858, 13859, 13849, 13846, 4));
+                        break;
+                    }
+                    case 6: {
+                        CC_SETONVARTRANSMIT(callback(script6994, int0, int1, 13860, 13861, 13849, 13846, 4));
+                        break;
+                    }
+                    case 7: {
+                        CC_SETONVARTRANSMIT(callback(script6994, int0, int1, 13862, 13863, 13849, 13846, 4));
+                        break;
+                    }
+                    case 8: {
+                        CC_SETONVARTRANSMIT(callback(script6994, int0, int1, 13864, 13865, 13849, 13846, 4));
+                        break;
+                    }
+                    case 9: {
+                        CC_SETONVARTRANSMIT(callback(script6994, int0, int1, 13866, 13867, 13849, 13846, 4));
+                        break;
+                    }
+                    case 10: {
+                        CC_SETONVARTRANSMIT(callback(script6994, int0, int1, 13868, 13869, 13849, 13846, 4));
+                        break;
+                    }
+                    case 11: {
+                        CC_SETONVARTRANSMIT(callback(script6994, int0, int1, 13870, 13871, 13849, 13846, 4));
+                        break;
+                    }
+                    case 12: {
+                        CC_SETONVARTRANSMIT(callback(script6994, int0, int1, 13872, 13873, 13849, 13846, 4));
+                        break;
+                    }
+                    case 13: {
+                        CC_SETONVARTRANSMIT(callback(script6994, int0, int1, 13874, 13875, 13849, 13846, 4));
+                        break;
+                    }
+                    case 14: {
+                        CC_SETONVARTRANSMIT(callback(script6994, int0, int1, 13876, 13877, 13849, 13846, 4));
+                        break;
+                    }
+                };
+                break;
+            }
             case 0: {
                 break;
             }

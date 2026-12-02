@@ -6382,6 +6382,9 @@ function script6488(int0: number): number {
         case 6218: {
             return varbitplayer_51131;
         }
+        case 2881: {
+            return varbitplayer_62668;
+        }
         case 3449: {
             if ((((varbitplayer_51260 == 1) && (varbitplayer_51261 == 1)) && (varbitplayer_51262 == 1))) {
                 return 1;

@@ -48,7 +48,7 @@ function script6349(int0: number, int1: number, int2: number): [number, number] 
                 case 155: {
                     [int3, int4] = script8064(4);
                     if ((int3 == comp(-1, 65535))) {
-                        int0 = comp(1458, 40);  // toplevel_v2_prayer:prayer_buttons
+                        int0 = comp(1458, 41);  // toplevel_v2_prayer:customise
                     } else if ((int3 == struct_getparam(script10405(4), 3514))) {
                         int0 = comp(1457, 16);  // toplevel_v2_parent_suboverlay_prayer:prayer_buttons
                     } else {
@@ -126,11 +126,11 @@ function script6349(int0: number, int1: number, int2: number): [number, number] 
                     break;
                 }
                 case 195: {
-                    [int0, int1] = script8065(3, 1);
+                    [int0, int1] = script8065(14, 1);
                     break;
                 }
                 case 176: {
-                    [int0, int1] = script8065(3, 2);
+                    [int0, int1] = script8065(17, 1);
                     break;
                 }
                 case 177: {
@@ -294,7 +294,7 @@ function script6349(int0: number, int1: number, int2: number): [number, number] 
                     break;
                 }
                 case 193: {
-                    [int0, int1] = script8065(0, 2);
+                    [int0, int1] = script8065(15, 1);
                     break;
                 }
                 case 194: {
@@ -514,7 +514,7 @@ function script6349(int0: number, int1: number, int2: number): [number, number] 
             case 155: {
                 [int3, int4] = script8064(4);
                 if ((int3 == comp(-1, 65535))) {
-                    int0 = comp(1458, 40);  // toplevel_v2_prayer:prayer_buttons
+                    int0 = comp(1458, 41);  // toplevel_v2_prayer:customise
                 } else if ((int3 == struct_getparam(script10405(4), 3514))) {
                     int0 = comp(1457, 16);  // toplevel_v2_parent_suboverlay_prayer:prayer_buttons
                 } else {
@@ -592,11 +592,11 @@ function script6349(int0: number, int1: number, int2: number): [number, number] 
                 break;
             }
             case 195: {
-                [int0, int1] = script8065(3, 1);
+                [int0, int1] = script8065(14, 1);
                 break;
             }
             case 176: {
-                [int0, int1] = script8065(3, 2);
+                [int0, int1] = script8065(17, 1);
                 break;
             }
             case 177: {
@@ -760,7 +760,7 @@ function script6349(int0: number, int1: number, int2: number): [number, number] 
                 break;
             }
             case 193: {
-                [int0, int1] = script8065(0, 2);
+                [int0, int1] = script8065(15, 1);
                 break;
             }
             case 194: {

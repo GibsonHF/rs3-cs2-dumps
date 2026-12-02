@@ -3,7 +3,7 @@ function script12908(): void {
     if ((IF_GETTOP() != 1477)) {
         return;
     };
-    if ((IF_HASSUB(comp(1477, 757)) == 1)) {  // toplevel_v2:npc_chat_holder
+    if ((IF_HASSUB(comp(1477, 790)) == 1)) {  // toplevel_v2:com_791
         script20393(1, 7);
     } else {
         script20393(0, 7);

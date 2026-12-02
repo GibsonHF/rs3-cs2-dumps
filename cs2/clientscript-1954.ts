@@ -1,6 +1,9 @@
 //
 function script1954(int0: number): void {
-    script11147(17498189, 17498187);
-    script2001(int0);
+    if ((varclient_8608 == false)) {
+        varclient_6892 = 4;
+    } else {
+        varclient_6892 = 0;
+    };
     return;
 }

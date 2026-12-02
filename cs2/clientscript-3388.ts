@@ -11,7 +11,7 @@ function script3388(int0: number, int1: number): void {
             break;
         }
         default: {
-            int2 = comp(744, 203);  // loginscreen:windowmode_confirm_border
+            int2 = comp(744, 204);  // loginscreen:settings_layer
             break;
         }
     };

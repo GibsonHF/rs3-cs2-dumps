@@ -187,7 +187,7 @@ function script7087(int0: number): [number, string] {
             if ((varbitplayer_46463 >= 100)) {
                 int2 = 1;
             };
-            [int1, string0] = script13291(int1, string0, int2, "Complete the Archaeology tutorial by speaking to Acting Guildmaster Reiniger at the Varrock dig site.");
+            [int1, string0] = script13291(int1, string0, int2, "Complete Archaeology 101 by speaking to Acting Guildmaster Reiniger at the Archaeology Guild.");
             break;
         }
         case 481: {

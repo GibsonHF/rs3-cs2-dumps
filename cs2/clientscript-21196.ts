@@ -1,7 +1,7 @@
 //
 function script21196(): void {
     stack(int0);
-    unk11540();
+    unk11966();
     if ((TESTBIT(0) == 0)) {
         return;
     };

@@ -1,5 +1,9 @@
 //
 function script9880(int0: number, int1: number): void {
+    if (((int0 == comp(1503, 64)) || (int0 == comp(1503, 68)))) {
+        stack(script2244());
+        return;
+    };
     var int2 = INV_GETOBJ(94 as inv, 3);
     var int3 = 1;
     var int4 = 0;

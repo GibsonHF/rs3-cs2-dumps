@@ -3829,14 +3829,6 @@
   },
   {
     "domain": "PLAYER",
-    "id": "976 [combatv2_cooldown_constitution_regenerate_start]"
-  },
-  {
-    "domain": "PLAYER",
-    "id": "977 [combatv2_cooldown_constitution_regenerate_end]"
-  },
-  {
-    "domain": "PLAYER",
     "id": "978 [combatv2_cooldown_ranged_piercing_shot_start]"
   },
   {
@@ -36061,10 +36053,6 @@
   },
   {
     "domain": "PLAYER",
-    "id": "9167 [diango_interface_mode]"
-  },
-  {
-    "domain": "PLAYER",
     "id": "9168 [uitutorial_guidance1]"
   },
   {
@@ -39278,10 +39266,6 @@
   {
     "domain": "PLAYER",
     "id": "9996 [egwd_time_warp_cooldown_constitution_sacrifice_progress]"
-  },
-  {
-    "domain": "PLAYER",
-    "id": "9997 [egwd_time_warp_cooldown_constitution_transfigure_progress]"
   },
   {
     "domain": "PLAYER",
@@ -53952,6 +53936,450 @@
     "id": "13768 [combatv2_ability_weapon_cooldown_sanguine_volley_end]"
   },
   {
+    "domain": "PLAYER",
+    "id": "13769 [combatv2_batch_heal_hitmark]"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13770 [farming_varp_29]"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13771 [abyssal_pouches3]"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13772 [bslay_monster_kills29]"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13773 [bslay_monster_prestige15]"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13774 [bslay_boss_kills45]"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13775"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13776"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13777"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13778"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13779"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13780"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13781"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13782"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13783"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13784"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13785"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13786"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13787"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13788"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13789"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13790"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13791"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13792"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13793"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13794"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13795"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13796"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13797"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13798"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13799"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13800"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13801"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13802"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13803"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13804"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13805"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13806"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13807"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13808"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13809"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13810"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13811"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13812"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13813"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13814"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13815"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13816"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13817"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13818"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13819"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13820"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13821"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13822"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13823"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13824"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13825"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13826"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13827"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13828"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13829"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13830"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13831"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13832"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13833"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13834"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13835"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13836"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13837"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13838"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13839"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13840"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13841"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13842"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13843"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13844"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13845"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13846"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13847"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13848"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13849"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13850"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13851"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13852"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13853"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13854"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13855"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13856"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13857"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13858"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13859"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13860"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13861"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13862"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13863"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13864"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13865"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13866"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13867"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13868"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13869"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13870"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13871"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13872"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13873"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13874"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13875"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13876"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13877"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13878"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13879"
+  },
+  {
     "domain": "NPC",
     "id": "0"
   },
@@ -54946,6 +55374,10 @@
   {
     "domain": "NPC",
     "id": "248"
+  },
+  {
+    "domain": "NPC",
+    "id": "249"
   },
   {
     "domain": "NPC",
@@ -65954,14 +66386,6 @@
   {
     "domain": "CLIENT",
     "id": "2164 [combatv2_cooldown_defence_heroism_end_client]"
-  },
-  {
-    "domain": "CLIENT",
-    "id": "2165 [combatv2_cooldown_constitution_regenerate_start_client]"
-  },
-  {
-    "domain": "CLIENT",
-    "id": "2166 [combatv2_cooldown_constitution_regenerate_end_client]"
   },
   {
     "domain": "CLIENT",
@@ -89134,6 +89558,226 @@
   {
     "domain": "CLIENT",
     "id": "8554 [combatv2_buff_necromancy_invoke_arisen_flesh_end_client]"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8555"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8556"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8557"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8558"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8559"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8560"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8561"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8562"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8563"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8564"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8565"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8566"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8567"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8568"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8569"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8570"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8571"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8572"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8573"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8574"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8575"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8576"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8577"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8578"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8579"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8580"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8581"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8582"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8583"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8584"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8585"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8586"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8587"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8588"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8589"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8590"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8591"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8592"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8593"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8594"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8595"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8596"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8597"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8598"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8599"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8600"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8601"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8602"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8603"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8604"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8605"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8606"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8607"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8608"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8609"
   },
   {
     "domain": "WORLD",

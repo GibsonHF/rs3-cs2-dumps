@@ -24,19 +24,19 @@ function script19431(int0: number, int1: number, int2: number, int3: number): nu
                 stack(int3);
                 DB_FIND(0);
                 if ((script19337(dbrow_findnext()) == 1)) {
-                    IF_SETTEXT("Claimed", comp(1302, 82));  // group_ironman_parent:button_reward_claim
-                    IF_SETENABLED(false, comp(1302, 82));  // group_ironman_parent:button_reward_claim
+                    IF_SETTEXT("Claimed", comp(1640, 30));
+                    IF_SETENABLED(false, comp(1640, 30));
                 } else {
-                    IF_SETTEXT("Claim Reward", comp(1302, 82));  // group_ironman_parent:button_reward_claim
-                    IF_SETENABLED(true, comp(1302, 82));  // group_ironman_parent:button_reward_claim
+                    IF_SETTEXT("Claim Reward", comp(1640, 30));
+                    IF_SETENABLED(true, comp(1640, 30));
                 };
             } else {
-                IF_SETTEXT("Locked", comp(1302, 82));  // group_ironman_parent:button_reward_claim
-                IF_SETENABLED(false, comp(1302, 82));  // group_ironman_parent:button_reward_claim
+                IF_SETTEXT("Locked", comp(1640, 30));
+                IF_SETENABLED(false, comp(1640, 30));
             };
         } else {
-            IF_SETTEXT("Locked", comp(1302, 82));  // group_ironman_parent:button_reward_claim
-            IF_SETENABLED(false, comp(1302, 82));  // group_ironman_parent:button_reward_claim
+            IF_SETTEXT("Locked", comp(1640, 30));
+            IF_SETENABLED(false, comp(1640, 30));
         };
     };
     stack(int0);
@@ -73,9 +73,9 @@ function script19431(int0: number, int1: number, int2: number, int3: number): nu
     CC_SETOPCURSOR(1, 210);
     CC_SETONMOUSEOVER(callback(script19434, -2147483645, int1, int4, int6, int7));
     CC_SETONMOUSELEAVE(callback(script19435, -2147483645, int1, int4, int6, int7));
-    CC_SETONSCROLLWHEEL(callback(script36, 85327978, 85327977, -2147483646));
+    CC_SETONSCROLLWHEEL(callback(script36, 107479052, 107479051, -2147483646));
     script19632(20, 10, 8, 12);
-    unk11119(callback(script3791, 85327978, 85327977, -2147483646, -1));
+    unk11119(callback(script3791, 107479052, 107479051, -2147483646, -1));
     stack(int1);
     stack(int4);
     int4 = (int4 + 1);

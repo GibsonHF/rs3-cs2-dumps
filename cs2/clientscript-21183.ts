@@ -1,7 +1,7 @@
 //
 function script21183(): void {
     stack(-1);
-    unk11541();
+    unk11777();
     if (BRANCH_EQUALS(1)) {
         IF_SETHIDE(true, comp(1586, 29));
         IF_SETHIDE(false, comp(1586, 5));  // plugin_hub_parent_manage:sort
@@ -39,37 +39,37 @@ function script21183(): void {
     };
     var string0 = enum_getvalue(0, 36, 13833, varclient_8499);
     var string1 = "";
-    unk12245();
+    unk11552();
     switch (int3) {
         case 2: {
             stack(3);
-            unk12149();
+            unk11749();
             break;
         }
         case 1: {
             stack(2);
-            unk12149();
+            unk11749();
             break;
         }
         default: {
             stack(1);
-            unk12149();
+            unk11749();
             break;
         }
     };
     stack(varclient_8501);
     stack(50);
-    unk12093();
+    unk11445();
     stack(2);
-    unk11516();
+    unk11686();
     if ((STRING_LENGTH(varclient_8500) >= 2)) {
         string1 = `*${varclient_8500}*`;
         stack(0);
         stack(0);
         stack(string1);
-        unk12222();
+        unk11611();
     };
-    unk11984();
+    unk11526();
     if (BRANCH_EQUALS(1)) {
         varclient_8502 = CLIENTCLOCK();
         stack(21184);
@@ -80,7 +80,7 @@ function script21183(): void {
         stack(-2147483646);
         stack("iiiii");
         stack(103940098);
-        unk11872();
+        unk11443();
         stack(21185);
         stack(int0);
         stack(int1);

@@ -2,9 +2,9 @@
 function script1055(int0: number): void {
     if ((CLIENTCLOCK() > int0)) {
         if ((varclient_3698 == 1)) {
-            IF_SETONTIMER(callback(script8298), comp(1477, 935));
+            IF_SETONTIMER(callback(script8298), comp(1477, 968));
         } else {
-            IF_SETONTIMER(callback(), comp(1477, 935));
+            IF_SETONTIMER(callback(), comp(1477, 968));
         };
     };
     return;

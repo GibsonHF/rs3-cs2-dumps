@@ -8,10 +8,10 @@ function script2599(): void {
             int0 = script7108(varplayer_8333);
         };
         if (((int0 > 0) && (varplayer_8336 > 0))) {
-            script10085(2424866, 2424867, 40049, 1, int0, varplayer_8336);
+            script10085(2425003, 2425004, 40049, 1, int0, varplayer_8336);
             return;
         };
     };
-    script10087(2424866, 2424867, 40049, 0, 1, 0, 1);
+    script10087(2425003, 2425004, 40049, 0, 1, 0, 1);
     return;
 }

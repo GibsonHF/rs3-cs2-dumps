@@ -5,6 +5,6 @@ function script11346(int0: number): void {
         return;
     };
     IF_SETHIDE(false, int0);
-    script41(98500657);
+    script41(98500637);
     return;
 }

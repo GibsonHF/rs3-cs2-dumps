@@ -8,7 +8,7 @@ function script17663(int0: number): string {
         if ((WORLDMAP_GETDISPLAYCOORD(item_getparam(int0, 9001)) == 2)) {
             string0 = `${string0}- <col=00ff00>Charged (${string1})</col> - Passive active.<br>`;
         } else {
-            string0 = `${string0}- <col=ffffff>Charging (${string1})</col> - Passive will be active after item has been equipped for <col=ffffff>${string1}</col><br>`;
+            string0 = `${string0}- <col=ffffff>Charging (${string1})</col> - Passive will be active after the item has been equipped for <col=ffffff>${string1}</col><br>`;
         };
     };
     switch (int1) {

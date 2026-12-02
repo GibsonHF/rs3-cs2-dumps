@@ -5,7 +5,7 @@ function script20236(): void {
         IF_SETTEXT("", comp(1406, 9));  // league_onboarding_wiki:interface_sharing_title
         IF_SETTEXT("", comp(1406, 10));  // league_onboarding_wiki:interface_sharing_text
     } else {
-        IF_SETTEXT("Prefer your own layout? Press Escape, select Edit Layout Mode, then enter your display name in Interface Sharing to load your RuneScape interface.", comp(1406, 10));  // league_onboarding_wiki:interface_sharing_text
+        IF_SETTEXT("Prefer your own layout? Press Escape, select Edit Interface Layout, then enter your display name in Interface Sharing to load your RuneScape interface.", comp(1406, 10));  // league_onboarding_wiki:interface_sharing_text
     };
     IF_SETTEXT("You can change this setting at any time.", comp(1406, 8));  // league_onboarding_wiki:wiki_smallprint
     if ((varbitplayer_58366 == 1)) {

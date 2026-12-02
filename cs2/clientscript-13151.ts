@@ -44,8 +44,16 @@ function script13151(): void {
         CC_CREATE(comp(1843, 184), 5, int0);  // mtxmgt_store:command_layer
     };
     varclient_1968 = 0;
-    script13163();
-    script13182();
+    if ((varbitclient_35134 == 1)) {
+        script13163();
+        script13182();
+    } else {
+        script21784();
+        if (BRANCH_EQUALS(1)) {
+            script13163();
+            script13182();
+        };
+    };
     if ((IF_FIND(comp(1843, 251)) == 1)) {  // mtxmgt_store:ragdolls_layer
         cc_setparam(5945, -1);
         CC_SETONTIMER(callback(script13183));
@@ -68,6 +76,10 @@ function script13151(): void {
     if (((script13169(-1, int1) == 0) && (IF_FIND(comp(1843, 0)) == 1))) {  // mtxmgt_store:main_layer
         cc_setparam(5945, CLIENTCLOCK());
         CC_SETONTIMER(callback(script13152, int1));
+    };
+    if ((varbitclient_35134 == 0)) {
+        stack(21785);
+        IF_SETONTIMER("", 120783111);
     };
     return;
 }

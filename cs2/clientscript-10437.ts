@@ -1,17 +1,17 @@
 //
 function script10437(int0: number, int1: number): void {
-    var int2 = comp(1477, 909);  // toplevel_v2:dropdown_build
+    var int2 = comp(1477, 942);
     switch (IF_GETTOP()) {
         case 906: {
             int2 = comp(906, 163);  // lobbyscreen:dropdown_highlight
             break;
         }
         case 744: {
-            int2 = comp(744, 367);  // loginscreen:32bit_warning_text
+            int2 = comp(744, 368);  // loginscreen:32bit_warning_okay
             break;
         }
         default: {
-            int2 = comp(1477, 909);  // toplevel_v2:dropdown_build
+            int2 = comp(1477, 942);
             break;
         }
     };

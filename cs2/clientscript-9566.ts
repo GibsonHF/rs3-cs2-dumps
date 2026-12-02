@@ -23,7 +23,7 @@ function script9566(int0: number, int1: number, int2: number, int3: number, int4
         CC_DELETEALL(comp(1486, 14));  // text_tooltip:tooltip_dynamic_text
         IF_SETHIDE(true, comp(1486, 15));  // text_tooltip:tooltip_text
         IF_SETTEXT("null", comp(1486, 15));  // text_tooltip:tooltip_text
-        IF_SETHIDE(true, comp(1477, 926));
+        IF_SETHIDE(true, comp(1477, 959));
         if ((int1 != -1)) {
             IF_SETPARAM_INT(4145, int1, int18);
             IF_SETHIDE(false, comp(1486, 14));  // text_tooltip:tooltip_dynamic_text
@@ -48,6 +48,14 @@ function script9566(int0: number, int1: number, int2: number, int3: number, int4
                     }
                     case 21: {
                         script7345();
+                        break;
+                    }
+                    case 22: {
+                        script21779();
+                        break;
+                    }
+                    case 23: {
+                        script21772();
                         break;
                     }
                     case 16: {
@@ -192,7 +200,7 @@ function script9566(int0: number, int1: number, int2: number, int3: number, int4
         int25 = MIN(MAX(int25, int20), (int22 - int12));
     };
     IF_SETPOSITION(int25, (int24 - script20394(10)), 0, 0, comp(1486, 1));  // text_tooltip:tooltip_layer
-    if ((((int19 == 1) && (IF_FIND(comp(1486, 1)) == 1)) && (IF_FIND[1](comp(1477, 926)) == 1))) {  // text_tooltip:tooltip_layer
+    if ((((int19 == 1) && (IF_FIND(comp(1486, 1)) == 1)) && (IF_FIND[1](comp(1477, 959)) == 1))) {  // text_tooltip:tooltip_layer
         CC_SETPOSITION[1](((CC_GETX() + (CC_GETWIDTH() / 2)) - (CC_GETWIDTH[1]() / 2)), (((CC_GETY() + CC_GETHEIGHT()) - CC_GETHEIGHT[1]()) - 5), 0, 0);
     };
     return;

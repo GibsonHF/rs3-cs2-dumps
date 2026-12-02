@@ -10,50 +10,35 @@ function script7345(): void {
         return;
     };
     var int3 = 200;
-    var int4 = 0;
-    var int5 = 0;
-    var int6 = 0;
-    var int7 = -1;
     if ((script6431() == 1)) {
         int3 = 300;
     };
-    var int8 = DB_GETFIELDCOUNT(int2, 1466400);
-    if ((int8 <= 0)) {
+    var int4 = 0;
+    var int5 = 0;
+    var int6 = 0;
+    var int7 = 0;
+    [int4, int5, int6, int7] = script14244();
+    var int8 = (((int6 - int4) - (2 * 5)) - (2 * 2));
+    var int9 = ((((int7 - int5) - (2 * 5)) - (2 * 2)) - script20394(10));
+    stack(int0);
+    stack(int2);
+    stack(int3);
+    stack(0);
+    script21782();
+    var int10 = [];
+    if ((int10 <= 0)) {
         return;
     };
-    var int9 = dbrow_getfield(int2, 1466400, MAX((int8 - 1), 0));
-    if ((int9 == -1)) {
-        return;
+    if ((((int10 > int9) && (DB_GETFIELDCOUNT(int2, 1466400) > 1)) && ((int3 * 2) <= int8))) {
+        CC_DELETEALL(int0);
+        int3 = (int3 * 2);
+        stack(int0);
+        stack(int2);
+        stack(int3);
+        stack(1);
+        script21782();
+        int10 = [];
     };
-    var int10 = 0;
-    var string0 = "";
-    var int11 = 0;
-    [int10, string0, int11] = script16461(int9, script42(struct_getparam(int9, 2217)));
-    var string1 = dbrow_getfield(int2, 1466384, 0);
-    if ((STRING_LENGTH(string1) == 0)) {
-        string1 = struct_getparam(int9, 2210);
-    };
-    int6 = script14747(int0, 0, int6, int3, string1, int11, 0);
-    int6 = script14748(int0, 0, int6);
-    if ((STRING_LENGTH(string0) > 0)) {
-        int6 = script16462(int0, 0, int6, int3, int10, string0);
-        int6 = script14748(int0, 0, int6);
-    };
-    int7 = -1;
-    int7 = (int7 + 1);
-    while ((int7 < int8)) {
-        int9 = dbrow_getfield(int2, 1466400, int7);
-        if ((int9 != -1)) {
-            if (((int7 == 0) && (STRING_LENGTH(string1) == 0))) {
-                string1 = struct_getparam(int9, 2210);
-            };
-            stack(int0);
-            stack(int2);
-            stack(int6);
-            int4 = (int4 + 1);
-            int6 = script20707(int4, int3, int9, int8);
-        };
-    };
-    IF_SETSIZE(int3, (int6 - 2), 0, 0, int0);
+    IF_SETSIZE(int3, int10, 0, 0, int0);
     return;
 }

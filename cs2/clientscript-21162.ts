@@ -3,7 +3,7 @@ function script21162(): void {
     var int1 = 0;
     if ((varclient_8512 == -1)) {
         int1 = 1;
-        unk11976();
+        unk12179();
         script21163();
     };
     if ((varclient_8512 == 8)) {
@@ -37,7 +37,7 @@ function script21162(): void {
         stack(-2147483646);
         stack("ii");
         stack(103415810);
-        unk11383();
+        unk12018();
         stack(varclient_8512);
         script21168();
     };

@@ -8,8 +8,8 @@ function script14037(int0: number): void {
     var int6 = 33055;
     var int7 = script6431();
     if ((int7 == 1)) {
-        int1 = 17957041;
-        int2 = 17957042;
+        int1 = 17957006;
+        int2 = 17957007;
         int3 = 15009;
         int4 = 15008;
         int5 = 15007;
@@ -20,8 +20,8 @@ function script14037(int0: number): void {
             script14039(int1, int4);
             script14039(int2, int6);
             if ((int7 == 1)) {
-                script14039(17957039, 15004);
-                script14039(17957040, 15004);
+                script14039(17957004, 15004);
+                script14039(17957005, 15004);
             };
             break;
         }
@@ -29,8 +29,8 @@ function script14037(int0: number): void {
             script14039(int1, int4);
             script14039(int2, int5);
             if ((int7 == 1)) {
-                script14039(17957039, 15004);
-                script14039(17957040, 15005);
+                script14039(17957004, 15004);
+                script14039(17957005, 15005);
             };
             break;
         }
@@ -38,8 +38,8 @@ function script14037(int0: number): void {
             script14039(int1, int3);
             script14039(int2, int6);
             if ((int7 == 1)) {
-                script14039(17957039, 15005);
-                script14039(17957040, 15004);
+                script14039(17957004, 15005);
+                script14039(17957005, 15004);
             };
             break;
         }

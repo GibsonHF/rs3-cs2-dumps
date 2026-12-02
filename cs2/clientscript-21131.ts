@@ -1,6 +1,6 @@
 //
 function script21131(): void {
-    unk11717();
+    unk12054();
     if (BRANCH_GREATER_THAN(0)) {
         IF_SETHIDE(false, int0);
         return;

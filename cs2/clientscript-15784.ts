@@ -19,8 +19,25 @@ function script15784(): void {
         IF_SETHIDE(false, comp(1376, 10));  // mobile_settings_button:home_teleport
         IF_SETHIDE(false, comp(1923, 0));  // toplevel_v2_combat_bar_mobile:combat_toggle
     } else {
-        IF_SETHIDE(false, comp(1465, 11));  // toplevel_v2_minimap:world_map
-        IF_SETHIDE(false, comp(1465, 34));  // toplevel_v2_minimap:home_teleport
+        IF_SETHIDE(false, comp(1477, 420));  // toplevel_v2:chat_window_background
+        IF_SETHIDE(false, comp(1465, 21));  // toplevel_v2_minimap:home_teleport_layer
+        IF_SETHIDE(false, comp(1465, 22));  // toplevel_v2_minimap:world_map_layer
+        IF_SETHIDE(false, comp(1465, 13));  // toplevel_v2_minimap:run_layer
+        stack(varbitplayer_62462);
+        script21740();
+        if ((varbitplayer_27169 == 1)) {
+            IF_SETHIDE(false, comp(1465, 23));  // toplevel_v2_minimap:clock_layer
+            IF_SETHIDE(false, comp(1465, 27));  // toplevel_v2_minimap:telemetry
+            varplayer_9773 = -1;
+            script15373(13324);
+            script21746();
+            script8144();
+            stack(0);
+            stack(1003);
+            script21771();
+            script7013(1, 1);
+            script9946();
+        };
         script1998();
     };
     return;

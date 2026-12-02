@@ -5,7 +5,9 @@ function script8204(int0: number, int1: number): string {
     if ((int0 == 21)) {
         string0 = struct_getparam(script10405(int1), 3493);
     } else if ((int0 == 2)) {
-        if ((int1 == 6)) {
+        if ((int1 == 47)) {
+            string0 = struct_getparam(script10405(int1), 3493);
+        } else if ((int1 == 6)) {
             string0 = "RS3 Helper";
         } else {
             string0 = struct_getparam(enum_getvalue(0, 73, 7699, int1), 3493);

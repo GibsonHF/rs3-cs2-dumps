@@ -91,9 +91,24 @@ function script8825(int0: number, int1: number): [number, number] {
         }
         case 2: {
             switch (int1) {
-                case 0: {
-                    int2 = varbitclient_20173;
-                    int3 = varbitclient_27402;
+                case 3: {
+                    int2 = varbitclient_20175;
+                    int3 = varbitclient_30654;
+                    break;
+                }
+                case 22: {
+                    int2 = varbitclient_62589;
+                    int3 = varbitclient_62593;
+                    break;
+                }
+                case 17: {
+                    int2 = varbitclient_62590;
+                    int3 = varbitclient_62594;
+                    break;
+                }
+                case 21: {
+                    int2 = varbitclient_62592;
+                    int3 = varbitclient_62596;
                     break;
                 }
                 case 1: {
@@ -101,29 +116,14 @@ function script8825(int0: number, int1: number): [number, number] {
                     int3 = varbitclient_29508;
                     break;
                 }
-                case 3: {
-                    int2 = varbitclient_20175;
-                    int3 = varbitclient_30654;
-                    break;
-                }
-                case 2: {
-                    int2 = varbitclient_20176;
-                    int3 = varbitclient_30655;
-                    break;
-                }
-                case 4: {
-                    int2 = varbitclient_20177;
-                    int3 = varbitclient_30656;
-                    break;
-                }
                 case 7: {
                     int2 = varbitclient_20178;
                     int3 = varbitclient_30657;
                     break;
                 }
-                case 8: {
-                    int2 = varbitclient_26927;
-                    int3 = varbitclient_30658;
+                case 13: {
+                    int2 = varbitclient_62591;
+                    int3 = varbitclient_62595;
                     break;
                 }
                 case 12: {
@@ -322,11 +322,6 @@ function script8825(int0: number, int1: number): [number, number] {
                 case 32: {
                     int2 = varbitclient_38540;
                     int3 = varbitclient_38542;
-                    break;
-                }
-                case 41: {
-                    int2 = varbitclient_38541;
-                    int3 = varbitclient_38543;
                     break;
                 }
                 case 45: {
@@ -855,6 +850,11 @@ function script8825(int0: number, int1: number): [number, number] {
                 case 96: {
                     int2 = varbitclient_27441;
                     int3 = varbitclient_27442;
+                    break;
+                }
+                case 102: {
+                    int2 = varbitclient_62587;
+                    int3 = varbitclient_62588;
                     break;
                 }
                 default: {

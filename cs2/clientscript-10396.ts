@@ -1,6 +1,8 @@
 //
 function script10396(int0: number, int1: number): void {
-    var int2 = 21301;
+    stack(int0);
+    script21759();
+    var int2 = [];
     var int3 = script8418(int2, 0);
     if ((int3 == -1)) {
         return;
@@ -10,7 +12,7 @@ function script10396(int0: number, int1: number): void {
         return;
     };
     var int5 = struct_getparam(int2, 3506);
-    if ((int5 == comp(-1, 65535))) {
+    if ((int5 == -1)) {
         return;
     };
     var string0 = struct_getparam(int4, 3493);

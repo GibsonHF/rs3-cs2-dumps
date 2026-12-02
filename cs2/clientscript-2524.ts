@@ -1,5 +1,8 @@
 //
 function script2524(int0: number, int1: number): number {
+    if (((struct_getparam(int0, 2557) > 0) && (script8036(int0, int1) == 1))) {
+        return script2526(int0);
+    };
     switch (int0) {
         case 41497:
         case 41498:

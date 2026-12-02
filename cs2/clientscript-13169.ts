@@ -236,11 +236,8 @@ function script13169(int0: number, int1: number): number {
         case 6: {
             if ((varbitclient_35134 != 0)) {
                 varbitclient_35134 = 0;
-                script13163();
-                if ((IF_FIND(comp(1843, 261)) == 1)) {  // mtxmgt_store:ragdolls_scrollsize_layer
-                    script13172(CC_GETSCROLLWIDTH(), 1);
-                };
-                script13177();
+                stack(21785);
+                IF_SETONTIMER("", comp(1843, 263));  // mtxmgt_store:preview_bg_layer
             };
             return 1;
         }

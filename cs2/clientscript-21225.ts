@@ -13,7 +13,7 @@ function script21225(): void {
             stack(int3);
             stack(151);
             stack(-1);
-            unk11539();
+            unk11899();
             int5 = [];
             int8 = 153;
             break;
@@ -24,7 +24,7 @@ function script21225(): void {
             stack(int3);
             stack(150);
             stack(-1);
-            unk11539();
+            unk11899();
             int5 = [];
             int8 = 152;
             break;
@@ -46,7 +46,7 @@ function script21225(): void {
             stack(int3);
             stack(int8);
             stack(int6);
-            unk11539();
+            unk11899();
             int7 = [];
             stack(int0);
             stack(int1);

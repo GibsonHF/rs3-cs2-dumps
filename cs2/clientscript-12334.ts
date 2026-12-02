@@ -18,7 +18,7 @@ function script12334(int0: number): void {
     var int4 = -1;
     var int5 = 0;
     var int6 = 0;
-    [int4, int5, int5, int6, int5] = script12343(33123, script12293(1737));
+    [int4, int5, int5, int6, int5, int5, int5, int5, int5] = script12343(33123, script12293(1737));
     stack(int0);
     stack(4);
     stack(int3);
@@ -31,7 +31,7 @@ function script12334(int0: number): void {
     CC_SETSIZE(0, script7593(CC_GETTEXT(), 1000, CC_GETFONTMETRICS(), 0), 1, 0);
     CC_SETCOLOUR(script10495(0));
     int2 = (int2 + (CC_GETHEIGHT() + 8));
-    var int7 = 10872 as cs2enum;
+    var int7 = 10872;
     var int8 = ENUM_GETOUTPUTCOUNT(int7);
     var string0 = "";
     var string1 = "";

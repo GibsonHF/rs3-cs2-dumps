@@ -8,12 +8,18 @@ function script8335(int0: number, int1: number, int2: number, int3: number): voi
     if ((int5 == -1)) {
         return;
     };
-    var int6 = struct_getparam(int4, 3505);
-    if ((int6 == comp(-1, 65535))) {
+    stack(int4);
+    stack(int0);
+    script21770();
+    var int6 = [];
+    if ((int6 == -1)) {
         return;
     };
-    var int7 = struct_getparam(int4, 3511);
-    if ((int7 == comp(-1, 65535))) {
+    stack(int4);
+    stack(int0);
+    script21769();
+    var int7 = [];
+    if ((int7 == -1)) {
         return;
     };
     var int8 = int2;

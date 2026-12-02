@@ -48,24 +48,29 @@ function script15585(): void {
     };
     script15586();
     var int2 = script6428(varbitplayer_25406, 5);
+    var int3 = comp(1420, 61);  // acc_create:advanced_text
     if ((script9096() == 1)) {
         script13994(93061177, 93061178, 28557, "", int2);
         script13959(93061179, 655, int2);
         switch (varbitplayer_49039) {
             case 0: {
                 IF_SETGRAPHIC(-1 as graphic, comp(1420, 60));  // acc_create:advanced_icon_ironman
+                IF_SETTEXT("Game Mode: Standard", int3);
                 break;
             }
             case 1: {
                 IF_SETGRAPHIC(34557 as graphic, comp(1420, 60));  // acc_create:advanced_icon_ironman
+                IF_SETTEXT("Game Mode: Ironman", int3);
                 break;
             }
             case 2: {
                 IF_SETGRAPHIC(34558 as graphic, comp(1420, 60));  // acc_create:advanced_icon_ironman
+                IF_SETTEXT("Game Mode: Hardcore Ironman", int3);
                 break;
             }
             case 3: {
                 IF_SETGRAPHIC(34553 as graphic, comp(1420, 60));  // acc_create:advanced_icon_ironman
+                IF_SETTEXT("Game Mode: Group Ironman", int3);
                 break;
             }
         };

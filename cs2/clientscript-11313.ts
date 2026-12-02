@@ -1,5 +1,12 @@
 //
 function script11313(int0: number, int1: number): void {
+    var int2 = script20655();
+    var int3 = 0;
+    if ((varclient_4782 != int1)) {
+        int3 = 1;
+        varbitclient_49985 = int2;
+        varclient_6966 = int2;
+    };
     varclient_4781 = int0;
     varclient_4782 = int1;
     if ((int1 == 1)) {
@@ -24,6 +31,12 @@ function script11313(int0: number, int1: number): void {
             IF_SETHIDE(false, comp(745, 7));  // statusicons:xpx2smallbuttonlayer
         };
         script2466();
+    };
+    if ((int3 == 1)) {
+        if ((script20655() != int2)) {
+            script16003(int2);
+        };
+        script8110(1003);
     };
     return;
 }

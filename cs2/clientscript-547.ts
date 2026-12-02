@@ -1,6 +1,6 @@
 //[proc,stats_mouseover_create]
 function script547(int0: number, int1: number, int2: number, int3: number): void {
-    var int4 = 96797595;
+    var int4 = 96797628;
     var int5 = 2;
     var string0 = "";
     var string1 = "";
@@ -378,7 +378,7 @@ function script547(int0: number, int1: number, int2: number, int3: number): void
         CC_SETTEXTALIGN(0, 0, int15);
         CC_SETTEXTSHADOW(false);
         CC_SETTEXT(string7);
-        CC_SETCOLOUR(15458492);
+        CC_SETCOLOUR(14931919);
         int27 = (int27 + int35);
         if ((STRING_LENGTH(string8) > 0)) {
             CC_CREATE(int4, 4, IF_GETNEXTSUBID(int4));
@@ -389,7 +389,7 @@ function script547(int0: number, int1: number, int2: number, int3: number): void
             CC_SETTEXTALIGN(0, 0, int15);
             CC_SETTEXTSHADOW(false);
             CC_SETTEXT(string8);
-            CC_SETCOLOUR(15458492);
+            CC_SETCOLOUR(14931919);
             int27 = (int27 + int35);
         };
     };
@@ -401,7 +401,7 @@ function script547(int0: number, int1: number, int2: number, int3: number): void
     CC_SETTEXTALIGN(0, 0, 0);
     CC_SETTEXTSHADOW(false);
     CC_SETTEXT(string0);
-    CC_SETCOLOUR(15458492);
+    CC_SETCOLOUR(14931919);
     int27 = (int27 + int15);
     CC_CREATE(int4, 4, IF_GETNEXTSUBID(int4));
     CC_SETPOSITION((int22 + int34), (int23 + int27), 0, 0);
@@ -410,7 +410,7 @@ function script547(int0: number, int1: number, int2: number, int3: number): void
     CC_SETTEXTALIGN(0, 0, 0);
     CC_SETTEXTSHADOW(false);
     CC_SETTEXT("Current XP:");
-    CC_SETCOLOUR(15458492);
+    CC_SETCOLOUR(14931919);
     CC_CREATE(int4, 4, IF_GETNEXTSUBID(int4));
     int29 = (IF_GETNEXTSUBID(int4) - 1);
     CC_SETPOSITION((int22 + int34), (int23 + int27), 0, 0);
@@ -418,7 +418,7 @@ function script547(int0: number, int1: number, int2: number, int3: number): void
     CC_SETTEXTFONT(int17);
     CC_SETTEXTALIGN(2, 0, 0);
     CC_SETTEXTSHADOW(false);
-    CC_SETCOLOUR(15458492);
+    CC_SETCOLOUR(14931919);
     CC_SETTEXT(string1);
     int27 = (int27 + int15);
     var int36 = 0;
@@ -432,7 +432,7 @@ function script547(int0: number, int1: number, int2: number, int3: number): void
             CC_SETTEXTALIGN(0, 0, 0);
             CC_SETTEXTSHADOW(false);
             CC_SETTEXT("Next level:");
-            CC_SETCOLOUR(15458492);
+            CC_SETCOLOUR(14931919);
             CC_CREATE(int4, 4, IF_GETNEXTSUBID(int4));
             CC_SETPOSITION((int22 + int34), (int23 + int27), 0, 0);
             CC_SETSIZE((int20 - 2), int15, 0, 0);
@@ -440,7 +440,7 @@ function script547(int0: number, int1: number, int2: number, int3: number): void
             CC_SETTEXTALIGN(2, 0, 0);
             CC_SETTEXTSHADOW(false);
             CC_SETTEXT(string2);
-            CC_SETCOLOUR(15458492);
+            CC_SETCOLOUR(14931919);
             int27 = (int27 + int15);
             CC_CREATE(int4, 4, IF_GETNEXTSUBID(int4));
             CC_SETPOSITION((int22 + int34), (int23 + int27), 0, 0);
@@ -449,7 +449,7 @@ function script547(int0: number, int1: number, int2: number, int3: number): void
             CC_SETTEXTALIGN(0, 0, 0);
             CC_SETTEXTSHADOW(false);
             CC_SETTEXT("Remainder:");
-            CC_SETCOLOUR(15458492);
+            CC_SETCOLOUR(14931919);
             CC_CREATE(int4, 4, IF_GETNEXTSUBID(int4));
             int30 = (IF_GETNEXTSUBID(int4) - 1);
             CC_SETPOSITION((int22 + int34), (int23 + int27), 0, 0);
@@ -458,7 +458,7 @@ function script547(int0: number, int1: number, int2: number, int3: number): void
             CC_SETTEXTALIGN(2, 0, 0);
             CC_SETTEXTSHADOW(false);
             CC_SETTEXT(string3);
-            CC_SETCOLOUR(15458492);
+            CC_SETCOLOUR(14931919);
             int27 = (int27 + int15);
         } else if (((varbitplayer_19007 == 1) && (script11862(int2) < int8))) {
             CC_CREATE(int4, 4, IF_GETNEXTSUBID(int4));
@@ -468,7 +468,7 @@ function script547(int0: number, int1: number, int2: number, int3: number): void
             CC_SETTEXTALIGN(0, 0, 0);
             CC_SETTEXTSHADOW(false);
             CC_SETTEXT("Next level:");
-            CC_SETCOLOUR(15458492);
+            CC_SETCOLOUR(14931919);
             CC_CREATE(int4, 4, IF_GETNEXTSUBID(int4));
             CC_SETPOSITION((int22 + int34), (int23 + int27), 0, 0);
             CC_SETSIZE((int20 - 2), int15, 0, 0);
@@ -476,7 +476,7 @@ function script547(int0: number, int1: number, int2: number, int3: number): void
             CC_SETTEXTALIGN(2, 0, 0);
             CC_SETTEXTSHADOW(false);
             CC_SETTEXT(string2);
-            CC_SETCOLOUR(15458492);
+            CC_SETCOLOUR(14931919);
             int27 = (int27 + int15);
             CC_CREATE(int4, 4, IF_GETNEXTSUBID(int4));
             CC_SETPOSITION((int22 + int34), (int23 + int27), 0, 0);
@@ -485,7 +485,7 @@ function script547(int0: number, int1: number, int2: number, int3: number): void
             CC_SETTEXTALIGN(0, 0, 0);
             CC_SETTEXTSHADOW(false);
             CC_SETTEXT("Remainder:");
-            CC_SETCOLOUR(15458492);
+            CC_SETCOLOUR(14931919);
             CC_CREATE(int4, 4, IF_GETNEXTSUBID(int4));
             int30 = (IF_GETNEXTSUBID(int4) - 1);
             CC_SETPOSITION((int22 + int34), (int23 + int27), 0, 0);
@@ -494,7 +494,7 @@ function script547(int0: number, int1: number, int2: number, int3: number): void
             CC_SETTEXTALIGN(2, 0, 0);
             CC_SETTEXTSHADOW(false);
             CC_SETTEXT(string3);
-            CC_SETCOLOUR(15458492);
+            CC_SETCOLOUR(14931919);
             int27 = (int27 + int15);
         };
     };
@@ -506,7 +506,7 @@ function script547(int0: number, int1: number, int2: number, int3: number): void
         CC_SETTEXTALIGN(0, 0, 0);
         CC_SETTEXTSHADOW(false);
         CC_SETTEXT("Bonus XP:");
-        CC_SETCOLOUR(15458492);
+        CC_SETCOLOUR(14931919);
         CC_CREATE(int4, 4, IF_GETNEXTSUBID(int4));
         int33 = (IF_GETNEXTSUBID(int4) - 1);
         CC_SETPOSITION((int22 + int34), (int23 + int27), 0, 0);
@@ -526,7 +526,7 @@ function script547(int0: number, int1: number, int2: number, int3: number): void
         CC_SETTEXTFONT(int17);
         CC_SETTEXTALIGN(0, 0, 0);
         CC_SETTEXTSHADOW(false);
-        CC_SETCOLOUR(15458492);
+        CC_SETCOLOUR(14931919);
         if ((int12 == 1)) {
             CC_SETTEXT("Target level:");
         } else {
@@ -538,7 +538,7 @@ function script547(int0: number, int1: number, int2: number, int3: number): void
         CC_SETTEXTFONT(int17);
         CC_SETTEXTALIGN(2, 0, 0);
         CC_SETTEXTSHADOW(false);
-        CC_SETCOLOUR(15458492);
+        CC_SETCOLOUR(14931919);
         if ((int12 == 1)) {
             CC_SETTEXT(string4);
         } else {
@@ -552,14 +552,14 @@ function script547(int0: number, int1: number, int2: number, int3: number): void
         CC_SETTEXTALIGN(0, 0, 0);
         CC_SETTEXTSHADOW(false);
         CC_SETTEXT("Remainder:");
-        CC_SETCOLOUR(15458492);
+        CC_SETCOLOUR(14931919);
         CC_CREATE(int4, 4, IF_GETNEXTSUBID(int4));
         CC_SETPOSITION((int22 + int34), (int23 + int27), 0, 0);
         CC_SETSIZE((int20 - 2), int15, 0, 0);
         CC_SETTEXTFONT(int17);
         CC_SETTEXTALIGN(2, 0, 0);
         CC_SETTEXTSHADOW(false);
-        CC_SETCOLOUR(15458492);
+        CC_SETCOLOUR(14931919);
         CC_SETTEXT(string5);
         int31 = CC_GETID();
         int27 = (int27 + int15);

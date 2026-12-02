@@ -15321,9 +15321,9 @@
   },
   {
     "domain": "PLAYER",
-    "source": "896 [combatv2_target_effects]",
-    "lsb": 5,
-    "msb": 5,
+    "source": "10753 [login_returner]",
+    "lsb": 26,
+    "msb": 27,
     "wiki_sync": false,
     "id": "1915 [combatv2_target_side_panel_target_regenerate]"
   },
@@ -16489,9 +16489,9 @@
   },
   {
     "domain": "PLAYER",
-    "source": "901 [combatv2_player_effects]",
-    "lsb": 5,
-    "msb": 5,
+    "source": "11693 [wof_popup_tracker_4]",
+    "lsb": 20,
+    "msb": 20,
     "wiki_sync": false,
     "id": "2061 [combatv2_target_side_panel_player_regenerate]"
   },
@@ -29009,9 +29009,9 @@
   },
   {
     "domain": "PLAYER",
-    "source": "2937 [easter09]",
-    "lsb": 28,
-    "msb": 28,
+    "source": "11693 [wof_popup_tracker_4]",
+    "lsb": 21,
+    "msb": 21,
     "wiki_sync": false,
     "id": "3626 [combatv2_auto_regenerate]"
   },
@@ -86330,8 +86330,8 @@
   {
     "domain": "PLAYER",
     "source": "2325 [restless_ghost_control]",
-    "lsb": 2,
-    "msb": 2,
+    "lsb": 7,
+    "msb": 8,
     "wiki_sync": false,
     "id": "10791 [restless_ghost_altar_var]"
   },
@@ -118809,6 +118809,14 @@
   },
   {
     "domain": "PLAYER",
+    "source": "5413 [loot_preferences]",
+    "lsb": 25,
+    "msb": 25,
+    "wiki_sync": false,
+    "id": "14851"
+  },
+  {
+    "domain": "PLAYER",
     "source": "12135 [combat_mastery_mechanical_varp_9]",
     "lsb": 16,
     "msb": 16,
@@ -118894,6 +118902,398 @@
     "msb": 15,
     "wiki_sync": false,
     "id": "14862"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "5413 [loot_preferences]",
+    "lsb": 26,
+    "msb": 26,
+    "wiki_sync": false,
+    "id": "14863"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "5699 [toolbelt_slayer_tools]",
+    "lsb": 22,
+    "msb": 23,
+    "wiki_sync": false,
+    "id": "14864"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13750",
+    "lsb": 4,
+    "msb": 7,
+    "wiki_sync": false,
+    "id": "14865"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13750",
+    "lsb": 8,
+    "msb": 11,
+    "wiki_sync": false,
+    "id": "14866"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13750",
+    "lsb": 12,
+    "msb": 15,
+    "wiki_sync": false,
+    "id": "14867"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13750",
+    "lsb": 16,
+    "msb": 19,
+    "wiki_sync": false,
+    "id": "14868"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13750",
+    "lsb": 20,
+    "msb": 23,
+    "wiki_sync": false,
+    "id": "14869"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13750",
+    "lsb": 24,
+    "msb": 27,
+    "wiki_sync": false,
+    "id": "14870"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13750",
+    "lsb": 28,
+    "msb": 31,
+    "wiki_sync": false,
+    "id": "14871"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13841",
+    "lsb": 0,
+    "msb": 3,
+    "wiki_sync": false,
+    "id": "14872"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13841",
+    "lsb": 4,
+    "msb": 7,
+    "wiki_sync": false,
+    "id": "14873"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12431 [toplevel_v2_parent_lock_3]",
+    "lsb": 7,
+    "msb": 7,
+    "wiki_sync": false,
+    "id": "14874"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12431 [toplevel_v2_parent_lock_3]",
+    "lsb": 8,
+    "msb": 8,
+    "wiki_sync": false,
+    "id": "14875"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12431 [toplevel_v2_parent_lock_3]",
+    "lsb": 10,
+    "msb": 10,
+    "wiki_sync": false,
+    "id": "14876"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12431 [toplevel_v2_parent_lock_3]",
+    "lsb": 11,
+    "msb": 11,
+    "wiki_sync": false,
+    "id": "14877"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12431 [toplevel_v2_parent_lock_3]",
+    "lsb": 12,
+    "msb": 12,
+    "wiki_sync": false,
+    "id": "14878"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12431 [toplevel_v2_parent_lock_3]",
+    "lsb": 13,
+    "msb": 13,
+    "wiki_sync": false,
+    "id": "14879"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12431 [toplevel_v2_parent_lock_3]",
+    "lsb": 14,
+    "msb": 14,
+    "wiki_sync": false,
+    "id": "14880"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13753 [championships_points]",
+    "lsb": 5,
+    "msb": 5,
+    "wiki_sync": false,
+    "id": "14881"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "414 [hcape_int_1]",
+    "lsb": 20,
+    "msb": 20,
+    "wiki_sync": false,
+    "id": "14882"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "2493 [cookquest_var2]",
+    "lsb": 6,
+    "msb": 6,
+    "wiki_sync": false,
+    "id": "14883"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "2336 [lumbcat_2]",
+    "lsb": 12,
+    "msb": 12,
+    "wiki_sync": false,
+    "id": "14884"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13843",
+    "lsb": 0,
+    "msb": 3,
+    "wiki_sync": false,
+    "id": "14885"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "7040 [thas_teleport_hubs_var2]",
+    "lsb": 3,
+    "msb": 3,
+    "wiki_sync": false,
+    "id": "14886"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13769 [combatv2_batch_heal_hitmark]",
+    "lsb": 0,
+    "msb": 7,
+    "wiki_sync": false,
+    "id": "14887"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8555",
+    "lsb": 0,
+    "msb": 7,
+    "wiki_sync": false,
+    "id": "14888"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13769 [combatv2_batch_heal_hitmark]",
+    "lsb": 8,
+    "msb": 15,
+    "wiki_sync": false,
+    "id": "14889"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8555",
+    "lsb": 8,
+    "msb": 15,
+    "wiki_sync": false,
+    "id": "14890"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13769 [combatv2_batch_heal_hitmark]",
+    "lsb": 16,
+    "msb": 23,
+    "wiki_sync": false,
+    "id": "14891"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8555",
+    "lsb": 16,
+    "msb": 23,
+    "wiki_sync": false,
+    "id": "14892"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13769 [combatv2_batch_heal_hitmark]",
+    "lsb": 24,
+    "msb": 31,
+    "wiki_sync": false,
+    "id": "14893"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8555",
+    "lsb": 24,
+    "msb": 31,
+    "wiki_sync": false,
+    "id": "14894"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13770 [farming_varp_29]",
+    "lsb": 0,
+    "msb": 0,
+    "wiki_sync": false,
+    "id": "14895"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8556",
+    "lsb": 0,
+    "msb": 0,
+    "wiki_sync": false,
+    "id": "14896"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13770 [farming_varp_29]",
+    "lsb": 6,
+    "msb": 7,
+    "wiki_sync": false,
+    "id": "14897"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8556",
+    "lsb": 6,
+    "msb": 7,
+    "wiki_sync": false,
+    "id": "14898"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13770 [farming_varp_29]",
+    "lsb": 8,
+    "msb": 13,
+    "wiki_sync": false,
+    "id": "14899"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8556",
+    "lsb": 8,
+    "msb": 13,
+    "wiki_sync": false,
+    "id": "14900"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13770 [farming_varp_29]",
+    "lsb": 14,
+    "msb": 21,
+    "wiki_sync": false,
+    "id": "14901"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8556",
+    "lsb": 14,
+    "msb": 21,
+    "wiki_sync": false,
+    "id": "14902"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13770 [farming_varp_29]",
+    "lsb": 22,
+    "msb": 24,
+    "wiki_sync": false,
+    "id": "14903"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8556",
+    "lsb": 22,
+    "msb": 24,
+    "wiki_sync": false,
+    "id": "14904"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13777",
+    "lsb": 0,
+    "msb": 15,
+    "wiki_sync": false,
+    "id": "14905"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13771 [abyssal_pouches3]",
+    "lsb": 0,
+    "msb": 9,
+    "wiki_sync": false,
+    "id": "14906"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13771 [abyssal_pouches3]",
+    "lsb": 10,
+    "msb": 12,
+    "wiki_sync": false,
+    "id": "14907"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8557",
+    "lsb": 0,
+    "msb": 8,
+    "wiki_sync": false,
+    "id": "14908"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8557",
+    "lsb": 9,
+    "msb": 18,
+    "wiki_sync": false,
+    "id": "14909"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8557",
+    "lsb": 19,
+    "msb": 28,
+    "wiki_sync": false,
+    "id": "14910"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8557",
+    "lsb": 29,
+    "msb": 30,
+    "wiki_sync": false,
+    "id": "14911"
   },
   {
     "domain": "PLAYER",
@@ -169507,7 +169907,7 @@
     "domain": "PLAYER",
     "source": "4013 [loot_beam]",
     "lsb": 0,
-    "msb": 19,
+    "msb": 23,
     "wiki_sync": false,
     "id": "21238 [loot_beam_min]"
   },
@@ -199113,9 +199513,9 @@
   },
   {
     "domain": "PLAYER",
-    "source": "2937 [easter09]",
-    "lsb": 27,
-    "msb": 27,
+    "source": "13759 [mtx_pets_menagerie_12]",
+    "lsb": 20,
+    "msb": 20,
     "wiki_sync": false,
     "id": "24939 [combatv2_queue_regenerate]"
   },
@@ -222902,6 +223302,22 @@
     "msb": 8,
     "wiki_sync": false,
     "id": "27912"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13775",
+    "lsb": 0,
+    "msb": 0,
+    "wiki_sync": false,
+    "id": "27913 [trh56_instant_kill]"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13775",
+    "lsb": 1,
+    "msb": 1,
+    "wiki_sync": false,
+    "id": "27914 [trh56_login_check]"
   },
   {
     "domain": "PLAYER",
@@ -247854,6 +248270,94 @@
     "msb": 15,
     "wiki_sync": false,
     "id": "31033 [trh84_amulet_charges]"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13775",
+    "lsb": 2,
+    "msb": 2,
+    "wiki_sync": false,
+    "id": "31034 [trh56_instant_kill_advanced]"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13775",
+    "lsb": 3,
+    "msb": 3,
+    "wiki_sync": false,
+    "id": "31035 [trh56_loot_bones_active]"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13775",
+    "lsb": 4,
+    "msb": 4,
+    "wiki_sync": false,
+    "id": "31036 [trh56_slayer_xp_active]"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13775",
+    "lsb": 5,
+    "msb": 5,
+    "wiki_sync": false,
+    "id": "31037 [trh56_instakill_active]"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13775",
+    "lsb": 6,
+    "msb": 6,
+    "wiki_sync": false,
+    "id": "31038 [trh56_toggle_type]"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13775",
+    "lsb": 7,
+    "msb": 7,
+    "wiki_sync": false,
+    "id": "31039 [trh56_loot_bones_active_basic]"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13775",
+    "lsb": 8,
+    "msb": 8,
+    "wiki_sync": false,
+    "id": "31040 [trh56_slayer_xp_active_basic]"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13775",
+    "lsb": 9,
+    "msb": 9,
+    "wiki_sync": false,
+    "id": "31041 [trh56_instakill_active_basic]"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13775",
+    "lsb": 10,
+    "msb": 10,
+    "wiki_sync": false,
+    "id": "31042 [trh56_loot_hide_active]"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13775",
+    "lsb": 11,
+    "msb": 11,
+    "wiki_sync": false,
+    "id": "31043 [trh56_loot_hide_active_basic]"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13775",
+    "lsb": 12,
+    "msb": 12,
+    "wiki_sync": false,
+    "id": "31044 [trh56_set_vars]"
   },
   {
     "domain": "PLAYER",
@@ -279753,9 +280257,9 @@
   },
   {
     "domain": "PLAYER",
-    "source": "6799 [peng_bttf_main]",
-    "lsb": 20,
-    "msb": 20,
+    "source": "12089 [mtx_pets_perm_6]",
+    "lsb": 4,
+    "msb": 7,
     "wiki_sync": false,
     "id": "35032 [peng_bttf_logic_puzzle_elon_clue_given]"
   },
@@ -279817,9 +280321,9 @@
   },
   {
     "domain": "PLAYER",
-    "source": "6799 [peng_bttf_main]",
-    "lsb": 30,
-    "msb": 30,
+    "source": "13879",
+    "lsb": 0,
+    "msb": 14,
     "wiki_sync": false,
     "id": "35040 [peng_bttf_elon_tardis_ready]"
   },
@@ -279833,41 +280337,41 @@
   },
   {
     "domain": "PLAYER",
-    "source": "6800 [peng_bttf_main2]",
-    "lsb": 0,
-    "msb": 0,
+    "source": "13753 [championships_points]",
+    "lsb": 6,
+    "msb": 6,
     "wiki_sync": false,
     "id": "35042 [peng_bttf_elon_energy]"
   },
   {
     "domain": "PLAYER",
-    "source": "6800 [peng_bttf_main2]",
-    "lsb": 1,
-    "msb": 1,
+    "source": "5036 [premclub14_lava_hawk_name]",
+    "lsb": 20,
+    "msb": 29,
     "wiki_sync": false,
     "id": "35043 [peng_bttf_elon_rodomatic]"
   },
   {
     "domain": "PLAYER",
-    "source": "6800 [peng_bttf_main2]",
-    "lsb": 2,
-    "msb": 2,
+    "source": "13759 [mtx_pets_menagerie_12]",
+    "lsb": 21,
+    "msb": 21,
     "wiki_sync": false,
     "id": "35044 [peng_bttf_elon_rune]"
   },
   {
     "domain": "PLAYER",
-    "source": "6800 [peng_bttf_main2]",
-    "lsb": 3,
-    "msb": 3,
+    "source": "13759 [mtx_pets_menagerie_12]",
+    "lsb": 22,
+    "msb": 22,
     "wiki_sync": false,
     "id": "35045 [peng_bttf_elon_ice_box]"
   },
   {
     "domain": "PLAYER",
-    "source": "6800 [peng_bttf_main2]",
-    "lsb": 4,
-    "msb": 4,
+    "source": "13759 [mtx_pets_menagerie_12]",
+    "lsb": 23,
+    "msb": 23,
     "wiki_sync": false,
     "id": "35046 [peng_bttf_elon_coolant]"
   },
@@ -499070,5 +499574,1821 @@
     "msb": 30,
     "wiki_sync": false,
     "id": "62446"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13775",
+    "lsb": 13,
+    "msb": 13,
+    "wiki_sync": false,
+    "id": "62447 [uitutorial_necromancy_ability_invoke_arisen_flesh_unlock]"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13775",
+    "lsb": 14,
+    "msb": 14,
+    "wiki_sync": false,
+    "id": "62448"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13775",
+    "lsb": 15,
+    "msb": 15,
+    "wiki_sync": false,
+    "id": "62449"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13775",
+    "lsb": 16,
+    "msb": 16,
+    "wiki_sync": false,
+    "id": "62450"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13775",
+    "lsb": 17,
+    "msb": 17,
+    "wiki_sync": false,
+    "id": "62451"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13775",
+    "lsb": 18,
+    "msb": 18,
+    "wiki_sync": false,
+    "id": "62452"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13775",
+    "lsb": 19,
+    "msb": 19,
+    "wiki_sync": false,
+    "id": "62453"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13775",
+    "lsb": 20,
+    "msb": 20,
+    "wiki_sync": false,
+    "id": "62454"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13775",
+    "lsb": 21,
+    "msb": 21,
+    "wiki_sync": false,
+    "id": "62455"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13775",
+    "lsb": 22,
+    "msb": 22,
+    "wiki_sync": false,
+    "id": "62456"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13775",
+    "lsb": 23,
+    "msb": 23,
+    "wiki_sync": false,
+    "id": "62457"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12684 [elfcity_perm36]",
+    "lsb": 21,
+    "msb": 21,
+    "wiki_sync": false,
+    "id": "62458"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "11512 [share_preset_unlocked_2]",
+    "lsb": 9,
+    "msb": 9,
+    "wiki_sync": false,
+    "id": "62459"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "11512 [share_preset_unlocked_2]",
+    "lsb": 10,
+    "msb": 10,
+    "wiki_sync": false,
+    "id": "62460"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8565",
+    "lsb": 1,
+    "msb": 8,
+    "wiki_sync": false,
+    "id": "62461"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12576 [settings_var_reference_base_1]",
+    "lsb": 17,
+    "msb": 17,
+    "wiki_sync": false,
+    "id": "62462"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13823",
+    "lsb": 0,
+    "msb": 0,
+    "wiki_sync": false,
+    "id": "62463"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13823",
+    "lsb": 1,
+    "msb": 1,
+    "wiki_sync": false,
+    "id": "62464"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13823",
+    "lsb": 2,
+    "msb": 2,
+    "wiki_sync": false,
+    "id": "62465"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13823",
+    "lsb": 3,
+    "msb": 3,
+    "wiki_sync": false,
+    "id": "62466"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13823",
+    "lsb": 4,
+    "msb": 4,
+    "wiki_sync": false,
+    "id": "62467"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13823",
+    "lsb": 5,
+    "msb": 5,
+    "wiki_sync": false,
+    "id": "62468"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13823",
+    "lsb": 6,
+    "msb": 6,
+    "wiki_sync": false,
+    "id": "62469"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13823",
+    "lsb": 7,
+    "msb": 7,
+    "wiki_sync": false,
+    "id": "62470"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13823",
+    "lsb": 8,
+    "msb": 8,
+    "wiki_sync": false,
+    "id": "62471"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13823",
+    "lsb": 9,
+    "msb": 9,
+    "wiki_sync": false,
+    "id": "62472"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13823",
+    "lsb": 10,
+    "msb": 10,
+    "wiki_sync": false,
+    "id": "62473"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13823",
+    "lsb": 11,
+    "msb": 11,
+    "wiki_sync": false,
+    "id": "62474"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13823",
+    "lsb": 12,
+    "msb": 12,
+    "wiki_sync": false,
+    "id": "62475"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13823",
+    "lsb": 13,
+    "msb": 13,
+    "wiki_sync": false,
+    "id": "62476"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13823",
+    "lsb": 14,
+    "msb": 14,
+    "wiki_sync": false,
+    "id": "62477"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13823",
+    "lsb": 15,
+    "msb": 15,
+    "wiki_sync": false,
+    "id": "62478"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13823",
+    "lsb": 16,
+    "msb": 16,
+    "wiki_sync": false,
+    "id": "62479"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13823",
+    "lsb": 17,
+    "msb": 17,
+    "wiki_sync": false,
+    "id": "62480"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13823",
+    "lsb": 18,
+    "msb": 18,
+    "wiki_sync": false,
+    "id": "62481"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13823",
+    "lsb": 19,
+    "msb": 19,
+    "wiki_sync": false,
+    "id": "62482"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13823",
+    "lsb": 20,
+    "msb": 20,
+    "wiki_sync": false,
+    "id": "62483"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13823",
+    "lsb": 21,
+    "msb": 21,
+    "wiki_sync": false,
+    "id": "62484"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13823",
+    "lsb": 22,
+    "msb": 22,
+    "wiki_sync": false,
+    "id": "62485"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13823",
+    "lsb": 23,
+    "msb": 23,
+    "wiki_sync": false,
+    "id": "62486"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13823",
+    "lsb": 24,
+    "msb": 24,
+    "wiki_sync": false,
+    "id": "62487"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13823",
+    "lsb": 25,
+    "msb": 25,
+    "wiki_sync": false,
+    "id": "62488"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13823",
+    "lsb": 26,
+    "msb": 26,
+    "wiki_sync": false,
+    "id": "62489"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13823",
+    "lsb": 27,
+    "msb": 27,
+    "wiki_sync": false,
+    "id": "62490"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13823",
+    "lsb": 28,
+    "msb": 28,
+    "wiki_sync": false,
+    "id": "62491"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12685 [cheevo_misc_data_perm23]",
+    "lsb": 17,
+    "msb": 17,
+    "wiki_sync": false,
+    "id": "62492"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12685 [cheevo_misc_data_perm23]",
+    "lsb": 18,
+    "msb": 18,
+    "wiki_sync": false,
+    "id": "62493"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12685 [cheevo_misc_data_perm23]",
+    "lsb": 20,
+    "msb": 20,
+    "wiki_sync": false,
+    "id": "62494"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12685 [cheevo_misc_data_perm23]",
+    "lsb": 21,
+    "msb": 23,
+    "wiki_sync": false,
+    "id": "62495"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12685 [cheevo_misc_data_perm23]",
+    "lsb": 24,
+    "msb": 26,
+    "wiki_sync": false,
+    "id": "62496"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12685 [cheevo_misc_data_perm23]",
+    "lsb": 27,
+    "msb": 27,
+    "wiki_sync": false,
+    "id": "62497"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12685 [cheevo_misc_data_perm23]",
+    "lsb": 28,
+    "msb": 28,
+    "wiki_sync": false,
+    "id": "62498"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12685 [cheevo_misc_data_perm23]",
+    "lsb": 29,
+    "msb": 29,
+    "wiki_sync": false,
+    "id": "62499"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12685 [cheevo_misc_data_perm23]",
+    "lsb": 30,
+    "msb": 30,
+    "wiki_sync": false,
+    "id": "62500"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12685 [cheevo_misc_data_perm23]",
+    "lsb": 31,
+    "msb": 31,
+    "wiki_sync": false,
+    "id": "62501"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13828",
+    "lsb": 0,
+    "msb": 3,
+    "wiki_sync": false,
+    "id": "62502"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13828",
+    "lsb": 4,
+    "msb": 7,
+    "wiki_sync": false,
+    "id": "62503"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13830",
+    "lsb": 8,
+    "msb": 15,
+    "wiki_sync": false,
+    "id": "62504"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13828",
+    "lsb": 9,
+    "msb": 11,
+    "wiki_sync": false,
+    "id": "62505"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13828",
+    "lsb": 12,
+    "msb": 15,
+    "wiki_sync": false,
+    "id": "62506"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13828",
+    "lsb": 16,
+    "msb": 18,
+    "wiki_sync": false,
+    "id": "62507"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13828",
+    "lsb": 19,
+    "msb": 22,
+    "wiki_sync": false,
+    "id": "62508"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13828",
+    "lsb": 30,
+    "msb": 30,
+    "wiki_sync": false,
+    "id": "62509"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13829",
+    "lsb": 0,
+    "msb": 3,
+    "wiki_sync": false,
+    "id": "62510"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13829",
+    "lsb": 4,
+    "msb": 4,
+    "wiki_sync": false,
+    "id": "62511"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13829",
+    "lsb": 5,
+    "msb": 5,
+    "wiki_sync": false,
+    "id": "62512"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13829",
+    "lsb": 6,
+    "msb": 6,
+    "wiki_sync": false,
+    "id": "62513"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13829",
+    "lsb": 7,
+    "msb": 10,
+    "wiki_sync": false,
+    "id": "62514"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13829",
+    "lsb": 11,
+    "msb": 14,
+    "wiki_sync": false,
+    "id": "62515"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13829",
+    "lsb": 15,
+    "msb": 18,
+    "wiki_sync": false,
+    "id": "62516"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13829",
+    "lsb": 19,
+    "msb": 19,
+    "wiki_sync": false,
+    "id": "62517"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13829",
+    "lsb": 20,
+    "msb": 25,
+    "wiki_sync": false,
+    "id": "62518"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13829",
+    "lsb": 26,
+    "msb": 26,
+    "wiki_sync": false,
+    "id": "62519"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13829",
+    "lsb": 27,
+    "msb": 30,
+    "wiki_sync": false,
+    "id": "62520"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13829",
+    "lsb": 31,
+    "msb": 31,
+    "wiki_sync": false,
+    "id": "62521"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13830",
+    "lsb": 0,
+    "msb": 0,
+    "wiki_sync": false,
+    "id": "62522"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13830",
+    "lsb": 1,
+    "msb": 1,
+    "wiki_sync": false,
+    "id": "62523"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13830",
+    "lsb": 2,
+    "msb": 7,
+    "wiki_sync": false,
+    "id": "62524"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13830",
+    "lsb": 16,
+    "msb": 19,
+    "wiki_sync": false,
+    "id": "62525"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13830",
+    "lsb": 20,
+    "msb": 20,
+    "wiki_sync": false,
+    "id": "62526"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13830",
+    "lsb": 21,
+    "msb": 21,
+    "wiki_sync": false,
+    "id": "62527"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13830",
+    "lsb": 22,
+    "msb": 22,
+    "wiki_sync": false,
+    "id": "62528"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13830",
+    "lsb": 23,
+    "msb": 25,
+    "wiki_sync": false,
+    "id": "62529"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13830",
+    "lsb": 26,
+    "msb": 26,
+    "wiki_sync": false,
+    "id": "62530"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13830",
+    "lsb": 27,
+    "msb": 27,
+    "wiki_sync": false,
+    "id": "62531"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13830",
+    "lsb": 28,
+    "msb": 28,
+    "wiki_sync": false,
+    "id": "62532"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13830",
+    "lsb": 29,
+    "msb": 29,
+    "wiki_sync": false,
+    "id": "62533"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13830",
+    "lsb": 30,
+    "msb": 30,
+    "wiki_sync": false,
+    "id": "62534"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13831",
+    "lsb": 0,
+    "msb": 3,
+    "wiki_sync": false,
+    "id": "62535"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13831",
+    "lsb": 4,
+    "msb": 4,
+    "wiki_sync": false,
+    "id": "62536"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13831",
+    "lsb": 5,
+    "msb": 8,
+    "wiki_sync": false,
+    "id": "62537"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13831",
+    "lsb": 9,
+    "msb": 12,
+    "wiki_sync": false,
+    "id": "62538"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13831",
+    "lsb": 13,
+    "msb": 13,
+    "wiki_sync": false,
+    "id": "62539"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13831",
+    "lsb": 14,
+    "msb": 18,
+    "wiki_sync": false,
+    "id": "62540"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13831",
+    "lsb": 19,
+    "msb": 19,
+    "wiki_sync": false,
+    "id": "62541"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13831",
+    "lsb": 20,
+    "msb": 29,
+    "wiki_sync": false,
+    "id": "62542"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13831",
+    "lsb": 30,
+    "msb": 30,
+    "wiki_sync": false,
+    "id": "62543"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 0,
+    "msb": 0,
+    "wiki_sync": false,
+    "id": "62544"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 1,
+    "msb": 1,
+    "wiki_sync": false,
+    "id": "62545"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 2,
+    "msb": 2,
+    "wiki_sync": false,
+    "id": "62546"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 3,
+    "msb": 3,
+    "wiki_sync": false,
+    "id": "62547"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 4,
+    "msb": 4,
+    "wiki_sync": false,
+    "id": "62548"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 5,
+    "msb": 5,
+    "wiki_sync": false,
+    "id": "62549"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 6,
+    "msb": 6,
+    "wiki_sync": false,
+    "id": "62550"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 7,
+    "msb": 7,
+    "wiki_sync": false,
+    "id": "62551"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 8,
+    "msb": 8,
+    "wiki_sync": false,
+    "id": "62552"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 9,
+    "msb": 9,
+    "wiki_sync": false,
+    "id": "62553"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 10,
+    "msb": 10,
+    "wiki_sync": false,
+    "id": "62554"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 11,
+    "msb": 11,
+    "wiki_sync": false,
+    "id": "62555"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 12,
+    "msb": 12,
+    "wiki_sync": false,
+    "id": "62556"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 13,
+    "msb": 13,
+    "wiki_sync": false,
+    "id": "62557"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 14,
+    "msb": 14,
+    "wiki_sync": false,
+    "id": "62558"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 15,
+    "msb": 15,
+    "wiki_sync": false,
+    "id": "62559"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 16,
+    "msb": 16,
+    "wiki_sync": false,
+    "id": "62560"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 17,
+    "msb": 17,
+    "wiki_sync": false,
+    "id": "62561"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 18,
+    "msb": 18,
+    "wiki_sync": false,
+    "id": "62562"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 19,
+    "msb": 19,
+    "wiki_sync": false,
+    "id": "62563"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 20,
+    "msb": 20,
+    "wiki_sync": false,
+    "id": "62564"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 21,
+    "msb": 21,
+    "wiki_sync": false,
+    "id": "62565"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 22,
+    "msb": 22,
+    "wiki_sync": false,
+    "id": "62566"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 23,
+    "msb": 23,
+    "wiki_sync": false,
+    "id": "62567"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 24,
+    "msb": 24,
+    "wiki_sync": false,
+    "id": "62568"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 25,
+    "msb": 25,
+    "wiki_sync": false,
+    "id": "62569"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 26,
+    "msb": 26,
+    "wiki_sync": false,
+    "id": "62570"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 27,
+    "msb": 27,
+    "wiki_sync": false,
+    "id": "62571"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 28,
+    "msb": 28,
+    "wiki_sync": false,
+    "id": "62572"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 29,
+    "msb": 29,
+    "wiki_sync": false,
+    "id": "62573"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 30,
+    "msb": 30,
+    "wiki_sync": false,
+    "id": "62574"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13832",
+    "lsb": 31,
+    "msb": 31,
+    "wiki_sync": false,
+    "id": "62575"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13833",
+    "lsb": 0,
+    "msb": 0,
+    "wiki_sync": false,
+    "id": "62576"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13834",
+    "lsb": 0,
+    "msb": 5,
+    "wiki_sync": false,
+    "id": "62577"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13834",
+    "lsb": 6,
+    "msb": 11,
+    "wiki_sync": false,
+    "id": "62578"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13834",
+    "lsb": 12,
+    "msb": 17,
+    "wiki_sync": false,
+    "id": "62579"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13834",
+    "lsb": 18,
+    "msb": 23,
+    "wiki_sync": false,
+    "id": "62580"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13834",
+    "lsb": 24,
+    "msb": 29,
+    "wiki_sync": false,
+    "id": "62581"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13835",
+    "lsb": 0,
+    "msb": 7,
+    "wiki_sync": false,
+    "id": "62582"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13835",
+    "lsb": 8,
+    "msb": 15,
+    "wiki_sync": false,
+    "id": "62583"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13835",
+    "lsb": 16,
+    "msb": 23,
+    "wiki_sync": false,
+    "id": "62584"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13835",
+    "lsb": 24,
+    "msb": 31,
+    "wiki_sync": false,
+    "id": "62585"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13836",
+    "lsb": 0,
+    "msb": 7,
+    "wiki_sync": false,
+    "id": "62586"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "7159 [keybind_combat_bar_26]",
+    "lsb": 8,
+    "msb": 15,
+    "wiki_sync": false,
+    "id": "62587"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "6303 [keybind_modifier_combat_bar_7]",
+    "lsb": 22,
+    "msb": 23,
+    "wiki_sync": false,
+    "id": "62588"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8585",
+    "lsb": 0,
+    "msb": 7,
+    "wiki_sync": false,
+    "id": "62589"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8585",
+    "lsb": 8,
+    "msb": 15,
+    "wiki_sync": false,
+    "id": "62590"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8585",
+    "lsb": 16,
+    "msb": 23,
+    "wiki_sync": false,
+    "id": "62591"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8585",
+    "lsb": 24,
+    "msb": 31,
+    "wiki_sync": false,
+    "id": "62592"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "7161 [keybind_modifier_toplevel_5]",
+    "lsb": 16,
+    "msb": 17,
+    "wiki_sync": false,
+    "id": "62593"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "7161 [keybind_modifier_toplevel_5]",
+    "lsb": 18,
+    "msb": 19,
+    "wiki_sync": false,
+    "id": "62594"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "7161 [keybind_modifier_toplevel_5]",
+    "lsb": 20,
+    "msb": 21,
+    "wiki_sync": false,
+    "id": "62595"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "7161 [keybind_modifier_toplevel_5]",
+    "lsb": 22,
+    "msb": 23,
+    "wiki_sync": false,
+    "id": "62596"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "6965 [toplevel_v2_active_savestate_other]",
+    "lsb": 1,
+    "msb": 1,
+    "wiki_sync": false,
+    "id": "62597"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8586",
+    "lsb": 0,
+    "msb": 11,
+    "wiki_sync": false,
+    "id": "62598"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8586",
+    "lsb": 12,
+    "msb": 23,
+    "wiki_sync": false,
+    "id": "62599"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8586",
+    "lsb": 24,
+    "msb": 30,
+    "wiki_sync": false,
+    "id": "62600"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8586",
+    "lsb": 31,
+    "msb": 31,
+    "wiki_sync": false,
+    "id": "62601"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8587",
+    "lsb": 0,
+    "msb": 11,
+    "wiki_sync": false,
+    "id": "62602"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8587",
+    "lsb": 12,
+    "msb": 23,
+    "wiki_sync": false,
+    "id": "62603"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8587",
+    "lsb": 24,
+    "msb": 30,
+    "wiki_sync": false,
+    "id": "62604"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8587",
+    "lsb": 31,
+    "msb": 31,
+    "wiki_sync": false,
+    "id": "62605"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8596",
+    "lsb": 0,
+    "msb": 11,
+    "wiki_sync": false,
+    "id": "62606"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8596",
+    "lsb": 12,
+    "msb": 23,
+    "wiki_sync": false,
+    "id": "62607"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8596",
+    "lsb": 24,
+    "msb": 30,
+    "wiki_sync": false,
+    "id": "62608"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8596",
+    "lsb": 31,
+    "msb": 31,
+    "wiki_sync": false,
+    "id": "62609"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8597",
+    "lsb": 0,
+    "msb": 11,
+    "wiki_sync": false,
+    "id": "62610"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8597",
+    "lsb": 12,
+    "msb": 23,
+    "wiki_sync": false,
+    "id": "62611"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8597",
+    "lsb": 24,
+    "msb": 30,
+    "wiki_sync": false,
+    "id": "62612"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8597",
+    "lsb": 31,
+    "msb": 31,
+    "wiki_sync": false,
+    "id": "62613"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8598",
+    "lsb": 0,
+    "msb": 11,
+    "wiki_sync": false,
+    "id": "62614"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8598",
+    "lsb": 12,
+    "msb": 23,
+    "wiki_sync": false,
+    "id": "62615"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8598",
+    "lsb": 24,
+    "msb": 30,
+    "wiki_sync": false,
+    "id": "62616"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8598",
+    "lsb": 31,
+    "msb": 31,
+    "wiki_sync": false,
+    "id": "62617"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8599",
+    "lsb": 0,
+    "msb": 11,
+    "wiki_sync": false,
+    "id": "62618"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8599",
+    "lsb": 12,
+    "msb": 23,
+    "wiki_sync": false,
+    "id": "62619"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8599",
+    "lsb": 24,
+    "msb": 30,
+    "wiki_sync": false,
+    "id": "62620"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8599",
+    "lsb": 31,
+    "msb": 31,
+    "wiki_sync": false,
+    "id": "62621"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8600",
+    "lsb": 0,
+    "msb": 11,
+    "wiki_sync": false,
+    "id": "62622"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8600",
+    "lsb": 12,
+    "msb": 23,
+    "wiki_sync": false,
+    "id": "62623"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8600",
+    "lsb": 24,
+    "msb": 30,
+    "wiki_sync": false,
+    "id": "62624"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8600",
+    "lsb": 31,
+    "msb": 31,
+    "wiki_sync": false,
+    "id": "62625"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8601",
+    "lsb": 0,
+    "msb": 11,
+    "wiki_sync": false,
+    "id": "62626"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8601",
+    "lsb": 12,
+    "msb": 23,
+    "wiki_sync": false,
+    "id": "62627"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8601",
+    "lsb": 24,
+    "msb": 30,
+    "wiki_sync": false,
+    "id": "62628"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8601",
+    "lsb": 31,
+    "msb": 31,
+    "wiki_sync": false,
+    "id": "62629"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8602",
+    "lsb": 0,
+    "msb": 11,
+    "wiki_sync": false,
+    "id": "62630"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8602",
+    "lsb": 12,
+    "msb": 23,
+    "wiki_sync": false,
+    "id": "62631"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8602",
+    "lsb": 24,
+    "msb": 30,
+    "wiki_sync": false,
+    "id": "62632"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8602",
+    "lsb": 31,
+    "msb": 31,
+    "wiki_sync": false,
+    "id": "62633"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8603",
+    "lsb": 0,
+    "msb": 11,
+    "wiki_sync": false,
+    "id": "62634"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8603",
+    "lsb": 12,
+    "msb": 23,
+    "wiki_sync": false,
+    "id": "62635"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8603",
+    "lsb": 24,
+    "msb": 30,
+    "wiki_sync": false,
+    "id": "62636"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8603",
+    "lsb": 31,
+    "msb": 31,
+    "wiki_sync": false,
+    "id": "62637"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13759 [mtx_pets_menagerie_12]",
+    "lsb": 17,
+    "msb": 17,
+    "wiki_sync": false,
+    "id": "62638"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13759 [mtx_pets_menagerie_12]",
+    "lsb": 18,
+    "msb": 18,
+    "wiki_sync": false,
+    "id": "62639"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13759 [mtx_pets_menagerie_12]",
+    "lsb": 19,
+    "msb": 19,
+    "wiki_sync": false,
+    "id": "62640"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "2269 [dragonquestvar]",
+    "lsb": 29,
+    "msb": 29,
+    "wiki_sync": false,
+    "id": "62641"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12212 [invent_blueprint_unlocked_5]",
+    "lsb": 0,
+    "msb": 0,
+    "wiki_sync": false,
+    "id": "62648"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12212 [invent_blueprint_unlocked_5]",
+    "lsb": 1,
+    "msb": 1,
+    "wiki_sync": false,
+    "id": "62649"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "8328 [smithing_parent_1]",
+    "lsb": 6,
+    "msb": 6,
+    "wiki_sync": false,
+    "id": "62650"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12664 [tutsys_perm9]",
+    "lsb": 21,
+    "msb": 21,
+    "wiki_sync": false,
+    "id": "62651"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12664 [tutsys_perm9]",
+    "lsb": 22,
+    "msb": 22,
+    "wiki_sync": false,
+    "id": "62652"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12664 [tutsys_perm9]",
+    "lsb": 23,
+    "msb": 23,
+    "wiki_sync": false,
+    "id": "62653"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12664 [tutsys_perm9]",
+    "lsb": 24,
+    "msb": 24,
+    "wiki_sync": false,
+    "id": "62654"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12664 [tutsys_perm9]",
+    "lsb": 25,
+    "msb": 25,
+    "wiki_sync": false,
+    "id": "62655"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12664 [tutsys_perm9]",
+    "lsb": 26,
+    "msb": 26,
+    "wiki_sync": false,
+    "id": "62656"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12664 [tutsys_perm9]",
+    "lsb": 27,
+    "msb": 27,
+    "wiki_sync": false,
+    "id": "62657"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12664 [tutsys_perm9]",
+    "lsb": 28,
+    "msb": 28,
+    "wiki_sync": false,
+    "id": "62658"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12664 [tutsys_perm9]",
+    "lsb": 29,
+    "msb": 29,
+    "wiki_sync": false,
+    "id": "62659"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12664 [tutsys_perm9]",
+    "lsb": 30,
+    "msb": 30,
+    "wiki_sync": false,
+    "id": "62660"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12664 [tutsys_perm9]",
+    "lsb": 31,
+    "msb": 31,
+    "wiki_sync": false,
+    "id": "62661"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13759 [mtx_pets_menagerie_12]",
+    "lsb": 24,
+    "msb": 24,
+    "wiki_sync": false,
+    "id": "62662"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13759 [mtx_pets_menagerie_12]",
+    "lsb": 25,
+    "msb": 25,
+    "wiki_sync": false,
+    "id": "62663"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13759 [mtx_pets_menagerie_12]",
+    "lsb": 26,
+    "msb": 26,
+    "wiki_sync": false,
+    "id": "62664"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13759 [mtx_pets_menagerie_12]",
+    "lsb": 27,
+    "msb": 27,
+    "wiki_sync": false,
+    "id": "62665"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13759 [mtx_pets_menagerie_12]",
+    "lsb": 28,
+    "msb": 28,
+    "wiki_sync": false,
+    "id": "62666"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13759 [mtx_pets_menagerie_12]",
+    "lsb": 29,
+    "msb": 29,
+    "wiki_sync": false,
+    "id": "62667"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13759 [mtx_pets_menagerie_12]",
+    "lsb": 30,
+    "msb": 30,
+    "wiki_sync": false,
+    "id": "62668"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13759 [mtx_pets_menagerie_12]",
+    "lsb": 31,
+    "msb": 31,
+    "wiki_sync": false,
+    "id": "62669"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13878",
+    "lsb": 0,
+    "msb": 0,
+    "wiki_sync": false,
+    "id": "62670"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13878",
+    "lsb": 1,
+    "msb": 1,
+    "wiki_sync": false,
+    "id": "62671"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13878",
+    "lsb": 2,
+    "msb": 2,
+    "wiki_sync": false,
+    "id": "62672"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "6799 [peng_bttf_main]",
+    "lsb": 20,
+    "msb": 20,
+    "wiki_sync": false,
+    "id": "62673"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "6799 [peng_bttf_main]",
+    "lsb": 30,
+    "msb": 30,
+    "wiki_sync": false,
+    "id": "62674"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "6800 [peng_bttf_main2]",
+    "lsb": 0,
+    "msb": 0,
+    "wiki_sync": false,
+    "id": "62675"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "6800 [peng_bttf_main2]",
+    "lsb": 1,
+    "msb": 1,
+    "wiki_sync": false,
+    "id": "62676"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "6800 [peng_bttf_main2]",
+    "lsb": 2,
+    "msb": 2,
+    "wiki_sync": false,
+    "id": "62677"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "6800 [peng_bttf_main2]",
+    "lsb": 3,
+    "msb": 3,
+    "wiki_sync": false,
+    "id": "62678"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "6800 [peng_bttf_main2]",
+    "lsb": 4,
+    "msb": 4,
+    "wiki_sync": false,
+    "id": "62679"
   }
 ]

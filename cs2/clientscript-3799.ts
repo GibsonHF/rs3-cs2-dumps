@@ -72,11 +72,11 @@ function script3799(int0: number, int1: number, int2: number, int3: number, int4
             };
             break;
         }
-        case 12255236: {
+        case 12255257: {
             varclient_88 = int2;
             break;
         }
-        case 92798979: {
+        case 92798995: {
             varclient_88 = int2;
             break;
         }

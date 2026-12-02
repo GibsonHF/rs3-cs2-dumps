@@ -13,8 +13,8 @@ function script10337(): void {
         };
         script10339(int0, string0, string1);
     };
-    if (((int1 == 1) && (script8292(4, 4) == 0))) {
-        script8287(4, 4);
+    if (((int1 == 1) && (script8292(20, 1) == 0))) {
+        script8287(20, 1);
     };
     return;
 }

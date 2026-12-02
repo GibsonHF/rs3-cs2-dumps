@@ -1,11 +1,9 @@
 //
 function script482(int0: number, int1: number): void {
-    if ((IF_GETHIDE(int0) == true)) {
-        IF_SETHIDE(false, int0);
-        IF_SETHIDE(true, int1);
-    } else {
-        IF_SETHIDE(true, int0);
-        IF_SETHIDE(false, int1);
+    var int0 = 5;
+    if ((script6431() == 1)) {
+        int0 = 25;
     };
+    script385(int0);
     return;
 }

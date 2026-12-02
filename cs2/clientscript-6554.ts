@@ -328,10 +328,10 @@ function script6554(int0: number, int1: number, int2: number, int3: number, int4
             if ((WORLDMAP_GETDISPLAYCOORD(struct_getparam(int4, 9003)) == 2)) {
                 int0 = script7235(`<col=00ff00>Charged (${string3})</col> - Set bonuses active.`, string0, int1, int2, int3, int0);
             } else {
-                int0 = script7235(`<col=ffffff>Charging (${string3})</col> - Set bonuses will be active after equipped for <col=ffffff>${string3}</col>.`, string0, int1, int2, int3, int0);
+                int0 = script7235(`<col=ffffff>Charging (${string3})</col> - Set bonuses will be active after being equipped for <col=ffffff>${string3}</col>.`, string0, int1, int2, int3, int0);
             };
         } else {
-            int0 = script7235(`<col=ffffff>Charging (${string3})</col> - Set bonuses will be active after equipped for <col=ffffff>${string3}</col>.`, string0, int1, int2, int3, int0);
+            int0 = script7235(`<col=ffffff>Charging (${string3})</col> - Set bonuses will be active after being equipped for <col=ffffff>${string3}</col>.`, string0, int1, int2, int3, int0);
         };
     };
     if (((item_getparam(int6, 3793) == 1) && (item_getparam(int6, 6186) == -1))) {

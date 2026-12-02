@@ -1,6 +1,6 @@
 //
 function script365(int0: number, int1: number, int2: number): void {
-    var int3 = STRINGWIDTH(IF_GETTEXT(comp(1473, 11)), 26 as fontmetrics);  // toplevel_v2_inventory:money_pouch_anim_text
+    var int3 = STRINGWIDTH(IF_GETTEXT(comp(1473, 12)), 26 as fontmetrics);  // toplevel_v2_inventory:bonds_pouch_layer
     var int4 = 10;
     if (((int1 == 109182982) || (int2 == comp(517, 20)))) {  // bank:money_pouch_anim_layer
         int4 = 0;
@@ -18,13 +18,13 @@ function script365(int0: number, int1: number, int2: number): void {
     if ((int6 < 150)) {
         return;
     };
-    IF_SETHIDE(true, comp(1474, 13));  // toplevel_v2_parent_suboverlay_inventory:money_pouch_anim_layer
-    IF_SETHIDE(true, comp(1473, 10));  // toplevel_v2_inventory:money_pouch_anim_layer
+    IF_SETHIDE(true, comp(1474, 14));  // toplevel_v2_parent_suboverlay_inventory:money_pouch_anim_text
+    IF_SETHIDE(true, comp(1473, 11));  // toplevel_v2_inventory:money_pouch_anim_text
     IF_SETHIDE(true, comp(1920, 13));  // toplevel_v2_minimap_legacy:money_pouch_anim_layer
     IF_SETHIDE(true, comp(1666, 1));  // exchange_moneypouch:money_pouch_anim_layer
     IF_SETHIDE(true, comp(517, 20));  // bank:money_pouch_anim_layer
-    IF_SETONTIMER(callback(), comp(1474, 13));  // toplevel_v2_parent_suboverlay_inventory:money_pouch_anim_layer
-    IF_SETONTIMER(callback(), comp(1473, 10));  // toplevel_v2_inventory:money_pouch_anim_layer
+    IF_SETONTIMER(callback(), comp(1474, 14));  // toplevel_v2_parent_suboverlay_inventory:money_pouch_anim_text
+    IF_SETONTIMER(callback(), comp(1473, 11));  // toplevel_v2_inventory:money_pouch_anim_text
     IF_SETONTIMER(callback(), comp(1920, 13));  // toplevel_v2_minimap_legacy:money_pouch_anim_layer
     IF_SETONTIMER(callback(), comp(1666, 1));  // exchange_moneypouch:money_pouch_anim_layer
     IF_SETONTIMER(callback(), comp(517, 20));  // bank:money_pouch_anim_layer

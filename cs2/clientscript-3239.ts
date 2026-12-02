@@ -13,21 +13,22 @@ function script3239(int0: number, int1: number): void {
         varclient_1091 = varclient_1090;
         IF_SETONOP(callback(script1173, varclient_1091), comp(882, 12));  // loginscreen_graphics_options:mainmodal_window_close_button
     };
-    IF_SETHIDE(true, comp(744, 259));  // loginscreen:driver_warning_border
-    IF_SETHIDE(true, comp(744, 251));  // loginscreen:driver_warning_content
-    IF_SETHIDE(true, comp(744, 90));  // loginscreen:username_group
-    IF_SETHIDE(true, comp(744, 361));  // loginscreen:tooltips_param_layer
-    IF_CLOSESUBCLIENT(comp(744, 361));  // loginscreen:tooltips_param_layer
-    IF_SETHIDE(true, comp(744, 272));  // loginscreen:right_top_flurish_1
-    IF_SETHIDE(true, comp(744, 208));  // loginscreen:mobile_settings_bg
-    IF_SETHIDE(true, comp(744, 196));  // loginscreen:popup_content_layer
-    IF_SETONRESIZE(callback(), comp(744, 196));  // loginscreen:popup_content_layer
+    IF_SETHIDE(true, comp(744, 260));  // loginscreen:tncs_layer
+    IF_SETHIDE(true, comp(744, 252));  // loginscreen:main_text
+    IF_SETHIDE(true, comp(744, 91));  // loginscreen:username_title
+    IF_SETHIDE(true, comp(744, 83));  // loginscreen:single_sign_on
+    IF_SETHIDE(true, comp(744, 362));  // loginscreen:minimenu_layer
+    IF_CLOSESUBCLIENT(comp(744, 362));  // loginscreen:minimenu_layer
+    IF_SETHIDE(true, comp(744, 273));  // loginscreen:left_bottom_flurish_1
+    IF_SETHIDE(true, comp(744, 209));  // loginscreen:com_209
+    IF_SETHIDE(true, comp(744, 197));  // loginscreen:windowmode_confirm_background
+    IF_SETONRESIZE(callback(), comp(744, 197));  // loginscreen:windowmode_confirm_background
     IF_SETONRESIZE(callback(), comp(882, 1));  // loginscreen_graphics_options:universe
-    IF_SETHIDE(true, comp(744, 198));  // loginscreen:windowmode_confirm_content
-    if ((IF_FIND(comp(744, 205)) == 1)) {  // loginscreen:mobile_settings
+    IF_SETHIDE(true, comp(744, 199));  // loginscreen:windowmode_confirm_text
+    if ((IF_FIND(comp(744, 206)) == 1)) {  // loginscreen:com_206
         CC_SETONBUTTONCLICK(callback());
     };
-    if ((IF_FIND(comp(744, 206)) == 1)) {  // loginscreen:com_206
+    if ((IF_FIND(comp(744, 207)) == 1)) {  // loginscreen:mobile_settings_root
         CC_SETONBUTTONCLICK(callback());
     };
     var int3 = 0;
@@ -69,22 +70,22 @@ function script3239(int0: number, int1: number): void {
             script15676();
             script15651(12);
             script12352();
-            IF_SETHIDE(false, comp(744, 259));  // loginscreen:driver_warning_border
+            IF_SETHIDE(false, comp(744, 260));  // loginscreen:tncs_layer
             break;
         }
         case 18: {
             script15651(18);
             IF_SETSIZE(0, 0, 1, 1, comp(744, 29));  // loginscreen:left_hand_panel
             IF_SETHIDE(true, comp(744, 39));  // loginscreen:right_hand_panel
-            IF_SETHIDE(false, comp(744, 197));  // loginscreen:windowmode_confirm_background
-            IF_SETHIDE(false, comp(744, 272));  // loginscreen:right_top_flurish_1
+            IF_SETHIDE(false, comp(744, 198));  // loginscreen:windowmode_confirm_content
+            IF_SETHIDE(false, comp(744, 273));  // loginscreen:left_bottom_flurish_1
             break;
         }
         case 0: {
             IF_SETSIZE(0, 0, 1, 1, comp(744, 29));  // loginscreen:left_hand_panel
             IF_SETHIDE(true, comp(744, 39));  // loginscreen:right_hand_panel
             script3385();
-            IF_SETHIDE(false, comp(744, 361));  // loginscreen:tooltips_param_layer
+            IF_SETHIDE(false, comp(744, 362));  // loginscreen:minimenu_layer
             break;
         }
         case 8: {
@@ -93,7 +94,7 @@ function script3239(int0: number, int1: number): void {
                 script15643();
             };
             varclient_547 = 0;
-            IF_SETONCLICK(callback(script2944), comp(744, 139));  // loginscreen:continue_text
+            IF_SETONCLICK(callback(script2944), comp(744, 140));  // loginscreen:login_social_build
             script15687(8);
             varclient_1089 = -1;
             if ((script13749() == 0)) {
@@ -122,7 +123,7 @@ function script3239(int0: number, int1: number): void {
             script15676();
             script15687(17);
             script15651(17);
-            IF_OPENSUBCLIENT(comp(744, 172), 724);  // loginscreen:login_progress_popup_username_text
+            IF_OPENSUBCLIENT(comp(744, 173), 724);  // loginscreen:login_progress_popup_password
             varclient_1089 = -1;
             varclient_547 = 0;
             script15246();
@@ -145,14 +146,28 @@ function script3239(int0: number, int1: number): void {
             script15651(13);
             script15687(13);
             if ((script13749() == 0)) {
+                IF_SETHIDE(true, comp(744, 89));  // loginscreen:login
                 IF_SETTEXT("Welcome!", comp(744, 84));  // loginscreen:sso_welcome_text
+                if ((STRING_LENGTH(SSO_DISPLAYNAME()) == 0)) {
+                    IF_SETTEXT("", comp(744, 85));  // loginscreen:sso_name
+                } else {
+                    IF_SETTEXT(`You are currently signed in as:<br><col=ffffff>${SSO_DISPLAYNAME()}</col>`, comp(744, 85));  // loginscreen:sso_name
+                };
             } else {
-                IF_SETTEXT("Welcome back!", comp(744, 84));  // loginscreen:sso_welcome_text
-            };
-            if ((STRING_LENGTH(SSO_DISPLAYNAME()) == 0)) {
-                IF_SETTEXT("", comp(744, 85));  // loginscreen:sso_name
-            } else {
-                IF_SETTEXT(`You are currently signed in as:<br><col=ffffff>${SSO_DISPLAYNAME()}</col>`, comp(744, 85));  // loginscreen:sso_name
+                unk11627();
+                if (BRANCH_EQUALS(4)) {
+                    IF_SETHIDE(true, comp(744, 89));  // loginscreen:login
+                    IF_SETTEXT("Welcome!", comp(744, 84));  // loginscreen:sso_welcome_text
+                    if ((STRING_LENGTH(SSO_DISPLAYNAME()) == 0)) {
+                        IF_SETTEXT("", comp(744, 85));  // loginscreen:sso_name
+                    } else {
+                        IF_SETTEXT(`You are currently signed in as:<br><col=ffffff>${SSO_DISPLAYNAME()}</col>`, comp(744, 85));  // loginscreen:sso_name
+                    };
+                } else {
+                    IF_SETTEXT("Welcome back!", comp(744, 84));  // loginscreen:sso_welcome_text
+                    IF_SETTEXT("", comp(744, 85));  // loginscreen:sso_name
+                    script21469();
+                };
             };
             break;
         }
@@ -165,14 +180,14 @@ function script3239(int0: number, int1: number): void {
         case 4: {
             SOUND_VORBIS_VOLUME(36961 as vorbis, 1, 0, 120);
             script15651(4);
-            IF_OPENSUBCLIENT(comp(744, 196), 882);  // loginscreen:popup_content_layer
+            IF_OPENSUBCLIENT(comp(744, 197), 882);  // loginscreen:windowmode_confirm_background
             script2595(0);
-            IF_SETHIDE(false, comp(744, 196));  // loginscreen:popup_content_layer
+            IF_SETHIDE(false, comp(744, 197));  // loginscreen:windowmode_confirm_background
             break;
         }
         case 7: {
             script15651(108);
-            IF_SETHIDE(false, comp(744, 198));  // loginscreen:windowmode_confirm_content
+            IF_SETHIDE(false, comp(744, 199));  // loginscreen:windowmode_confirm_text
             break;
         }
         case 14: {
@@ -186,7 +201,7 @@ function script3239(int0: number, int1: number): void {
         }
         case 15: {
             script15676();
-            IF_SETHIDE(false, comp(744, 321));  // loginscreen:forgot_password
+            IF_SETHIDE(false, comp(744, 322));  // loginscreen:com_322
             script15651(15);
             if ((script13749() == 0)) {
                 script2940(113);
@@ -195,7 +210,7 @@ function script3239(int0: number, int1: number): void {
         }
         case 19: {
             script15651(19);
-            IF_SETHIDE(false, comp(744, 248));  // loginscreen:com_248
+            IF_SETHIDE(false, comp(744, 249));  // loginscreen:popup_content_layer_6
             break;
         }
     };

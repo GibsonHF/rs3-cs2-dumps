@@ -13,6 +13,9 @@ function script8137(int0: number): number {
         case 1044:
         case 1048:
         case 1053: {
+            return 1;
+        }
+        case 1056: {
             break;
         }
         default: {

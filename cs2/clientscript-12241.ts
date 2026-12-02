@@ -42,8 +42,8 @@ function script12241(int0: number, int1: number, int2: number): void {
             CC_SETCOLOUR(16777215);
             CC_SETTEXTALIGN(1, 1, 0);
             CC_SETTEXTSHADOW(true);
-            CC_SETSIZE(8, 8, 1, 1);
-            CC_SETPOSITION(0, 0, 1, 1);
+            CC_SETSIZE((10 + 16), 0, 1, 1);
+            CC_SETPOSITION(5, 0, 0, 1);
         } else {
             IF_SETHIDE(false, struct_getparam(int1, 8127));
             IF_SETHIDE(true, int0);

@@ -1,6 +1,23 @@
 //
 function script2523(int0: number): number {
+    if (((struct_getparam(int0, 2557) > 0) || (struct_getparam(int0, 2559) > 0))) {
+        if ((varbitplayer_39243 == 1)) {
+            return 1;
+        };
+    };
     switch (int0) {
+        case 52679: {
+            if ((varbitplayer_42094 == 1)) {
+                return 1;
+            };
+            break;
+        }
+        case 52416: {
+            if ((varbitplayer_55452 == 0)) {
+                return 1;
+            };
+            break;
+        }
         case 41497:
         case 41498:
         case 41499:
@@ -97,6 +114,12 @@ function script2523(int0: number): number {
             };
             break;
         }
+        case 32995: {
+            if ((((STAT_BASE(22 as stat) < 63) && (varbitplayer_27647 == 0)) && (varbitplayer_27655 == 0))) {
+                return 1;
+            };
+            break;
+        }
         case 41542: {
             if ((STAT_BASE(22 as stat) < 63)) {
                 return 1;
@@ -115,15 +138,8 @@ function script2523(int0: number): number {
             };
             break;
         }
-        case 41546:
-        case 44944: {
-            if ((varbitplayer_27942 == 0)) {
-                return 1;
-            };
-            break;
-        }
         case 41549: {
-            if ((((varbitplayer_27942 == 0) || (PLAYERMEMBER() == false)) || (varbitplayer_27945 == 0))) {
+            if (((PLAYERMEMBER() == false) || (varbitplayer_27945 == 0))) {
                 return 1;
             };
             break;
@@ -139,7 +155,7 @@ function script2523(int0: number): number {
         case 41557:
         case 41558:
         case 41559: {
-            if (((varbitplayer_27942 == 0) || (PLAYERMEMBER() == false))) {
+            if ((PLAYERMEMBER() == false)) {
                 return 1;
             };
             break;
@@ -301,6 +317,7 @@ function script2523(int0: number): number {
             };
             break;
         }
+        case 53720:
         case 1450: {
             if ((varbitplayer_1616 == 0)) {
                 return 1;

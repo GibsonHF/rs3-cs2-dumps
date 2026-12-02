@@ -30,6 +30,7 @@ function script2596(int0: number, int1: number, int2: number, int3: number): voi
     var int27 = -1;
     var int28 = 0;
     var int29 = 0;
+    var int30 = 0;
     CC_DELETEALL(int12);
     CC_DELETEALL(int14);
     script10084("Brightness", int4, int7, int12, 28);
@@ -39,7 +40,8 @@ function script2596(int0: number, int1: number, int2: number, int3: number): voi
     IF_SETSIZE((CC_GETWIDTH() + 4), CC_GETHEIGHT(), 0, 0, int18);
     IF_SETSIZE(126, 19, 0, 0, int17);
     IF_SETPOSITION(((CC_GETX() + (CC_GETWIDTH() - IF_GETWIDTH(int17))) + 5), (CC_GETY() + 3), 0, 0, int17);
-    script7794(int18, 21361);
+    CC_DELETEALL(int18);
+    script2996(int18, 0, 0, 0, 0, 0, 0, 0, 1, 1, 4128);
     int7 = (int7 + (28 + 3));
     int9 = int7;
     script1185(int15, int16);
@@ -53,19 +55,17 @@ function script2596(int0: number, int1: number, int2: number, int3: number): voi
                 if ((CC_FIND(int12, int11) == 1)) {
                     CC_SETCOLOUR(script10495(3));
                 };
-                int28 = 1;
+                int29 = 1;
                 if ((struct_getparam(int23, 4201) == true)) {
-                    int29 = 1;
+                    int30 = 1;
                 } else {
-                    int29 = 0;
+                    int30 = 0;
                 };
-                int27 = 2839;
             } else {
-                int28 = 0;
                 int29 = 0;
-                int27 = 2830;
+                int30 = 0;
             };
-            if ((int29 == 0)) {
+            if ((int30 == 0)) {
                 if ((int4 == 0)) {
                     int4 = 1;
                     int7 = int10;
@@ -100,16 +100,31 @@ function script2596(int0: number, int1: number, int2: number, int3: number): voi
                         break;
                     }
                 };
-                script10410(int14, -1, int27, int5, int7, int6, int8, -1, 0, "");
+                int28 = (int7 / (28 + 3));
+                if ((int4 == 1)) {
+                    int28 = (int28 + 1);
+                };
+                int27 = 4128;
+                if ((MODULO(int28, 2) == 1)) {
+                    int27 = 4127;
+                };
+                script2996(int14, IF_GETNEXTSUBID(int14), int5, int7, 0, 0, int6, int8, 0, 0, int27);
+                if ((int29 == 1)) {
+                    int27 = 4353;
+                    if ((MODULO(int28, 2) == 1)) {
+                        int27 = 4352;
+                    };
+                    script2996(int14, IF_GETNEXTSUBID(int14), int5, int7, 0, 0, int6, int8, 0, 0, int27);
+                };
                 switch (int24) {
                     case 1577:
                     case 421:
                     case 6121: {
-                        [int25, int26] = script10418(int12, int13, (((int5 + int6) - 3) - 18), (int7 + 4), int26, int21, int28);
+                        [int25, int26] = script10418(int12, int13, (((int5 + int6) - 3) - 18), (int7 + 4), int26, int21, int29);
                         break;
                     }
                     default: {
-                        [int25, int26] = script13740(int12, int13, (((int5 + int6) - int20) - 2), (int7 + 2), int20, int26, int24, -1, "", int21, 0, int28);
+                        [int25, int26] = script13740(int12, int13, (((int5 + int6) - int20) - 2), (int7 + 2), int20, int26, int24, -1, "", int21, 0, int29);
                         break;
                     }
                 };
@@ -123,12 +138,12 @@ function script2596(int0: number, int1: number, int2: number, int3: number): voi
         };
         int22 = (int22 + 1);
     };
-    var int30 = ((IF_GETY(comp(1513, 37) /*graphics_options_v2_client:advanced_layer*/) + IF_GETY(comp(1513, 40) /*graphics_options_v2_client:advanced_build_area*/)) + MAX(int9, int10));
+    var int31 = ((IF_GETY(comp(1513, 37) /*graphics_options_v2_client:advanced_layer*/) + IF_GETY(comp(1513, 40) /*graphics_options_v2_client:advanced_build_area*/)) + MAX(int9, int10));
     switch (int3) {
         case 0:
         case 4: {
-            int30 = ((IF_GETY(comp(882, 10)) + int30) + 10);  // loginscreen_graphics_options:mainmodal_window_content
-            IF_SETSIZE(IF_GETWIDTH(comp(882, 3)), int30, 0, 0, comp(882, 3));  // loginscreen_graphics_options:contents
+            int31 = ((IF_GETY(comp(882, 10)) + int31) + 10);  // loginscreen_graphics_options:mainmodal_window_content
+            IF_SETSIZE(IF_GETWIDTH(comp(882, 3)), int31, 0, 0, comp(882, 3));  // loginscreen_graphics_options:contents
             IF_SETPOSITION(0, 0, 1, 1, comp(882, 3));  // loginscreen_graphics_options:contents
             break;
         }

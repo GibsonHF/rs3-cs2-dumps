@@ -165,8 +165,8 @@ function script20594(): void {
                             script12478(`Featured item in position ${inttostring(int0, 10)} has no store item or graphic provided. Defaulting.`);
                             int1 = 17529;
                         };
-                        if ((DB_GETFIELDCOUNT(int1, 1417520) > 0)) {
-                            string3 = dbrow_getfield(int1, 1417520, 0);
+                        if ((DB_GETFIELDCOUNT(int1, 1417536) > 0)) {
+                            string3 = dbrow_getfield(int1, 1417536, 0);
                         } else {
                             string3 = "";
                         };
@@ -273,8 +273,8 @@ function script20594(): void {
                         script12478(`Featured item in position ${inttostring(int0, 10)} has no store item or graphic provided. Defaulting.`);
                         int1 = 17529;
                     };
-                    if ((DB_GETFIELDCOUNT(int1, 1417520) > 0)) {
-                        string3 = dbrow_getfield(int1, 1417520, 0);
+                    if ((DB_GETFIELDCOUNT(int1, 1417536) > 0)) {
+                        string3 = dbrow_getfield(int1, 1417536, 0);
                     } else {
                         string3 = "";
                     };

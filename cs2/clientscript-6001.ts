@@ -1,5 +1,6 @@
 //
 function script6001(): void {
+    script21793();
     if ((script13702(3) == 0)) {
         IF_SETGRAPHIC(23032 as graphic, comp(1092, 10));  // thas_lodestone_map:al_kharid
     };
@@ -40,7 +41,7 @@ function script6001(): void {
         IF_SETGRAPHIC(35679 as graphic, comp(1092, 41));  // thas_lodestone_map:wendlewick
     };
     if ((MAP_MEMBERS() == 0)) {
-        if ((PLAYERMEMBER() == true)) {
+        if ((PLAYERMEMBER() == 1)) {
             IF_SETGRAPHIC(23033 as graphic, comp(1092, 8));  // thas_lodestone_map:ancients
             IF_SETGRAPHIC(23034 as graphic, comp(1092, 9));  // thas_lodestone_map:lunar
             IF_SETGRAPHIC(23023 as graphic, comp(1092, 11));  // thas_lodestone_map:ardougne
@@ -412,10 +413,10 @@ function script6001(): void {
     script8841(30, 1);
     script11676();
     var int0 = ENUM_GETOUTPUTCOUNT(13483 as cs2enum);
-    var int1 = comp(-1, 65535);
+    var int1 = -1;
     int0 = (int0 - 1);
     while ((int0 >= 0)) {
-        int1 = enum_getvalue(0, 9, 13483 as cs2enum, int0);
+        int1 = enum_getvalue(0, 9, 13483, int0);
         if ((IF_FIND(int1) == 1)) {
             cc_setparam(7215, int1);
         };

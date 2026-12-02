@@ -3,6 +3,10 @@ function script13821(int0: number, int1: number, int2: number, int3: number, int
     var int5 = (IF_GETWIDTH(int0) - IF_GETWIDTH(int1));
     var int6 = 0;
     switch (int3) {
+        case -1: {
+            int6 = SCALE(varbitclient_62461, 255, int5);
+            break;
+        }
         case 0: {
             int6 = SCALE(varbitclient_38833, 255, int5);
             break;

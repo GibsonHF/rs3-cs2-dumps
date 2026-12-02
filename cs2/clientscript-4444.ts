@@ -23,7 +23,7 @@ function script4444(int0: number, int1: number): void {
     var int22 = ACTIVECLANCHANNEL_GETUSERCOUNT();
     var int23 = IF_GETWIDTH(int4);
     var int24 = 2;
-    var int25 = (19 * int22);
+    var int25 = (18 * int22);
     var int26 = IF_GETSCROLLY(int12);
     var int27 = script3365(int19);
     var int28 = ((int0 + int27) - script3365(int5));
@@ -47,14 +47,14 @@ function script4444(int0: number, int1: number): void {
     IF_SETGRAPHIC(6255 as graphic, int14);
     IF_SETSIZE(int29, 0, 0, 1, int7);
     IF_SETSIZE(int29, 0, 0, 1, int8);
-    IF_SETTEXT(`<col=EE7600>${ACTIVECLANCHANNEL_GETCLANNAME()}</col> - ${inttostring(int22, 10)}/500`, int17);
-    var string0 = "Leave another clan's clanchat";
+    IF_SETTEXT(`${ACTIVECLANCHANNEL_GETCLANNAME()}<br><col=FFFFFF>${inttostring(int22, 10)}/500</col>`, int17);
+    var string0 = "Leave another clan's Clan Chat channel";
     IF_SETONMOUSEREPEAT(callback(script8799, string0, -2147483645, -2147483643), int18);
     IF_SETONMOUSELEAVE(callback(script8805), int18);
     IF_SETOP(1, "Leave Clan Chat channel", int18);
     while ((int20 < int22)) {
         int21 = ACTIVECLANCHANNEL_GETSORTEDUSERSLOT(int20);
-        int24 = (int20 * 19);
+        int24 = (int20 * 18);
         if ((CC_FIND(int6, int21) == 1)) {
             script455(int24, ACTIVECLANCHANNEL_GETUSERRANK(int21), -1);
         };
@@ -84,17 +84,19 @@ function script4444(int0: number, int1: number): void {
     if ((int25 > IF_GETHEIGHT(int12))) {
         script7791(int13, int12);
         IF_SETHIDE(false, int13);
-        IF_SETSIZE(16, 60, 1, 1, int12);
+        IF_SETSIZE(16, 64, 1, 1, int12);
         IF_SETSCROLLSIZE(0, int25, int12);
         IF_SETSCROLLPOS(0, int26, int12);
         int26 = MIN(int26, IF_GETSCROLLHEIGHT(int12));
         script72(int13, int12, int26);
     } else {
         IF_SETHIDE(true, int13);
-        IF_SETSIZE(0, 60, 1, 1, int12);
+        IF_SETSIZE(0, 64, 1, 1, int12);
         IF_SETSCROLLSIZE(0, 0, int12);
         IF_SETSCROLLPOS(0, 0, int12);
         script72(int13, int12, 0);
     };
+    stack(int1);
+    script21461();
     return;
 }

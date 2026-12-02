@@ -5533,8 +5533,14 @@ function script13621(int0: number): number {
         case 60457: {
             return varbitplayer_60605;
         }
+        case 44179: {
+            return varbitplayer_42061;
+        }
         case 61634: {
             return script42(QUEST_FINISHED(531 as quest));
+        }
+        case 21435: {
+            return varbitplayer_14882;
         }
         default: {
             switch (OC_CATEGORY(int0)) {

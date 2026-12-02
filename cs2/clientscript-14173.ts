@@ -8,13 +8,13 @@ function script14173(int0: number, int1: number): void {
     if ((int1 != comp(-1, 65535))) {
         IF_SENDTOFRONT(int1);
     };
-    IF_SENDTOFRONT(comp(1477, 758));  // toplevel_v2:mes_window_v2
-    IF_SENDTOFRONT(comp(1477, 797));  // toplevel_v2:context_sub_menu_layer
-    IF_SENDTOFRONT(comp(1477, 812));  // toplevel_v2:worldmap_ui_layer
-    IF_SENDTOFRONT(comp(1477, 828));  // toplevel_v2:fixed_overlay_windows
-    IF_SENDTOFRONT(comp(1477, 838));  // toplevel_v2:if_highlight_0
-    IF_SENDTOFRONT(comp(1477, 814));  // toplevel_v2:tutsys_box_window2
-    IF_SENDTOFRONT(comp(1477, 891));  // toplevel_v2:confirm_save_popup_layer
+    IF_SENDTOFRONT(comp(1477, 791));  // toplevel_v2:com_792
+    IF_SENDTOFRONT(comp(1477, 830));  // toplevel_v2:state_change_notifications
+    IF_SENDTOFRONT(comp(1477, 845));  // toplevel_v2:flash_white_1
+    IF_SENDTOFRONT(comp(1477, 861));  // toplevel_v2:flash_white_5
+    IF_SENDTOFRONT(comp(1477, 871));  // toplevel_v2:if_highlight_8_display
+    IF_SENDTOFRONT(comp(1477, 847));  // toplevel_v2:if_highlight_2_display
+    IF_SENDTOFRONT(comp(1477, 924));
     script14987(0);
     return;
 }

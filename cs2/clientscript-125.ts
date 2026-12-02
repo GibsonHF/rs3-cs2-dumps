@@ -15,9 +15,9 @@ function script125(int0: number, int1: number): void {
     var int14 = FRIEND_COUNT();
     if ((int14 < 0)) {
         if ((int14 == -2)) {
-            IF_SETTEXT("Loading Friends List.<br>Please wait.", int10);
+            IF_SETTEXT("Loading Friends List.<br>Please wait...", int10);
         } else {
-            IF_SETTEXT("Connecting to Friend Server.<br>Please wait.", int10);
+            IF_SETTEXT("Connecting to Friend Server.<br>Please wait...", int10);
         };
         IF_SETHIDE(false, int10);
         IF_SETHIDE(true, int8);
@@ -41,8 +41,6 @@ function script125(int0: number, int1: number): void {
         if ((int19 > 0)) {
             varclient_1036 = int1;
         };
-        IF_SETDRAGGABLE(int7, -1, int8);
-        IF_SETONDRAGCOMPLETE(callback(script1579, -2147483647, int0), int8);
     };
     var int20 = (int1 + (script3365(int7) - script3365(int2)));
     var int21 = (IF_GETWIDTH(int2) - (int20 + int18));
@@ -56,18 +54,13 @@ function script125(int0: number, int1: number): void {
     IF_SETSIZE(int21, 0, 0, 1, int5);
     IF_SETHIDE(false, int8);
     IF_SETHIDE(true, int10);
-    IF_SETMOUSEOVERCURSOR(149, int8);
-    IF_SETTEXT(`${inttostring(int14, 10)} / ${inttostring(int17, 10)}`, int9);
+    IF_SETTEXT(`${inttostring(int14, 10)}/${inttostring(int17, 10)}`, int9);
     if ((int14 == 0)) {
         return;
     };
-    var int23 = 155;
-    var int24 = 185;
-    if ((IF_GETWIDTH(int0) < int24)) {
-        IF_SETHIDE(true, int9);
-    } else {
-        IF_SETHIDE(false, int9);
-    };
+    var int23 = 125;
+    var int24 = 180;
+    IF_SETHIDE(false, int9);
     if ((IF_GETWIDTH(int0) < int23)) {
         IF_SETHIDE(true, int11);
         if ((int13 != comp(-1, 65535))) {

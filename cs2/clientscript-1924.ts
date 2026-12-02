@@ -1,70 +1,56 @@
 //
 function script1924(int0: number, int1: number, int2: number, int3: number, int4: number, int5: number, int6: number, int7: number, int8: number, int9: number, int10: number): void {
-    var int11 = IF_GETNEXTSUBID(int0);
-    var int12 = (int2 + 1);
-    var string0 = struct_getparam(int4, 7505);
-    var int13 = 2291;
-    var int14 = struct_getparam(int4, 7508);
-    switch (int3) {
-        case 0: {
-            if ((BITCOUNT(varplayer_8160) >= int12)) {
-                int13 = 2290;
-            };
-            break;
-        }
-        case 1: {
-            if ((BITCOUNT(varplayer_8161) >= int12)) {
-                int13 = 2290;
-            };
-            break;
-        }
-        case 2: {
-            if ((BITCOUNT(varplayer_8162) >= int12)) {
-                int13 = 2290;
-            };
-            break;
-        }
-        case 3: {
-            if ((struct_getparam(int4, 7504) < varplayer_1297)) {
-                int13 = 2290;
-            };
-            break;
-        }
+    if (((int2 <= 0) && (int1 != 2))) {
+        stack(0);
+        stack(0);
+        return;
     };
-    CC_CREATE(int0, 5, int11);
-    if ((int10 == 0)) {
-        stack(1925);
-        stack(int0);
-        stack(int11);
-        int11 = (int11 + 1);
-        stack(2);
-        stack(int3);
-        stack(int2);
-        stack(int4);
-        stack(8160);
-        stack(8161);
-        stack(8162);
-        stack(8158);
-        stack(4);
-        CC_SETONVARTRANSMIT("iiiiiiY");
+    var int6 = 2650;
+    var int7 = (96 * 100);
+    var int8 = (int4 - 4);
+    var int9 = int3;
+    var int10 = 0;
+    var int11 = 0;
+    var int12 = item_getparam(int0, 5716);
+    var int13 = 0;
+    var int14 = 0;
+    if ((int5 == 1)) {
+        int6 = 3975;
+        int7 = (144 * 100);
+        if ((((int1 == 2) && (item_getparam(int0, 5665) != 1)) && (item_getparam(int0, 686) != 14940 as struct))) {
+            int7 = (48 * 100);
+        };
     };
-    CC_SETSIZE(int7, int8, 0, 0);
-    CC_SETPOSITION(int5, int6, 0, 0);
-    CC_SETGRAPHIC(int13);
-    CC_SETHIDE(int10);
-    stack(int0);
-    stack(5);
-    stack(int11);
-    int11 = (int11 + 1);
-    CC_CREATE();
-    CC_SETSIZE((int7 - (int9 * 2)), (int8 - (int9 * 2)), 0, 0);
-    CC_SETPOSITION((int5 + int9), (int6 + int9), 0, 0);
-    CC_SETGRAPHIC(int14);
-    var int15 = IF_GETNEXTSUBID(int1);
-    CC_CREATE(int1, 4, int15);
-    CC_SETSIZE(int7, int8, 0, 0);
-    CC_SETPOSITION(int5, int6, 0, 0);
-    CC_SETOP(1, string0);
-    CC_SETONMOUSEREPEAT(callback(script3876, string0, -2147483645, -2147483643));
+    int7 = (int7 + (int8 * int6));
+    int10 = (((int2 * 100) + (int7 / 2)) / int7);
+    int11 = SCALE(int7, 100, int10);
+    if ((int12 > 0)) {
+        int9 = int12;
+    } else if ((((int10 > 0) && (int2 >= int11)) && (int2 <= (int11 + 1)))) {
+        int9 = int10;
+    };
+    if ((int1 == 2)) {
+        if ((int9 <= 0)) {
+            stack(0);
+            stack(0);
+            return;
+        };
+        int14 = enum_getvalue(0, 0, 7443 as cs2enum, int9);
+        if ((int5 == 1)) {
+            int14 = SCALE(int14, 100, 150);
+        };
+        stack(int14);
+        stack(int9);
+        return;
+    };
+    int13 = SCALE((int8 * (int6 * int9)), 100, 1);
+    int14 = MAX(0, (int2 - int13));
+    if ((int5 == 1)) {
+        int14 = SCALE(int14, 15, 10);
+        int14 = (int14 / 10);
+        int14 = (SCALE(int14, 100, 150) * 10);
+    };
+    stack(int14);
+    stack(int9);
     return;
 }

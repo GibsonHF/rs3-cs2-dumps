@@ -14,7 +14,7 @@ function script21203(): void {
         stack(int0);
         script21261();
     };
-    unk11640();
+    unk11930();
     if (BRANCH_EQUALS(0)) {
         script21204();
     };

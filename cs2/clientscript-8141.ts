@@ -90,6 +90,26 @@ function script8141(int0: number, int1: number, int2: number): [number, number] 
             int4 = 58;
             break;
         }
+        case 1056: {
+            switch (int1) {
+                case 0: {
+                    int3 = 800;
+                    int4 = 600;
+                    break;
+                }
+                case 1: {
+                    int3 = 1040;
+                    int4 = 780;
+                    break;
+                }
+                case 2: {
+                    int3 = 1280;
+                    int4 = 960;
+                    break;
+                }
+            };
+            break;
+        }
     };
     return [int3, int4];
 }

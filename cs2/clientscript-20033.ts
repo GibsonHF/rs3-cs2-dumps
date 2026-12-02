@@ -1,15 +1,22 @@
 //
 function script20033(): void {
-    var int0 = script11882(varplayer_12241, 25);
-    var string0 = TOSTRING_LOCALISED(int0, 1);
-    if ((int0 >= 400)) {
-        string0 = `<col=FF00>${TOSTRING_LOCALISED(int0, 1)}</col>`;
+    if (((int0 == -1 as dbrow) || (int1 == -1))) {
+        stack(255);
+        return;
     };
-    IF_SETGRAPHIC(17090 as graphic, comp(1253, 313));  // wheel_of_fortune:reward_layer_additional_prize_object
-    IF_SETPOSITION(0, 15, 1, 2, comp(1253, 314));  // wheel_of_fortune:reward_layer_additional_prize_text
-    IF_SETTEXT(`${inttostring(25, 10)}x ${OC_NAME(59267 as obj)}<br><br><br>Total: ${string0}`, comp(1253, 314));  // wheel_of_fortune:reward_layer_additional_prize_text
-    IF_SETPOSITION(0, 25, 1, 0, comp(1253, 313));  // wheel_of_fortune:reward_layer_additional_prize_object
-    IF_SETSIZE(68, 68, 0, 0, comp(1253, 313));  // wheel_of_fortune:reward_layer_additional_prize_object
-    IF_SETHIDE(true, comp(1253, 312));  // wheel_of_fortune:reward_layer_additional_prize_rarity_gem
+    var int2 = DB_GETFIELDCOUNT(int0, 1605776);
+    var int3 = 0;
+    var int4 = -1;
+    while ((int3 < int2)) {
+        int4 = dbrow_getfield(int0, 1605784, int3);
+        stack(int4);
+        script6769();
+        if ((BRANCH_EQUALS(1) && (int4 == int1))) {
+            stack(int3);
+            return;
+        };
+        int3 = (int3 + 1);
+    };
+    stack(255);
     return;
 }

@@ -10,7 +10,7 @@ function script21174(): void {
         };
         stack(0);
         stack(string0);
-        unk12154();
+        unk11242();
         stack(3);
         script21167();
     };

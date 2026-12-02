@@ -1,9 +1,9 @@
 //
 function script9535(int0: number, int1: number, int2: number): number {
-    var int3 = -1 as struct;
+    var int3 = -1;
     var int4 = 0;
     var int5 = 0;
-    var int6 = -1 as stat;
+    var int6 = -1;
     var int7 = 0;
     var int8 = 0;
     var string0 = "";
@@ -25,7 +25,7 @@ function script9535(int0: number, int1: number, int2: number): number {
         }
         case 4: {
             int3 = script16319(int1);
-            if ((int3 != -1 as struct)) {
+            if ((int3 != -1)) {
                 int7 = script16442(int1);
                 int8 = struct_getparam(int3, 2235);
                 if ((script16501(int1) == 1)) {
@@ -46,13 +46,20 @@ function script9535(int0: number, int1: number, int2: number): number {
                 int8 = 0;
             };
             if (((int8 <= 0) && (ACHIEVEMENT_REQSTATE(int2) > 0))) {
+                stack(0);
+                stack(0);
                 return (ACHIEVEMENT_REQSTATE(int2) / 100);
             };
             break;
         }
         case 3: {
-            int3 = enum_getvalue(0, 73, 12251 as cs2enum, int1);
-            if (((int3 != -1 as struct) && (struct_getparam(int3, 6419) == true))) {
+            stack(0);
+            stack(73);
+            stack(12251);
+            stack(int1);
+            script21285();
+            int3 = enum_getvalue();
+            if (((int3 != -1) && (struct_getparam(int3, 6419) == 1))) {
                 int7 = script13281(int3);
                 int8 = script13569(int3);
             };
@@ -84,12 +91,33 @@ function script9535(int0: number, int1: number, int2: number): number {
             int8 = dbrow_getfield(script17905(int1), 1019984, 0);
             break;
         }
+        case 11: {
+            stack(int1);
+            script21681();
+            return;
+        }
+        case 12: {
+            stack(int1);
+            script21683();
+            return;
+        }
+        case 13: {
+            stack(int1);
+            script21686();
+            return;
+        }
         default: {
+            stack(0);
+            stack(0);
             return 0;
         }
     };
     if ((int8 == 0)) {
+        stack(-1);
+        stack(-1);
         return -1;
     };
+    stack(int7);
+    stack(int8);
     return SCALE(int7, int8, 100);
 }

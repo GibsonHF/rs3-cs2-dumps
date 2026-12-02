@@ -17,7 +17,7 @@ function script2443(int0: number): void {
         return;
     };
     IF_SETONTIMER(callback(), int1);
-    var int10 = 33;
+    var int10 = 32;
     if ((script6431() == 1)) {
         int10 = 42;
     };
@@ -48,7 +48,7 @@ function script2443(int0: number): void {
         int12 = (int12 + 1);
     };
     if ((int13 <= 0)) {
-        IF_SETTEXT("No notes", int4);
+        IF_SETTEXT("No notes.", int4);
         IF_SETHIDE(false, int4);
     } else if ((int11 < IF_GETHEIGHT(int1))) {
         if ((CC_FINDBYCATEGORY(int1, (int13 - 1), 0) == 1)) {

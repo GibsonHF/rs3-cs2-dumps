@@ -1,12 +1,34 @@
 //
 function script9805(int0: number, int1: number): number {
-    var int2 = 0;
-    if ((OC_CATEGORY(int1) != 3729 as category)) {
-        return 0;
+    if ((int4 == 0)) {
+        return 2;
     };
-    while ((int1 != -1 as obj)) {
-        int2 = (int2 + (INV_TOTAL(int0, int1) * item_getparam(int1, 5422)));
-        var int1 = item_getparam(int1, 5423);
+    if ((int5 == 7847)) {
+        return 2;
     };
-    return int2;
+    var int6 = -1;
+    if (((int0 == 6387) && (int1 == 6388))) {
+        int6 = script7230(int1, int3);
+        if ((int6 < 0)) {
+            return 2;
+        };
+        if ((int6 < 4)) {
+            return 2;
+        };
+        if ((int6 < 11)) {
+            stack(13340);
+            script19644();
+            if (BRANCH_EQUALS(1)) {
+                return 2;
+            };
+            return 1;
+        };
+        stack(13460);
+        script19644();
+        if (BRANCH_EQUALS(1)) {
+            return 2;
+        };
+        return 1;
+    };
+    return 2;
 }

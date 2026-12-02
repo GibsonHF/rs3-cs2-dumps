@@ -21,6 +21,7 @@ function script8110(int0: number): void {
         script8123(93716496, 0);
         script8124(93716502, 0);
         script8125(93716537, 0);
+        stack(script2116());
     } else {
         script11807(int0, int1, int2);
         script8114(int0, int1, int2);

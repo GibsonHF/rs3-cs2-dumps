@@ -1,0 +1,46 @@
+//
+function script21314(): void {
+    var int1 = 20;
+    script2995(int0, 0, 0, 0, 0, 0, 0, 16, 1, 0, 2196, "Filters");
+    stack(int0);
+    stack(1);
+    stack(int1);
+    stack("Skill");
+    stack(9458);
+    stack(108);
+    stack(371);
+    stack(varbitclient_14902);
+    script21315();
+    int1 = [];
+    stack(int0);
+    stack(2);
+    stack(int1);
+    stack("Location");
+    stack(2418);
+    stack(2419);
+    stack(-1);
+    stack(varbitclient_14900);
+    script21315();
+    int1 = [];
+    stack(int0);
+    stack(3);
+    stack(int1);
+    stack("Journey");
+    stack(2420);
+    stack(2421);
+    stack(-1);
+    stack(varbitclient_14898);
+    script21315();
+    int1 = [];
+    stack(int0);
+    stack(4);
+    stack(int1);
+    stack("Completion");
+    stack(2422);
+    stack(5927);
+    stack(-1);
+    stack(varbitclient_14904);
+    script21315();
+    int1 = [];
+    return;
+}

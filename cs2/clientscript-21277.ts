@@ -1,0 +1,43 @@
+//
+function script21277(): void {
+    var string1 = "";
+    var string2 = "";
+    stack(string1);
+    stack(string2);
+    stack(string0);
+    stack(item_getparam(int0, 2650));
+    script21276();
+    [string1, string2] = [];
+    stack(string1);
+    stack(string2);
+    stack(string0);
+    stack(script17442(item_getparam(int0, 2990), int1));
+    script21276();
+    [string1, string2] = [];
+    stack(string1);
+    stack(string2);
+    stack(string0);
+    stack(item_getparam(int0, 2651));
+    script21276();
+    [string1, string2] = [];
+    stack(string1);
+    stack(string2);
+    stack(string0);
+    stack(script17442(item_getparam(int0, 2991), int1));
+    script21276();
+    [string1, string2] = [];
+    stack(string1);
+    stack(string2);
+    stack(string0);
+    stack(item_getparam(int0, 2652));
+    script21276();
+    [string1, string2] = [];
+    stack(string1);
+    stack(string2);
+    stack(string0);
+    stack(script17442(item_getparam(int0, 2992), int1));
+    script21276();
+    [string1, string2] = [];
+    stack(string1);
+    return;
+}

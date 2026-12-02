@@ -7,9 +7,9 @@ function script2584(int0: number, int1: number, int2: number, int3: number, int4
     var int19 = 0;
     var string0 = "";
     var int20 = -1;
-    var int21 = comp(-1, 65535);
-    var int22 = comp(-1, 65535);
-    var int23 = comp(-1, 65535);
+    var int21 = -1;
+    var int22 = -1;
+    var int23 = -1;
     IF_SETHIDE(true, int1);
     IF_SETHIDE(true, int4);
     IF_SETHIDE(true, int7);
@@ -34,9 +34,7 @@ function script2584(int0: number, int1: number, int2: number, int3: number, int4
         IF_SETSCROLLPOS(0, 0, IF_GETPARENTLAYER(int1));
     };
     var int24 = 0;
-    var int25 = 0;
-    var int26 = 1;
-    var int27 = 1;
+    var int25 = 1;
     while ((int19 < int18)) {
         [string0, int20] = dbrow_getfield(int0, 458752, int19);
         switch (int19) {
@@ -71,18 +69,22 @@ function script2584(int0: number, int1: number, int2: number, int3: number, int4
                 break;
             }
         };
-        if ((CC_FIND[1](int23, 1) == 1)) {
-            int27 = 0;
+        stack(int21);
+        script21799();
+        if (BRANCH_EQUALS(1)) {
+            int25 = 0;
         } else {
-            int27 = 1;
+            int25 = 1;
         };
         CC_DELETEALL(int23);
-        IF_SETHIDE(false, int21);
-        IF_SETTEXT(string0, int22);
         int24 = script2603(int20, IF_GETNEXTSUBID(int23), int23, int16);
-        IF_SETPARAM_INT(4052, int24, int21);
-        if ((int27 == 1)) {
-            script9582(int21, 0, 0);
+        if ((int24 > 0)) {
+            IF_SETHIDE(false, int21);
+            IF_SETTEXT(string0, int22);
+            IF_SETPARAM_INT(4052, int24, int21);
+            if ((int25 == 1)) {
+                script9582(int21, 0, 0);
+            };
         };
         int19 = (int19 + 1);
     };

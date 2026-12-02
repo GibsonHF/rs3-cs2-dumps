@@ -8,6 +8,11 @@ function script7970(int0: number, int1: number): void {
     IF_SETSIZE(0, 0, 1, 1, int2);
     IF_CLEARSCRIPTHOOKS(int2);
     IF_SETTARGETVERB("", int2);
-    IF_SETONDRAGCOMPLETE(callback(script7001, -2147483645, -2147483643, -2147483642), int2);
+    stack(21794);
+    stack(-2147483645);
+    stack(-2147483643);
+    stack(-2147483642);
+    stack(-2147483641);
+    IF_SETONDRAGCOMPLETE("iiii", int2);
     return;
 }

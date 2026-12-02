@@ -1,11 +1,11 @@
 //[clientscript,friends_chat_onload]
 function script195(int0: number, int1: number, int2: number): void {
-    var int3 = 19;
+    var int3 = 18;
     var int4 = 26 as fontmetrics;
     if ((script6431() == 1)) {
         int3 = 27;
         int4 = 32 as fontmetrics;
-        IF_SETHIDE(true, comp(1427, 16));  // friendschat_child:background
+        IF_SETHIDE(true, comp(1427, 17));  // friendschat_child:scrolling_layer
     };
     IF_SETONCLANTRANSMIT(callback(script203, int2), int0);
     IF_SETONFRIENDTRANSMIT(callback(script203, int2), int0);
@@ -37,7 +37,7 @@ function script195(int0: number, int1: number, int2: number): void {
         CC_SETTEXTSHADOW(false);
         CC_CREATE(int9, 5, int10);
         CC_SETSIZE(24, 12, 0, 0);
-        CC_SETPOSITION(2, ((int11 + ((int3 - 19) / 2)) + 3), 0, 0);
+        CC_SETPOSITION(2, ((int11 + ((int3 - 18) / 2)) + 3), 0, 0);
         CC_CREATE(int8, 4, int10);
         CC_SETSIZE(0, int3, 1, 0);
         CC_SETPOSITION(0, int11, 1, 0);
@@ -45,7 +45,7 @@ function script195(int0: number, int1: number, int2: number): void {
         CC_SETTEXTSHADOW(false);
         CC_SETTEXTALIGN(0, 1, 0);
         CC_CREATE(int6, 5, int10);
-        CC_SETPOSITION(1, ((int11 + ((int3 - 19) / 2)) + 5), 0, 0);
+        CC_SETPOSITION(1, ((int11 + ((int3 - 18) / 2)) + 5), 0, 0);
         CC_SETSIZE(9, 9, 0, 0);
         int11 = (int11 + int3);
         int10 = (int10 + 1);

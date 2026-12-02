@@ -3,7 +3,7 @@ function script21221(): void {
     stack(int0);
     stack(150);
     stack(-1);
-    unk11539();
+    unk11899();
     if (BRANCH_GREATER_THAN(0)) {
         stack(1);
         return;
@@ -11,7 +11,7 @@ function script21221(): void {
         stack(int0);
         stack(151);
         stack(-1);
-        unk11539();
+        unk11899();
         if (BRANCH_GREATER_THAN(0)) {
             stack(1);
             return;

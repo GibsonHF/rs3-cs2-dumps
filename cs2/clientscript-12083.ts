@@ -140,17 +140,17 @@ function script12083(int0: number): void {
         }
     };
     if ((IF_GETHIDE(int6) == false)) {
-        if ((IF_GETX(int6) == (IF_GETX(comp(1213, 7)) + 18))) {  // xp_popup:ring_2
+        if ((IF_GETX(int6) == (IF_GETX(comp(1213, 7)) + 16))) {  // xp_popup:ring_2
             int7 = comp(1213, 7);  // xp_popup:ring_2
-        } else if ((IF_GETX(int6) == (IF_GETX(comp(1213, 6)) + 18))) {  // xp_popup:ring_3
+        } else if ((IF_GETX(int6) == (IF_GETX(comp(1213, 6)) + 16))) {  // xp_popup:ring_3
             int7 = comp(1213, 6);  // xp_popup:ring_3
-        } else if ((IF_GETX(int6) == (IF_GETX(comp(1213, 5)) + 18))) {  // xp_popup:ring_4
+        } else if ((IF_GETX(int6) == (IF_GETX(comp(1213, 5)) + 16))) {  // xp_popup:ring_4
             int7 = comp(1213, 5);  // xp_popup:ring_4
-        } else if ((IF_GETX(int6) == (IF_GETX(comp(1213, 4)) + 18))) {  // xp_popup:ring_5
+        } else if ((IF_GETX(int6) == (IF_GETX(comp(1213, 4)) + 16))) {  // xp_popup:ring_5
             int7 = comp(1213, 4);  // xp_popup:ring_5
-        } else if ((IF_GETX(int6) == (IF_GETX(comp(1213, 3)) + 18))) {  // xp_popup:ring_6
+        } else if ((IF_GETX(int6) == (IF_GETX(comp(1213, 3)) + 16))) {  // xp_popup:ring_6
             int7 = comp(1213, 3);  // xp_popup:ring_6
-        } else if ((IF_GETX(int6) == (IF_GETX(comp(1213, 2)) + 18))) {  // xp_popup:ring_7
+        } else if ((IF_GETX(int6) == (IF_GETX(comp(1213, 2)) + 16))) {  // xp_popup:ring_7
             int7 = comp(1213, 2);  // xp_popup:ring_7
         } else {
             int7 = comp(1213, 8);  // xp_popup:ring_1
@@ -316,11 +316,11 @@ function script12083(int0: number): void {
         int4 = SCALE(int2, int3, 100);
         int5 = SCALE(int5, int3, 100);
         if ((((int4 < int5) || (int5 < 1)) || (int16 != int0))) {
-            IF_SETSIZE(IF_GETWIDTH(int8), MAX(1, SCALE(45, 50, MIN(int4, 50))), 0, 0, int8);
+            IF_SETSIZE(IF_GETWIDTH(int8), MAX(1, SCALE(49, 50, MIN(int4, 50))), 0, 0, int8);
             if ((int4 < 51)) {
                 IF_SETSIZE(IF_GETWIDTH(int9), 0, 0, 0, int9);
             } else {
-                IF_SETSIZE(IF_GETWIDTH(int9), MAX(1, SCALE(45, 50, MAX((int4 - 50), 0))), 0, 0, int9);
+                IF_SETSIZE(IF_GETWIDTH(int9), MAX(1, SCALE(49, 50, MAX((int4 - 50), 0))), 0, 0, int9);
             };
         } else {
             IF_SETSIZE(IF_GETWIDTH(int8), MAX(IF_GETHEIGHT(int8), 1), 0, 0, int8);
@@ -360,7 +360,7 @@ function script12083(int0: number): void {
         IF_SETHIDE(false, int6);
         IF_SETTRANS(0, int6);
         IF_SETONTIMER(callback(script2673, 1, -2147483645, 0), int6);
-        IF_SETPOSITION((IF_GETX(int7) + 18), 17, 0, 0, int6);
+        IF_SETPOSITION((IF_GETX(int7) + 16), 17, 0, 0, int6);
         IF_SETHIDE(false, int7);
         IF_SETTRANS(0, int7);
         IF_SETONTIMER(callback(script2673, 1, -2147483645, 0), int7);

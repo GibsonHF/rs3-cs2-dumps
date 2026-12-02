@@ -14,7 +14,7 @@ function script18118(int0: number): void {
         } else {
             [int3, int4, string0, int5] = dbrow_getfield(int0, 1048592, (int7 - int1));
         };
-        script15938(85918208, int7, 0, ((int7 / 8) * 26), (MODULO(int7, 8) * 26), 2, 0, 24, 24, 0, 0);
+        script15938(85918219, int7, 0, ((int7 / 8) * 26), (MODULO(int7, 8) * 26), 2, 0, 24, 24, 0, 0);
         script7858(int7, 1, 0, 0, 1, 1, 0, 0, 1, 1, 4479, "");
         CC_SETOP(1, "Select");
         CC_SETOPCURSOR(1, 46);

@@ -15,7 +15,7 @@ function script4437(int0: number): void {
     script31(int3, int2, 5666, 5663, 5664, 5665, 5686, 5685);
     IF_SETGRAPHIC(6256 as graphic, int5);
     IF_SETHIDE(true, int6);
-    var int9 = 19;
+    var int9 = 18;
     if ((script6431() == 1)) {
         int9 = 27;
     };

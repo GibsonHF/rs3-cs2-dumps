@@ -6,7 +6,7 @@ function script14163(): void {
     if ((varbitplayer_38842 == 1)) {
         script14155();
     };
-    if ((varclient_6403 == 2)) {
+    if (((varclient_6403 == 2) || (varclient_6403 == 8))) {
         return;
     };
     var int0 = script8071();
@@ -16,7 +16,7 @@ function script14163(): void {
         } else {
             script20393(0, 4);
         };
-    } else if ((IF_HASSUB(comp(1477, 762)) == 1)) {  // toplevel_v2:mes_window_content
+    } else if ((IF_HASSUB(comp(1477, 795)) == 1)) {  // toplevel_v2:tab_insert_pointer
         script20393(0, 4);
     } else {
         script20393(0, 4);

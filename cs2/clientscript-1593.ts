@@ -1,7 +1,7 @@
 //
 function script1593(int0: number, int1: number): void {
-    var int2 = script8049(int1, 72679462);
-    var int3 = script8049(int1, 72679447);
+    var int2 = script8049(int1, 72679463);
+    var int3 = script8049(int1, 72679462);
     var int4 = script8049(int1, 72679457);
     var int5 = script8049(int1, 72679458);
     var int6 = script8049(int1, 72679460);
@@ -9,7 +9,7 @@ function script1593(int0: number, int1: number): void {
     var int8 = script8049(int1, 72679459);
     var int9 = script8049(int1, 72679445);
     var int10 = script8049(int1, 72679446);
-    var int11 = script8049(int1, 72679443);
+    var int11 = script8049(int1, 72679442);
     var int12 = IF_GETWIDTH(int2);
     if ((varbitplayer_38842 == 1)) {
         var int0 = SCALE(IF_GETWIDTH(int3), 4, 3);
@@ -23,11 +23,8 @@ function script1593(int0: number, int1: number): void {
         if ((IF_GETWIDTH(int3) > 0)) {
             varclient_1505 = int0;
         };
-        IF_SETDRAGGABLE(int3, -1, int2);
-        IF_SETONDRAGCOMPLETE(callback(script601, -2147483647, int1), int2);
     };
     IF_SETPOSITION(int0, 0, 0, 0, int2);
-    IF_SETMOUSEOVERCURSOR(149, int2);
     var int13 = 0;
     var int14 = script3365(int3);
     var int15 = (int0 + (int14 - script3365(int4)));
@@ -35,7 +32,7 @@ function script1593(int0: number, int1: number): void {
     var string0 = "";
     var string1 = "";
     var string2 = "";
-    var int17 = 19;
+    var int17 = 18;
     var int18 = 26 as fontmetrics;
     if ((varbitplayer_38842 == 1)) {
         int17 = 27;
@@ -53,9 +50,13 @@ function script1593(int0: number, int1: number): void {
     var int26 = 0;
     var int27 = (IF_GETHEIGHT(int9) / int17);
     var int28 = CLAN_GETCHATCOUNT();
-    IF_SETTEXT(`${TOSTRING_LOCALISED(int28, 1)} / ${TOSTRING_LOCALISED(500, 1)}`, script8049(int1, 72679453));
     if ((int28 > 0)) {
-        IF_SETHIDE(true, script8049(int1, 72679448));
+        IF_SETTEXT(`${TOSTRING_LOCALISED(int28, 1)}/${TOSTRING_LOCALISED(500, 1)}`, script8049(int1, 72679443));
+    } else {
+        IF_SETTEXT("", script8049(int1, 72679443));
+    };
+    if ((int28 > 0)) {
+        IF_SETHIDE(true, script8049(int1, 72679447));
         while ((int13 < int28)) {
             string1 = CLAN_GETCHATUSERNAME(int13);
             string2 = CLAN_GETCHATUSERNAME_UNFILTERED(int13);
@@ -155,7 +156,7 @@ function script1593(int0: number, int1: number): void {
                 };
             };
             if ((CC_FIND(int7, int13) == 1)) {
-                CC_SETPOSITION((int19 + 2), CC_GETY(), 0, 0);
+                CC_SETPOSITION(int19, CC_GETY(), 0, 0);
                 CC_SETTEXT(string3);
                 CC_SETONMOUSEREPEAT(callback(script3127, string4, -2147483645, -2147483643, int1, int6));
                 if ((int20 == 0)) {
@@ -198,27 +199,31 @@ function script1593(int0: number, int1: number): void {
         IF_SETONRESIZE(callback(script2397, CLAN_GETCHATDISPLAYNAME(), CLAN_GETCHATOWNERNAME(), int1, -2147483645), int11);
         IF_CALLONRESIZE(int11);
         IF_SETOP(1, "Leave chat", script8049(int1, 72679437));
-        IF_SETGRAPHIC(6255 as graphic, script8049(int1, 72679464));
-        string4 = "Leave the Friends chat channel";
+        IF_SETGRAPHIC(6255 as graphic, script8049(int1, 72679465));
+        string4 = "Leave Friends Chat channel";
         IF_SETONMOUSEREPEAT(callback(script8799, string4, -2147483645, -2147483643), script8049(int1, 72679437));
         IF_SETHIDE(false, int2);
         if ((int25 > IF_GETHEIGHT(int9))) {
+            script7791(int10, int9);
             IF_SETHIDE(false, script8049(int1, 72679446));
+            IF_SETSIZE(16, 64, 1, 1, int9);
             IF_SETSCROLLSIZE(IF_GETWIDTH(int9), int25, int9);
             if ((int24 > int25)) {
                 int24 = int25;
             };
             IF_SETSCROLLPOS(0, int24, int9);
-            script7791(int10, int9);
+            script72(int10, int9, int24);
         } else {
             IF_SETHIDE(true, script8049(int1, 72679446));
+            IF_SETSIZE(0, 64, 1, 1, int9);
             IF_SETSCROLLSIZE(0, 0, int9);
             IF_SETSCROLLPOS(0, 0, int9);
+            script72(int10, int9, 0);
         };
     } else {
         string0 = "Not in chat";
-        string4 = "Join a Friends chat channel";
-        IF_SETHIDE(false, script8049(int1, 72679448));
+        string4 = "Join a Friends Chat channel";
+        IF_SETHIDE(false, script8049(int1, 72679447));
         IF_SETHIDE(true, script8049(int1, 72679446));
         while ((int13 < 500)) {
             if ((CC_FIND(int4, int13) == 1)) {
@@ -241,11 +246,11 @@ function script1593(int0: number, int1: number): void {
         IF_SETONRESIZE(callback(script2397, string0, string1, int1, -2147483645), int11);
         IF_CALLONRESIZE(int11);
         IF_SETOP(1, "Join chat", script8049(int1, 72679437));
-        IF_SETGRAPHIC(6256 as graphic, script8049(int1, 72679464));
+        IF_SETGRAPHIC(6256 as graphic, script8049(int1, 72679465));
         IF_SETONMOUSEREPEAT(callback(script8799, string4, -2147483645, -2147483643), script8049(int1, 72679437));
         IF_SETHIDE(true, int2);
         IF_CLEAROPS(int2);
-        IF_SETONMOUSEREPEAT(callback(), script8049(int1, 72679443));
+        IF_SETONMOUSEREPEAT(callback(), script8049(int1, 72679442));
     };
     return;
 }

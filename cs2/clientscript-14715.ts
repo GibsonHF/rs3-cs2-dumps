@@ -6,7 +6,7 @@ function script14715(int0: number, int1: number): number {
         if ((int2 != -1 as obj)) {
             return int2;
         };
-        var int1 = struct_getparam(int0, 6569);
+        var int1 = struct_getparam(int0, 2568);
     };
     var int3 = -1 as dbrow;
     var int4 = 0;

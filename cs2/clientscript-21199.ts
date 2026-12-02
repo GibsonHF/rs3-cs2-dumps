@@ -2,7 +2,7 @@
 function script21199(): void {
     var int2 = 0;
     var int3 = 0;
-    unk12259();
+    unk11361();
     [int2, int3] = [];
     if ((varclient_8507 == int3)) {
         return;
@@ -30,7 +30,7 @@ function script21199(): void {
             IF_SETONBUTTONCLICK(callback(), 104136716);
             if ((int4 == -1)) {
                 stack(int0);
-                unk11212();
+                unk12088();
             };
             break;
         }

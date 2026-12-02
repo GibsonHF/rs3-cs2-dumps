@@ -1,4 +1,6 @@
 //
 function script4442(): string {
-    return "You are not currently<br>a guest in a Clan Chat.<br><br>To join a Clan Chat as a<br>guest, click the join icon<br>and enter the name of<br>the clan you wish to chat with.";
+    IF_SETNPCMODEL(int0, comp(1495, 16));  // marketplace_preview:pet_layer
+    IF_SETMODELANIM(BAS_GETANIM_READY(int1), comp(1495, 16));  // marketplace_preview:pet_layer
+    return;
 }

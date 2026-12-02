@@ -10,12 +10,18 @@ function script8334(int0: number, int1: number, int2: number, int3: number, int4
     if ((int6 == -1)) {
         return;
     };
-    var int7 = struct_getparam(int5, 3505);
-    if ((int7 == comp(-1, 65535))) {
+    stack(int5);
+    stack(int1);
+    script21770();
+    var int7 = [];
+    if ((int7 == -1)) {
         return;
     };
-    var int8 = struct_getparam(int5, 3511);
-    if ((int8 == comp(-1, 65535))) {
+    stack(int5);
+    stack(int1);
+    script21769();
+    var int8 = [];
+    if ((int8 == -1)) {
         return;
     };
     var int9 = 0;

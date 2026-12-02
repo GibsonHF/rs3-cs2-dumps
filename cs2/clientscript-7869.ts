@@ -176,7 +176,7 @@ function script7869(int0: number, int1: number, int2: number, int3: number, int4
             CC_DELETEALL(comp(1420, 98));  // acc_create:items_bg
             CC_DELETEALL(comp(1420, 99));  // acc_create:items_icon
             CC_DELETEALL(comp(1420, 100));  // acc_create:items_member
-            CC_DELETEALL(comp(1420, 130));  // acc_create:colours
+            CC_DELETEALL(comp(1420, 126));  // acc_create:colour_border_2
             CC_DELETEALL(comp(1420, 101));  // acc_create:menu_scrollbar
             return;
         }
@@ -223,14 +223,14 @@ function script7869(int0: number, int1: number, int2: number, int3: number, int4
             } else {
                 int33 = 0;
             };
-            script14408(93061218, 651, int30, int31, int21, 0, int33);
+            script14408(93061218, 650, int30, int31, int21, 0, int33);
             if ((CC_FIND(comp(1420, 98), int21) == 1)) {  // acc_create:items_bg
                 CC_SETOP(1, string1);
                 CC_SETONOP(callback(script7860, -2147483644, int27, int13));
                 CC_SETONCLICK(callback());
                 CC_SETONRELEASE(callback());
             };
-            script4512(93061219, 80, 80, (int30 + 4), (int31 + 4), enum_getvalue(0, 23, int11, int21));
+            script4512(93061219, 80, 80, (int30 + 3), (int31 + 3), enum_getvalue(0, 23, int11, int21));
             int24 = int31;
             int21 = (int21 + 1);
             if ((int32 == 0)) {
@@ -252,15 +252,15 @@ function script7869(int0: number, int1: number, int2: number, int3: number, int4
         IF_SETSCROLLSIZE(0, 0, comp(1420, 97));  // acc_create:items_scrolling
         CC_DELETEALL(comp(1420, 101));  // acc_create:menu_scrollbar
     };
-    CC_DELETEALL(comp(1420, 130));  // acc_create:colours
+    CC_DELETEALL(comp(1420, 126));  // acc_create:colour_border_2
     var int34 = -1;
     int28 = -1;
     int21 = 0;
     var int35 = (45 + 15);
-    var int36 = ((IF_GETWIDTH(comp(1420, 130)) - (5 * 45)) / 2);  // acc_create:colours
+    var int36 = ((IF_GETWIDTH(comp(1420, 126)) - (5 * 45)) / 2);  // acc_create:colour_border_2
     var int37 = ((int35 * 5) - 15);
-    int37 = ((IF_GETWIDTH(comp(1420, 130)) - int37) / 2);  // acc_create:colours
-    var int38 = (IF_GETHEIGHT(comp(1420, 130)) / int35);  // acc_create:colours
+    int37 = ((IF_GETWIDTH(comp(1420, 126)) - int37) / 2);  // acc_create:colour_border_2
+    var int38 = (IF_GETHEIGHT(comp(1420, 126)) / int35);  // acc_create:colour_border_2
     var int39 = 0;
     var int40 = 19;
     var int41 = 0;
@@ -278,11 +278,11 @@ function script7869(int0: number, int1: number, int2: number, int3: number, int4
                             int40 = (int40 + 50);
                         };
                     };
-                    CC_CREATE(comp(1420, 130), 3, (int21 * 2));  // acc_create:colours
+                    CC_CREATE(comp(1420, 126), 3, (int21 * 2));  // acc_create:colour_border_2
                     CC_SETSIZE(45, 45, 0, 0);
                     CC_SETPOSITION((int37 + (MODULO(int21, 5) * int35)), (int40 + 5), 0, 0);
                     CC_SETFILL(1);
-                    CC_CREATE[1](comp(1420, 130), 5, ((int21 * 2) + 1));  // acc_create:colours
+                    CC_CREATE[1](comp(1420, 126), 5, ((int21 * 2) + 1));  // acc_create:colour_border_2
                     CC_SETSIZE[1]((CC_GETWIDTH() + 7), (CC_GETHEIGHT() + 7), 0, 0);
                     CC_SETPOSITION[1]((CC_GETX() - (7 / 2)), (CC_GETY() - (7 / 2)), 0, 0);
                     CC_SETGRAPHIC[1](19663 as graphic);
@@ -329,17 +329,17 @@ function script7869(int0: number, int1: number, int2: number, int3: number, int4
     } else {
         int23 = 0;
     };
-    IF_SETSIZE(0, int41, 1, 0, comp(1420, 127));  // acc_create:colours_sliding
+    IF_SETSIZE(0, int41, 1, 0, comp(1420, 123));  // acc_create:colour_name_1
     script15575(int28);
     script15576();
     int23 = (int23 * 2);
-    stack(93061250);
+    stack(93061246);
     stack(5);
     stack(int23);
     int23 = (int23 + 1);
     CC_CREATE[1]();
     if ((int28 != -1)) {
-        if ((CC_FIND(comp(1420, 130), int28) == 1)) {  // acc_create:colours
+        if ((CC_FIND(comp(1420, 126), int28) == 1)) {  // acc_create:colour_border_2
             CC_SETSIZE[1]((CC_GETWIDTH() + 0), (CC_GETHEIGHT() + 0), 0, 0);
             CC_SETPOSITION[1]((CC_GETX() - (0 / 2)), (CC_GETY() - (0 / 2)), 0, 0);
             CC_SETGRAPHIC[1](19634 as graphic);

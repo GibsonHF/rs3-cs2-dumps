@@ -479,9 +479,9 @@ function script10210(int0: number, int1: number, int2: number, int3: number, int
         }
         case 48: {
             if ((script13749() == 1)) {
-                string0 = "Your game session has now ended.<br><br>To play again, please close the app and wait 5 minutes before reloading it. ";
+                string0 = "Your game session has now ended.<br><br>To play again, please close the app and reload the game. ";
             } else {
-                string0 = "Your game session has now ended.<br><br>To play again, please close your browser tab/window and wait 5 minutes before reloading the game. ";
+                string0 = "Your game session has now ended.<br><br>To play again, please close your game client and reload the game.";
             };
             break;
         }

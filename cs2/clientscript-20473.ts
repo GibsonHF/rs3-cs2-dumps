@@ -10,6 +10,12 @@ function script20473(int0: number): number {
             };
             break;
         }
+        case 12: {
+            if ((script15113() > 9076)) {
+                return 0;
+            };
+            break;
+        }
         case 10: {
             if (((PLATFORMTYPE() == 3) || (PLATFORMTYPE() == 2))) {
                 return 0;

@@ -1,24 +1,38 @@
 //
 function script10267(int0: number): number {
-    var int1 = 0;
-    var int2 = 100;
-    var int3 = 0;
-    var int4 = 1;
-    int1 = script2181(2, int0, 0);
-    while ((int4 <= 26)) {
-        if ((TESTBIT(varbitplayer_23327, int4) == 1)) {
-            int3 = (int3 + 1);
-            if ((int3 <= 10)) {
-                int2 = (int2 + 8);
-            } else if ((int3 <= 15)) {
-                int2 = (int2 + 6);
-            } else if ((int3 <= 20)) {
-                int2 = (int2 + 4);
-            } else {
-                int2 = (int2 + 3);
+    stack(int0);
+    script6769();
+    if (BRANCH_EQUALS(0)) {
+        return "";
+    };
+    var string0 = "";
+    var string1 = "";
+    [string0, string1] = dbrow_getfield(int0, 1613856, 0);
+    if ((STRING_LENGTH(string0) > 0)) {
+        if ((STRING_LENGTH(string1) > 0)) {
+            if ((int1 == 1)) {
+                return `${string0}${string1}`;
+            };
+            if ((int1 == 2)) {
+                return string1;
             };
         };
-        int4 = (int4 + 1);
+        return string0;
     };
-    return (SCALE((int1 * int3), 100, int2) / 10);
+    if ((int1 == 2)) {
+        return "";
+    };
+    var int2 = dbrow_getfield(int0, 1613984, 0);
+    if ((int2 != -1)) {
+        string0 = quest_getparam(int2, 5968);
+        if (((int1 != 0) && (STRING_LENGTH(string0) > 0))) {
+            return string0;
+        };
+        return script8220(int2);
+    };
+    var int3 = dbrow_getfield(int0, 1613968, 0);
+    if ((int3 != -1)) {
+        return script15321(int3);
+    };
+    return "";
 }

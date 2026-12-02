@@ -10,6 +10,22 @@ function script8284(int0: number, int1: number): number {
     var int5 = -1;
     var int6 = -1;
     var int7 = script14441();
+    if ((int0 == 4)) {
+        script21292();
+        if (BRANCH_EQUALS(0)) {
+            if ((int1 == -1)) {
+                return -1;
+            };
+            return 0;
+        };
+        if ((int1 == -1)) {
+            return 6;
+        };
+        if ((int1 == 6)) {
+            return 1;
+        };
+        return 0;
+    };
     switch (int0) {
         case 0: {
             int3 = (int3 + 1);
@@ -19,20 +35,48 @@ function script8284(int0: number, int1: number): number {
                         int2 = varbitplayer_19005;
                         break;
                     }
-                    case 2: {
+                    default: {
+                        int2 = 1;
+                        break;
+                    }
+                };
+                if ((int2 == 0)) {
+                    if ((int1 == -1)) {
+                        return int3;
+                    };
+                    return 1;
+                };
+            };
+            break;
+        }
+        case 15: {
+            int3 = (int3 + 1);
+            while ((int3 <= int4)) {
+                switch (int3) {
+                    case 1: {
                         int2 = varbitplayer_19006;
                         break;
                     }
-                    case 3: {
+                    default: {
+                        int2 = 1;
+                        break;
+                    }
+                };
+                if ((int2 == 0)) {
+                    if ((int1 == -1)) {
+                        return int3;
+                    };
+                    return 1;
+                };
+            };
+            break;
+        }
+        case 16: {
+            int3 = (int3 + 1);
+            while ((int3 <= int4)) {
+                switch (int3) {
+                    case 1: {
                         int2 = varbitplayer_29609;
-                        break;
-                    }
-                    case 4: {
-                        int2 = varbitplayer_19008;
-                        break;
-                    }
-                    case 5: {
-                        int2 = script19332();
                         break;
                     }
                     default: {
@@ -156,7 +200,55 @@ function script8284(int0: number, int1: number): number {
             };
             break;
         }
+        case 17: {
+            int3 = (int3 + 1);
+            while ((int3 <= int4)) {
+                switch (int3) {
+                    case 1: {
+                        int2 = varbitplayer_19020;
+                        break;
+                    }
+                    default: {
+                        int2 = 1;
+                        break;
+                    }
+                };
+                if ((int2 == 0)) {
+                    if ((int1 == -1)) {
+                        return int3;
+                    };
+                    return 1;
+                };
+            };
+            break;
+        }
         case 3: {
+            int3 = (int3 + 1);
+            while ((int3 <= int4)) {
+                switch (int3) {
+                    case 1: {
+                        int2 = varbitplayer_14874;
+                        break;
+                    }
+                    case 2: {
+                        int2 = varbitplayer_14875;
+                        break;
+                    }
+                    default: {
+                        int2 = 1;
+                        break;
+                    }
+                };
+                if ((int2 == 0)) {
+                    if ((int1 == -1)) {
+                        return int3;
+                    };
+                    return 1;
+                };
+            };
+            break;
+        }
+        case 14: {
             int3 = (int3 + 1);
             while ((int3 <= int4)) {
                 switch (int3) {
@@ -164,28 +256,134 @@ function script8284(int0: number, int1: number): number {
                         int2 = varbitplayer_16903;
                         break;
                     }
-                    case 2: {
-                        int2 = varbitplayer_19020;
+                    default: {
+                        int2 = 1;
                         break;
                     }
-                    case 3: {
-                        if ((varplayer_12314 > 0)) {
-                            int2 = 1;
-                        } else {
-                            int2 = varbitplayer_19021;
-                        };
-                        break;
-                    }
-                    case 4: {
+                };
+                if ((int2 == 0)) {
+                    if ((int1 == -1)) {
+                        return int3;
+                    };
+                    return 1;
+                };
+            };
+            break;
+        }
+        case 18: {
+            int3 = (int3 + 1);
+            while ((int3 <= int4)) {
+                switch (int3) {
+                    case 1: {
                         int2 = varbitplayer_19022;
                         break;
                     }
-                    case 6: {
+                    default: {
+                        int2 = 1;
+                        break;
+                    }
+                };
+                if ((int2 == 0)) {
+                    if ((int1 == -1)) {
+                        return int3;
+                    };
+                    return 1;
+                };
+            };
+            break;
+        }
+        case 19: {
+            int3 = (int3 + 1);
+            while ((int3 <= int4)) {
+                switch (int3) {
+                    case 1: {
+                        int2 = varbitplayer_14876;
+                        break;
+                    }
+                    case 2: {
+                        int2 = varbitplayer_56287;
+                        break;
+                    }
+                    case 3: {
+                        int2 = varbitplayer_14877;
+                        break;
+                    }
+                    default: {
+                        int2 = 1;
+                        break;
+                    }
+                };
+                if ((int2 == 0)) {
+                    if ((int1 == -1)) {
+                        return int3;
+                    };
+                    return 1;
+                };
+            };
+            break;
+        }
+        case 20: {
+            int3 = (int3 + 1);
+            while ((int3 <= int4)) {
+                switch (int3) {
+                    case 1: {
+                        int2 = varbitplayer_24594;
+                        break;
+                    }
+                    default: {
+                        int2 = 1;
+                        break;
+                    }
+                };
+                if ((int2 == 0)) {
+                    if ((int1 == -1)) {
+                        return int3;
+                    };
+                    return 1;
+                };
+            };
+            break;
+        }
+        case 21: {
+            int3 = (int3 + 1);
+            while ((int3 <= int4)) {
+                switch (int3) {
+                    case 1: {
+                        int2 = varbitplayer_34337;
+                        break;
+                    }
+                    default: {
+                        int2 = 1;
+                        break;
+                    }
+                };
+                if ((int2 == 0)) {
+                    if ((int1 == -1)) {
+                        return int3;
+                    };
+                    return 1;
+                };
+            };
+            break;
+        }
+        case 22: {
+            int3 = (int3 + 1);
+            while ((int3 <= int4)) {
+                switch (int3) {
+                    case 1: {
+                        int2 = varbitplayer_14878;
+                        break;
+                    }
+                    case 2: {
                         int2 = varbitplayer_44636;
                         break;
                     }
-                    case 5: {
-                        int2 = varbitplayer_34337;
+                    case 3: {
+                        int2 = varbitplayer_14879;
+                        break;
+                    }
+                    case 4: {
+                        int2 = varbitplayer_14880;
                         break;
                     }
                     default: {
@@ -221,10 +419,6 @@ function script8284(int0: number, int1: number): number {
                     }
                     case 3: {
                         int2 = varbitplayer_19028;
-                        break;
-                    }
-                    case 4: {
-                        int2 = varbitplayer_24594;
                         break;
                     }
                     case 5: {

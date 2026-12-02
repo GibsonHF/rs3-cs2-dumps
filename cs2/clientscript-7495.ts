@@ -1,6 +1,6 @@
 //
 function script7495(): number {
-    if ((STAT_BASE(0 as stat) < 3)) {
+    if ((STAT_BASE(0 as stat) < 18)) {
         return 0;
     };
     if ((varbitplayer_27168 == 1)) {

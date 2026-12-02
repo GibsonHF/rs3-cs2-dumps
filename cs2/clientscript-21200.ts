@@ -1,7 +1,7 @@
 //
 function script21200(): void {
     var int1 = 104136722;
-    unk11730();
+    unk11442();
     var int2 = [];
     var int3 = 0;
     var int4 = -1;
@@ -15,7 +15,7 @@ function script21200(): void {
         IF_SETTEXT("Installing includes all dependencies:", comp(1589, 17));
         while ((int3 < int2)) {
             stack(int3);
-            unk11230();
+            unk11996();
             [int4, int5] = [];
             if ((int4 != int0)) {
                 int6 = (int6 + 4);

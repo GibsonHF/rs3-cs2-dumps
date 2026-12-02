@@ -11,19 +11,19 @@ function script15614(int0: number): void {
                             break;
                         }
                         case 1: {
-                            script3093(10005, 4040, "Pending Transaction", "Pending transactions found!<br><br>Do you wish to apply them now?", 2608, "Yes", "No");
+                            script3093(10005, 4040, "Pending Transaction", `Pending transactions found!<br><br>Do you wish to apply them now?<br><br>Logged in as: ${CHAT_PLAYERNAME()}`, 2608, "Yes", "No");
                             break;
                         }
                         case 2: {
-                            script3093(10006, 4043, "Pending Transaction", "Attempting to apply transactions", 18963, "", "Cancel");
+                            script3093(10006, 4043, "Pending Transaction", `Attempting to apply transactions<br><br>Logged in as: ${CHAT_PLAYERNAME()}`, 18963, "", "Cancel");
                             break;
                         }
                         case 3: {
-                            script3093(10007, 4037, "Pending Transaction", "Pending transaction failed to apply.<br><br>Do you wish to try again?", 2610, "Yes", "No");
+                            script3093(10007, 4037, "Pending Transaction", `Pending transaction failed to apply.<br><br>Do you wish to try again?<br><br>Logged in as: ${CHAT_PLAYERNAME()}`, 2610, "Yes", "No");
                             break;
                         }
                         case 4: {
-                            script3093(10007, 4041, "Pending Transaction", "Transactions applied!", 2607, "", "OK");
+                            script3093(10007, 4041, "Pending Transaction", `Transactions applied!<br><br>Logged in as: ${CHAT_PLAYERNAME()}`, 2607, "", "OK");
                             break;
                         }
                     };

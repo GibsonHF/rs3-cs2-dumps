@@ -1,6 +1,8 @@
 //
 function script8289(int0: number, int1: number): void {
-    var int2 = 21301;
+    stack(int0);
+    script21759();
+    var int2 = [];
     var int3 = script8418(int2, 0);
     if ((int3 == -1)) {
         return;
@@ -10,7 +12,7 @@ function script8289(int0: number, int1: number): void {
         return;
     };
     var int5 = struct_getparam(int2, 3506);
-    if ((int5 == comp(-1, 65535))) {
+    if ((int5 == -1)) {
         return;
     };
     var string0 = struct_getparam(int4, 3493);
@@ -31,7 +33,7 @@ function script8289(int0: number, int1: number): void {
         CC_SETSIZE(((((struct_getparam(int3, 3552) + int6) + (int7 * 2)) + struct_getparam(int3, 3554)) + struct_getparam(int3, 3558)), struct_getparam(int3, 3548), 1, 0);
     };
     if ((CC_FIND(int5, 14) == 1)) {
-        CC_SETPOSITION(64, -4, 0, 0);
+        CC_SETPOSITION(68, -4, 0, 0);
         CC_SETSIZE(MAX(struct_getparam(int3, 3557), STRINGWIDTH(string0, 60 as fontmetrics)), struct_getparam(int3, 3548), 0, 0);
         CC_SETTEXTFONT(60 as fontmetrics);
         CC_SETTEXT(string0);

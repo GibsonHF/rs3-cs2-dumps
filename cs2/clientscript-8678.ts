@@ -32,7 +32,7 @@ function script8678(int0: number): void {
         CC_SETNOCLICKTHROUGH(false);
     };
     var int7 = script6431();
-    var int8 = 33;
+    var int8 = 32;
     var int9 = INV_SIZE(93 as inv);
     var int10 = 0;
     var int11 = 40;

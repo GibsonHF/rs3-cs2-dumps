@@ -1,11 +1,11 @@
 //
 function script7875(int0: number): void {
-    IF_SETHIDE(true, comp(1420, 107));  // acc_create:female_sleected_layer
-    IF_SETHIDE(true, comp(1420, 115));  // acc_create:male_selected_layer
+    IF_SETHIDE(true, comp(1420, 106));  // acc_create:female_bg
+    IF_SETHIDE(true, comp(1420, 112));  // acc_create:male_button_layer
     switch (int0) {
         case 0: {
-            IF_SETHIDE(false, comp(1420, 115));  // acc_create:male_selected_layer
-            if ((IF_FIND(comp(1420, 113)) == 1)) {  // acc_create:male_button
+            IF_SETHIDE(false, comp(1420, 112));  // acc_create:male_button_layer
+            if ((IF_FIND(comp(1420, 111)) == 1)) {  // acc_create:male_layer
                 script7872(1, 1, 1, 1);
             };
             if ((IF_FIND(comp(1420, 105)) == 1)) {  // acc_create:female_button
@@ -14,11 +14,11 @@ function script7875(int0: number): void {
             break;
         }
         case 1: {
-            IF_SETHIDE(false, comp(1420, 107));  // acc_create:female_sleected_layer
+            IF_SETHIDE(false, comp(1420, 106));  // acc_create:female_bg
             if ((IF_FIND(comp(1420, 105)) == 1)) {  // acc_create:female_button
                 script7872(1, 1, 1, 1);
             };
-            if ((IF_FIND(comp(1420, 113)) == 1)) {  // acc_create:male_button
+            if ((IF_FIND(comp(1420, 111)) == 1)) {  // acc_create:male_layer
                 script7872(1, 1, 1, 0);
             };
             break;

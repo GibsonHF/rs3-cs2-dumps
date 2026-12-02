@@ -13,14 +13,6 @@ function script9395(int0: number): number {
                 };
                 break;
             }
-            case 41660:
-            case 41659:
-            case 41661: {
-                if ((script20475() == 0)) {
-                    return 1;
-                };
-                break;
-            }
         };
     };
     return int1;

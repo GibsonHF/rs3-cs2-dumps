@@ -1,10 +1,10 @@
 //
 function script20303(int0: number, int1: number, int2: number): void {
     if ((int2 != 1)) {
-        if ((script8292(0, 4) == 1)) {
+        if ((script8292(22, 2) == 1)) {
             return;
         };
-        script8287(0, 4);
+        script8287(22, 2);
         return;
     };
     var int3 = script20302(int1);
@@ -23,6 +23,6 @@ function script20303(int0: number, int1: number, int2: number): void {
     CC_SETSIZE(1, 1, 0, 0);
     CC_SETOP(1, "Goto");
     CC_TRIGGEROP(1);
-    script8287(3, 2);
+    script8287(17, 1);
     return;
 }

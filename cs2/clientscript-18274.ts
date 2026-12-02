@@ -107,9 +107,9 @@ function script18274(int0: number, int1: number): void {
                 if ((varclient_1968 == 1)) {
                     int3 = 37903 as seq;
                 };
-                IF_SETONTIMER(callback(script6449, -2147483645, int16, 0, 0), comp(1311, 657));  // mtxmgt:anim_listener
+                IF_SETONTIMER(callback(script6449, -2147483645, int16, 0, 0), comp(1311, 669));  // mtxmgt:aif_gold_button_over_layer_8
             } else {
-                IF_SETONTIMER(callback(), comp(1311, 657));  // mtxmgt:anim_listener
+                IF_SETONTIMER(callback(), comp(1311, 669));  // mtxmgt:aif_gold_button_over_layer_8
             };
             if ((CC_FIND(int16, 0) == 1)) {
                 CC_SETONVARCTRANSMIT(callback());
@@ -168,9 +168,9 @@ function script18274(int0: number, int1: number): void {
             if ((varclient_1968 == 1)) {
                 int3 = 37903 as seq;
             };
-            IF_SETONTIMER(callback(script6449, -2147483645, int16, 0, 0), comp(1311, 657));  // mtxmgt:anim_listener
+            IF_SETONTIMER(callback(script6449, -2147483645, int16, 0, 0), comp(1311, 669));  // mtxmgt:aif_gold_button_over_layer_8
         } else {
-            IF_SETONTIMER(callback(), comp(1311, 657));  // mtxmgt:anim_listener
+            IF_SETONTIMER(callback(), comp(1311, 669));  // mtxmgt:aif_gold_button_over_layer_8
         };
         if ((CC_FIND(int16, int24) == 1)) {
             CC_SETONVARCTRANSMIT(callback());
@@ -246,7 +246,7 @@ function script18274(int0: number, int1: number): void {
         case 48919:
         case 48920:
         case 48921: {
-            IF_SETONTIMER(callback(script18275, int0, int1, (SEQLENGTH(struct_getparam(int0, 2535)) + 1)), comp(1311, 657));  // mtxmgt:anim_listener
+            IF_SETONTIMER(callback(script18275, int0, int1, (SEQLENGTH(struct_getparam(int0, 2535)) + 1)), comp(1311, 669));  // mtxmgt:aif_gold_button_over_layer_8
             break;
         }
         case 47045:
@@ -255,7 +255,7 @@ function script18274(int0: number, int1: number): void {
         case 47185:
         case 47186:
         case 52414: {
-            IF_SETONTIMER(callback(script18275, int0, int1, 240), comp(1311, 657));  // mtxmgt:anim_listener
+            IF_SETONTIMER(callback(script18275, int0, int1, 240), comp(1311, 669));  // mtxmgt:aif_gold_button_over_layer_8
             break;
         }
     };

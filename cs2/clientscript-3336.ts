@@ -48,6 +48,7 @@ function script3336(int0: number, int1: number, int2: number, int3: number): voi
                 IF_SETTRANS(MIN(255, (IF_GETTRANS(comp(1216, 7) /*levelup:levelup_bg*/) + 10)), comp(1216, 15) /*levelup:number_centre*/);
                 IF_SETTRANS(MIN(255, (IF_GETTRANS(comp(1216, 7) /*levelup:levelup_bg*/) + 10)), comp(1216, 8) /*levelup:wheel*/);
                 IF_SETTRANS(MIN(255, (IF_GETTRANS(comp(1216, 7)) + 10)), comp(1216, 7));  // levelup:levelup_bg
+                IF_SETTRANS(MIN(255, (IF_GETTRANS(comp(1216, 7)) + 10)), comp(1216, 18));  // levelup:levelup_bg
             } else {
                 CC_DELETEALL(comp(1216, 6));  // levelup:unlocks_layer
                 CC_DELETEALL(comp(1216, 1));  // levelup:firework_layer
@@ -77,6 +78,7 @@ function script3336(int0: number, int1: number, int2: number, int3: number): voi
             IF_SETTRANS(MIN(255, (IF_GETTRANS(comp(1216, 7) /*levelup:levelup_bg*/) + 10)), comp(1216, 15) /*levelup:number_centre*/);
             IF_SETTRANS(MIN(255, (IF_GETTRANS(comp(1216, 7) /*levelup:levelup_bg*/) + 10)), comp(1216, 8) /*levelup:wheel*/);
             IF_SETTRANS(MIN(255, (IF_GETTRANS(comp(1216, 7)) + 10)), comp(1216, 7));  // levelup:levelup_bg
+            IF_SETTRANS(MIN(255, (IF_GETTRANS(comp(1216, 7)) + 10)), comp(1216, 18));  // levelup:levelup_bg
         } else {
             CC_DELETEALL(comp(1216, 6));  // levelup:unlocks_layer
             CC_DELETEALL(comp(1216, 1));  // levelup:firework_layer

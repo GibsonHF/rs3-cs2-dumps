@@ -56,10 +56,10 @@ function script20598(int0: number, int1: number): void {
             IF_SETHIDE(false, comp(1494, 18));  // marketplace_featured:com_8
         };
     };
-    if ((dbrow_getfield(int1, 1417504, 0) == 0)) {
+    if ((dbrow_getfield(int1, 1417520, 0) == 0)) {
         IF_GETNEXTSUBID(int0);
         script7918(UI_GETCATEGORY(IF_GETNEXTSUBID(int0)), UI_GETDYNID(IF_GETNEXTSUBID(int0)), 0, 0, 0, 0, 128, 128, 0, 0, int6);
-    } else if ((dbrow_getfield(int1, 1417536, 0) == 1)) {
+    } else if ((dbrow_getfield(int1, 1417552, 0) == 1)) {
         IF_GETNEXTSUBID(int0);
         script7918(UI_GETCATEGORY(IF_GETNEXTSUBID(int0)), UI_GETDYNID(IF_GETNEXTSUBID(int0)), 0, 0, 0, 0, 128, 128, 0, 0, int7);
     };

@@ -10,8 +10,8 @@ function script12095(int0: number, int1: number): string {
         if ((struct_getparam(int0, 2213) != -1)) {
             string0 = OC_NAME(struct_getparam(int0, 2213));
         };
-        var int1 = struct_getparam(int0, 6569);
-        int2 = struct_getparam(int0, 8877);
+        var int1 = struct_getparam(int0, 2568);
+        int2 = struct_getparam(int0, 2569);
     };
     if ((int1 != -1)) {
         switch (DB_GETROWTABLE(int1)) {
@@ -40,15 +40,15 @@ function script12095(int0: number, int1: number): string {
             case 86: {
                 switch (dbrow_getfield(int1, 352272, 0)) {
                     case 1: {
-                        string0 = "Dig Site: ";
+                        string0 = " Dig Site";
                         break;
                     }
                     case 2: {
-                        string0 = "Excavation Site: ";
+                        string0 = " Excavation Site";
                         break;
                     }
                 };
-                string0 = `${string0}${dbrow_getfield(int1, 352288, 0)}`;
+                string0 = `${dbrow_getfield(int1, 352288, 0)}${string0}`;
                 break;
             }
             case 88: {
@@ -62,7 +62,7 @@ function script12095(int0: number, int1: number): string {
                 break;
             }
             case 235: {
-                string0 = `Ritual: ${dbrow_getfield(int1, 962560, 0)}`;
+                string0 = `${dbrow_getfield(int1, 962560, 0)} ritual`;
                 break;
             }
             case 370: {
@@ -72,13 +72,17 @@ function script12095(int0: number, int1: number): string {
         };
     } else if ((int2 != -1)) {
         if ((struct_getparam(int2, 2799) == 6)) {
-            return `Passive: ${struct_getparam(int2, 2794)}`;
+            return `${struct_getparam(int2, 2794)} passive`;
         };
         if ((struct_getparam(int2, 2793) > 0)) {
-            if (((struct_getparam(int2, 2806) == 29) && (struct_getparam(int2, 5542) != 11))) {
-                return `Incantation: ${struct_getparam(int2, 2794)}`;
+            if ((struct_getparam(int2, 2806) == 29)) {
+                if ((struct_getparam(int2, 5542) != 11)) {
+                    return `${struct_getparam(int2, 2794)} incantation`;
+                };
+            } else if ((struct_getparam(int2, 2806) == 7)) {
+                return `${struct_getparam(int2, 2794)} prayer`;
             };
-            return `Ability: ${struct_getparam(int2, 2794)}`;
+            return `${struct_getparam(int2, 2794)} ability`;
         };
     };
     return string0;

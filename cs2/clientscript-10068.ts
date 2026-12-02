@@ -27,6 +27,16 @@ function script10068(int0: number, int1: number): void {
         }
     };
     switch (varbitplayer_18994) {
+        case 15: {
+            switch (int2) {
+                case 1: {
+                    varclient_6483 = 0;
+                    varclient_6484 = 0;
+                    break;
+                }
+            };
+            break;
+        }
         case 3: {
             if ((int2 == 3)) {
                 IF_TRIGGEROP(comp(1477, 24), -1, 1);  // toplevel_v2:intern_notes_holder
@@ -47,6 +57,12 @@ function script10068(int0: number, int1: number): void {
             script21261();
             break;
         }
+    };
+    if ((varbitplayer_18994 == 3)) {
+        script21378();
+        if (BRANCH_EQUALS(1)) {
+            return;
+        };
     };
     script8193();
     script8192();

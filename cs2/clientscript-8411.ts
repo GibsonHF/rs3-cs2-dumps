@@ -729,10 +729,35 @@ function script8411(int0: number, int1: number): void {
             if (((int32 == 1) || (int36 == 1))) {
                 if ((int20 == 1)) {
                     if ((int0 != 1001)) {
-                        if ((int0 != 1008)) {
-                            if ((int0 != 17)) {
-                                if ((enum_getreversecount(0, 7717 as cs2enum, int0) != 0)) {
-                                    IF_SETHIDE(true, int9);
+                        if ((int0 != 1056)) {
+                            if ((int0 != 1008)) {
+                                if ((int0 != 17)) {
+                                    if ((enum_getreversecount(0, 7717 as cs2enum, int0) != 0)) {
+                                        IF_SETHIDE(true, int9);
+                                    } else {
+                                        if ((int0 == 17)) {
+                                            if ((varplayer_3871 == 0)) {
+                                                IF_SETHIDE(true, int9);
+                                            } else {
+                                                IF_SETHIDE(false, int9);
+                                            };
+                                        } else {
+                                            IF_SETHIDE(false, int9);
+                                        };
+                                        IF_SETPOSITION(0, 0, 0, 0, int9);
+                                        IF_SETSIZE(0, 0, 1, 1, int9);
+                                        CC_CREATE(int9, 5, 0);
+                                        CC_SETPOSITION(struct_getparam(int3, 3575), struct_getparam(int3, 3576), 2, 0);
+                                        CC_SETSIZE(struct_getparam(int3, 3563), struct_getparam(int3, 3564), 0, 0);
+                                        CC_SETOP(1, "Close Window");
+                                        CC_SETONOP(callback(script8320, int0));
+                                        CC_SETNOCLICKTHROUGH(true);
+                                        CC_CREATE(int9, 5, 1);
+                                        CC_SETNOCLICKTHROUGH(false);
+                                        CC_SETPOSITION(struct_getparam(int3, 3573), struct_getparam(int3, 3574), 2, 0);
+                                        CC_SETSIZE(struct_getparam(int3, 3565), int30, 0, 0);
+                                        CC_SETGRAPHIC(struct_getparam(int3, 3602));
+                                    };
                                 } else {
                                     if ((int0 == 17)) {
                                         if ((varplayer_3871 == 0)) {
@@ -883,10 +908,58 @@ function script8411(int0: number, int1: number): void {
             if (((int32 == 1) || (int36 == 1))) {
                 if ((int20 == 1)) {
                     if ((int0 != 1001)) {
-                        if ((int0 != 1008)) {
-                            if ((int0 != 17)) {
-                                if ((enum_getreversecount(0, 7717 as cs2enum, int0) != 0)) {
-                                    IF_SETHIDE(true, int9);
+                        if ((int0 != 1056)) {
+                            if ((int0 != 1008)) {
+                                if ((int0 != 17)) {
+                                    if ((enum_getreversecount(0, 7717 as cs2enum, int0) != 0)) {
+                                        IF_SETHIDE(true, int9);
+                                    } else {
+                                        if ((int0 == 17)) {
+                                            if ((varplayer_3871 == 0)) {
+                                                IF_SETHIDE(true, int9);
+                                            } else {
+                                                IF_SETHIDE(false, int9);
+                                            };
+                                        } else {
+                                            IF_SETHIDE(false, int9);
+                                        };
+                                        CC_CREATE(int9, 5, 0);
+                                        CC_SETPOSITION(struct_getparam(int3, 3575), struct_getparam(int3, 3576), 2, 0);
+                                        CC_SETSIZE(struct_getparam(int3, 3563), struct_getparam(int3, 3564), 0, 0);
+                                        if ((int20 == 1)) {
+                                            CC_SETGRAPHIC(struct_getparam(int3, 3601));
+                                        } else if ((int21 == 1)) {
+                                            CC_SETGRAPHIC(struct_getparam(int3, 3604));
+                                        };
+                                        CC_CREATE(int9, 5, 1);
+                                        CC_SETPOSITION(struct_getparam(int3, 3573), struct_getparam(int3, 3574), 2, 0);
+                                        CC_SETSIZE(struct_getparam(int3, 3565), int30, 0, 0);
+                                        if ((int20 == 1)) {
+                                            CC_SETGRAPHIC(struct_getparam(int3, 3602));
+                                            CC_SETONMOUSEOVER(callback(script5336, int9, 1, struct_getparam(int3, 3603)));
+                                            CC_SETOP(1, "Close Window");
+                                            CC_SETONOP(callback(script8320, int0));
+                                            string0 = "Close";
+                                            CC_SETONMOUSEREPEAT(callback(script8799, string0, -2147483645, -2147483643));
+                                            CC_SETONMOUSELEAVE(callback(script8806, -2147483645, -2147483643, struct_getparam(int3, 3602)));
+                                            CC_SETMOUSEOVERCURSOR(36);
+                                            CC_SETNOCLICKTHROUGH(true);
+                                        } else if ((int21 == 1)) {
+                                            if ((struct_getparam(int2, 3524) == 1)) {
+                                                script8319(int0);
+                                            } else {
+                                                CC_SETGRAPHIC(struct_getparam(int3, 3605));
+                                                CC_SETONMOUSEOVER(callback(script5336, int9, 1, struct_getparam(int3, 3606)));
+                                                CC_SETOP(1, "Options");
+                                                CC_SETONOP(callback(script8317, int0));
+                                                string0 = "Settings";
+                                                CC_SETONMOUSEREPEAT(callback(script8799, string0, -2147483645, -2147483643));
+                                                CC_SETONMOUSELEAVE(callback(script8806, -2147483645, -2147483643, struct_getparam(int3, 3605)));
+                                                CC_SETMOUSEOVERCURSOR(36);
+                                                CC_SETNOCLICKTHROUGH(true);
+                                            };
+                                        };
+                                    };
                                 } else {
                                     if ((int0 == 17)) {
                                         if ((varplayer_3871 == 0)) {
@@ -1355,7 +1428,7 @@ function script8411(int0: number, int1: number): void {
         }
     };
     if ((script8137(int0) == 1)) {
-        if ((((int0 == 1003) || (int0 == 1032)) || (int0 == 1033))) {
+        if ((((((int0 == 1003) || (int0 == 1032)) || (int0 == 1033)) || (int0 == 1034)) || (int0 == 1035))) {
             if ((varbitplayer_27169 == 1)) {
                 script8140(int0, 0, 0);
             } else {

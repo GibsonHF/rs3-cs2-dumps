@@ -91,11 +91,10 @@ function script459(int0: number, int1: number, int2: number, int3: number, int4:
             CC_SETGRAPHIC(enum_getvalue(0, 23, 1810 as cs2enum, int9));
         };
         if ((script6431() == 1)) {
-            var int1 = (int1 + ((27 / 2) - (CC_GETHEIGHT() / 2)));
+            CC_SETPOSITION(2, (int1 + ((27 - CC_GETHEIGHT()) / 2)), 0, 0);
         } else {
-            int1 = (int1 + ((19 / 2) - (CC_GETHEIGHT() / 2)));
+            CC_SETPOSITION(2, (int1 + ((18 - CC_GETHEIGHT()) / 2)), 0, 0);
         };
-        CC_SETPOSITION(2, int1, 0, 0);
         if ((script6431() == 0)) {
             CC_SETONMOUSEREPEAT(callback(script3125, string1, -2147483645, -2147483643, int3, int4));
         } else {
@@ -113,7 +112,7 @@ function script459(int0: number, int1: number, int2: number, int3: number, int4:
     };
     CC_SETMAXLINES[1](1);
     CC_SETTEXT[1](string0);
-    CC_SETSIZE[1](int0, 19, 0, 0);
+    CC_SETSIZE[1](int0, 18, 0, 0);
     CC_SETPOSITION[1](int7, int1, 0, 0);
     if ((script6431() == 0)) {
         CC_SETONMOUSEREPEAT[1](callback(script3125, string1, -2147483645, -2147483643, int3, int4));

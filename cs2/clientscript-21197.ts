@@ -3,7 +3,7 @@ function script21197(): void {
     stack(int0);
     stack(1);
     stack(-1);
-    unk11539();
+    unk11899();
     var int2 = [];
     if ((int2 == 1)) {
         IF_TRIGGEROP(comp(1589, 21), -1, 1);
@@ -12,7 +12,7 @@ function script21197(): void {
     stack(int0);
     stack(10);
     stack(-1);
-    unk11849();
+    unk11677();
     var string0 = [];
     IF_SETSIZE(0, 72, 1, 0, comp(1589, 7));  // plugin_hub_parent_manage_settings:settings_scrollbar
     var int3 = 104136711;

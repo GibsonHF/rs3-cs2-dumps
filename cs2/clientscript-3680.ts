@@ -40,7 +40,7 @@ function script3680(int0: number, int1: number, int2: number, int3: number, int4
                                 CC_SETHIDE(false);
                                 CC_SETHIDE[1](false);
                                 CC_SETPOSITION(15, int11, 0, 0);
-                                CC_SETPOSITION[1](2, (int11 + 1), 0, 0);
+                                CC_SETPOSITION[1](2, (int11 + 2), 0, 0);
                                 int11 = (int11 + 15);
                             } else {
                                 CC_SETHIDE(true);
@@ -60,7 +60,7 @@ function script3680(int0: number, int1: number, int2: number, int3: number, int4
                                 CC_SETONOP[1](callback());
                                 CC_SETHIDE(false);
                                 CC_SETPOSITION(15, int11, 0, 0);
-                                CC_SETPOSITION[1](2, (int11 + 1), 0, 0);
+                                CC_SETPOSITION[1](2, (int11 + 2), 0, 0);
                                 int11 = (int11 + 15);
                             } else {
                                 CC_SETHIDE(true);
@@ -94,9 +94,9 @@ function script3680(int0: number, int1: number, int2: number, int3: number, int4
         IF_SETSCROLLSIZE(167, (5 + int11), int3);
         script72(int4, int3, varclient_88);
         if ((varclient_1077 == 1)) {
-            IF_SETTEXT(`Playlist: ${inttostring(int14, 10)} / ${inttostring(100, 10)}`, int5);
+            IF_SETTEXT(`Playlist: <col=FFFFFF>${inttostring(int14, 10)}/${inttostring(100, 10)}</col>`, int5);
         } else {
-            IF_SETTEXT(`Unlocked: ${TOSTRING_LOCALISED(int8, 1)} / ${TOSTRING_LOCALISED(int9, 1)}`, int5);
+            IF_SETTEXT(`Unlocked: <col=FFFFFF>${TOSTRING_LOCALISED(int8, 1)}/${TOSTRING_LOCALISED(int9, 1)}</col>`, int5);
         };
         if ((int11 == 5)) {
             IF_SETHIDE(false, int1);
@@ -109,9 +109,9 @@ function script3680(int0: number, int1: number, int2: number, int3: number, int4
     IF_SETSCROLLSIZE(167, (5 + int11), int3);
     script72(int4, int3, varclient_88);
     if ((varclient_1077 == 1)) {
-        IF_SETTEXT(`Playlist: ${inttostring(int14, 10)} / ${inttostring(100, 10)}`, int5);
+        IF_SETTEXT(`Playlist: <col=FFFFFF>${inttostring(int14, 10)}/${inttostring(100, 10)}</col>`, int5);
     } else {
-        IF_SETTEXT(`Unlocked: ${TOSTRING_LOCALISED(int8, 1)} / ${TOSTRING_LOCALISED(int9, 1)}`, int5);
+        IF_SETTEXT(`Unlocked: <col=FFFFFF>${TOSTRING_LOCALISED(int8, 1)}/${TOSTRING_LOCALISED(int9, 1)}</col>`, int5);
     };
     if ((int11 == 5)) {
         IF_SETHIDE(false, int1);

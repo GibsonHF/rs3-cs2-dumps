@@ -21,7 +21,12 @@ function script6254(int0: number, int1: number, int2: number): void {
         CC_SETONMOUSELEAVE(callback(script8805));
         CC_SETDRAGDEADTIME(5);
         CC_SETDRAGDEADZONE(5);
-        CC_SETONDRAGCOMPLETE(callback(script7001, -2147483645, -2147483643, -2147483642));
+        stack(21794);
+        stack(-2147483645);
+        stack(-2147483643);
+        stack(-2147483642);
+        stack(-2147483641);
+        CC_SETONDRAGCOMPLETE("iiii");
     };
     script6255(int0, int1, int2);
     return;

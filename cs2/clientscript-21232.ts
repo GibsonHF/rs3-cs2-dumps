@@ -28,13 +28,13 @@ function script21232(): void {
         stack(int7);
         stack(150);
         stack(-1);
-        unk11539();
+        unk11899();
         int9 = [];
         if ((int9 > 0)) {
             stack(int7);
             stack(6);
             stack(-1);
-            unk11849();
+            unk11677();
             string0 = [];
             stack(int0);
             stack(int1);
@@ -46,7 +46,7 @@ function script21232(): void {
                 stack(int7);
                 stack(152);
                 stack(int6);
-                unk11539();
+                unk11899();
                 int8 = [];
                 stack(int0);
                 stack(int1);

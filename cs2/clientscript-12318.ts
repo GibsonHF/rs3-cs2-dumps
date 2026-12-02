@@ -182,6 +182,7 @@ function script12318(int0: number): void {
         int16 = (IF_GETWIDTH(int6) - (4 * 2));
         int7 = struct_getparam(int0, 5652);
         if ((int7 != comp(-1, 65535))) {
+            IF_SETONOP(callback(script11857, 2), int7);
             int16 = ((int16 - IF_GETWIDTH(int7)) - 4);
         };
         if ((int16 >= ((100 + IF_GETWIDTH(int15)) + 4))) {

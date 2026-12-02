@@ -6,7 +6,7 @@ function script9872(int0: number): void {
     } else {
         string0 = inttostring(COMLEVEL_ACTIVE(), 10);
     };
-    string0 = `Combat Lvl: ${string0}`;
+    string0 = `Combat Level: ${string0}`;
     if ((IF_FIND(int0) == 1)) {
         if (((PARAHEIGHT(string0, CC_GETWIDTH(), CC_GETFONTMETRICS()) > 1) || (PARAWIDTH(string0, CC_GETWIDTH(), CC_GETFONTMETRICS()) > CC_GETWIDTH()))) {
             CC_SETTEXT("");

@@ -1,6 +1,6 @@
 //
 function script2399(int0: number): void {
-    if ((IF_GETHIDE(comp(1477, 703)) == false)) {  // toplevel_v2:ribbon_extra_context_menu_content_layer
+    if ((IF_GETHIDE(comp(1477, 725)) == false)) {  // toplevel_v2:parent_window_tab_background
         return;
     };
     script2400(int0);

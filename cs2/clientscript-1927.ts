@@ -1,19 +1,123 @@
 //
 function script1927(int0: number, int1: number, int2: number): void {
-    var int3 = 0;
-    if ((varbitplayer_42072 == 1)) {
-        IF_SETSIZE(((227 + 84) + (180 * 6)), 0, 0, 1, comp(267, 55));  // qps:tab2_track_layer_build
-        IF_SETSIZE(((227 + 84) + (180 * 6)), 0, 0, 1, comp(267, 56));  // qps:tab2_track_layer_click
-        IF_SETSCROLLSIZE(((227 + 84) + (180 * 6)), 0, comp(267, 53));  // qps:tab2_track_layer
-        script1706(17498164, 17498165, IF_GETSCROLLX(comp(267, 53)));  // qps:tab2_track_layer
-        int3 = MAX(0, ((int0 * 180) - 84));
-        script1624(17498164, 17498165, int3, 1, 15, 0);
+    switch (int0) {
+        case 0: {
+            stack("<sprite=197>");
+            return;
+        }
+        case 2: {
+            stack("<sprite=198>");
+            return;
+        }
+        case 4: {
+            stack("<sprite=200>");
+            return;
+        }
+        case 6: {
+            stack("<sprite=202>");
+            return;
+        }
+        case 1: {
+            stack("<sprite=199>");
+            return;
+        }
+        case 3: {
+            stack("<sprite=203>");
+            return;
+        }
+        case 5: {
+            stack("<sprite=201>");
+            return;
+        }
+        case 16: {
+            stack("<sprite=204>");
+            return;
+        }
+        case 15: {
+            stack("<sprite=205>");
+            return;
+        }
+        case 17: {
+            stack("<sprite=206>");
+            return;
+        }
+        case 12: {
+            stack("<sprite=207>");
+            return;
+        }
+        case 20: {
+            stack("<sprite=215>");
+            return;
+        }
+        case 14: {
+            stack("<sprite=209>");
+            return;
+        }
+        case 13: {
+            stack("<sprite=210>");
+            return;
+        }
+        case 10: {
+            stack("<sprite=211>");
+            return;
+        }
+        case 7: {
+            stack("<sprite=212>");
+            return;
+        }
+        case 11: {
+            stack("<sprite=213>");
+            return;
+        }
+        case 8: {
+            stack("<sprite=214>");
+            return;
+        }
+        case 9: {
+            stack("<sprite=208>");
+            return;
+        }
+        case 18: {
+            stack("<sprite=216>");
+            return;
+        }
+        case 19: {
+            stack("<sprite=217>");
+            return;
+        }
+        case 22: {
+            stack("<sprite=221>");
+            return;
+        }
+        case 21: {
+            stack("<sprite=220>");
+            return;
+        }
+        case 23: {
+            stack("<sprite=222>");
+            return;
+        }
+        case 24: {
+            stack("<sprite=3028>");
+            return;
+        }
+        case 25: {
+            stack("<sprite=9170>");
+            return;
+        }
+        case 26: {
+            stack("<sprite=26541>");
+            return;
+        }
+        case 27: {
+            stack("<sprite=10782>");
+            return;
+        }
+        case 28: {
+            stack("<sprite=30934>");
+            return;
+        }
     };
-    if ((CC_FIND(comp(267, 57), 0) == 1)) {  // qps:info_panel_build
-        script1930(17498169, 17498170, int0, int1, int2);
-    } else {
-        script1928(17498169, 17498170, int0, int1, int2);
-    };
-    script1932();
+    stack(enum_getvalue(17, 36, 680 as cs2enum, int0));
     return;
 }

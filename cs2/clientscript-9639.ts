@@ -39,6 +39,7 @@ function script9639(): void {
             script14743(7295);
             script14743(40109);
             script14743(29562);
+            script14743(53990);
             script14743(405);
             script14743(424);
             script14743(7259);
@@ -46,6 +47,7 @@ function script9639(): void {
             script14743(52976);
             script14743(414);
             script14743(415);
+            script14743(431);
             script14743(29554);
             script14743(29555);
             script14743(413);

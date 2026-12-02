@@ -10,7 +10,7 @@ function script13895(): void {
         script8268(enum_getvalue(0, 0, 7717 as cs2enum, int0), 0);
         int0 = (int0 + 1);
     };
-    if ((varbitplayer_38842 == 1)) {
+    if ((script6431() == 1)) {
         script8884(14);
     } else {
         script8884(8);

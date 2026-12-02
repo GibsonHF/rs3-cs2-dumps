@@ -27,7 +27,7 @@ function script4428(int0: number): void {
     var int25 = 0;
     var int26 = 0;
     var string0 = "Show options";
-    var int27 = 19;
+    var int27 = 18;
     var int28 = 9;
     var int29 = script6431();
     if ((int29 == 1)) {
@@ -136,8 +136,6 @@ function script4428(int0: number): void {
     string0 = "The name of your clan";
     IF_SETONMOUSEREPEAT(callback(script8799, string0, -2147483645, -2147483643), int15);
     IF_SETONMOUSELEAVE(callback(script8805), int15);
-    IF_SETMOUSEOVERCURSOR(149, int3);
-    IF_SETMOUSEOVERCURSOR(149, int17);
     if ((WORLDLIST_FETCH() == 0)) {
         IF_SETONTIMER(callback(script6258, int11, int0), int11);
     };

@@ -16,7 +16,7 @@ function script12336(int0: number): void {
     var int4 = -1;
     var int5 = 0;
     var int6 = 0;
-    [int4, int5, int5, int6, int5] = script12343(33124, script12293(1735));
+    [int4, int5, int5, int6, int5, int5, int5, int5, int5] = script12343(33124, script12293(1735));
     stack(int0);
     stack(4);
     stack(int3);

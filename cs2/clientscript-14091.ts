@@ -49,6 +49,18 @@ function script14091(int0: number): number {
             };
             break;
         }
+        case 50120: {
+            if (((((INV_TOTAL(93 as inv, 50121 as obj) > 0) || (INV_TOTAL(93 as inv, 50122 as obj) > 0)) || (INV_GETOBJ(94 as inv, 3) == 50121 as obj)) || (INV_GETOBJ(94 as inv, 3) == 50122 as obj))) {
+                return 1;
+            };
+            break;
+        }
+        case 50121: {
+            if (((INV_TOTAL(93 as inv, 50122 as obj) > 0) || (INV_GETOBJ(94 as inv, 3) == 50122 as obj))) {
+                return 1;
+            };
+            break;
+        }
         case 1734: {
             if ((script13040(11, 0) == 1)) {
                 return 1;

@@ -334,7 +334,7 @@ function script14003(int0: number, int1: number, string0: string): void {
             string1 = "B";
             break;
         }
-        case 89784350: {
+        case 89784351: {
             string1 = "Space";
             break;
         }

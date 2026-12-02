@@ -9,33 +9,32 @@ function script3117(int0: number, int1: number, int2: number, int3: number, int4
     var string3 = "";
     if ((STRING_LENGTH(string0) <= 1)) {
         var string0 = "-";
-    } else {
-        switch (MAP_LANG()) {
-            case 0: {
-                int8 = enum_getvalue(0, 23, 1810 as cs2enum, int4);
-                break;
-            }
-            case 1: {
-                int8 = enum_getvalue(0, 23, 1810 as cs2enum, 56);
-                break;
-            }
-            case 2: {
-                int8 = enum_getvalue(0, 23, 1810 as cs2enum, 74);
-                break;
-            }
-            case 3: {
-                int8 = enum_getvalue(0, 23, 1810 as cs2enum, 31);
-                break;
-            }
-            case 6: {
-                int8 = enum_getvalue(0, 23, 1810 as cs2enum, 67);
-                break;
-            }
-            default: {
-                int8 = enum_getvalue(0, 23, 1810 as cs2enum, int4);
-                break;
-            }
-        };
+    };
+    switch (MAP_LANG()) {
+        case 0: {
+            int8 = enum_getvalue(0, 23, 1810 as cs2enum, int4);
+            break;
+        }
+        case 1: {
+            int8 = enum_getvalue(0, 23, 1810 as cs2enum, 56);
+            break;
+        }
+        case 2: {
+            int8 = enum_getvalue(0, 23, 1810 as cs2enum, 74);
+            break;
+        }
+        case 3: {
+            int8 = enum_getvalue(0, 23, 1810 as cs2enum, 31);
+            break;
+        }
+        case 6: {
+            int8 = enum_getvalue(0, 23, 1810 as cs2enum, 67);
+            break;
+        }
+        default: {
+            int8 = enum_getvalue(0, 23, 1810 as cs2enum, int4);
+            break;
+        }
     };
     switch (MAP_LANG()) {
         case 1: {
@@ -68,13 +67,25 @@ function script3117(int0: number, int1: number, int2: number, int3: number, int4
         int9 = 12760;
     };
     if ((int0 == script20335(1))) {
-        int6 = script10495(9);
+        stack(script10495(9));
+        stack(string0);
+        stack(int0);
+        script21465();
+        int6 = [];
         int5 = 23793;
     } else if ((int0 == script20335(2))) {
-        int6 = script10495(12);
+        stack(script10495(12));
+        stack(string0);
+        stack(int0);
+        script21465();
+        int6 = [];
         int5 = 23793;
     } else if ((int0 == script20335(3))) {
-        int6 = script10495(9);
+        stack(script10495(9));
+        stack(string0);
+        stack(int0);
+        script21465();
+        int6 = [];
         int5 = 23793;
     } else {
         if ((MODULO(int2, 2) == 0)) {
@@ -82,6 +93,11 @@ function script3117(int0: number, int1: number, int2: number, int3: number, int4
         } else {
             int6 = script10495(12);
         };
+        stack(int6);
+        stack(string0);
+        stack(int0);
+        script21465();
+        int6 = [];
         int5 = 23795;
     };
     if ((varbitplayer_58378 == 1)) {

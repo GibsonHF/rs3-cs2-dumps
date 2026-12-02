@@ -11,7 +11,7 @@ function script3790(int0: number, int1: number, int2: number, int3: number): voi
     };
     var int6 = IF_GETSCROLLY(int1);
     switch (int1) {
-        case 38666251: {
+        case 38666248: {
             if ((int2 > 0)) {
                 int6 = script4754(int1, int6, 0);
             } else {

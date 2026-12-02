@@ -12,12 +12,12 @@ function script129(int0: number): void {
     var int7 = script14978(int0);
     var int8 = IGNORE_COUNT();
     if ((int8 < 0)) {
-        IF_SETTEXT("Loading Ignore List.<br>Please wait.", int5);
+        IF_SETTEXT("Loading Ignore List.<br>Please wait...", int5);
         IF_SETHIDE(false, int5);
         IF_SETTEXT("", int4);
         return;
     };
-    IF_SETTEXT(`${inttostring(int8, 10)} / ${inttostring(int1, 10)}`, int4);
+    IF_SETTEXT(`${inttostring(int8, 10)}/${inttostring(int1, 10)}`, int4);
     IF_SETHIDE(true, int5);
     define_array((int8 + 1));
     var int9 = 0;
@@ -27,7 +27,7 @@ function script129(int0: number): void {
         int11 = enum_getvalue(25, 0, 8549 as cs2enum, 32 as fontmetrics);
     };
     int11 = (int11 + 4);
-    if ((IF_GETWIDTH(int0) < 155)) {
+    if ((IF_GETWIDTH(int0) < 180)) {
         IF_SETHIDE(true, int4);
     } else {
         IF_SETHIDE(false, int4);

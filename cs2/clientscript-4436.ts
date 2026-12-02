@@ -38,7 +38,7 @@ function script4436(int0: number, int1: number): void {
     var int31 = -1;
     var int32 = -1;
     var int33 = IF_GETSCROLLY(int16);
-    var int34 = 19;
+    var int34 = 18;
     if ((script6431() == 1)) {
         int34 = 27;
     };
@@ -46,7 +46,7 @@ function script4436(int0: number, int1: number): void {
     var int36 = IF_GETHEIGHT(int16);
     var int37 = IF_GETWIDTH(int4);
     var int38 = script3365(int23);
-    var string3 = "Temporarily leave your clan chat channel";
+    var string3 = "Leave Clan Chat channel";
     if ((int0 <= -1)) {
         var int0 = IF_GETX(int4);
     };
@@ -76,7 +76,7 @@ function script4436(int0: number, int1: number): void {
     IF_SETTEXT("", int15);
     IF_SETTEXT("", int24);
     IF_SETHIDE(true, int14);
-    IF_SETTEXT(`<col=EE7600>${ACTIVECLANCHANNEL_GETCLANNAME()}</col> - ${inttostring(int30, 10)}/500`, int20);
+    IF_SETTEXT(`${ACTIVECLANCHANNEL_GETCLANNAME()}<br><col=FFFFFF>${inttostring(int30, 10)}/500</col>`, int20);
     IF_SETGRAPHIC(6255 as graphic, int21);
     if ((unk10986(0) == 1)) {
         string1 = `Clan size: ${inttostring(ACTIVECLANSETTINGS_GETAFFINEDCOUNT(), 10)}`;
@@ -180,14 +180,14 @@ function script4436(int0: number, int1: number): void {
     if ((int35 > int36)) {
         script7791(int17, int16);
         IF_SETHIDE(false, int17);
-        IF_SETSIZE(16, 60, 1, 1, int16);
+        IF_SETSIZE(16, 64, 1, 1, int16);
         IF_SETSCROLLPOS(0, int33, int16);
         IF_SETSCROLLSIZE(0, MAX(int36, int35), int16);
         int33 = MIN(IF_GETSCROLLY(int16), int29);
         script72(int17, int16, int33);
     } else {
         IF_SETHIDE(true, int17);
-        IF_SETSIZE(0, 60, 1, 1, int16);
+        IF_SETSIZE(0, 64, 1, 1, int16);
         IF_SETSCROLLSIZE(0, 0, int16);
         IF_SETSCROLLPOS(0, 0, int16);
         script72(int17, int16, 0);

@@ -13,7 +13,7 @@ function script1237(int0: number, int1: number): void {
     var int8 = 0;
     var int9 = 0;
     if ((int1 != 37672)) {
-        int6 = comp(1458, 44);  // toplevel_v2_prayer:prayer_header_icon
+        int6 = comp(1458, 45);  // toplevel_v2_prayer:header_tooltip
         if ((int1 == 37671)) {
             int6 = comp(1457, 53);  // toplevel_v2_parent_suboverlay_prayer:prayer_header_icon
         };
@@ -23,9 +23,9 @@ function script1237(int0: number, int1: number): void {
                 CC_SETSIZE((4 * 2), 32, 1, 0);
                 CC_SETPOSITION(4, 6, 0, 2);
             } else {
-                int9 = MIN(160, ((IF_GETWIDTH(struct_getparam(int1, 8130)) - (24 * 2)) - (4 * 3)));
+                int9 = ((IF_GETWIDTH(struct_getparam(int1, 8130)) - (24 * 2)) - (4 * 3));
                 CC_SETSIZE(int9, 24, 0, 0);
-                CC_SETPOSITION(4, 4, 0, 2);
+                CC_SETPOSITION(4, 3, 0, 2);
             };
         };
         if ((varbitplayer_45115 < 0)) {

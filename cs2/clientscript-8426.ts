@@ -1993,7 +1993,12 @@ function script8426(int0: number, int1: number, int2: number, int3: number, int4
                     CC_SETDRAGDEADZONE(20);
                     CC_SETDRAGDEADTIME(5);
                 };
-                CC_SETONDRAGCOMPLETE(callback(script7001, -2147483645, -2147483643, -2147483642));
+                stack(21794);
+                stack(-2147483645);
+                stack(-2147483643);
+                stack(-2147483642);
+                stack(-2147483641);
+                CC_SETONDRAGCOMPLETE("iiii");
                 CC_SETONVARTRANSMIT(callback(script7003, CC_GETLAYER(), CC_GETID(), struct_getparam(int19, 2799), int19, -1, 0, 679, 1180, 1185, 11315, 4));
                 CC_SETONVARCTRANSMIT(callback(script7003, CC_GETLAYER(), CC_GETID(), struct_getparam(int19, 2799), int19, -1, 0, 6614, 1));
                 script7004(CC_GETLAYER(), CC_GETID(), struct_getparam(int19, 2799), int19, -1, 0);

@@ -35,9 +35,9 @@ function script4445(int0: number): void {
     IF_SETHIDE(true, int2);
     IF_SETHIDE(false, int8);
     IF_SETTEXT("", int10);
-    var string0 = "Join another<br>clan's clan chat.";
+    var string0 = "Join Guest Clan Chat channel";
     IF_SETONMOUSEREPEAT(callback(script8799, string0, -2147483645, -2147483643), int11);
     IF_SETONMOUSELEAVE(callback(script8805), int11);
-    IF_SETOP(1, "Join Clan Chat channel", int11);
+    IF_SETOP(1, "Join Guest Clan Chat channel", int11);
     return;
 }

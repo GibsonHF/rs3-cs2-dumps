@@ -42,6 +42,32 @@ function script20633(int0: number): void {
             int1 = ("Leaving In" + script20680("No Longer Available"));
             break;
         }
+        case 12: {
+            switch (MAP_LANG()) {
+                case 1: {
+                    int6 = 3651;
+                    break;
+                }
+                case 2: {
+                    int6 = 3653;
+                    break;
+                }
+                case 3: {
+                    int6 = 3654;
+                    break;
+                }
+                default: {
+                    int6 = 3652;
+                    break;
+                }
+            };
+            stack(int1);
+            stack(int1);
+            stack(9076);
+            stack(int6);
+            int1 = ("Leaving In" + script20680("No Longer Available"));
+            break;
+        }
     };
     var int7 = 0;
     var int8 = 0;

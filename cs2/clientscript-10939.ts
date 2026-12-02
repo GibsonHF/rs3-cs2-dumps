@@ -17,13 +17,13 @@ function script10939(int0: number, int1: number): void {
             script6637(int1);
             break;
         }
-        case 48759022:
-        case 48759005:
+        case 48759023:
+        case 48759006:
         case 59703306: {
             script15708(int1);
             break;
         }
-        case 93061297: {
+        case 93061293: {
             script15562(int1);
             break;
         }

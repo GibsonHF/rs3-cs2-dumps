@@ -1,7 +1,7 @@
 //
 function script11345(int0: number, int1: number): void {
     if ((IF_FIND(int1) == 1)) {
-        CC_SETMAXLINES(2);
+        CC_SETMAXLINES(3);
     };
     script11346(int0);
     if ((varbitplayer_27168 == 1)) {

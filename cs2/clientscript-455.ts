@@ -7,7 +7,7 @@ function script455(int0: number, int1: number, int2: number): void {
     if ((script6431() == 1)) {
         var int0 = (int0 + ((27 / 2) - (CC_GETHEIGHT() / 2)));
     } else {
-        int0 = (int0 + 3);
+        int0 = (int0 + 1);
     };
     CC_SETPOSITION(CC_GETX(), int0, 0, 0);
     string0 = `Rank: ${enum_getvalue(0, 36, 3715 as cs2enum, int1)}`;

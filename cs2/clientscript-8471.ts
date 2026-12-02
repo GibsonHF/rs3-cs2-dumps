@@ -44,7 +44,7 @@ function script8471(int0: number, int1: number): void {
         if ((int16 == 1)) {
             int15 = 42;
         } else {
-            int15 = 33;
+            int15 = 32;
         };
         IF_SETPOSITION(0, 0, 1, 2, int6);
         IF_SETSIZE(0, int15, 1, 0, int6);
@@ -266,7 +266,7 @@ function script8471(int0: number, int1: number): void {
                                         };
                                         IF_SETSIZE(0, 0, 1, 1, int0);
                                         IF_SETPOSITION(0, 0, 0, 0, int4);
-                                        IF_SETSIZE(0, 0, 1, 1, int4);
+                                        IF_SETSIZE(0, int15, 1, 1, int4);
                                         IF_SETPOSITION(0, 0, 1, 1, int8);
                                         IF_SETSIZE(0, 0, 1, 1, int8);
                                         if ((int11 != -1)) {
@@ -287,7 +287,7 @@ function script8471(int0: number, int1: number): void {
                                     };
                                     IF_SETSIZE(0, 0, 1, 1, int0);
                                     IF_SETPOSITION(0, 0, 0, 0, int4);
-                                    IF_SETSIZE(0, 0, 1, 1, int4);
+                                    IF_SETSIZE(0, int15, 1, 1, int4);
                                     IF_SETPOSITION(0, 0, 1, 1, int8);
                                     IF_SETSIZE(0, 0, 1, 1, int8);
                                     if ((int11 != -1)) {
@@ -308,7 +308,7 @@ function script8471(int0: number, int1: number): void {
                                 };
                                 IF_SETSIZE(0, 0, 1, 1, int0);
                                 IF_SETPOSITION(0, 0, 0, 0, int4);
-                                IF_SETSIZE(0, 0, 1, 1, int4);
+                                IF_SETSIZE(0, int15, 1, 1, int4);
                                 IF_SETPOSITION(0, 0, 1, 1, int8);
                                 IF_SETSIZE(0, 0, 1, 1, int8);
                                 if ((int11 != -1)) {
@@ -374,7 +374,7 @@ function script8471(int0: number, int1: number): void {
                                     };
                                     IF_SETSIZE(0, 0, 1, 1, int0);
                                     IF_SETPOSITION(0, 0, 0, 0, int4);
-                                    IF_SETSIZE(0, 0, 1, 1, int4);
+                                    IF_SETSIZE(0, int15, 1, 1, int4);
                                     IF_SETPOSITION(0, 0, 1, 1, int8);
                                     IF_SETSIZE(0, 0, 1, 1, int8);
                                     if ((int11 != -1)) {
@@ -395,7 +395,7 @@ function script8471(int0: number, int1: number): void {
                                 };
                                 IF_SETSIZE(0, 0, 1, 1, int0);
                                 IF_SETPOSITION(0, 0, 0, 0, int4);
-                                IF_SETSIZE(0, 0, 1, 1, int4);
+                                IF_SETSIZE(0, int15, 1, 1, int4);
                                 IF_SETPOSITION(0, 0, 1, 1, int8);
                                 IF_SETSIZE(0, 0, 1, 1, int8);
                                 if ((int11 != -1)) {
@@ -416,7 +416,7 @@ function script8471(int0: number, int1: number): void {
                             };
                             IF_SETSIZE(0, 0, 1, 1, int0);
                             IF_SETPOSITION(0, 0, 0, 0, int4);
-                            IF_SETSIZE(0, 0, 1, 1, int4);
+                            IF_SETSIZE(0, int15, 1, 1, int4);
                             IF_SETPOSITION(0, 0, 1, 1, int8);
                             IF_SETSIZE(0, 0, 1, 1, int8);
                             if ((int11 != -1)) {
@@ -482,7 +482,7 @@ function script8471(int0: number, int1: number): void {
                                 };
                                 IF_SETSIZE(0, 0, 1, 1, int0);
                                 IF_SETPOSITION(0, 0, 0, 0, int4);
-                                IF_SETSIZE(0, 0, 1, 1, int4);
+                                IF_SETSIZE(0, int15, 1, 1, int4);
                                 IF_SETPOSITION(0, 0, 1, 1, int8);
                                 IF_SETSIZE(0, 0, 1, 1, int8);
                                 if ((int11 != -1)) {
@@ -503,7 +503,7 @@ function script8471(int0: number, int1: number): void {
                             };
                             IF_SETSIZE(0, 0, 1, 1, int0);
                             IF_SETPOSITION(0, 0, 0, 0, int4);
-                            IF_SETSIZE(0, 0, 1, 1, int4);
+                            IF_SETSIZE(0, int15, 1, 1, int4);
                             IF_SETPOSITION(0, 0, 1, 1, int8);
                             IF_SETSIZE(0, 0, 1, 1, int8);
                             if ((int11 != -1)) {
@@ -524,7 +524,7 @@ function script8471(int0: number, int1: number): void {
                         };
                         IF_SETSIZE(0, 0, 1, 1, int0);
                         IF_SETPOSITION(0, 0, 0, 0, int4);
-                        IF_SETSIZE(0, 0, 1, 1, int4);
+                        IF_SETSIZE(0, int15, 1, 1, int4);
                         IF_SETPOSITION(0, 0, 1, 1, int8);
                         IF_SETSIZE(0, 0, 1, 1, int8);
                         if ((int11 != -1)) {
@@ -635,7 +635,7 @@ function script8471(int0: number, int1: number): void {
                                     };
                                     IF_SETSIZE(0, 0, 1, 1, int0);
                                     IF_SETPOSITION(0, 0, 0, 0, int4);
-                                    IF_SETSIZE(0, 0, 1, 1, int4);
+                                    IF_SETSIZE(0, int15, 1, 1, int4);
                                     IF_SETPOSITION(0, 0, 1, 1, int8);
                                     IF_SETSIZE(0, 0, 1, 1, int8);
                                     if ((int11 != -1)) {
@@ -656,7 +656,7 @@ function script8471(int0: number, int1: number): void {
                                 };
                                 IF_SETSIZE(0, 0, 1, 1, int0);
                                 IF_SETPOSITION(0, 0, 0, 0, int4);
-                                IF_SETSIZE(0, 0, 1, 1, int4);
+                                IF_SETSIZE(0, int15, 1, 1, int4);
                                 IF_SETPOSITION(0, 0, 1, 1, int8);
                                 IF_SETSIZE(0, 0, 1, 1, int8);
                                 if ((int11 != -1)) {
@@ -677,7 +677,7 @@ function script8471(int0: number, int1: number): void {
                             };
                             IF_SETSIZE(0, 0, 1, 1, int0);
                             IF_SETPOSITION(0, 0, 0, 0, int4);
-                            IF_SETSIZE(0, 0, 1, 1, int4);
+                            IF_SETSIZE(0, int15, 1, 1, int4);
                             IF_SETPOSITION(0, 0, 1, 1, int8);
                             IF_SETSIZE(0, 0, 1, 1, int8);
                             if ((int11 != -1)) {
@@ -743,7 +743,7 @@ function script8471(int0: number, int1: number): void {
                                 };
                                 IF_SETSIZE(0, 0, 1, 1, int0);
                                 IF_SETPOSITION(0, 0, 0, 0, int4);
-                                IF_SETSIZE(0, 0, 1, 1, int4);
+                                IF_SETSIZE(0, int15, 1, 1, int4);
                                 IF_SETPOSITION(0, 0, 1, 1, int8);
                                 IF_SETSIZE(0, 0, 1, 1, int8);
                                 if ((int11 != -1)) {
@@ -764,7 +764,7 @@ function script8471(int0: number, int1: number): void {
                             };
                             IF_SETSIZE(0, 0, 1, 1, int0);
                             IF_SETPOSITION(0, 0, 0, 0, int4);
-                            IF_SETSIZE(0, 0, 1, 1, int4);
+                            IF_SETSIZE(0, int15, 1, 1, int4);
                             IF_SETPOSITION(0, 0, 1, 1, int8);
                             IF_SETSIZE(0, 0, 1, 1, int8);
                             if ((int11 != -1)) {
@@ -785,7 +785,7 @@ function script8471(int0: number, int1: number): void {
                         };
                         IF_SETSIZE(0, 0, 1, 1, int0);
                         IF_SETPOSITION(0, 0, 0, 0, int4);
-                        IF_SETSIZE(0, 0, 1, 1, int4);
+                        IF_SETSIZE(0, int15, 1, 1, int4);
                         IF_SETPOSITION(0, 0, 1, 1, int8);
                         IF_SETSIZE(0, 0, 1, 1, int8);
                         if ((int11 != -1)) {
@@ -851,7 +851,7 @@ function script8471(int0: number, int1: number): void {
                             };
                             IF_SETSIZE(0, 0, 1, 1, int0);
                             IF_SETPOSITION(0, 0, 0, 0, int4);
-                            IF_SETSIZE(0, 0, 1, 1, int4);
+                            IF_SETSIZE(0, int15, 1, 1, int4);
                             IF_SETPOSITION(0, 0, 1, 1, int8);
                             IF_SETSIZE(0, 0, 1, 1, int8);
                             if ((int11 != -1)) {
@@ -872,7 +872,7 @@ function script8471(int0: number, int1: number): void {
                         };
                         IF_SETSIZE(0, 0, 1, 1, int0);
                         IF_SETPOSITION(0, 0, 0, 0, int4);
-                        IF_SETSIZE(0, 0, 1, 1, int4);
+                        IF_SETSIZE(0, int15, 1, 1, int4);
                         IF_SETPOSITION(0, 0, 1, 1, int8);
                         IF_SETSIZE(0, 0, 1, 1, int8);
                         if ((int11 != -1)) {
@@ -893,7 +893,7 @@ function script8471(int0: number, int1: number): void {
                     };
                     IF_SETSIZE(0, 0, 1, 1, int0);
                     IF_SETPOSITION(0, 0, 0, 0, int4);
-                    IF_SETSIZE(0, 0, 1, 1, int4);
+                    IF_SETSIZE(0, int15, 1, 1, int4);
                     IF_SETPOSITION(0, 0, 1, 1, int8);
                     IF_SETSIZE(0, 0, 1, 1, int8);
                     if ((int11 != -1)) {
@@ -1004,7 +1004,7 @@ function script8471(int0: number, int1: number): void {
                                 };
                                 IF_SETSIZE(0, 0, 1, 1, int0);
                                 IF_SETPOSITION(0, 0, 0, 0, int4);
-                                IF_SETSIZE(0, 0, 1, 1, int4);
+                                IF_SETSIZE(0, int15, 1, 1, int4);
                                 IF_SETPOSITION(0, 0, 1, 1, int8);
                                 IF_SETSIZE(0, 0, 1, 1, int8);
                                 if ((int11 != -1)) {
@@ -1025,7 +1025,7 @@ function script8471(int0: number, int1: number): void {
                             };
                             IF_SETSIZE(0, 0, 1, 1, int0);
                             IF_SETPOSITION(0, 0, 0, 0, int4);
-                            IF_SETSIZE(0, 0, 1, 1, int4);
+                            IF_SETSIZE(0, int15, 1, 1, int4);
                             IF_SETPOSITION(0, 0, 1, 1, int8);
                             IF_SETSIZE(0, 0, 1, 1, int8);
                             if ((int11 != -1)) {
@@ -1046,7 +1046,7 @@ function script8471(int0: number, int1: number): void {
                         };
                         IF_SETSIZE(0, 0, 1, 1, int0);
                         IF_SETPOSITION(0, 0, 0, 0, int4);
-                        IF_SETSIZE(0, 0, 1, 1, int4);
+                        IF_SETSIZE(0, int15, 1, 1, int4);
                         IF_SETPOSITION(0, 0, 1, 1, int8);
                         IF_SETSIZE(0, 0, 1, 1, int8);
                         if ((int11 != -1)) {
@@ -1112,7 +1112,7 @@ function script8471(int0: number, int1: number): void {
                             };
                             IF_SETSIZE(0, 0, 1, 1, int0);
                             IF_SETPOSITION(0, 0, 0, 0, int4);
-                            IF_SETSIZE(0, 0, 1, 1, int4);
+                            IF_SETSIZE(0, int15, 1, 1, int4);
                             IF_SETPOSITION(0, 0, 1, 1, int8);
                             IF_SETSIZE(0, 0, 1, 1, int8);
                             if ((int11 != -1)) {
@@ -1133,7 +1133,7 @@ function script8471(int0: number, int1: number): void {
                         };
                         IF_SETSIZE(0, 0, 1, 1, int0);
                         IF_SETPOSITION(0, 0, 0, 0, int4);
-                        IF_SETSIZE(0, 0, 1, 1, int4);
+                        IF_SETSIZE(0, int15, 1, 1, int4);
                         IF_SETPOSITION(0, 0, 1, 1, int8);
                         IF_SETSIZE(0, 0, 1, 1, int8);
                         if ((int11 != -1)) {
@@ -1154,7 +1154,7 @@ function script8471(int0: number, int1: number): void {
                     };
                     IF_SETSIZE(0, 0, 1, 1, int0);
                     IF_SETPOSITION(0, 0, 0, 0, int4);
-                    IF_SETSIZE(0, 0, 1, 1, int4);
+                    IF_SETSIZE(0, int15, 1, 1, int4);
                     IF_SETPOSITION(0, 0, 1, 1, int8);
                     IF_SETSIZE(0, 0, 1, 1, int8);
                     if ((int11 != -1)) {
@@ -1220,7 +1220,7 @@ function script8471(int0: number, int1: number): void {
                         };
                         IF_SETSIZE(0, 0, 1, 1, int0);
                         IF_SETPOSITION(0, 0, 0, 0, int4);
-                        IF_SETSIZE(0, 0, 1, 1, int4);
+                        IF_SETSIZE(0, int15, 1, 1, int4);
                         IF_SETPOSITION(0, 0, 1, 1, int8);
                         IF_SETSIZE(0, 0, 1, 1, int8);
                         if ((int11 != -1)) {
@@ -1241,7 +1241,7 @@ function script8471(int0: number, int1: number): void {
                     };
                     IF_SETSIZE(0, 0, 1, 1, int0);
                     IF_SETPOSITION(0, 0, 0, 0, int4);
-                    IF_SETSIZE(0, 0, 1, 1, int4);
+                    IF_SETSIZE(0, int15, 1, 1, int4);
                     IF_SETPOSITION(0, 0, 1, 1, int8);
                     IF_SETSIZE(0, 0, 1, 1, int8);
                     if ((int11 != -1)) {
@@ -1262,7 +1262,7 @@ function script8471(int0: number, int1: number): void {
                 };
                 IF_SETSIZE(0, 0, 1, 1, int0);
                 IF_SETPOSITION(0, 0, 0, 0, int4);
-                IF_SETSIZE(0, 0, 1, 1, int4);
+                IF_SETSIZE(0, int15, 1, 1, int4);
                 IF_SETPOSITION(0, 0, 1, 1, int8);
                 IF_SETSIZE(0, 0, 1, 1, int8);
                 if ((int11 != -1)) {
@@ -1373,7 +1373,7 @@ function script8471(int0: number, int1: number): void {
                             };
                             IF_SETSIZE(0, 0, 1, 1, int0);
                             IF_SETPOSITION(0, 0, 0, 0, int4);
-                            IF_SETSIZE(0, 0, 1, 1, int4);
+                            IF_SETSIZE(0, int15, 1, 1, int4);
                             IF_SETPOSITION(0, 0, 1, 1, int8);
                             IF_SETSIZE(0, 0, 1, 1, int8);
                             if ((int11 != -1)) {
@@ -1394,7 +1394,7 @@ function script8471(int0: number, int1: number): void {
                         };
                         IF_SETSIZE(0, 0, 1, 1, int0);
                         IF_SETPOSITION(0, 0, 0, 0, int4);
-                        IF_SETSIZE(0, 0, 1, 1, int4);
+                        IF_SETSIZE(0, int15, 1, 1, int4);
                         IF_SETPOSITION(0, 0, 1, 1, int8);
                         IF_SETSIZE(0, 0, 1, 1, int8);
                         if ((int11 != -1)) {
@@ -1415,7 +1415,7 @@ function script8471(int0: number, int1: number): void {
                     };
                     IF_SETSIZE(0, 0, 1, 1, int0);
                     IF_SETPOSITION(0, 0, 0, 0, int4);
-                    IF_SETSIZE(0, 0, 1, 1, int4);
+                    IF_SETSIZE(0, int15, 1, 1, int4);
                     IF_SETPOSITION(0, 0, 1, 1, int8);
                     IF_SETSIZE(0, 0, 1, 1, int8);
                     if ((int11 != -1)) {
@@ -1481,7 +1481,7 @@ function script8471(int0: number, int1: number): void {
                         };
                         IF_SETSIZE(0, 0, 1, 1, int0);
                         IF_SETPOSITION(0, 0, 0, 0, int4);
-                        IF_SETSIZE(0, 0, 1, 1, int4);
+                        IF_SETSIZE(0, int15, 1, 1, int4);
                         IF_SETPOSITION(0, 0, 1, 1, int8);
                         IF_SETSIZE(0, 0, 1, 1, int8);
                         if ((int11 != -1)) {
@@ -1502,7 +1502,7 @@ function script8471(int0: number, int1: number): void {
                     };
                     IF_SETSIZE(0, 0, 1, 1, int0);
                     IF_SETPOSITION(0, 0, 0, 0, int4);
-                    IF_SETSIZE(0, 0, 1, 1, int4);
+                    IF_SETSIZE(0, int15, 1, 1, int4);
                     IF_SETPOSITION(0, 0, 1, 1, int8);
                     IF_SETSIZE(0, 0, 1, 1, int8);
                     if ((int11 != -1)) {
@@ -1523,7 +1523,7 @@ function script8471(int0: number, int1: number): void {
                 };
                 IF_SETSIZE(0, 0, 1, 1, int0);
                 IF_SETPOSITION(0, 0, 0, 0, int4);
-                IF_SETSIZE(0, 0, 1, 1, int4);
+                IF_SETSIZE(0, int15, 1, 1, int4);
                 IF_SETPOSITION(0, 0, 1, 1, int8);
                 IF_SETSIZE(0, 0, 1, 1, int8);
                 if ((int11 != -1)) {
@@ -1589,7 +1589,7 @@ function script8471(int0: number, int1: number): void {
                     };
                     IF_SETSIZE(0, 0, 1, 1, int0);
                     IF_SETPOSITION(0, 0, 0, 0, int4);
-                    IF_SETSIZE(0, 0, 1, 1, int4);
+                    IF_SETSIZE(0, int15, 1, 1, int4);
                     IF_SETPOSITION(0, 0, 1, 1, int8);
                     IF_SETSIZE(0, 0, 1, 1, int8);
                     if ((int11 != -1)) {
@@ -1610,7 +1610,7 @@ function script8471(int0: number, int1: number): void {
                 };
                 IF_SETSIZE(0, 0, 1, 1, int0);
                 IF_SETPOSITION(0, 0, 0, 0, int4);
-                IF_SETSIZE(0, 0, 1, 1, int4);
+                IF_SETSIZE(0, int15, 1, 1, int4);
                 IF_SETPOSITION(0, 0, 1, 1, int8);
                 IF_SETSIZE(0, 0, 1, 1, int8);
                 if ((int11 != -1)) {
@@ -1631,7 +1631,7 @@ function script8471(int0: number, int1: number): void {
             };
             IF_SETSIZE(0, 0, 1, 1, int0);
             IF_SETPOSITION(0, 0, 0, 0, int4);
-            IF_SETSIZE(0, 0, 1, 1, int4);
+            IF_SETSIZE(0, int15, 1, 1, int4);
             IF_SETPOSITION(0, 0, 1, 1, int8);
             IF_SETSIZE(0, 0, 1, 1, int8);
             if ((int11 != -1)) {
@@ -1813,7 +1813,7 @@ function script8471(int0: number, int1: number): void {
                                     };
                                     IF_SETSIZE(0, 0, 1, 1, int0);
                                     IF_SETPOSITION(0, 0, 0, 0, int4);
-                                    IF_SETSIZE(0, 0, 1, 1, int4);
+                                    IF_SETSIZE(0, int15, 1, 1, int4);
                                     IF_SETPOSITION(0, 0, 1, 1, int8);
                                     IF_SETSIZE(0, 0, 1, 1, int8);
                                     if ((int11 != -1)) {
@@ -1834,7 +1834,7 @@ function script8471(int0: number, int1: number): void {
                                 };
                                 IF_SETSIZE(0, 0, 1, 1, int0);
                                 IF_SETPOSITION(0, 0, 0, 0, int4);
-                                IF_SETSIZE(0, 0, 1, 1, int4);
+                                IF_SETSIZE(0, int15, 1, 1, int4);
                                 IF_SETPOSITION(0, 0, 1, 1, int8);
                                 IF_SETSIZE(0, 0, 1, 1, int8);
                                 if ((int11 != -1)) {
@@ -1855,7 +1855,7 @@ function script8471(int0: number, int1: number): void {
                             };
                             IF_SETSIZE(0, 0, 1, 1, int0);
                             IF_SETPOSITION(0, 0, 0, 0, int4);
-                            IF_SETSIZE(0, 0, 1, 1, int4);
+                            IF_SETSIZE(0, int15, 1, 1, int4);
                             IF_SETPOSITION(0, 0, 1, 1, int8);
                             IF_SETSIZE(0, 0, 1, 1, int8);
                             if ((int11 != -1)) {
@@ -1921,7 +1921,7 @@ function script8471(int0: number, int1: number): void {
                                 };
                                 IF_SETSIZE(0, 0, 1, 1, int0);
                                 IF_SETPOSITION(0, 0, 0, 0, int4);
-                                IF_SETSIZE(0, 0, 1, 1, int4);
+                                IF_SETSIZE(0, int15, 1, 1, int4);
                                 IF_SETPOSITION(0, 0, 1, 1, int8);
                                 IF_SETSIZE(0, 0, 1, 1, int8);
                                 if ((int11 != -1)) {
@@ -1942,7 +1942,7 @@ function script8471(int0: number, int1: number): void {
                             };
                             IF_SETSIZE(0, 0, 1, 1, int0);
                             IF_SETPOSITION(0, 0, 0, 0, int4);
-                            IF_SETSIZE(0, 0, 1, 1, int4);
+                            IF_SETSIZE(0, int15, 1, 1, int4);
                             IF_SETPOSITION(0, 0, 1, 1, int8);
                             IF_SETSIZE(0, 0, 1, 1, int8);
                             if ((int11 != -1)) {
@@ -1963,7 +1963,7 @@ function script8471(int0: number, int1: number): void {
                         };
                         IF_SETSIZE(0, 0, 1, 1, int0);
                         IF_SETPOSITION(0, 0, 0, 0, int4);
-                        IF_SETSIZE(0, 0, 1, 1, int4);
+                        IF_SETSIZE(0, int15, 1, 1, int4);
                         IF_SETPOSITION(0, 0, 1, 1, int8);
                         IF_SETSIZE(0, 0, 1, 1, int8);
                         if ((int11 != -1)) {
@@ -2029,7 +2029,7 @@ function script8471(int0: number, int1: number): void {
                             };
                             IF_SETSIZE(0, 0, 1, 1, int0);
                             IF_SETPOSITION(0, 0, 0, 0, int4);
-                            IF_SETSIZE(0, 0, 1, 1, int4);
+                            IF_SETSIZE(0, int15, 1, 1, int4);
                             IF_SETPOSITION(0, 0, 1, 1, int8);
                             IF_SETSIZE(0, 0, 1, 1, int8);
                             if ((int11 != -1)) {
@@ -2050,7 +2050,7 @@ function script8471(int0: number, int1: number): void {
                         };
                         IF_SETSIZE(0, 0, 1, 1, int0);
                         IF_SETPOSITION(0, 0, 0, 0, int4);
-                        IF_SETSIZE(0, 0, 1, 1, int4);
+                        IF_SETSIZE(0, int15, 1, 1, int4);
                         IF_SETPOSITION(0, 0, 1, 1, int8);
                         IF_SETSIZE(0, 0, 1, 1, int8);
                         if ((int11 != -1)) {
@@ -2071,7 +2071,7 @@ function script8471(int0: number, int1: number): void {
                     };
                     IF_SETSIZE(0, 0, 1, 1, int0);
                     IF_SETPOSITION(0, 0, 0, 0, int4);
-                    IF_SETSIZE(0, 0, 1, 1, int4);
+                    IF_SETSIZE(0, int15, 1, 1, int4);
                     IF_SETPOSITION(0, 0, 1, 1, int8);
                     IF_SETSIZE(0, 0, 1, 1, int8);
                     if ((int11 != -1)) {
@@ -2182,7 +2182,7 @@ function script8471(int0: number, int1: number): void {
                                 };
                                 IF_SETSIZE(0, 0, 1, 1, int0);
                                 IF_SETPOSITION(0, 0, 0, 0, int4);
-                                IF_SETSIZE(0, 0, 1, 1, int4);
+                                IF_SETSIZE(0, int15, 1, 1, int4);
                                 IF_SETPOSITION(0, 0, 1, 1, int8);
                                 IF_SETSIZE(0, 0, 1, 1, int8);
                                 if ((int11 != -1)) {
@@ -2203,7 +2203,7 @@ function script8471(int0: number, int1: number): void {
                             };
                             IF_SETSIZE(0, 0, 1, 1, int0);
                             IF_SETPOSITION(0, 0, 0, 0, int4);
-                            IF_SETSIZE(0, 0, 1, 1, int4);
+                            IF_SETSIZE(0, int15, 1, 1, int4);
                             IF_SETPOSITION(0, 0, 1, 1, int8);
                             IF_SETSIZE(0, 0, 1, 1, int8);
                             if ((int11 != -1)) {
@@ -2224,7 +2224,7 @@ function script8471(int0: number, int1: number): void {
                         };
                         IF_SETSIZE(0, 0, 1, 1, int0);
                         IF_SETPOSITION(0, 0, 0, 0, int4);
-                        IF_SETSIZE(0, 0, 1, 1, int4);
+                        IF_SETSIZE(0, int15, 1, 1, int4);
                         IF_SETPOSITION(0, 0, 1, 1, int8);
                         IF_SETSIZE(0, 0, 1, 1, int8);
                         if ((int11 != -1)) {
@@ -2290,7 +2290,7 @@ function script8471(int0: number, int1: number): void {
                             };
                             IF_SETSIZE(0, 0, 1, 1, int0);
                             IF_SETPOSITION(0, 0, 0, 0, int4);
-                            IF_SETSIZE(0, 0, 1, 1, int4);
+                            IF_SETSIZE(0, int15, 1, 1, int4);
                             IF_SETPOSITION(0, 0, 1, 1, int8);
                             IF_SETSIZE(0, 0, 1, 1, int8);
                             if ((int11 != -1)) {
@@ -2311,7 +2311,7 @@ function script8471(int0: number, int1: number): void {
                         };
                         IF_SETSIZE(0, 0, 1, 1, int0);
                         IF_SETPOSITION(0, 0, 0, 0, int4);
-                        IF_SETSIZE(0, 0, 1, 1, int4);
+                        IF_SETSIZE(0, int15, 1, 1, int4);
                         IF_SETPOSITION(0, 0, 1, 1, int8);
                         IF_SETSIZE(0, 0, 1, 1, int8);
                         if ((int11 != -1)) {
@@ -2332,7 +2332,7 @@ function script8471(int0: number, int1: number): void {
                     };
                     IF_SETSIZE(0, 0, 1, 1, int0);
                     IF_SETPOSITION(0, 0, 0, 0, int4);
-                    IF_SETSIZE(0, 0, 1, 1, int4);
+                    IF_SETSIZE(0, int15, 1, 1, int4);
                     IF_SETPOSITION(0, 0, 1, 1, int8);
                     IF_SETSIZE(0, 0, 1, 1, int8);
                     if ((int11 != -1)) {
@@ -2398,7 +2398,7 @@ function script8471(int0: number, int1: number): void {
                         };
                         IF_SETSIZE(0, 0, 1, 1, int0);
                         IF_SETPOSITION(0, 0, 0, 0, int4);
-                        IF_SETSIZE(0, 0, 1, 1, int4);
+                        IF_SETSIZE(0, int15, 1, 1, int4);
                         IF_SETPOSITION(0, 0, 1, 1, int8);
                         IF_SETSIZE(0, 0, 1, 1, int8);
                         if ((int11 != -1)) {
@@ -2419,7 +2419,7 @@ function script8471(int0: number, int1: number): void {
                     };
                     IF_SETSIZE(0, 0, 1, 1, int0);
                     IF_SETPOSITION(0, 0, 0, 0, int4);
-                    IF_SETSIZE(0, 0, 1, 1, int4);
+                    IF_SETSIZE(0, int15, 1, 1, int4);
                     IF_SETPOSITION(0, 0, 1, 1, int8);
                     IF_SETSIZE(0, 0, 1, 1, int8);
                     if ((int11 != -1)) {
@@ -2440,7 +2440,7 @@ function script8471(int0: number, int1: number): void {
                 };
                 IF_SETSIZE(0, 0, 1, 1, int0);
                 IF_SETPOSITION(0, 0, 0, 0, int4);
-                IF_SETSIZE(0, 0, 1, 1, int4);
+                IF_SETSIZE(0, int15, 1, 1, int4);
                 IF_SETPOSITION(0, 0, 1, 1, int8);
                 IF_SETSIZE(0, 0, 1, 1, int8);
                 if ((int11 != -1)) {
@@ -2551,7 +2551,7 @@ function script8471(int0: number, int1: number): void {
                             };
                             IF_SETSIZE(0, 0, 1, 1, int0);
                             IF_SETPOSITION(0, 0, 0, 0, int4);
-                            IF_SETSIZE(0, 0, 1, 1, int4);
+                            IF_SETSIZE(0, int15, 1, 1, int4);
                             IF_SETPOSITION(0, 0, 1, 1, int8);
                             IF_SETSIZE(0, 0, 1, 1, int8);
                             if ((int11 != -1)) {
@@ -2572,7 +2572,7 @@ function script8471(int0: number, int1: number): void {
                         };
                         IF_SETSIZE(0, 0, 1, 1, int0);
                         IF_SETPOSITION(0, 0, 0, 0, int4);
-                        IF_SETSIZE(0, 0, 1, 1, int4);
+                        IF_SETSIZE(0, int15, 1, 1, int4);
                         IF_SETPOSITION(0, 0, 1, 1, int8);
                         IF_SETSIZE(0, 0, 1, 1, int8);
                         if ((int11 != -1)) {
@@ -2593,7 +2593,7 @@ function script8471(int0: number, int1: number): void {
                     };
                     IF_SETSIZE(0, 0, 1, 1, int0);
                     IF_SETPOSITION(0, 0, 0, 0, int4);
-                    IF_SETSIZE(0, 0, 1, 1, int4);
+                    IF_SETSIZE(0, int15, 1, 1, int4);
                     IF_SETPOSITION(0, 0, 1, 1, int8);
                     IF_SETSIZE(0, 0, 1, 1, int8);
                     if ((int11 != -1)) {
@@ -2659,7 +2659,7 @@ function script8471(int0: number, int1: number): void {
                         };
                         IF_SETSIZE(0, 0, 1, 1, int0);
                         IF_SETPOSITION(0, 0, 0, 0, int4);
-                        IF_SETSIZE(0, 0, 1, 1, int4);
+                        IF_SETSIZE(0, int15, 1, 1, int4);
                         IF_SETPOSITION(0, 0, 1, 1, int8);
                         IF_SETSIZE(0, 0, 1, 1, int8);
                         if ((int11 != -1)) {
@@ -2680,7 +2680,7 @@ function script8471(int0: number, int1: number): void {
                     };
                     IF_SETSIZE(0, 0, 1, 1, int0);
                     IF_SETPOSITION(0, 0, 0, 0, int4);
-                    IF_SETSIZE(0, 0, 1, 1, int4);
+                    IF_SETSIZE(0, int15, 1, 1, int4);
                     IF_SETPOSITION(0, 0, 1, 1, int8);
                     IF_SETSIZE(0, 0, 1, 1, int8);
                     if ((int11 != -1)) {
@@ -2701,7 +2701,7 @@ function script8471(int0: number, int1: number): void {
                 };
                 IF_SETSIZE(0, 0, 1, 1, int0);
                 IF_SETPOSITION(0, 0, 0, 0, int4);
-                IF_SETSIZE(0, 0, 1, 1, int4);
+                IF_SETSIZE(0, int15, 1, 1, int4);
                 IF_SETPOSITION(0, 0, 1, 1, int8);
                 IF_SETSIZE(0, 0, 1, 1, int8);
                 if ((int11 != -1)) {
@@ -2767,7 +2767,7 @@ function script8471(int0: number, int1: number): void {
                     };
                     IF_SETSIZE(0, 0, 1, 1, int0);
                     IF_SETPOSITION(0, 0, 0, 0, int4);
-                    IF_SETSIZE(0, 0, 1, 1, int4);
+                    IF_SETSIZE(0, int15, 1, 1, int4);
                     IF_SETPOSITION(0, 0, 1, 1, int8);
                     IF_SETSIZE(0, 0, 1, 1, int8);
                     if ((int11 != -1)) {
@@ -2788,7 +2788,7 @@ function script8471(int0: number, int1: number): void {
                 };
                 IF_SETSIZE(0, 0, 1, 1, int0);
                 IF_SETPOSITION(0, 0, 0, 0, int4);
-                IF_SETSIZE(0, 0, 1, 1, int4);
+                IF_SETSIZE(0, int15, 1, 1, int4);
                 IF_SETPOSITION(0, 0, 1, 1, int8);
                 IF_SETSIZE(0, 0, 1, 1, int8);
                 if ((int11 != -1)) {
@@ -2809,7 +2809,7 @@ function script8471(int0: number, int1: number): void {
             };
             IF_SETSIZE(0, 0, 1, 1, int0);
             IF_SETPOSITION(0, 0, 0, 0, int4);
-            IF_SETSIZE(0, 0, 1, 1, int4);
+            IF_SETSIZE(0, int15, 1, 1, int4);
             IF_SETPOSITION(0, 0, 1, 1, int8);
             IF_SETSIZE(0, 0, 1, 1, int8);
             if ((int11 != -1)) {
@@ -2920,7 +2920,7 @@ function script8471(int0: number, int1: number): void {
                         };
                         IF_SETSIZE(0, 0, 1, 1, int0);
                         IF_SETPOSITION(0, 0, 0, 0, int4);
-                        IF_SETSIZE(0, 0, 1, 1, int4);
+                        IF_SETSIZE(0, int15, 1, 1, int4);
                         IF_SETPOSITION(0, 0, 1, 1, int8);
                         IF_SETSIZE(0, 0, 1, 1, int8);
                         if ((int11 != -1)) {
@@ -2941,7 +2941,7 @@ function script8471(int0: number, int1: number): void {
                     };
                     IF_SETSIZE(0, 0, 1, 1, int0);
                     IF_SETPOSITION(0, 0, 0, 0, int4);
-                    IF_SETSIZE(0, 0, 1, 1, int4);
+                    IF_SETSIZE(0, int15, 1, 1, int4);
                     IF_SETPOSITION(0, 0, 1, 1, int8);
                     IF_SETSIZE(0, 0, 1, 1, int8);
                     if ((int11 != -1)) {
@@ -2962,7 +2962,7 @@ function script8471(int0: number, int1: number): void {
                 };
                 IF_SETSIZE(0, 0, 1, 1, int0);
                 IF_SETPOSITION(0, 0, 0, 0, int4);
-                IF_SETSIZE(0, 0, 1, 1, int4);
+                IF_SETSIZE(0, int15, 1, 1, int4);
                 IF_SETPOSITION(0, 0, 1, 1, int8);
                 IF_SETSIZE(0, 0, 1, 1, int8);
                 if ((int11 != -1)) {
@@ -3028,7 +3028,7 @@ function script8471(int0: number, int1: number): void {
                     };
                     IF_SETSIZE(0, 0, 1, 1, int0);
                     IF_SETPOSITION(0, 0, 0, 0, int4);
-                    IF_SETSIZE(0, 0, 1, 1, int4);
+                    IF_SETSIZE(0, int15, 1, 1, int4);
                     IF_SETPOSITION(0, 0, 1, 1, int8);
                     IF_SETSIZE(0, 0, 1, 1, int8);
                     if ((int11 != -1)) {
@@ -3049,7 +3049,7 @@ function script8471(int0: number, int1: number): void {
                 };
                 IF_SETSIZE(0, 0, 1, 1, int0);
                 IF_SETPOSITION(0, 0, 0, 0, int4);
-                IF_SETSIZE(0, 0, 1, 1, int4);
+                IF_SETSIZE(0, int15, 1, 1, int4);
                 IF_SETPOSITION(0, 0, 1, 1, int8);
                 IF_SETSIZE(0, 0, 1, 1, int8);
                 if ((int11 != -1)) {
@@ -3070,7 +3070,7 @@ function script8471(int0: number, int1: number): void {
             };
             IF_SETSIZE(0, 0, 1, 1, int0);
             IF_SETPOSITION(0, 0, 0, 0, int4);
-            IF_SETSIZE(0, 0, 1, 1, int4);
+            IF_SETSIZE(0, int15, 1, 1, int4);
             IF_SETPOSITION(0, 0, 1, 1, int8);
             IF_SETSIZE(0, 0, 1, 1, int8);
             if ((int11 != -1)) {
@@ -3136,7 +3136,7 @@ function script8471(int0: number, int1: number): void {
                 };
                 IF_SETSIZE(0, 0, 1, 1, int0);
                 IF_SETPOSITION(0, 0, 0, 0, int4);
-                IF_SETSIZE(0, 0, 1, 1, int4);
+                IF_SETSIZE(0, int15, 1, 1, int4);
                 IF_SETPOSITION(0, 0, 1, 1, int8);
                 IF_SETSIZE(0, 0, 1, 1, int8);
                 if ((int11 != -1)) {
@@ -3157,7 +3157,7 @@ function script8471(int0: number, int1: number): void {
             };
             IF_SETSIZE(0, 0, 1, 1, int0);
             IF_SETPOSITION(0, 0, 0, 0, int4);
-            IF_SETSIZE(0, 0, 1, 1, int4);
+            IF_SETSIZE(0, int15, 1, 1, int4);
             IF_SETPOSITION(0, 0, 1, 1, int8);
             IF_SETSIZE(0, 0, 1, 1, int8);
             if ((int11 != -1)) {
@@ -3178,7 +3178,7 @@ function script8471(int0: number, int1: number): void {
         };
         IF_SETSIZE(0, 0, 1, 1, int0);
         IF_SETPOSITION(0, 0, 0, 0, int4);
-        IF_SETSIZE(0, 0, 1, 1, int4);
+        IF_SETSIZE(0, int15, 1, 1, int4);
         IF_SETPOSITION(0, 0, 1, 1, int8);
         IF_SETSIZE(0, 0, 1, 1, int8);
         if ((int11 != -1)) {
@@ -3265,11 +3265,11 @@ function script8471(int0: number, int1: number): void {
     if ((int6 != -1)) {
         switch (int6) {
             case 95944721: {
-                script16559(95944723, 3);
+                script16559(95944724, 3);
                 break;
             }
             case 95813665: {
-                script16559(95813667, 3);
+                script16559(95813668, 3);
                 break;
             }
         };
@@ -4140,9 +4140,9 @@ function script8471(int0: number, int1: number): void {
         script13243(int8, int41);
     };
     if ((int0 == 95944704)) {
-        script16556(95944723, 3);
+        script16556(95944724, 3);
     } else if ((int0 == 95813635)) {
-        script16556(95813667, 3);
+        script16556(95813668, 3);
     };
     return;
 }

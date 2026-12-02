@@ -1,32 +1,12 @@
 //
 function script473(int0: number, int1: number, int2: number): number {
-    var int3 = 1;
-    var int4 = -1;
-    var int5 = -1 as stat;
-    define_array(28);
-    while ((int3 < 28)) {
-        if ((script7292(enum_getvalue(0, 17, 681 as cs2enum, int3)) >= 2000000000)) {
-            pop_array(int3, 1);
-        } else {
-            pop_array(int3, 0);
-        };
-        int3 = (int3 + 1);
+    stack(1601536);
+    stack(int0);
+    DB_FIND(0);
+    var int1 = dbrow_findnext();
+    if ((int1 != -1)) {
+        return int1;
     };
-    if ((script12970(26) == 0)) {
-        pop_array(enum_getvalue(17, 0, 1482 as cs2enum, 26 as stat), 1);
-    };
-    int3 = 0;
-    while ((int3 < int1)) {
-        int4 = script7230(0, int2);
-        if ((int4 < 1)) {
-            return 0;
-        };
-        int5 = enum_getvalue(0, 17, 681 as cs2enum, int4);
-        if ((int0 == int5)) {
-            return 1;
-        };
-        pop_array(int4, 1);
-        int3 = (int3 + 1);
-    };
-    return 0;
+    script3811();
+    return;
 }

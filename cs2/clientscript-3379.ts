@@ -3,13 +3,16 @@ function script3379(int0: number, int1: number, int2: number): void {
     if (((int2 == 1) && (script8785() == 1))) {
         return;
     };
-    if (((varbitplayer_38842 == 1) && (enum_getreversecount(0, 13330 as cs2enum, int0) > 0))) {
+    if (((script6431() == 1) && (enum_getreversecount(0, 13330 as cs2enum, int0) > 0))) {
         return;
     };
-    if (((varbitplayer_27169 == 1) && (enum_getreversecount(0, 9011 as cs2enum, int0) > 0))) {
+    if ((((script6431() == 0) && (varbitplayer_27169 == 1)) && (enum_getreversecount(0, 9011 as cs2enum, int0) > 0))) {
         return;
     };
-    if ((varbitplayer_38842 == 1)) {
+    if ((int0 == 41)) {
+        return;
+    };
+    if ((script6431() == 1)) {
         switch (int0) {
             case 32: {
                 if ((varbitclient_41275 == 1)) {
@@ -52,7 +55,7 @@ function script3379(int0: number, int1: number, int2: number): void {
     var int20 = 0;
     var int21 = 0;
     script8306();
-    if ((((script8314(int0) == -1) || (varbitplayer_38842 == 1)) || (varbitplayer_27169 == 1))) {
+    if ((((script8314(int0) == -1) || (script6431() == 1)) || (varbitplayer_27169 == 1))) {
         int3 = script10405(int0);
         if ((int3 == -1)) {
             return;
@@ -63,7 +66,7 @@ function script3379(int0: number, int1: number, int2: number): void {
             return;
         };
         IF_SETHIDE(false, int4);
-        if ((varbitplayer_38842 == 1)) {
+        if ((script6431() == 1)) {
             script16576(int3, int0);
             script2638();
             script8390(int0);

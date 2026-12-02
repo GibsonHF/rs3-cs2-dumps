@@ -1,6 +1,6 @@
 //
 function script8792(): void {
-    script2256(96797472);
-    script2256(96797375);
+    script2256(96797505);
+    script2256(96797397);
     return;
 }

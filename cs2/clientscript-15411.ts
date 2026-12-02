@@ -204,9 +204,6 @@ function script15411(int0: number): number {
         case 25028: {
             return varbitplayer_21068;
         }
-        case 24189: {
-            return varbitplayer_21069;
-        }
         case 28178:
         case 28180:
         case 28177:

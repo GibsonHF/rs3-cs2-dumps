@@ -39,96 +39,100 @@ function script2162(int0: number, int1: number, int2: number, int3: number, int4
     var int25 = 0;
     var string0 = "";
     var int26 = 0;
+    var int27 = 20;
+    if ((script6431() == 1)) {
+        int27 = 20;
+    };
     script2164(int0, int1);
-    var int27 = -1;
-    var int28 = 0;
-    var int29 = -1;
-    var int30 = 0;
+    var int28 = -1;
+    var int29 = 0;
+    var int30 = -1;
+    var int31 = 0;
     switch (int2) {
         case 7: {
-            int30 = 1000;
+            int31 = 1000;
             break;
         }
         case 3:
         case 10: {
-            int30 = 100000;
+            int31 = 100000;
             break;
         }
         case 8: {
-            int30 = 1000000;
+            int31 = 1000000;
             break;
         }
         case 9: {
-            int30 = 10000000;
+            int31 = 10000000;
             break;
         }
     };
     while ((int12 <= varclient_273)) {
         pop_array[1](int12, int12);
-        int27 = enum_getvalue(0, 3, int9, int12);
+        int28 = enum_getvalue(0, 3, int9, int12);
         int25 = -1;
-        if ((int27 != -1 as quest)) {
-            if ((script18798(int27) == 1)) {
+        if ((int28 != -1 as quest)) {
+            if ((script18798(int28) == 1)) {
                 int26 = (int26 + 1);
             } else {
-                int29 = script2193(int27);
-                int28 = script2105(int27);
+                int30 = script2193(int28);
+                int29 = script2105(int28);
                 switch (int2) {
                     case 0: {
-                        switch (unk11171(int27)) {
+                        switch (unk11171(int28)) {
                             case 1: {
                                 int25 = 0;
                                 break;
                             }
                             default: {
-                                int25 = script1056(quest_getparam(int27, 7219));
+                                int25 = script1056(quest_getparam(int28, 7219));
                                 break;
                             }
                         };
                         break;
                     }
                     case 2: {
-                        switch (unk11171(int27)) {
+                        switch (unk11171(int28)) {
                             case 1: {
                                 int25 = 0;
                                 break;
                             }
                             default: {
-                                int25 = quest_getparam(int27, 857);
+                                int25 = quest_getparam(int28, 857);
                                 break;
                             }
                         };
                         break;
                     }
                     case 3: {
-                        switch (unk11171(int27)) {
+                        switch (unk11171(int28)) {
                             case 1: {
                                 int25 = 0;
                                 break;
                             }
                             default: {
-                                int25 = quest_getparam(int27, 7831);
+                                int25 = quest_getparam(int28, 7831);
                                 break;
                             }
                         };
-                        pop_array[2](int12, ((int25 + 1) * int30));
-                        pop_array[2]((unk11170[2](int12) + script6268(int27, 1)));
+                        pop_array[2](int12, ((int25 + 1) * int31));
+                        pop_array[2]((unk11170[2](int12) + script6268(int28, 1)));
                         break;
                     }
                     case 4: {
-                        switch (unk11171(int27)) {
+                        switch (unk11171(int28)) {
                             case 1: {
                                 int25 = 4;
                                 break;
                             }
                             default: {
-                                if ((QUEST_GETMEMBERS(int27) == true)) {
-                                    if (((quest_getparam(int27, 7889) == 1) || (quest_getparam(int27, 7889) == 2))) {
+                                if ((QUEST_GETMEMBERS(int28) == true)) {
+                                    if (((quest_getparam(int28, 7889) == 1) || (quest_getparam(int28, 7889) == 2))) {
                                         int25 = 2;
                                     } else {
                                         int25 = 3;
                                     };
-                                } else if (((quest_getparam(int27, 7889) == 1) || (quest_getparam(int27, 7889) == 2))) {
+                                } else if (((quest_getparam(int28, 7889) == 1) || (quest_getparam(int28, 7889) == 2))) {
                                     int25 = 1;
                                 } else {
                                     int25 = 0;
@@ -139,107 +143,107 @@ function script2162(int0: number, int1: number, int2: number, int3: number, int4
                         break;
                     }
                     case 5: {
-                        switch (unk11171(int27)) {
+                        switch (unk11171(int28)) {
                             case 1: {
                                 int25 = 0;
                                 break;
                             }
                             default: {
-                                int25 = quest_getparam(int27, 7855);
+                                int25 = quest_getparam(int28, 7855);
                                 break;
                             }
                         };
                         break;
                     }
                     case 1: {
-                        int25 = int28;
+                        int25 = int29;
                         break;
                     }
                     case 6: {
-                        switch (unk11171(int27)) {
+                        switch (unk11171(int28)) {
                             case 1: {
                                 int25 = 3;
                                 break;
                             }
                             default: {
-                                int25 = int29;
+                                int25 = int30;
                                 break;
                             }
                         };
                         break;
                     }
                     case 7: {
-                        switch (unk11171(int27)) {
+                        switch (unk11171(int28)) {
                             case 1: {
                                 int25 = 0;
                                 break;
                             }
                             default: {
-                                int25 = (quest_getparam(int27, 7834) - 1999);
+                                int25 = (quest_getparam(int28, 7834) - 1999);
                                 break;
                             }
                         };
-                        pop_array[2](int12, ((int25 + 1) * int30));
-                        pop_array[2]((unk11170[2](int12) + script6268(int27, 0)));
+                        pop_array[2](int12, ((int25 + 1) * int31));
+                        pop_array[2]((unk11170[2](int12) + script6268(int28, 0)));
                         break;
                     }
                     case 8: {
-                        int25 = quest_getparam(int27, 7836);
-                        pop_array[2](int12, ((int25 + 1) * int30));
+                        int25 = quest_getparam(int28, 7836);
+                        pop_array[2](int12, ((int25 + 1) * int31));
                         if ((int25 == 42)) {
-                            pop_array[2]((unk11170[2](int12) + ((script20419(int27, int28) + 1) * 100000)));
-                            if ((quest_getparam(int27, 7160) != -1)) {
-                                pop_array[2]((unk11170[2](int12) + (quest_getparam(int27, 7160) + 1)));
+                            pop_array[2]((unk11170[2](int12) + ((script20419(int28, int29) + 1) * 100000)));
+                            if ((quest_getparam(int28, 7160) != -1)) {
+                                pop_array[2]((unk11170[2](int12) + (quest_getparam(int28, 7160) + 1)));
                             } else {
-                                pop_array[2]((unk11170[2](int12) + script6268(int27, 1)));
+                                pop_array[2]((unk11170[2](int12) + script6268(int28, 1)));
                             };
-                        } else if ((quest_getparam(int27, 7837) > 0)) {
-                            pop_array[2]((unk11170[2](int12) + (quest_getparam(int27, 7837) + 1)));
+                        } else if ((quest_getparam(int28, 7837) > 0)) {
+                            pop_array[2]((unk11170[2](int12) + (quest_getparam(int28, 7837) + 1)));
                         } else {
-                            pop_array[2]((unk11170[2](int12) + (quest_getparam(int27, 1345) + 1)));
+                            pop_array[2]((unk11170[2](int12) + (quest_getparam(int28, 1345) + 1)));
                         };
                         break;
                     }
                     case 9: {
-                        int25 = quest_getparam(int27, 9393);
-                        pop_array[2](int12, ((int25 + 1) * int30));
-                        pop_array[2]((unk11170[2](int12) + ((MAX((quest_getparam(int27, 7831) - 1), 0) + 1) * 1000000)));
-                        pop_array[2]((unk11170[2](int12) + ((int28 + 1) * 100000)));
-                        pop_array[2]((unk11170[2](int12) + ((quest_getparam(int27, 7837) + 1) * 10000)));
-                        pop_array[2]((unk11170[2](int12) + ((quest_getparam(int27, 7855) + 1) * 1000)));
+                        int25 = quest_getparam(int28, 9393);
+                        pop_array[2](int12, ((int25 + 1) * int31));
+                        pop_array[2]((unk11170[2](int12) + ((MAX((quest_getparam(int28, 7831) - 1), 0) + 1) * 1000000)));
+                        pop_array[2]((unk11170[2](int12) + ((int29 + 1) * 100000)));
+                        pop_array[2]((unk11170[2](int12) + ((quest_getparam(int28, 7837) + 1) * 10000)));
+                        pop_array[2]((unk11170[2](int12) + ((quest_getparam(int28, 7855) + 1) * 1000)));
                         pop_array[2]((unk11170[2](int12) + int12));
                         break;
                     }
                     case 10: {
-                        int25 = script20419(int27, int28);
-                        pop_array[2](int12, ((int25 + 1) * int30));
-                        if ((quest_getparam(int27, 9404) != -1)) {
-                            pop_array[2]((unk11170[2](int12) + ((quest_getparam(int27, 9404) - 1999) * 1000)));
-                        } else if ((int27 != 535 as quest)) {
-                            pop_array[2]((unk11170[2](int12) + ((quest_getparam(int27, 7834) - 1999) * 1000)));
+                        int25 = script20419(int28, int29);
+                        pop_array[2](int12, ((int25 + 1) * int31));
+                        if ((quest_getparam(int28, 9404) != -1)) {
+                            pop_array[2]((unk11170[2](int12) + ((quest_getparam(int28, 9404) - 1999) * 1000)));
+                        } else if ((int28 != 535 as quest)) {
+                            pop_array[2]((unk11170[2](int12) + ((quest_getparam(int28, 7834) - 1999) * 1000)));
                         };
-                        if ((quest_getparam(int27, 7160) != -1)) {
-                            pop_array[2]((unk11170[2](int12) + (quest_getparam(int27, 7160) + 1)));
+                        if ((quest_getparam(int28, 7160) != -1)) {
+                            pop_array[2]((unk11170[2](int12) + (quest_getparam(int28, 7160) + 1)));
                         } else {
-                            pop_array[2]((unk11170[2](int12) + script6268(int27, 0)));
+                            pop_array[2]((unk11170[2](int12) + script6268(int28, 0)));
                         };
                         break;
                     }
                 };
-                if ((((int25 > -1) && (int5 == 1)) && (int29 == 2))) {
+                if ((((int25 > -1) && (int5 == 1)) && (int30 == 2))) {
                     int25 = -1;
                     pop_array[2](int12, 0);
                 };
-                if ((((int25 > -1) && (int6 == 1)) && (quest_getparam(int27, 7889) == 0))) {
+                if ((((int25 > -1) && (int6 == 1)) && (quest_getparam(int28, 7889) == 0))) {
                     int25 = -1;
                     pop_array[2](int12, 0);
                 };
-                if ((((int25 > -1) && (int7 == 1)) && (quest_getparam(int27, 7889) != 0))) {
+                if ((((int25 > -1) && (int7 == 1)) && (quest_getparam(int28, 7889) != 0))) {
                     int25 = -1;
                     pop_array[2](int12, 0);
                 };
-                if ((((int25 > -1) && (int4 == 0)) && (int29 == 0))) {
-                    int14 = script2149(int27);
+                if ((((int25 > -1) && (int4 == 0)) && (int30 == 0))) {
+                    int14 = script2149(int28);
                     if ((int14 == 0)) {
                         int25 = -1;
                         pop_array[2](int12, 0);
@@ -251,45 +255,45 @@ function script2162(int0: number, int1: number, int2: number, int3: number, int4
         int12 = (int12 + 1);
     };
     int12 = 0;
-    if ((int30 > 0)) {
+    if ((int31 > 0)) {
         ARRAY_SORT((varclient_273 + 1), 2, 1);
         int12 = 1;
         while ((int12 <= varclient_273)) {
-            pop_array(int12, ((push_array[2](int12) / int30) - 1));
+            pop_array(int12, ((push_array[2](int12) / int31) - 1));
             int12 = (int12 + 1);
         };
     } else {
         ARRAY_SORT((varclient_273 + 1), 0, 1);
     };
     int12 = 0;
-    var int31 = 0;
     var int32 = 0;
     var int33 = 0;
-    var int34 = -1;
-    int33 = push_array(int12);
+    var int34 = 0;
+    var int35 = -1;
+    int34 = push_array(int12);
     pop_array(int12, push_array[1](int12));
-    pop_array[1](int12, int33);
-    int24 = int33;
+    pop_array[1](int12, int34);
+    int24 = int34;
     int12 = 1;
     while ((int12 <= varclient_273)) {
-        int33 = push_array(int12);
+        int34 = push_array(int12);
         pop_array(int12, push_array[1](int12));
-        pop_array[1](int12, int33);
-        if ((int24 != int33)) {
-            int34 = 1;
+        pop_array[1](int12, int34);
+        if ((int24 != int34)) {
+            int35 = 1;
         } else if ((int12 == varclient_273)) {
-            int34 = 0;
+            int35 = 0;
         };
-        if ((int34 != -1)) {
-            if ((int30 == 0)) {
-                int32 = (int12 - int34);
-                if (((int31 < int32) && (int24 != -1))) {
-                    script2163(0, int9, int31, int32);
+        if ((int35 != -1)) {
+            if ((int31 == 0)) {
+                int33 = (int12 - int35);
+                if (((int32 < int33) && (int24 != -1))) {
+                    script2163(0, int9, int32, int33);
                 };
-                int31 = int12;
+                int32 = int12;
             };
-            int24 = int33;
-            int34 = -1;
+            int24 = int34;
+            int35 = -1;
         };
         int12 = (int12 + 1);
     };
@@ -309,43 +313,43 @@ function script2162(int0: number, int1: number, int2: number, int3: number, int4
         }
     };
     int12 = 0;
-    var int35 = 5;
-    var int36 = 0;
-    var int37 = -1;
+    var int36 = 3;
+    var int37 = 0;
+    var int38 = -1;
     switch (int1) {
         case 1: {
-            int37 = varbitplayer_3260;
+            int38 = varbitplayer_3260;
             break;
         }
         default: {
             if ((struct_getparam(int8, 693) > 0)) {
-                int37 = (varbitplayer_320 - (1000 * (struct_getparam(int8, 693) - 1)));
+                int38 = (varbitplayer_320 - (1000 * (struct_getparam(int8, 693) - 1)));
             } else {
-                int37 = (varbitplayer_320 - (1000 * (int1 - 1)));
+                int38 = (varbitplayer_320 - (1000 * (int1 - 1)));
             };
             break;
         }
     };
-    var int38 = script6431();
+    var int39 = script6431();
     while ((int3 == 0)) {
         if ((int21 < int20)) {
             int24 = enum_getvalue(0, 0, int19, int21);
             if ((CC_FIND(int10, ((varclient_273 + int21) + 1)) == 1)) {
-                CC_SETPOSITION(5, int35, 0, 0);
+                CC_SETPOSITION(5, int36, 0, 0);
                 string0 = enum_getvalue(0, 36, int17, int24);
                 CC_SETTEXT(string0);
                 CC_SETHIDE(false);
-                int35 = (int35 + CC_GETHEIGHT());
+                int36 = (int36 + CC_GETHEIGHT());
             };
             int15 = 0;
             while ((int12 <= varclient_273)) {
                 if ((push_array[1](int12) == int24)) {
-                    int27 = enum_getvalue(0, 3, int9, push_array(int12));
-                    if (((int27 != -1 as quest) && (CC_FIND(int10, push_array(int12)) == 1))) {
-                        if ((int38 == 1)) {
-                            CC_SETPOSITION(10, int35, 0, 0);
+                    int28 = enum_getvalue(0, 3, int9, push_array(int12));
+                    if (((int28 != -1 as quest) && (CC_FIND(int10, push_array(int12)) == 1))) {
+                        if ((int39 == 1)) {
+                            CC_SETPOSITION(10, int36, 0, 0);
                         } else {
-                            CC_SETPOSITION(15, int35, 0, 0);
+                            CC_SETPOSITION(15, int36, 0, 0);
                         };
                         CC_SETHIDE(false);
                         if ((push_array[2](int12) == 0)) {
@@ -362,7 +366,7 @@ function script2162(int0: number, int1: number, int2: number, int3: number, int4
                             CC_SETOP(3, "");
                         };
                         CC_SETONMOUSEOVER(callback(script1356, -2147483645, -2147483643, 16777215));
-                        if ((push_array(int12) == int37)) {
+                        if ((push_array(int12) == int38)) {
                             CC_SETCOLOUR(65535);
                             CC_SETONMOUSELEAVE(callback(script1949, -2147483645, -2147483643, 65535));
                         } else if ((push_array[2](int12) == 0)) {
@@ -375,12 +379,12 @@ function script2162(int0: number, int1: number, int2: number, int3: number, int4
                             CC_SETCOLOUR(65280);
                             CC_SETONMOUSELEAVE(callback(script1949, -2147483645, -2147483643, 65280));
                         };
-                        int35 = (int35 + CC_GETHEIGHT());
+                        int36 = (int36 + CC_GETHEIGHT());
                         int15 = (int15 + 1);
-                        if ((((enum_getvalue(0, 0, int18, int24) == 1) && (strcmp(quest_getparam(int27, 7244), "") != 0)) && (CC_FIND(int10, ((varclient_273 + int21) + 1)) == 1))) {
-                            CC_SETTEXT(quest_getparam(int27, 7244));
+                        if ((((enum_getvalue(0, 0, int18, int24) == 1) && (strcmp(quest_getparam(int28, 7244), "") != 0)) && (CC_FIND(int10, ((varclient_273 + int21) + 1)) == 1))) {
+                            CC_SETTEXT(quest_getparam(int28, 7244));
                         };
-                        int36 = (int36 + 1);
+                        int37 = (int37 + 1);
                     };
                 } else if ((push_array[1](int12) > int24)) {
                     int12 = varclient_273;
@@ -388,13 +392,13 @@ function script2162(int0: number, int1: number, int2: number, int3: number, int4
                 int12 = (int12 + 1);
             };
             if ((int15 != 0)) {
-                int35 = (int35 + 10);
+                int36 = (int36 + 10);
             } else {
                 if ((CC_FIND(int10, ((varclient_273 + int21) + 1)) == 1)) {
                     CC_SETTEXT("");
                     CC_SETHIDE(true);
                 };
-                int35 = (int35 - 20);
+                int36 = (int36 - int27);
             };
             int12 = 0;
             if ((int3 == 0)) {
@@ -405,21 +409,21 @@ function script2162(int0: number, int1: number, int2: number, int3: number, int4
         } else if (((int3 == 1) && (int21 >= 0))) {
             int24 = enum_getvalue(0, 0, int19, int21);
             if ((CC_FIND(int10, ((varclient_273 + int21) + 1)) == 1)) {
-                CC_SETPOSITION(5, int35, 0, 0);
+                CC_SETPOSITION(5, int36, 0, 0);
                 string0 = enum_getvalue(0, 36, int17, int24);
                 CC_SETTEXT(string0);
                 CC_SETHIDE(false);
-                int35 = (int35 + CC_GETHEIGHT());
+                int36 = (int36 + CC_GETHEIGHT());
             };
             int15 = 0;
             while ((int12 <= varclient_273)) {
                 if ((push_array[1](int12) == int24)) {
-                    int27 = enum_getvalue(0, 3, int9, push_array(int12));
-                    if (((int27 != -1 as quest) && (CC_FIND(int10, push_array(int12)) == 1))) {
-                        if ((int38 == 1)) {
-                            CC_SETPOSITION(10, int35, 0, 0);
+                    int28 = enum_getvalue(0, 3, int9, push_array(int12));
+                    if (((int28 != -1 as quest) && (CC_FIND(int10, push_array(int12)) == 1))) {
+                        if ((int39 == 1)) {
+                            CC_SETPOSITION(10, int36, 0, 0);
                         } else {
-                            CC_SETPOSITION(15, int35, 0, 0);
+                            CC_SETPOSITION(15, int36, 0, 0);
                         };
                         CC_SETHIDE(false);
                         if ((push_array[2](int12) == 0)) {
@@ -436,7 +440,7 @@ function script2162(int0: number, int1: number, int2: number, int3: number, int4
                             CC_SETOP(3, "");
                         };
                         CC_SETONMOUSEOVER(callback(script1356, -2147483645, -2147483643, 16777215));
-                        if ((push_array(int12) == int37)) {
+                        if ((push_array(int12) == int38)) {
                             CC_SETCOLOUR(65535);
                             CC_SETONMOUSELEAVE(callback(script1949, -2147483645, -2147483643, 65535));
                         } else if ((push_array[2](int12) == 0)) {
@@ -449,12 +453,12 @@ function script2162(int0: number, int1: number, int2: number, int3: number, int4
                             CC_SETCOLOUR(65280);
                             CC_SETONMOUSELEAVE(callback(script1949, -2147483645, -2147483643, 65280));
                         };
-                        int35 = (int35 + CC_GETHEIGHT());
+                        int36 = (int36 + CC_GETHEIGHT());
                         int15 = (int15 + 1);
-                        if ((((enum_getvalue(0, 0, int18, int24) == 1) && (strcmp(quest_getparam(int27, 7244), "") != 0)) && (CC_FIND(int10, ((varclient_273 + int21) + 1)) == 1))) {
-                            CC_SETTEXT(quest_getparam(int27, 7244));
+                        if ((((enum_getvalue(0, 0, int18, int24) == 1) && (strcmp(quest_getparam(int28, 7244), "") != 0)) && (CC_FIND(int10, ((varclient_273 + int21) + 1)) == 1))) {
+                            CC_SETTEXT(quest_getparam(int28, 7244));
                         };
-                        int36 = (int36 + 1);
+                        int37 = (int37 + 1);
                     };
                 } else if ((push_array[1](int12) > int24)) {
                     int12 = varclient_273;
@@ -462,13 +466,13 @@ function script2162(int0: number, int1: number, int2: number, int3: number, int4
                 int12 = (int12 + 1);
             };
             if ((int15 != 0)) {
-                int35 = (int35 + 10);
+                int36 = (int36 + 10);
             } else {
                 if ((CC_FIND(int10, ((varclient_273 + int21) + 1)) == 1)) {
                     CC_SETTEXT("");
                     CC_SETHIDE(true);
                 };
-                int35 = (int35 - 20);
+                int36 = (int36 - int27);
             };
             int12 = 0;
             if ((int3 == 0)) {
@@ -477,45 +481,48 @@ function script2162(int0: number, int1: number, int2: number, int3: number, int4
                 int21 = (int21 - 1);
             };
         };
+        if ((int15 != 0)) {
+            int36 = (int36 - 10);
+        };
         var string1 = "";
         if ((int1 == 1)) {
-            if ((int36 == (varclient_272 - int26))) {
+            if ((int37 == (varclient_272 - int26))) {
                 string1 = `Showing all ${inttostring((varclient_272 - int26), 10)} items`;
             } else {
-                string1 = `Showing ${inttostring(int36, 10)} of ${inttostring((varclient_272 - int26), 10)} items`;
+                string1 = `Showing ${inttostring(int37, 10)} of ${inttostring((varclient_272 - int26), 10)} items`;
             };
             if ((int3 == 1)) {
                 string1 = strconcat(string1, " (reversed)");
             };
             IF_SETTEXT(string1, script12683(int0));
         };
-        if (((varclient_695 == 1) || (int23 != (int35 + 5)))) {
-            if (((int35 + 5) >= IF_GETHEIGHT(int10))) {
-                IF_SETSCROLLSIZE(IF_GETWIDTH(int10), (int35 + 5), int10);
+        if (((varclient_695 == 1) || (int23 != (int36 + 5)))) {
+            if (((int36 + 5) >= IF_GETHEIGHT(int10))) {
+                IF_SETSCROLLSIZE(IF_GETWIDTH(int10), (int36 + 5), int10);
             } else {
                 IF_SETSCROLLSIZE(IF_GETWIDTH(int10), 0, int10);
             };
-            int23 = int35;
+            int23 = int36;
             IF_SETSCROLLPOS(0, 0, int10);
             script31(int11, int10, 5666, 5663, 5664, 5665, 5686, 5685);
         } else if ((int3 == 1)) {
             if ((varclient_694 == 0)) {
-                if (((int35 + 5) >= IF_GETHEIGHT(int10))) {
-                    IF_SETSCROLLSIZE(IF_GETWIDTH(int10), (int35 + 5), int10);
+                if (((int36 + 5) >= IF_GETHEIGHT(int10))) {
+                    IF_SETSCROLLSIZE(IF_GETWIDTH(int10), (int36 + 5), int10);
                 } else {
                     IF_SETSCROLLSIZE(IF_GETWIDTH(int10), 0, int10);
                 };
-                int23 = int35;
+                int23 = int36;
                 IF_SETSCROLLPOS(0, 0, int10);
                 script31(int11, int10, 5666, 5663, 5664, 5665, 5686, 5685);
             } else if ((int3 == 0)) {
                 if ((varclient_694 == 1)) {
-                    if (((int35 + 5) >= IF_GETHEIGHT(int10))) {
-                        IF_SETSCROLLSIZE(IF_GETWIDTH(int10), (int35 + 5), int10);
+                    if (((int36 + 5) >= IF_GETHEIGHT(int10))) {
+                        IF_SETSCROLLSIZE(IF_GETWIDTH(int10), (int36 + 5), int10);
                     } else {
                         IF_SETSCROLLSIZE(IF_GETWIDTH(int10), 0, int10);
                     };
-                    int23 = int35;
+                    int23 = int36;
                     IF_SETSCROLLPOS(0, 0, int10);
                     script31(int11, int10, 5666, 5663, 5664, 5665, 5686, 5685);
                 } else {
@@ -528,12 +535,12 @@ function script2162(int0: number, int1: number, int2: number, int3: number, int4
             };
         } else if ((int3 == 0)) {
             if ((varclient_694 == 1)) {
-                if (((int35 + 5) >= IF_GETHEIGHT(int10))) {
-                    IF_SETSCROLLSIZE(IF_GETWIDTH(int10), (int35 + 5), int10);
+                if (((int36 + 5) >= IF_GETHEIGHT(int10))) {
+                    IF_SETSCROLLSIZE(IF_GETWIDTH(int10), (int36 + 5), int10);
                 } else {
                     IF_SETSCROLLSIZE(IF_GETWIDTH(int10), 0, int10);
                 };
-                int23 = int35;
+                int23 = int36;
                 IF_SETSCROLLPOS(0, 0, int10);
                 script31(int11, int10, 5666, 5663, 5664, 5665, 5686, 5685);
             } else {
@@ -554,45 +561,48 @@ function script2162(int0: number, int1: number, int2: number, int3: number, int4
         varclient_695 = 0;
         return;
     };
+    if ((int15 != 0)) {
+        int36 = (int36 - 10);
+    };
     string1 = "";
     if ((int1 == 1)) {
-        if ((int36 == (varclient_272 - int26))) {
+        if ((int37 == (varclient_272 - int26))) {
             string1 = `Showing all ${inttostring((varclient_272 - int26), 10)} items`;
         } else {
-            string1 = `Showing ${inttostring(int36, 10)} of ${inttostring((varclient_272 - int26), 10)} items`;
+            string1 = `Showing ${inttostring(int37, 10)} of ${inttostring((varclient_272 - int26), 10)} items`;
         };
         if ((int3 == 1)) {
             string1 = strconcat(string1, " (reversed)");
         };
         IF_SETTEXT(string1, script12683(int0));
     };
-    if (((varclient_695 == 1) || (int23 != (int35 + 5)))) {
-        if (((int35 + 5) >= IF_GETHEIGHT(int10))) {
-            IF_SETSCROLLSIZE(IF_GETWIDTH(int10), (int35 + 5), int10);
+    if (((varclient_695 == 1) || (int23 != (int36 + 5)))) {
+        if (((int36 + 5) >= IF_GETHEIGHT(int10))) {
+            IF_SETSCROLLSIZE(IF_GETWIDTH(int10), (int36 + 5), int10);
         } else {
             IF_SETSCROLLSIZE(IF_GETWIDTH(int10), 0, int10);
         };
-        int23 = int35;
+        int23 = int36;
         IF_SETSCROLLPOS(0, 0, int10);
         script31(int11, int10, 5666, 5663, 5664, 5665, 5686, 5685);
     } else if ((int3 == 1)) {
         if ((varclient_694 == 0)) {
-            if (((int35 + 5) >= IF_GETHEIGHT(int10))) {
-                IF_SETSCROLLSIZE(IF_GETWIDTH(int10), (int35 + 5), int10);
+            if (((int36 + 5) >= IF_GETHEIGHT(int10))) {
+                IF_SETSCROLLSIZE(IF_GETWIDTH(int10), (int36 + 5), int10);
             } else {
                 IF_SETSCROLLSIZE(IF_GETWIDTH(int10), 0, int10);
             };
-            int23 = int35;
+            int23 = int36;
             IF_SETSCROLLPOS(0, 0, int10);
             script31(int11, int10, 5666, 5663, 5664, 5665, 5686, 5685);
         } else if ((int3 == 0)) {
             if ((varclient_694 == 1)) {
-                if (((int35 + 5) >= IF_GETHEIGHT(int10))) {
-                    IF_SETSCROLLSIZE(IF_GETWIDTH(int10), (int35 + 5), int10);
+                if (((int36 + 5) >= IF_GETHEIGHT(int10))) {
+                    IF_SETSCROLLSIZE(IF_GETWIDTH(int10), (int36 + 5), int10);
                 } else {
                     IF_SETSCROLLSIZE(IF_GETWIDTH(int10), 0, int10);
                 };
-                int23 = int35;
+                int23 = int36;
                 IF_SETSCROLLPOS(0, 0, int10);
                 script31(int11, int10, 5666, 5663, 5664, 5665, 5686, 5685);
             } else {
@@ -605,12 +615,12 @@ function script2162(int0: number, int1: number, int2: number, int3: number, int4
         };
     } else if ((int3 == 0)) {
         if ((varclient_694 == 1)) {
-            if (((int35 + 5) >= IF_GETHEIGHT(int10))) {
-                IF_SETSCROLLSIZE(IF_GETWIDTH(int10), (int35 + 5), int10);
+            if (((int36 + 5) >= IF_GETHEIGHT(int10))) {
+                IF_SETSCROLLSIZE(IF_GETWIDTH(int10), (int36 + 5), int10);
             } else {
                 IF_SETSCROLLSIZE(IF_GETWIDTH(int10), 0, int10);
             };
-            int23 = int35;
+            int23 = int36;
             IF_SETSCROLLPOS(0, 0, int10);
             script31(int11, int10, 5666, 5663, 5664, 5665, 5686, 5685);
         } else {

@@ -8,7 +8,7 @@ function script8680(int0: number): void {
     var int6 = comp(-1, 65535);
     [int1, int2, int3, int4, int6, int5] = script8682(int0);
     var int7 = script6431();
-    var int8 = 33;
+    var int8 = 32;
     var int9 = 40;
     var int10 = 36;
     var int11 = 36;
@@ -176,7 +176,7 @@ function script8680(int0: number): void {
         };
         int33 = (int33 + 1);
     };
-    script12409(96534545);
+    script12409(96534546);
     var int41 = ((((int32 * int28) + int13) + int14) - int16);
     if ((int1 != comp(-1, 65535))) {
         int41 = MAX(IF_GETHEIGHT(int1), int41);
@@ -187,6 +187,8 @@ function script8680(int0: number): void {
             script7791(int2, int1);
         };
     };
-    script16559(script255(int0), 2);
+    stack(int0);
+    script21464();
+    script16559(2);
     return;
 }

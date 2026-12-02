@@ -19,5 +19,6 @@ function script15420(int0: number, int1: number): void {
     IF_SETOPBASE(string0, comp(743, 6));  // toplevel_v2_extra_action_button:click_layer
     IF_SETOP(1, string1, comp(743, 6));  // toplevel_v2_extra_action_button:click_layer
     script8843(83, 1);
+    script21750();
     return;
 }

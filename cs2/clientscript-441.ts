@@ -58,6 +58,42 @@ function script441(int0: number): number {
             int1 = varbitplayer_62195;
             break;
         }
+        case 14: {
+            int1 = varbitplayer_14865;
+            break;
+        }
+        case 15: {
+            int1 = varbitplayer_14866;
+            break;
+        }
+        case 16: {
+            int1 = varbitplayer_14867;
+            break;
+        }
+        case 17: {
+            int1 = varbitplayer_14868;
+            break;
+        }
+        case 18: {
+            int1 = varbitplayer_14869;
+            break;
+        }
+        case 19: {
+            int1 = varbitplayer_14870;
+            break;
+        }
+        case 20: {
+            int1 = varbitplayer_14871;
+            break;
+        }
+        case 21: {
+            int1 = varbitplayer_14872;
+            break;
+        }
+        case 22: {
+            int1 = varbitplayer_14873;
+            break;
+        }
         case 100: {
             int1 = varclient_4270;
             break;

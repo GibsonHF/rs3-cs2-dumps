@@ -40,6 +40,7 @@ function script8309(int0: number): number {
                 switch (int0) {
                     case 17:
                     case 1001:
+                    case 1056:
                     case 2000: {
                         break;
                     }

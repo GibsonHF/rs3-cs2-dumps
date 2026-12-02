@@ -8,7 +8,10 @@ function script15447(): number {
             return script8072();
         }
         case 2: {
-            return 96797392;
+            return 96797414;
+        }
+        case 8: {
+            return 96797425;
         }
         case 3: {
             return script14198();
@@ -26,5 +29,5 @@ function script15447(): number {
             return -1;
         }
     };
-    return 96797378;
+    return 96797400;
 }

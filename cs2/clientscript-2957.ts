@@ -1,5 +1,8 @@
 //
 function script2957(int0: number, int1: number, int2: number): void {
+    if ((varclient_8581 > 0)) {
+        script8820(1);
+    };
     CC_DELETEALL(comp(365, 12));  // settings:cat_build
     CC_DELETEALL(comp(365, 13));  // settings:cat_click
     CC_DELETEALL(comp(365, 17));  // settings:set_link

@@ -234,6 +234,7 @@
 			240,
 			241,
 			242,
+			2268,
 			243,
 			3251,
 			3249,
@@ -288,7 +289,7 @@
 			5119
 		],
 		"subreq_count": [
-			276
+			277
 		]
 	},
 	{
@@ -11342,7 +11343,7 @@
 			0
 		],
 		"points": 5,
-		"spriteID": 30108,
+		"spriteID": 24947,
 		"subcategory": 4765,
 		"subreq_count": [
 			1
@@ -11358,14 +11359,14 @@
 	},
 	{
 		"category": 4754,
-		"description": "Claim a free clue scroll from Zaida at the Grand Exchange.",
+		"description": "Claim a free clue scroll from Zaida south-west of the Grand Exchange.",
 		"id": 424,
 		"name": "Clued-up",
 		"op_2": [
 			0
 		],
 		"points": 5,
-		"spriteID": 30108,
+		"spriteID": 24947,
 		"subcategory": 4765,
 		"subreq_count": [
 			1
@@ -11402,7 +11403,7 @@
 				]
 			}
 		],
-		"spriteID": 30108,
+		"spriteID": 24947,
 		"subcategory": 4765,
 		"subreq_count": [
 			1
@@ -11425,7 +11426,7 @@
 			0
 		],
 		"points": 5,
-		"spriteID": 30108,
+		"spriteID": 24947,
 		"subcategory": 4765,
 		"subreq_count": [
 			1
@@ -11462,7 +11463,7 @@
 				]
 			}
 		],
-		"spriteID": 30108,
+		"spriteID": 24947,
 		"subcategory": 4765,
 		"subreq_count": [
 			1
@@ -11485,7 +11486,7 @@
 			0
 		],
 		"points": 50,
-		"spriteID": 30108,
+		"spriteID": 24947,
 		"subcategory": 4765,
 		"subreq_count": [
 			5
@@ -11538,7 +11539,7 @@
 		"skill_req_count": [
 			1
 		],
-		"spriteID": 30108,
+		"spriteID": 24947,
 		"subcategory": 4765,
 		"subreq_count": [
 			1
@@ -11561,7 +11562,7 @@
 			0
 		],
 		"points": 5,
-		"spriteID": 30108,
+		"spriteID": 24947,
 		"subcategory": 4765,
 		"subreq_count": [
 			1
@@ -11584,7 +11585,7 @@
 			0
 		],
 		"points": 5,
-		"spriteID": 30108,
+		"spriteID": 24947,
 		"subcategory": 4765,
 		"subreq_count": [
 			1
@@ -11644,7 +11645,7 @@
 			0
 		],
 		"points": 5,
-		"spriteID": 30108,
+		"spriteID": 24947,
 		"subcategory": 4765,
 		"subreq_count": [
 			1
@@ -11703,7 +11704,7 @@
 		"skill_req_count": [
 			1
 		],
-		"spriteID": 30108,
+		"spriteID": 24947,
 		"subcategory": 4765,
 		"subreq_count": [
 			1
@@ -11762,7 +11763,7 @@
 		"skill_req_count": [
 			1
 		],
-		"spriteID": 30108,
+		"spriteID": 24947,
 		"subcategory": 4765,
 		"subreq_count": [
 			1
@@ -11821,7 +11822,7 @@
 		"skill_req_count": [
 			1
 		],
-		"spriteID": 30108,
+		"spriteID": 24947,
 		"subcategory": 4765,
 		"subreq_count": [
 			1
@@ -11880,7 +11881,7 @@
 		"skill_req_count": [
 			1
 		],
-		"spriteID": 30108,
+		"spriteID": 24947,
 		"subcategory": 4765,
 		"subreq_count": [
 			1
@@ -11939,7 +11940,7 @@
 		"skill_req_count": [
 			1
 		],
-		"spriteID": 30108,
+		"spriteID": 24947,
 		"subcategory": 4765,
 		"subreq_count": [
 			1
@@ -11998,7 +11999,7 @@
 		"skill_req_count": [
 			1
 		],
-		"spriteID": 30108,
+		"spriteID": 24947,
 		"subcategory": 4765,
 		"subreq_count": [
 			1
@@ -12057,7 +12058,7 @@
 		"skill_req_count": [
 			1
 		],
-		"spriteID": 30108,
+		"spriteID": 24947,
 		"subcategory": 4765,
 		"subreq_count": [
 			1
@@ -12116,7 +12117,7 @@
 		"skill_req_count": [
 			1
 		],
-		"spriteID": 30108,
+		"spriteID": 24947,
 		"subcategory": 4765,
 		"subreq_count": [
 			1
@@ -12175,7 +12176,7 @@
 		"skill_req_count": [
 			1
 		],
-		"spriteID": 30108,
+		"spriteID": 24947,
 		"subcategory": 4765,
 		"subreq_count": [
 			1
@@ -12190,7 +12191,7 @@
 			0
 		],
 		"points": 5,
-		"spriteID": 30108,
+		"spriteID": 24947,
 		"subcategory": 4765,
 		"subreq_count": [
 			1
@@ -12227,7 +12228,7 @@
 				]
 			}
 		],
-		"spriteID": 30108,
+		"spriteID": 24947,
 		"subcategory": 4765,
 		"subreq_count": [
 			1
@@ -22238,7 +22239,7 @@
 	},
 	{
 		"category": 4766,
-		"description": "Use the Air Guitar emote near the musician outside the monastery south of Ardougne.",
+		"description": "Use the Air Guitar emote near the bard outside the monastery south of Ardougne.",
 		"id": 496,
 		"name": "Living on a Prayer",
 		"op_2": [
@@ -31616,7 +31617,7 @@
 	},
 	{
 		"category": 4766,
-		"description": "Wear yak-hide armour and kill an ice troll.",
+		"description": "Wear yakhide armour and kill an ice troll.",
 		"id": 711,
 		"name": "Yak Attack",
 		"op_2": [
@@ -34424,9 +34425,9 @@
 	},
 	{
 		"category": 4766,
-		"description": "Claim a herald cape from the herald of Lumbridge.",
+		"description": "Kill a cow in Lumbridge cow field.",
 		"id": 789,
-		"name": "Herald the Dawn",
+		"name": "A Brief Beef",
 		"op_2": [
 			0
 		],
@@ -50527,20 +50528,6 @@
 		"op_2": [
 			0
 		],
-		"skill_req_count": [
-			1
-		],
-		"skill_reqs_8": [
-			{
-				"level": 99,
-				"skillID": 23,
-				"text": "Skill: 99 Summoning",
-				"unk_bytes": [
-					0,
-					1
-				]
-			}
-		],
 		"spriteID": 30108,
 		"subcategory": 4818,
 		"subreq_count": [
@@ -50959,20 +50946,6 @@
 		"op_2": [
 			0
 		],
-		"skill_req_count": [
-			1
-		],
-		"skill_reqs_8": [
-			{
-				"level": 99,
-				"skillID": 23,
-				"text": "Skill: 99 Summoning",
-				"unk_bytes": [
-					0,
-					1
-				]
-			}
-		],
 		"spriteID": 30108,
 		"subcategory": 4818,
 		"subreq_count": [
@@ -50994,20 +50967,6 @@
 		"name": "Rawrvek",
 		"op_2": [
 			0
-		],
-		"skill_req_count": [
-			1
-		],
-		"skill_reqs_8": [
-			{
-				"level": 99,
-				"skillID": 23,
-				"text": "Skill: 99 Summoning",
-				"unk_bytes": [
-					0,
-					1
-				]
-			}
 		],
 		"spriteID": 30108,
 		"subcategory": 4818,
@@ -51289,7 +51248,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of all unique drops from easy clue scrolls.",
+		"description": "Obtain a collection of all unique drops from easy clue scrolls.",
 		"id": 1200,
 		"name": "Got to Pick a Pocket or Two",
 		"op_2": [
@@ -51312,7 +51271,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of all unique drops from medium clue scrolls.",
+		"description": "Obtain a collection of all unique drops from medium clue scrolls.",
 		"id": 1201,
 		"name": "Casket Case",
 		"op_2": [
@@ -51335,7 +51294,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from hard clue scrolls.",
+		"description": "Obtain a collection of unique drops from hard clue scrolls.",
 		"id": 1202,
 		"name": "Hard To Resist",
 		"op_2": [
@@ -51358,7 +51317,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from elite clue scrolls.",
+		"description": "Obtain a collection of unique drops from elite clue scrolls.",
 		"id": 1203,
 		"name": "Knot So Elite After All",
 		"op_2": [
@@ -51381,7 +51340,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from master clue scrolls.",
+		"description": "Obtain a collection of unique drops from master clue scrolls.",
 		"id": 1204,
 		"name": "Zaida's Protégé",
 		"op_2": [
@@ -51404,7 +51363,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of all unique drops from hard clue scrolls.",
+		"description": "Obtain a collection of all unique drops from hard clue scrolls.",
 		"id": 1205,
 		"name": "Uri-n for a Treat",
 		"op_2": [
@@ -51427,7 +51386,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of all unique drops from elite clue scrolls.",
+		"description": "Obtain a collection of all unique drops from elite clue scrolls.",
 		"id": 1206,
 		"name": "Third-Age is all the Rage",
 		"op_2": [
@@ -51450,7 +51409,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from master clue scrolls.",
+		"description": "Obtain a collection of unique drops from master clue scrolls.",
 		"id": 1207,
 		"name": "The Clue Addict",
 		"op_2": [
@@ -53997,7 +53956,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat a Dagannoth King solo whilst wearing full yak-hide armour and a Fremennik round shield.",
+		"description": "Defeat a Dagannoth King solo whilst wearing full yakhide armour and a Fremennik round shield.",
 		"id": 1284,
 		"name": "Baroo Quality",
 		"op_2": [
@@ -59057,7 +59016,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Telos, the Warden at 100% or higher enrage after taking the full damage of the virus in phase 5.",
+		"description": "Defeat Telos, the Warden, at 100% or higher enrage after taking the full damage of the virus in phase 5.",
 		"id": 1408,
 		"name": "Coursing Through You",
 		"op_2": [
@@ -59092,7 +59051,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Telos, the Warden at 100% or higher enrage after letting him reach a full anima bar in all 5 phases.",
+		"description": "Defeat Telos, the Warden, at 100% or higher enrage after letting him reach a full anima bar in all 5 phases.",
 		"id": 1409,
 		"name": "Stuffed with Anima",
 		"op_2": [
@@ -59166,7 +59125,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Telos, the Warden at 100% enrage.",
+		"description": "Defeat Telos, the Warden, at 100% enrage.",
 		"id": 1411,
 		"name": "Telos If You're Angry II",
 		"op_2": [
@@ -59222,7 +59181,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Telos, the Warden at 500% enrage.",
+		"description": "Defeat Telos, the Warden, at 500% enrage.",
 		"id": 1413,
 		"name": "Telos If You're Angry IV",
 		"op_2": [
@@ -59334,7 +59293,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Telos, the Warden at 4,000% enrage.",
+		"description": "Defeat Telos, the Warden, at 4,000% enrage.",
 		"id": 1417,
 		"name": "The True Warden",
 		"op_2": [
@@ -80641,7 +80600,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Yakamaru after using the 'Asphyxiate' ability on the north pool and your group survive.",
+		"description": "Defeat Yakamaru after using the 'Asphyxiate' ability on the north pool and ensuring your group survives.",
 		"id": 1776,
 		"name": "Make Friends and Influence People",
 		"op_2": [
@@ -80842,7 +80801,7 @@
 		"points": 75,
 		"spriteID": 30108,
 		"subreq_count": [
-			31
+			30
 		],
 		"varbit_reqs": [
 			{
@@ -80904,12 +80863,6 @@
 				"unk_byte": 0,
 				"value": 1,
 				"varbit": 21067
-			},
-			{
-				"description": "Transfigure",
-				"unk_byte": 0,
-				"value": 1,
-				"varbit": 21069
 			},
 			{
 				"description": "Storm Shards",
@@ -81872,7 +81825,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Araxxi.",
+		"description": "Obtain a collection of unique drops from Araxxi.",
 		"id": 1790,
 		"name": "Friendly Neighbour",
 		"op_2": [
@@ -81895,7 +81848,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from TzTok-Jad and Har-Aken.",
+		"description": "Obtain a collection of unique drops from TzTok-Jad and Har-Aken.",
 		"id": 1791,
 		"name": "First Rule of Fight Caves",
 		"op_2": [
@@ -81918,7 +81871,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from the Barrows Brothers.",
+		"description": "Obtain a collection of unique drops from the Barrows Brothers.",
 		"id": 1792,
 		"name": "Barrowed Time",
 		"op_2": [
@@ -81941,7 +81894,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from the Barrows Brothers: Rise of the Six.",
+		"description": "Obtain a collection of unique drops from the Barrows Brothers: Rise of the Six.",
 		"id": 1793,
 		"name": "Family Affair",
 		"op_2": [
@@ -81964,7 +81917,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from the Chaos Elemental.",
+		"description": "Obtain a collection of unique drops from the Chaos Elemental.",
 		"id": 1794,
 		"name": "Chaos Theory",
 		"op_2": [
@@ -81987,7 +81940,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Commander Zilyana.",
+		"description": "Obtain a collection of unique drops from Commander Zilyana.",
 		"id": 1795,
 		"name": "Keeper of the Faith",
 		"op_2": [
@@ -82010,7 +81963,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Corporeal Beast.",
+		"description": "Obtain a collection of unique drops from Corporeal Beast.",
 		"id": 1796,
 		"name": "Out of Body Experience",
 		"op_2": [
@@ -82033,7 +81986,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from the Dagannoth Kings.",
+		"description": "Obtain a collection of unique drops from the Dagannoth Kings.",
 		"id": 1797,
 		"name": "Long Live the Kings!",
 		"op_2": [
@@ -82056,7 +82009,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from General Graardor.",
+		"description": "Obtain a collection of unique drops from General Graardor.",
 		"id": 1798,
 		"name": "Five-Star General",
 		"op_2": [
@@ -82079,7 +82032,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from the Giant Mole.",
+		"description": "Obtain a collection of unique drops from the Giant Mole.",
 		"id": 1799,
 		"name": "Can You Dig It?",
 		"op_2": [
@@ -82102,7 +82055,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Gregorovic.",
+		"description": "Obtain a collection of unique drops from Gregorovic.",
 		"id": 1800,
 		"name": "Game Over",
 		"op_2": [
@@ -82125,7 +82078,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Helwyr.",
+		"description": "Obtain a collection of unique drops from Helwyr.",
 		"id": 1801,
 		"name": "Once the Hunter, Now the Hunted",
 		"op_2": [
@@ -82148,7 +82101,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from the Kalphite King.",
+		"description": "Obtain a collection of unique drops from the Kalphite King.",
 		"id": 1802,
 		"name": "Exiled",
 		"op_2": [
@@ -82171,7 +82124,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from the Kalphite Queen.",
+		"description": "Obtain a collection of unique drops from the Kalphite Queen.",
 		"id": 1803,
 		"name": "Checkmate",
 		"op_2": [
@@ -82194,7 +82147,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from the King Black Dragon.",
+		"description": "Obtain a collection of unique drops from the King Black Dragon.",
 		"id": 1804,
 		"name": "How to Shame your Dragon",
 		"op_2": [
@@ -82217,7 +82170,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Kree'arra.",
+		"description": "Obtain a collection of unique drops from Kree'arra.",
 		"id": 1805,
 		"name": "Light as a Feather",
 		"op_2": [
@@ -82240,7 +82193,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from K'ril Tsutsaroth.",
+		"description": "Obtain a collection of unique drops from K'ril Tsutsaroth.",
 		"id": 1806,
 		"name": "Whale Food",
 		"op_2": [
@@ -82263,7 +82216,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Legiones.",
+		"description": "Obtain a collection of unique drops from Legiones.",
 		"id": 1807,
 		"name": "We Are Legion",
 		"op_2": [
@@ -82286,7 +82239,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from the Liberation of Mazcab.",
+		"description": "Obtain a collection of unique drops from the Liberation of Mazcab.",
 		"id": 1808,
 		"name": "Liberated",
 		"op_2": [
@@ -82309,7 +82262,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from the Magister.",
+		"description": "Obtain a collection of unique drops from the Magister.",
 		"id": 1809,
 		"name": "Superior Successor",
 		"op_2": [
@@ -82332,7 +82285,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Nex.",
+		"description": "Obtain a collection of unique drops from Nex.",
 		"id": 1810,
 		"name": "Prison Log",
 		"op_2": [
@@ -82355,7 +82308,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Nex, Angel of Death.",
+		"description": "Obtain a collection of unique drops from Nex, Angel of Death.",
 		"id": 1811,
 		"name": "Fallen Angel",
 		"op_2": [
@@ -82378,7 +82331,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from the Queen Black Dragon.",
+		"description": "Obtain a collection of unique drops from the Queen Black Dragon.",
 		"id": 1812,
 		"name": "Blackout",
 		"op_2": [
@@ -82401,7 +82354,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Telos.",
+		"description": "Obtain a collection of unique drops from Telos.",
 		"id": 1813,
 		"name": "Party Anima",
 		"op_2": [
@@ -82424,7 +82377,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from the Twin Furies.",
+		"description": "Obtain a collection of unique drops from the Twin Furies.",
 		"id": 1814,
 		"name": "Heart to Heart",
 		"op_2": [
@@ -82447,7 +82400,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Vindicta & Gorvek.",
+		"description": "Obtain a collection of unique drops from Vindicta & Gorvek.",
 		"id": 1815,
 		"name": "Revenge is Sweet",
 		"op_2": [
@@ -82470,7 +82423,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Vorago.",
+		"description": "Obtain a collection of unique drops from Vorago.",
 		"id": 1816,
 		"name": "Hard as a Rock",
 		"op_2": [
@@ -82493,7 +82446,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Solak, Guardian of the Grove.",
+		"description": "Obtain a collection of unique drops from Solak, Guardian of the Grove.",
 		"id": 1817,
 		"name": "So-lacking in Drops",
 		"op_2": [
@@ -82516,7 +82469,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from the Temple of Aminishi elite dungeon.",
+		"description": "Obtain a collection of unique drops from the Temple of Aminishi elite dungeon.",
 		"id": 1818,
 		"name": "Raiders of the Lost Arc",
 		"op_2": [
@@ -82539,7 +82492,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from the Dragonkin Laboratory elite dungeon.",
+		"description": "Obtain a collection of unique drops from the Dragonkin Laboratory elite dungeon.",
 		"id": 1819,
 		"name": "Dragonkin Swag",
 		"op_2": [
@@ -82562,7 +82515,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from the Shadow Reef elite dungeon.",
+		"description": "Obtain a collection of unique drops from the Shadow Reef elite dungeon.",
 		"id": 1820,
 		"name": "The Shadow Thief",
 		"op_2": [
@@ -82585,7 +82538,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of all unique drops from Nex, Angel of Death.",
+		"description": "Obtain a collection of all unique drops from Nex, Angel of Death.",
 		"id": 1821,
 		"name": "Insane Fallen Angel",
 		"op_2": [
@@ -82608,7 +82561,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Slayer monsters located within Asgarnia & Misthalin.",
+		"description": "Obtain a collection of unique drops from Slayer monsters located within Asgarnia & Misthalin.",
 		"id": 1822,
 		"name": "Guardian of the Realm",
 		"op_2": [
@@ -82631,7 +82584,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Slayer monsters from and around Daemonheim.",
+		"description": "Obtain a collection of unique drops from Slayer monsters from and around Daemonheim.",
 		"id": 1823,
 		"name": "61 Shades of Red",
 		"op_2": [
@@ -82654,7 +82607,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Slayer monsters located within the Kharidian desert.",
+		"description": "Obtain a collection of unique drops from Slayer monsters located within the Kharidian desert.",
 		"id": 1824,
 		"name": "Sand in My Loot",
 		"op_2": [
@@ -82677,7 +82630,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Slayer monsters located within Feldip Hills.",
+		"description": "Obtain a collection of unique drops from Slayer monsters located within Feldip Hills.",
 		"id": 1825,
 		"name": "Let It Go, Legio",
 		"op_2": [
@@ -82700,7 +82653,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Slayer monsters located within the Fremennik Province.",
+		"description": "Obtain a collection of unique drops from Slayer monsters located within the Fremennik Province.",
 		"id": 1826,
 		"name": "The Start of Something New",
 		"op_2": [
@@ -82723,7 +82676,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Slayer monsters located within Kandarin.",
+		"description": "Obtain a collection of unique drops from Slayer monsters located within Kandarin.",
 		"id": 1827,
 		"name": "La Petite Mort",
 		"op_2": [
@@ -82746,7 +82699,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Slayer monsters located within Karamja.",
+		"description": "Obtain a collection of unique drops from Slayer monsters located within Karamja.",
 		"id": 1828,
 		"name": "Jungle Predator",
 		"op_2": [
@@ -82769,7 +82722,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Slayer monsters located within Keldagrim.",
+		"description": "Obtain a collection of unique drops from Slayer monsters located within Keldagrim.",
 		"id": 1829,
 		"name": "Slayer of Chaos",
 		"op_2": [
@@ -82792,7 +82745,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Slayer monsters located within lost lands and dungeons around Gielinor.",
+		"description": "Obtain a collection of unique drops from Slayer monsters located within lost lands and dungeons around Gielinor.",
 		"id": 1830,
 		"name": "The Apex Predator",
 		"op_2": [
@@ -82815,7 +82768,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Slayer monsters located within Morytania.",
+		"description": "Obtain a collection of unique drops from Slayer monsters located within Morytania.",
 		"id": 1831,
 		"name": "Fenkenstrain's Monster",
 		"op_2": [
@@ -82838,7 +82791,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Slayer monsters located on realms beyond Gielinor.",
+		"description": "Obtain a collection of unique drops from Slayer monsters located on realms beyond Gielinor.",
 		"id": 1832,
 		"name": "Master of the Universe",
 		"op_2": [
@@ -82861,7 +82814,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Slayer monsters located within the Wilderness.",
+		"description": "Obtain a collection of unique drops from Slayer monsters located within the Wilderness.",
 		"id": 1833,
 		"name": "Wildest of All",
 		"op_2": [
@@ -82884,7 +82837,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Completed every collection within the Slayer collection log.",
+		"description": "Complete every collection within the Slayer collection log.",
 		"id": 1834,
 		"name": "The Ultimate Slayer",
 		"op_2": [
@@ -93729,7 +93682,7 @@
 		"category": 4746,
 		"description": "Complete Kaigi's journal.",
 		"id": 2086,
-		"name": "Kaiki's Tusks",
+		"name": "Kaigi's Tusks",
 		"op_2": [
 			0
 		],
@@ -97524,7 +97477,7 @@
 	},
 	{
 		"category": 4746,
-		"description": "Unlocked the secret door between Crandor and Karamja.",
+		"description": "Unlock the secret door between Crandor and Karamja.",
 		"id": 2147,
 		"name": "Cran Door's Secret",
 		"op_2": [
@@ -98260,7 +98213,7 @@
 	},
 	{
 		"category": 4746,
-		"description": "Claim 1,940 coins from Fred the Farmer after the 'Sheep Shearer' miniquest.",
+		"description": "Claim Farmer Fred's additional rewards after completing the 'Sheep Shearer' miniquest.",
 		"id": 2160,
 		"name": "Fred's Shearings",
 		"op_2": [
@@ -105627,17 +105580,16 @@
 		]
 	},
 	{
-		"category": 4815,
-		"description": "Complete the Archaeology tutorial.",
+		"category": 4746,
+		"description": "Complete Archaeology 101.",
 		"id": 2268,
-		"name": "Qualification - Intern",
+		"name": "Archaeology 101",
 		"op_2": [
 			0
 		],
 		"points": 5,
-		"reward": "Archaeology journal<br>Soil box (stores 50 of each soil type)<br>Access to the Guildmaster's office<br>Access to Intern rewards in the Archaeology Guild Shop<br>'the Archaeology Intern' title",
-		"spriteID": 10256,
-		"subcategory": 4881,
+		"spriteID": 37025,
+		"subcategory": 4747,
 		"subreq_count": [
 			1
 		],
@@ -107814,7 +107766,7 @@
 	},
 	{
 		"category": 4815,
-		"description": "Restored a collection of Armadylean artefacts.",
+		"description": "Restore at least one of each Armadylean artefact.",
 		"id": 2331,
 		"name": "Armadylean Expert",
 		"op_2": [
@@ -108242,7 +108194,7 @@
 	},
 	{
 		"category": 4815,
-		"description": "Restored a collection of Bandosian artefacts.",
+		"description": "Restore at least one of each Bandosian artefact.",
 		"id": 2346,
 		"name": "Bandosian Expert",
 		"op_2": [
@@ -108888,7 +108840,7 @@
 	},
 	{
 		"category": 4815,
-		"description": "Restored a collection of Saradominist artefacts.",
+		"description": "Restore at least one of each Saradominist artefact.",
 		"id": 2369,
 		"name": "Saradominist Expert",
 		"op_2": [
@@ -109354,7 +109306,7 @@
 	},
 	{
 		"category": 4815,
-		"description": "Restored a collection of Zamorakian artefacts.",
+		"description": "Restore at least one of each Zamorakian artefact.",
 		"id": 2385,
 		"name": "Zamorakian Expert",
 		"op_2": [
@@ -109900,7 +109852,7 @@
 	},
 	{
 		"category": 4815,
-		"description": "Restored a collection of Zarosian artefacts.",
+		"description": "Restore at least one of each Zarosian artefact.",
 		"id": 2402,
 		"name": "Zarosian Expert",
 		"op_2": [
@@ -110196,7 +110148,7 @@
 	},
 	{
 		"category": 4815,
-		"description": "Restored at least one of each dragonkin artefact.",
+		"description": "Restore at least one of each dragonkin artefact.",
 		"id": 2414,
 		"name": "Dragonkin Expert",
 		"op_2": [
@@ -117440,7 +117392,7 @@
 				"varbit": 41865
 			},
 			{
-				"description": "Corpse spider",
+				"description": "Zombie spider",
 				"unk_byte": 0,
 				"value": 1,
 				"varbit": 41868
@@ -134008,7 +133960,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Raksha, the Shadow Colossus.",
+		"description": "Obtain a collection of unique drops from Raksha, the Shadow Colossus.",
 		"id": 2954,
 		"name": "Tyrannosaurus Wrecked",
 		"op_2": [
@@ -134048,7 +134000,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Completed every collection within the Boss collection log.",
+		"description": "Complete every collection within the Boss collection log.",
 		"id": 2956,
 		"name": "The Insane Reaper",
 		"op_2": [
@@ -134732,7 +134684,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from the Rex Matriarchs.",
+		"description": "Obtain a collection of unique drops from the Rex Matriarchs.",
 		"id": 2980,
 		"name": "Rex Flex",
 		"op_2": [
@@ -135426,7 +135378,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Kerapac, the bound without getting hit by his 'Lightning Strike' attack.",
+		"description": "Defeat Kerapac, the bound, without getting hit by his 'Lightning Strike' attack.",
 		"id": 2998,
 		"name": "Can't Touch This",
 		"op_2": [
@@ -135450,7 +135402,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Kerapac, the bound in hard mode without being hit by his 'Lightning Strike' attack.",
+		"description": "Defeat Kerapac, the bound, in hard mode without being hit by his 'Lightning Strike' attack.",
 		"id": 2999,
 		"name": "Definitely Can't Touch This",
 		"op_2": [
@@ -135474,7 +135426,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Kerapac, the bound in hard mode without entering an echo's time thread.",
+		"description": "Defeat Kerapac, the bound, in hard mode without entering an echo's time thread.",
 		"id": 3000,
 		"name": "The Ultimate Tank Test",
 		"op_2": [
@@ -135498,7 +135450,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Kerapac, the bound without using the 'Warp Time' action ability.",
+		"description": "Defeat Kerapac, the bound, without using the 'Warp Time' action ability.",
 		"id": 3001,
 		"name": "If I Could Turn Back Time... I Wouldn't",
 		"op_2": [
@@ -135522,7 +135474,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Kerapac, the bound.",
+		"description": "Obtain a collection of unique drops from Kerapac, the bound.",
 		"id": 3002,
 		"name": "Naughty Dragonkin",
 		"op_2": [
@@ -135545,7 +135497,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Slayer monsters located within Senntisten.",
+		"description": "Obtain a collection of unique drops from Slayer monsters located within Senntisten.",
 		"id": 3003,
 		"name": "Cleaning Up the Streets",
 		"op_2": [
@@ -135946,7 +135898,7 @@
 	},
 	{
 		"category": 4815,
-		"description": "Complete all the Daemonheim mysteries.",
+		"description": "Complete all the Senntisten mysteries.",
 		"id": 3020,
 		"name": "Mysteries - Senntisten",
 		"op_2": [
@@ -136973,7 +136925,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from the Arch-Glacor.",
+		"description": "Obtain a collection of unique drops from the Arch-Glacor.",
 		"id": 3048,
 		"name": "The Cold Never Bothered Me Anyway",
 		"op_2": [
@@ -136996,7 +136948,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Kerapac, the bound in hard mode without using the 'Warp Time' action ability.",
+		"description": "Defeat Kerapac, the bound, in hard mode without using the 'Warp Time' action ability.",
 		"id": 3049,
 		"name": "If I Could Turn Back Time... I Definitely Wouldn't",
 		"op_2": [
@@ -137371,7 +137323,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Croesus.",
+		"description": "Obtain a collection of unique drops from Croesus.",
 		"id": 3060,
 		"name": "Some Fungi are Only Edible Once",
 		"op_2": [
@@ -138088,7 +138040,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from TzKal-Zuk's challenge.",
+		"description": "Obtain a collection of unique drops from TzKal-Zuk's challenge.",
 		"id": 3078,
 		"name": "Are You Not Entertained?",
 		"op_2": [
@@ -139137,7 +139089,7 @@
 	},
 	{
 		"category": 4754,
-		"description": "After Extinction quest, 'eggs'plore Prehistoric Potterington's (sunny)-side-(up) hustle.",
+		"description": "After the Extinction quest, 'eggs'plore Prehistoric Potterington's (sunny)-side-(up) hustle.",
 		"id": 3113,
 		"name": "Bill & Ben's Egg/Salon Joint Venture",
 		"op_2": [
@@ -140139,7 +140091,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Zamorak, Lord of Chaos solo at 500% enrage.",
+		"description": "Defeat Zamorak, Lord of Chaos, solo at 500% enrage.",
 		"id": 3138,
 		"name": "Are You Winning, Zam? IV",
 		"op_2": [
@@ -140276,7 +140228,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Zamorak, Lord of Chaos in a group at 4,000% enrage.",
+		"description": "Defeat Zamorak, Lord of Chaos, in a group at 4,000% enrage.",
 		"id": 3142,
 		"name": "Lord of Chaos (Gold)",
 		"op_2": [
@@ -140361,7 +140313,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Zamorak, Lord of Chaos solo at 4,000% enrage.",
+		"description": "Defeat Zamorak, Lord of Chaos, solo at 4,000% enrage.",
 		"id": 3145,
 		"name": "Wrath of Chaos",
 		"op_2": [
@@ -140627,7 +140579,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Zamorak, Lord of Chaos.",
+		"description": "Obtain a collection of unique drops from Zamorak, Lord of Chaos.",
 		"id": 3154,
 		"name": "Been There, Done That, Got the Z-shirt",
 		"op_2": [
@@ -141414,7 +141366,7 @@
 	},
 	{
 		"category": 4815,
-		"description": "Reach virtual level 120 in the Strength skill.",
+		"description": "Reach level 120 in the Strength skill.",
 		"hidden": 1,
 		"id": 3178,
 		"name": "Strength 120",
@@ -144383,7 +144335,7 @@
 				]
 			}
 		],
-		"spriteID": 30108,
+		"spriteID": 24947,
 		"subcategory": 4765,
 		"subreq_count": [
 			1
@@ -144438,7 +144390,7 @@
 			0
 		],
 		"points": 10,
-		"spriteID": 30108,
+		"spriteID": 24947,
 		"subcategory": 4765,
 		"subreq_count": [
 			5
@@ -147168,7 +147120,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Hermod, the Spirit of War.",
+		"description": "Obtain a collection of unique drops from Hermod, the Spirit of War.",
 		"id": 3313,
 		"name": "War, huh. What is it good for?",
 		"op_2": [
@@ -147191,7 +147143,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Rasial, the First Necromancer.",
+		"description": "Obtain a collection of unique drops from Rasial, the First Necromancer.",
 		"id": 3314,
 		"name": "Stranger Things",
 		"op_2": [
@@ -149892,7 +149844,7 @@
 		"category": 4815,
 		"description": "Craft all of Kili's equipment upgrades.",
 		"id": 3372,
-		"name": "Honourary Imcando",
+		"name": "Honorary Imcando",
 		"op_2": [
 			0
 		],
@@ -151797,7 +151749,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Zemouregal & Vorkath.",
+		"description": "Obtain a collection of unique drops from Zemouregal & Vorkath.",
 		"id": 3418,
 		"name": "Wall gets knocked down, I'll build it up again",
 		"op_2": [
@@ -152412,7 +152364,7 @@
 	},
 	{
 		"category": 4746,
-		"description": "Rub these quest lamps that can be reclaimed from May's storage chest, near Varrock lodestone.",
+		"description": "Rub these quest lamps that can be reclaimed from Diango's quest item storage in Draynor Village.",
 		"id": 3431,
 		"name": "Lamp of Luxury",
 		"op_2": [
@@ -152848,7 +152800,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Osseous.",
+		"description": "Obtain a collection of unique drops from Osseous.",
 		"id": 3439,
 		"name": "Ossy Ossy Ossy!",
 		"op_2": [
@@ -155614,7 +155566,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Vermyx, Brood Mother with 4 active coilspawns.",
+		"description": "Defeat Vermyx, Brood Mother, with 4 active coilspawns.",
 		"id": 3511,
 		"name": "They'll Just Come Back Anyways",
 		"op_2": [
@@ -155638,7 +155590,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from the Sanctum of Rebirth.",
+		"description": "Obtain a collection of unique drops from the Sanctum of Rebirth.",
 		"id": 3512,
 		"name": "Birth of a New Devourer",
 		"op_2": [
@@ -156477,7 +156429,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from the Gate of Elidinis.",
+		"description": "Obtain a collection of unique drops from the Gate of Elidinis.",
 		"id": 3529,
 		"name": "A Chip Off The Old Block",
 		"op_2": [
@@ -159850,7 +159802,6 @@
 			3822,
 			3766,
 			3762,
-			5128,
 			3806,
 			3046,
 			3701,
@@ -159858,6 +159809,7 @@
 			1416,
 			3826,
 			4840,
+			5128,
 			4841,
 			3663,
 			3659,
@@ -160390,7 +160342,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Raksha, the Shadow Colossus without being stunned by his 'Tail Sweep', 'Trampling Charge' and 'Shadow bomb' attacks.",
+		"description": "Defeat Raksha, the Shadow Colossus, without being stunned by his 'Tail Sweep', 'Trampling Charge' and 'Shadow bomb' attacks.",
 		"id": 3649,
 		"name": "The One That Speaks But Doesn't Stun",
 		"op_2": [
@@ -160438,7 +160390,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Raksha, the Shadow Colossus without expelling any poisonous shadow energy from his 'Mind Flay' attack.",
+		"description": "Defeat Raksha, the Shadow Colossus, without expelling any poisonous shadow energy from his 'Mind Flay' attack.",
 		"id": 3651,
 		"name": "Let the Poison In",
 		"op_2": [
@@ -160462,7 +160414,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Raksha, the Shadow Colossus after using the correct protection prayer against all of his basic attacks.",
+		"description": "Defeat Raksha, the Shadow Colossus, after using the correct protection prayer against all of his basic attacks.",
 		"id": 3652,
 		"name": "Flow State",
 		"op_2": [
@@ -160486,7 +160438,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Raksha, the Shadow Colossus after entering phase 4 with no active shadow pools.",
+		"description": "Defeat Raksha, the Shadow Colossus, after entering phase 4 with no active shadow pools.",
 		"id": 3653,
 		"name": "Cleaning Up the Shadows",
 		"op_2": [
@@ -160510,7 +160462,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Raksha, the Shadow Colossus without letting him use his 'Shadow Bomb' attack in phase 4.",
+		"description": "Defeat Raksha, the Shadow Colossus, without letting him use his 'Shadow Bomb' attack in phase 4.",
 		"id": 3654,
 		"name": "No Bombs Allowed",
 		"op_2": [
@@ -160960,7 +160912,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Kerapac, the bound without letting him send a rift of time from his 'Shatter' attack.",
+		"description": "Defeat Kerapac, the bound, without letting him send a rift of time from his 'Shatter' attack.",
 		"id": 3672,
 		"name": "Shatterproof",
 		"op_2": [
@@ -160984,7 +160936,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Kerapac, the bound without being hit by his 'Jumping Slam' attack.",
+		"description": "Defeat Kerapac, the bound, without being hit by his 'Jumping Slam' attack.",
 		"id": 3673,
 		"name": "Ready, Set, Go!",
 		"op_2": [
@@ -161032,7 +160984,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Kerapac, the bound in hard mode, without letting him jump more than once each phase from his 'Jumping Slam' attack.",
+		"description": "Defeat Kerapac, the bound, in hard mode, without letting him jump more than once each phase from his 'Jumping Slam' attack.",
 		"id": 3675,
 		"name": "One At a Time",
 		"op_2": [
@@ -161128,7 +161080,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Kerapac, the bound in hard mode, solo while completing the listed achievements.",
+		"description": "Defeat Kerapac, the bound, in hard mode, solo while completing the listed achievements.",
 		"id": 3679,
 		"name": "Kerapac, the bound (perfect)",
 		"op_2": [
@@ -161160,7 +161112,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Kerapac, the bound in hard mode, solo while completing the listed achievements.",
+		"description": "Defeat Kerapac, the bound, in hard mode, solo while completing the listed achievements.",
 		"id": 3680,
 		"name": "Kerapac, the bound (unorthodox)",
 		"op_2": [
@@ -161366,7 +161318,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Zamorak, Lord of Chaos in a group at 500% enrage.",
+		"description": "Defeat Zamorak, Lord of Chaos, in a group at 500% enrage.",
 		"id": 3688,
 		"name": "Lord of Chaos",
 		"op_2": [
@@ -161463,7 +161415,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Zamorak, Lord of Chaos at 750% or higher enrage without letting him use a special attack.",
+		"description": "Defeat Zamorak, Lord of Chaos, at 750% or higher enrage without letting him use a special attack.",
 		"id": 3692,
 		"name": "Can't touch this III",
 		"op_2": [
@@ -161487,7 +161439,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Zamorak, Lord of Chaos at 1,000% or higher enrage after letting him fully charge his world-ending attack in phase 7.",
+		"description": "Defeat Zamorak, Lord of Chaos, at 1,000% or higher enrage after letting him fully charge his world-ending attack in phase 7.",
 		"id": 3693,
 		"name": "Zamehameha",
 		"op_2": [
@@ -161511,7 +161463,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Zamorak, Lord of Chaos at 750% or higher enrage while completing the listed achievements.",
+		"description": "Defeat Zamorak, Lord of Chaos, at 750% or higher enrage while completing the listed achievements.",
 		"id": 3694,
 		"name": "Zamorak, Lord of Chaos (unorthodox)",
 		"op_2": [
@@ -161545,7 +161497,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Zamorak, Lord of Chaos at 250% or higher enrage without letting him use a special attack.",
+		"description": "Defeat Zamorak, Lord of Chaos, at 250% or higher enrage without letting him use a special attack.",
 		"id": 3695,
 		"name": "Can't touch this I",
 		"op_2": [
@@ -162001,7 +161953,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Hermod, the Spirit of War without being hit by its 'Obliterate' attack.",
+		"description": "Defeat Hermod, the Spirit of War, without being hit by its 'Obliterate' attack.",
 		"id": 3714,
 		"name": "My Spirit of War Has No Pathetic Attacks",
 		"op_2": [
@@ -163033,7 +162985,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Nex, Angel of Death in a team of 7 or fewer without letting any Praesul mages gather their full strength.",
+		"description": "Defeat Nex, Angel of Death, in a team of 7 or fewer without letting any Praesul mages gather their full strength.",
 		"id": 3757,
 		"name": "You're Not Strong Enough",
 		"op_2": [
@@ -163057,7 +163009,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Nex, Angel of Death in a team of 7 or fewer without more than one player getting caught in her 'Elemental Lockdown' attack.",
+		"description": "Defeat Nex, Angel of Death, in a team of 7 or fewer without more than one player getting caught in her 'Elemental Lockdown' attack.",
 		"id": 3758,
 		"name": "One for All",
 		"op_2": [
@@ -163236,7 +163188,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Nex, Angel of Death in a team of 7 or fewer after defeating each Praesul at their full strength.",
+		"description": "Defeat Nex, Angel of Death, in a team of 7 or fewer after defeating each Praesul at their full strength.",
 		"id": 3765,
 		"name": "You're still not strong enough",
 		"op_2": [
@@ -163391,7 +163343,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Nex, Angel of Death solo.",
+		"description": "Defeat Nex, Angel of Death, solo.",
 		"id": 3771,
 		"name": "Nex, Angel of Death (solo)",
 		"op_2": [
@@ -163631,7 +163583,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Rasial, the First Necromancer without being hit by his 'Ghost Wall' attack.",
+		"description": "Defeat Rasial, the First Necromancer, without being hit by his 'Ghost Wall' attack.",
 		"id": 3781,
 		"name": "I Hold Your Oath Fulfilled",
 		"op_2": [
@@ -163655,7 +163607,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Rasial, the First Necromancer without being hit by his minions.",
+		"description": "Defeat Rasial, the First Necromancer, without being hit by his minions.",
 		"id": 3782,
 		"name": "Minions Miss Me, Rasial Fears Me",
 		"op_2": [
@@ -163679,7 +163631,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Rasial, the First Necromancer without being hit by his 'Volley of Souls' attack.",
+		"description": "Defeat Rasial, the First Necromancer, without being hit by his 'Volley of Souls' attack.",
 		"id": 3783,
 		"name": "This Is Not True Power",
 		"op_2": [
@@ -163703,7 +163655,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Rasial, the First Necromancer without being hit by his 'Finger of Death' attack in phase 4.",
+		"description": "Defeat Rasial, the First Necromancer, without being hit by his 'Finger of Death' attack in phase 4.",
 		"id": 3784,
 		"name": "Just Keep Running",
 		"op_2": [
@@ -164144,7 +164096,7 @@
 		"category": 4817,
 		"description": "Defeat Barrows: Rise of the Six without anyone being hit by Guthan's 'Impale' attack.",
 		"id": 3802,
-		"name": "T'is But a Flesh Wound",
+		"name": "'Tis But a Flesh Wound",
 		"op_2": [
 			0
 		],
@@ -164296,7 +164248,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Solak, Guardian of the Grove without letting any spore bombs hit the ground during his 'Earthen Seed' attack.",
+		"description": "Defeat Solak, Guardian of the Grove, without letting any spore bombs hit the ground during his 'Earthen Seed' attack.",
 		"id": 3808,
 		"name": "Target Practice",
 		"op_2": [
@@ -164320,7 +164272,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Solak, Guardian of the Grove without letting any Volatile rootling transform into a Blightbound lasher.",
+		"description": "Defeat Solak, Guardian of the Grove, without letting any Volatile rootling transform into a Blightbound lasher.",
 		"id": 3809,
 		"name": "So-lacking any Lashers",
 		"op_2": [
@@ -164368,7 +164320,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Solak, Guardian of the Grove after siphoning all Blight from the Anima storm.",
+		"description": "Defeat Solak, Guardian of the Grove, after siphoning all Blight from the Anima storm.",
 		"id": 3811,
 		"name": "This Blight of Ours",
 		"op_2": [
@@ -164392,7 +164344,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Solak, Guardian of the Grove without anyone being hit by a Blight bomb.",
+		"description": "Defeat Solak, Guardian of the Grove, without anyone being hit by a Blight bomb.",
 		"id": 3812,
 		"name": "Spread the Blight",
 		"op_2": [
@@ -164416,7 +164368,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Solak, Guardian of the Grove without anyone being hit by his 'Blight Siphon' attack.",
+		"description": "Defeat Solak, Guardian of the Grove, without anyone being hit by his 'Blight Siphon' attack.",
 		"id": 3813,
 		"name": "You Can't Siphon Me",
 		"op_2": [
@@ -164499,7 +164451,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Solak, Guardian of the Grove without anyone being cleansed by Merethiel.",
+		"description": "Defeat Solak, Guardian of the Grove, without anyone being cleansed by Merethiel.",
 		"id": 3816,
 		"name": "Cleansing is For the Weak",
 		"op_2": [
@@ -164523,7 +164475,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Solak, Guardian of the Grove without anyone using the 'Nature's Blessing' action ability.",
+		"description": "Defeat Solak, Guardian of the Grove, without anyone using the 'Nature's Blessing' action ability.",
 		"id": 3817,
 		"name": "Blessing Denied",
 		"op_2": [
@@ -164547,7 +164499,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Solak, Guardian of the Grove without anyone siphoning Blight from the Anima storm.",
+		"description": "Defeat Solak, Guardian of the Grove, without anyone siphoning Blight from the Anima storm.",
 		"id": 3818,
 		"name": "Riding the Anima-storm",
 		"op_2": [
@@ -164571,7 +164523,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Solak, Guardian of the Grove after letting all spore bombs hit the ground during his 'Earthen Seed' attack.",
+		"description": "Defeat Solak, Guardian of the Grove, after letting all spore bombs hit the ground during his 'Earthen Seed' attack.",
 		"id": 3819,
 		"name": "Green Thumb",
 		"op_2": [
@@ -164847,7 +164799,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Telos, the Warden at 100% or higher enrage after charging and using all fonts in phase 5.",
+		"description": "Defeat Telos, the Warden, at 100% or higher enrage after charging and using all fonts in phase 5.",
 		"id": 3830,
 		"name": "Fonts of All Knowledge I",
 		"op_2": [
@@ -164919,7 +164871,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Telos, the Warden for a 200 killstreak.",
+		"description": "Defeat Telos, the Warden, for a 200 killstreak.",
 		"id": 3833,
 		"name": "Telos About Your Streak II",
 		"op_2": [
@@ -164949,7 +164901,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Telos, the Warden at 4000% enrage after charging and using a font in phase 5.",
+		"description": "Defeat Telos, the Warden, at 4000% enrage after charging and using a font in phase 5.",
 		"id": 3834,
 		"name": "Unleash the Font",
 		"op_2": [
@@ -164973,7 +164925,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Telos, the Warden at 4000% enrage after killing all anima-golems in phases 4 and 5.",
+		"description": "Defeat Telos, the Warden, at 4000% enrage after killing all anima-golems in phases 4 and 5.",
 		"id": 3835,
 		"name": "Reclaiming their Anima",
 		"op_2": [
@@ -165264,7 +165216,7 @@
 		"category": 4817,
 		"description": "Defeat Vorago without anyone being hit by his 'Teamsplit' attack during the 'Teamsplit' stage.",
 		"id": 3847,
-		"name": "Lets Split Up",
+		"name": "Let's Split Up",
 		"op_2": [
 			0
 		],
@@ -165504,7 +165456,7 @@
 		"category": 4817,
 		"description": "Defeat Vorago without anyone successfully hiding during the 'Teamsplit' attack.",
 		"id": 3857,
-		"name": "Lets Stay Together",
+		"name": "Let's Stay Together",
 		"op_2": [
 			0
 		],
@@ -168992,7 +168944,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Kezalam, the Wanderer in hard mode.",
+		"description": "Defeat Kezalam, the Wanderer, in hard mode.",
 		"id": 3995,
 		"name": "Kezalam (HM) Elite Speed Killer",
 		"op_2": [
@@ -169040,7 +168992,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Kezalam, the Wanderer without being hit by her 'Sanctum Blast' attack.",
+		"description": "Defeat Kezalam, the Wanderer, without being hit by her 'Sanctum Blast' attack.",
 		"id": 3997,
 		"name": "In and Out",
 		"op_2": [
@@ -169064,7 +169016,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Kezalam, the Wanderer without being hit by her 'Soul Bomb' attack.",
+		"description": "Defeat Kezalam, the Wanderer, without being hit by her 'Soul Bomb' attack.",
 		"id": 3998,
 		"name": "Caged Souls",
 		"op_2": [
@@ -169088,7 +169040,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Kezalam, the Wanderer without letting any Volatile scarab akh explode.",
+		"description": "Defeat Kezalam, the Wanderer, without letting any Volatile scarab akh explode.",
 		"id": 3999,
 		"name": "Scarab Infestation",
 		"op_2": [
@@ -169112,7 +169064,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Kezalam, the Wanderer after destroying each Moonstone obelisk before she finishes charging her attack.",
+		"description": "Defeat Kezalam, the Wanderer, after destroying each Moonstone obelisk before she finishes charging her attack.",
 		"id": 4000,
 		"name": "Tormenting the Obelisk",
 		"op_2": [
@@ -169136,7 +169088,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Kezalam, the Wanderer without being resurrected while completing the listed achievements.",
+		"description": "Defeat Kezalam, the Wanderer, without being resurrected while completing the listed achievements.",
 		"id": 4001,
 		"name": "Kezalam, the Wanderer (perfect)",
 		"op_2": [
@@ -169294,7 +169246,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Nakatra, Devourer Eternal in hard mode.",
+		"description": "Defeat Nakatra, Devourer Eternal, in hard mode.",
 		"id": 4007,
 		"name": "Nakatra (HM) Grandmaster Speed Killer",
 		"op_2": [
@@ -169318,7 +169270,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Nakatra, Devourer Eternal without being hit by her 'Soulfire' attack.",
+		"description": "Defeat Nakatra, Devourer Eternal, without being hit by her 'Soulfire' attack.",
 		"id": 4008,
 		"name": "Too Hot To Touch",
 		"op_2": [
@@ -169342,7 +169294,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Nakatra, Devourer Eternal without being hit by her 'Sanctum Hieroglyphs' attack.",
+		"description": "Defeat Nakatra, Devourer Eternal, without being hit by her 'Sanctum Hieroglyphs' attack.",
 		"id": 4009,
 		"name": "The Symbols, What Do They Mean?!",
 		"op_2": [
@@ -169366,7 +169318,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Nakatra, Devourer Eternal without letting any Corrupted scarab healer reach her or Volatile scarab akh explode.",
+		"description": "Defeat Nakatra, Devourer Eternal, without letting any Corrupted scarab healer reach her or Volatile scarab akh explode.",
 		"id": 4010,
 		"name": "Dealing with Scarabs",
 		"op_2": [
@@ -169390,7 +169342,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Nakatra, Devourer Eternal without being sent to the Shadowsands more than once.",
+		"description": "Defeat Nakatra, Devourer Eternal, without being sent to the Shadowsands more than once.",
 		"id": 4011,
 		"name": "It's Coarse and Rough and Irritating",
 		"op_2": [
@@ -169462,7 +169414,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Nakatra, Devourer Eternal without being resurrected while completing the listed achievements.",
+		"description": "Defeat Nakatra, Devourer Eternal, without being resurrected while completing the listed achievements.",
 		"id": 4014,
 		"name": "Nakatra, Devourer Eternal (perfect)",
 		"op_2": [
@@ -169572,7 +169524,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Vermyx, Brood Mother in hard mode.",
+		"description": "Defeat Vermyx, Brood Mother, in hard mode.",
 		"id": 4018,
 		"name": "Vermyx (HM) Elite Speed Killer",
 		"op_2": [
@@ -169620,7 +169572,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Vermyx, Brood Mother without being hit by her 'Wyrmfire' attack.",
+		"description": "Defeat Vermyx, Brood Mother, without being hit by her 'Wyrmfire' attack.",
 		"id": 4020,
 		"name": "Bad Breath Day",
 		"op_2": [
@@ -169644,7 +169596,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Vermyx, Brood Mother without being hit by her 'Moonstone Shard' attack.",
+		"description": "Defeat Vermyx, Brood Mother, without being hit by her 'Moonstone Shard' attack.",
 		"id": 4021,
 		"name": "Moonstone Malady",
 		"op_2": [
@@ -169668,7 +169620,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Vermyx, Brood Mother after redirecting all souls.",
+		"description": "Defeat Vermyx, Brood Mother, after redirecting all souls.",
 		"id": 4022,
 		"name": "Soulely a distraction",
 		"op_2": [
@@ -169692,7 +169644,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Vermyx, Brood Mother without letting any Corrupted scarab healer reach her.",
+		"description": "Defeat Vermyx, Brood Mother, without letting any Corrupted scarab healer reach her.",
 		"id": 4023,
 		"name": "Healing for Days",
 		"op_2": [
@@ -169716,7 +169668,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Vermyx, Brood Mother without being hit by her 'Soul Bomb' attack.",
+		"description": "Defeat Vermyx, Brood Mother, without being hit by her 'Soul Bomb' attack.",
 		"id": 4024,
 		"name": "Soul Problem",
 		"op_2": [
@@ -169740,7 +169692,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Vermyx, Brood Mother without being resurrected while completing the listed achievements.",
+		"description": "Defeat Vermyx, Brood Mother, without being resurrected while completing the listed achievements.",
 		"id": 4025,
 		"name": "Vermyx, Brood Mother (perfect)",
 		"op_2": [
@@ -171051,7 +171003,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Amascut, the Devourer at 500% enrage.",
+		"description": "Defeat Amascut, the Devourer, at 500% enrage.",
 		"id": 4057,
 		"name": "Can't Stop Me Meow I",
 		"op_2": [
@@ -171168,7 +171120,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Amascut, the Devourer at 4000% enrage.",
+		"description": "Defeat Amascut, the Devourer, at 4000% enrage.",
 		"id": 4061,
 		"name": "Can't Stop Me Meow V",
 		"op_2": [
@@ -171227,7 +171179,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Amascut, the Devourer.",
+		"description": "Obtain a collection of unique drops from Amascut, the Devourer.",
 		"id": 4063,
 		"name": "Pspspspsp",
 		"op_2": [
@@ -185309,7 +185261,7 @@
 	},
 	{
 		"category": 5619,
-		"description": "Unlock the Ring of Quests from May's Quest Caravan.",
+		"description": "Unlock the Ring of Quests by earning 111 quest points.",
 		"hidden": 1,
 		"id": 4472,
 		"op_2": [
@@ -197620,7 +197572,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Amascut, the Devourer after intercepting her attack on all four of the Menaphite altars at once in phase 5.",
+		"description": "Defeat Amascut, the Devourer, after intercepting her attack on all four of the Menaphite altars at once in phase 5.",
 		"id": 4826,
 		"name": "Four Times The Fun",
 		"op_2": [
@@ -197644,7 +197596,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Amascut, the Devourer in enrage mode without anyone allowing any Volatile scarab akh to spawn.",
+		"description": "Defeat Amascut, the Devourer, in enrage mode without anyone allowing any Volatile scarab akh to spawn.",
 		"id": 4827,
 		"name": "Missing Mandibles",
 		"op_2": [
@@ -197692,7 +197644,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Amascut, the Devourer in enrage mode without anyone taking damage from Volatile scarab akh and Explosive scarab akh.",
+		"description": "Defeat Amascut, the Devourer, in enrage mode without anyone taking damage from Volatile scarab akh and Explosive scarab akh.",
 		"id": 4829,
 		"name": "Step aside, Scarab",
 		"op_2": [
@@ -197716,7 +197668,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Amascut, the Devourer in enrage mode without anyone taking damage from Gorilla Akh and without reflecting damage from Modest Crocodiles.",
+		"description": "Defeat Amascut, the Devourer, in enrage mode without anyone taking damage from Gorilla Akh and without reflecting damage from Modest Crocodiles.",
 		"id": 4830,
 		"name": "Akh Away Quickly",
 		"op_2": [
@@ -197788,7 +197740,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Amascut, the Devourer in enrage mode without allowing Tumeken to be damaged during phase 5.",
+		"description": "Defeat Amascut, the Devourer, in enrage mode without allowing Tumeken to be damaged during phase 5.",
 		"id": 4833,
 		"name": "Protector of the Sun God",
 		"op_2": [
@@ -197812,7 +197764,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Amascut, the Devourer in enrage mode without allowing any Engulfing shadow tears to explode.",
+		"description": "Defeat Amascut, the Devourer, in enrage mode without allowing any Engulfing shadow tears to explode.",
 		"id": 4834,
 		"name": "No More Tears",
 		"op_2": [
@@ -197836,7 +197788,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Amascut, the Devourer in enrage mode without failing her 'Altar Strike' attack in phase 7.",
+		"description": "Defeat Amascut, the Devourer, in enrage mode without failing her 'Altar Strike' attack in phase 7.",
 		"id": 4835,
 		"name": "Menaphiting My Way Through This",
 		"op_2": [
@@ -197895,7 +197847,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Amascut, the Devourer in enrage mode without stopping any Scarabs from spawning.",
+		"description": "Defeat Amascut, the Devourer, in enrage mode without stopping any Scarabs from spawning.",
 		"id": 4837,
 		"name": "Scabaras Would Be Proud",
 		"op_2": [
@@ -197919,7 +197871,7 @@
 	},
 	{
 		"category": 4817,
-		"description": "Defeat Amascut, the Devourer in enrage mode without anyone defeating any Modest crocodile demons.",
+		"description": "Defeat Amascut, the Devourer, in enrage mode without anyone defeating any Modest crocodile demons.",
 		"id": 4838,
 		"name": "In a While, Crocodile",
 		"op_2": [
@@ -199161,7 +199113,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Flesh-hatcher Mhekarnahz.",
+		"description": "Obtain a collection of unique drops from Flesh-hatcher Mhekarnahz.",
 		"id": 4877,
 		"name": "Ocularis Rift",
 		"op_2": [
@@ -200392,7 +200344,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Ivar, King of Bones.",
+		"description": "Obtain a collection of unique drops from Ivar, King of Bones.",
 		"id": 4914,
 		"name": "Deboned",
 		"op_2": [
@@ -200415,7 +200367,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Silverquill, the Dreadhog.",
+		"description": "Obtain a collection of unique drops from Silverquill, the Dreadhog.",
 		"id": 4915,
 		"name": "The Whole Hog",
 		"op_2": [
@@ -200438,7 +200390,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from Slayer monsters located within Havenhythe.",
+		"description": "Obtain a collection of unique drops from Slayer monsters located within Havenhythe.",
 		"id": 4916,
 		"name": "Savin' the Haven",
 		"op_2": [
@@ -203332,7 +203284,7 @@
 	},
 	{
 		"category": 4815,
-		"description": "Restored at least one of each guthixian artefact.",
+		"description": "Restore at least one of each Guthixian artefact.",
 		"id": 5009,
 		"name": "Guthixian Expert",
 		"op_2": [
@@ -206560,7 +206512,7 @@
 	},
 	{
 		"category": 4820,
-		"description": "Obtained a collection of unique drops from the Ghrazi Blood Knights.",
+		"description": "Obtain a collection of unique drops from the Ghrazi Blood Knights.",
 		"id": 5118,
 		"name": "Blood and Bone",
 		"op_2": [
@@ -206743,6 +206695,29 @@
 		]
 	},
 	{
+		"category": 4754,
+		"description": "Join a clan.",
+		"id": 5126,
+		"name": "Join a clan",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 5628,
+		"subcategory": 4756,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62533
+			}
+		]
+	},
+	{
 		"category": 4817,
 		"description": "Defeat the Ghrazi Blood Knights without allowing Blood Eruption to be removed by their 'Arena Destruction' attack during phase 5.",
 		"id": 5127,
@@ -206770,7 +206745,7 @@
 		"category": 4817,
 		"description": "Defeat the Ghrazi Blood Knights.",
 		"id": 5128,
-		"name": "Some Stacks Short of a Dozen",
+		"name": "Third Time's the Harm",
 		"op_2": [
 			0
 		],
@@ -207066,6 +207041,2666 @@
 				"unk_byte": 0,
 				"value": 1,
 				"varbit": 14862
+			}
+		]
+	},
+	{
+		"category": 4754,
+		"description": "Find a strange rock while training a skill.",
+		"id": 5140,
+		"name": "Find a strange rock",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 30108,
+		"subcategory": 4757,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62544
+			}
+		]
+	},
+	{
+		"category": 4754,
+		"description": "Find a golden rock while training a skill.",
+		"id": 5141,
+		"name": "Find a golden rock",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 30108,
+		"subcategory": 4757,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62564
+			}
+		]
+	},
+	{
+		"category": 4754,
+		"description": "Open the World Map. The world map can be accessed from the globe button on the minimap.",
+		"id": 5142,
+		"name": "Open the World Map",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 30108,
+		"subcategory": 5898,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62492
+			}
+		]
+	},
+	{
+		"category": 4754,
+		"description": "View the Toolbelt. This can be accessed from the worn items tab.",
+		"id": 5143,
+		"name": "View Toolbelt",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 30108,
+		"subcategory": 5898,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62493
+			}
+		]
+	},
+	{
+		"category": 4754,
+		"description": "View the Skillguide for any skill. Find this by selecting any skill in the skills tab.",
+		"id": 5144,
+		"name": "View the Skillguide",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 30108,
+		"subcategory": 5898,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62494
+			}
+		]
+	},
+	{
+		"category": 4754,
+		"description": "Deposit an item into the Lumbridge market bank chest.",
+		"id": 5145,
+		"name": "Close to Your Chest",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 30108,
+		"subcategory": 5898,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 3347
+			}
+		]
+	},
+	{
+		"category": 4754,
+		"description": "Find a sealed clue scroll.",
+		"id": 5146,
+		"name": "Find a sealed clue scroll",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 24947,
+		"subcategory": 4765,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62532
+			}
+		]
+	},
+	{
+		"category": 4817,
+		"description": "Equip a TokHaar-Kal-Ket, Xil, Mej, or Mor cape.",
+		"id": 5147,
+		"name": "Equip a TokHaar Cape",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 30108,
+		"subcategory": 4828,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62574
+			}
+		]
+	},
+	{
+		"category": 4817,
+		"description": "Equip a fire cape.",
+		"id": 5148,
+		"name": "Equip a fire cape",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 30108,
+		"subcategory": 4829,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62571
+			}
+		]
+	},
+	{
+		"category": 4817,
+		"description": "Assemble the Frozen Key from its four pieces.",
+		"id": 5149,
+		"name": "Assemble the Frozen Key",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 30108,
+		"subcategory": 4854,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62575
+			}
+		]
+	},
+	{
+		"category": 4868,
+		"description": "Teleport using the Lodestone Network.",
+		"id": 5150,
+		"name": "Lodestone Teleport",
+		"op_2": [
+			0
+		],
+		"points": 5,
+		"spriteID": 1893,
+		"subcategory": 4871,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 14886
+			}
+		]
+	},
+	{
+		"category": 4868,
+		"description": "Use a crystal tool seed to make a crystal tool.",
+		"id": 5151,
+		"name": "Crystal Toolmaker",
+		"op_2": [
+			0
+		],
+		"points": 10,
+		"quest_req_for_miniquests": [
+			222
+		],
+		"skill_req_count": [
+			1
+		],
+		"spriteID": 30108,
+		"subcategory": 4874,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62458
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Complete 5 laps of the Burthorpe Agility Course.",
+		"id": 5152,
+		"name": "Complete 5 laps of the Burthorpe Agility Course",
+		"op_2": [
+			0
+		],
+		"op_32": [
+			2,
+			0,
+			0
+		],
+		"points": 0,
+		"spriteID": 1485,
+		"subcategory": 4880,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 5,
+				"varbit": 62529
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Use the Surge ability.",
+		"id": 5153,
+		"name": "Use the Surge ability",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1485,
+		"subcategory": 4880,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62543
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Find a tetracompass piece.",
+		"id": 5154,
+		"name": "Find a tetracompass piece",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 10785,
+		"subcategory": 4881,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62530
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Excavate an Ancient casket using a powered tetracompass.",
+		"id": 5155,
+		"name": "Find an Ancient casket",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 10785,
+		"subcategory": 4881,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62567
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Find a complete tome.",
+		"id": 5156,
+		"name": "Find a complete tome",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 10785,
+		"subcategory": 4881,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62531
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Kill 10 goblins in Lumbridge.",
+		"id": 5157,
+		"name": "Kill goblins in Lumbridge",
+		"op_2": [
+			0
+		],
+		"op_32": [
+			2,
+			0,
+			0
+		],
+		"points": 0,
+		"spriteID": 1478,
+		"subcategory": 4817,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 10,
+				"varbit": 62506
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Equip a full set of iron armour.",
+		"id": 5158,
+		"name": "Equip a full set of iron armour",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1480,
+		"subcategory": 4817,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62509
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Kill 10 Cows.",
+		"id": 5159,
+		"name": "Kill 10 Cows",
+		"op_2": [
+			0
+		],
+		"op_32": [
+			2,
+			0,
+			0
+		],
+		"points": 0,
+		"spriteID": 1478,
+		"subcategory": 4817,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 10,
+				"varbit": 62510
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Wear a full set of snakeskin armour.",
+		"id": 5160,
+		"name": "Wear a full set of snakeskin armour",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1481,
+		"subcategory": 4817,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62526
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Wear a full set of batwing armour.",
+		"id": 5161,
+		"name": "Wear a full set of batwing armour",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1483,
+		"subcategory": 4817,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62527
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Wear a full set of mithril armour.",
+		"id": 5162,
+		"name": "Wear a full set of mithril armour",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1480,
+		"subcategory": 4817,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62528
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Cast Penance, Vampyrism, Darkness, or Temporal Anomaly.",
+		"id": 5163,
+		"name": "Cast a combat aspect",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 30108,
+		"subcategory": 4817,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62565
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Enter the Warriors' Guild.",
+		"id": 5164,
+		"name": "Visit the Warriors' Guild",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1478,
+		"subcategory": 4817,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62569
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Equip a full set of combat gear with level 40 equipment requirements.",
+		"id": 5165,
+		"name": "Equip level 40 gear",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 30108,
+		"subcategory": 4817,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62545
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Equip a full set of combat gear with level 50 equipment requirements.",
+		"id": 5166,
+		"name": "Equip level 50 gear",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 30108,
+		"subcategory": 4817,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62558
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Equip a full set of combat gear with level 60 equipment requirements.",
+		"id": 5167,
+		"name": "Equip level 60 gear",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 30108,
+		"subcategory": 4817,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62559
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Equip a full set of combat gear with level 70 equipment requirements.",
+		"id": 5168,
+		"name": "Equip level 70 gear",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 30108,
+		"subcategory": 4817,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62560
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Equip a full set of combat gear with level 80 equipment requirements.",
+		"id": 5169,
+		"name": "Equip level 80 gear",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 30108,
+		"subcategory": 4817,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62561
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Equip a full set of combat gear with level 90 equipment requirements.",
+		"id": 5170,
+		"name": "Equip level 90 gear",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 30108,
+		"subcategory": 4817,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62562
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Equip a Dragon weapon.",
+		"id": 5171,
+		"name": "Equip a Dragon weapon",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1478,
+		"subcategory": 4817,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62563
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Equip a combat weapon requiring at least level 70 in Attack, Ranged, Magic, or Necromancy.",
+		"id": 5172,
+		"name": "Equip tier 70 weaponry",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 30108,
+		"subcategory": 4817,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62572
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Equip a combat weapon requiring at least level 80 in Attack, Ranged, Magic, or Necromancy.",
+		"id": 5173,
+		"name": "Equip tier 80 weaponry",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 30108,
+		"subcategory": 4817,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62573
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Equip a combat weapon requiring at least level 90 in Attack, Ranged, Magic, or Necromancy.",
+		"id": 5174,
+		"name": "Equip tier 90 weaponry",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 30108,
+		"subcategory": 4817,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62576
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Own the Master Constructor's outfit.",
+		"id": 5175,
+		"name": "Master Contractor",
+		"op_2": [
+			0
+		],
+		"points": 10,
+		"spriteID": 30108,
+		"subcategory": 4921,
+		"subreq_count": [
+			5
+		],
+		"varbit_reqs": [
+			{
+				"description": "Jacket",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 48607
+			},
+			{
+				"description": "Boots",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 48610
+			},
+			{
+				"description": "Gloves",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 48609
+			},
+			{
+				"description": "Hat",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 48606
+			},
+			{
+				"description": "Trousers",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 48608
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Place 10 items of furniture in your player-owned house.",
+		"id": 5176,
+		"name": "Place 10 items of furniture in your player-owned house",
+		"op_2": [
+			0
+		],
+		"op_32": [
+			2,
+			0,
+			0
+		],
+		"points": 0,
+		"spriteID": 1502,
+		"subcategory": 4888,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 10,
+				"varbit": 62540
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Cook 10 shrimp.",
+		"id": 5177,
+		"name": "Cook 10 raw shrimp",
+		"op_2": [
+			0
+		],
+		"op_32": [
+			2,
+			0,
+			0
+		],
+		"points": 0,
+		"spriteID": 1493,
+		"subcategory": 4889,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 10,
+				"varbit": 62503
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Cook 10 Herring.",
+		"id": 5178,
+		"name": "Cook 10 Herring",
+		"op_2": [
+			0
+		],
+		"op_32": [
+			2,
+			0,
+			0
+		],
+		"points": 0,
+		"spriteID": 1493,
+		"subcategory": 4889,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 10,
+				"varbit": 62520
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Cook a redberry pie.",
+		"id": 5179,
+		"name": "Cook a redberry pie",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1493,
+		"subcategory": 4889,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62521
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Tan Leather.",
+		"id": 5180,
+		"name": "Tan Leather",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1488,
+		"subcategory": 4890,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62511
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Craft a piece of Leather Armour.",
+		"id": 5181,
+		"name": "Craft a piece of Leather Armour",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1488,
+		"subcategory": 4890,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62512
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Craft a piece of Imphide Armour.",
+		"id": 5182,
+		"name": "Craft a piece of Imphide Armour",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1488,
+		"subcategory": 4890,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62513
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Pick Flax.",
+		"id": 5183,
+		"name": "Pick Flax",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1488,
+		"subcategory": 4890,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62541
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Gather 1000 divination energy.",
+		"id": 5184,
+		"name": "Gather 1000 divination energy",
+		"op_2": [
+			0
+		],
+		"op_32": [
+			2,
+			0,
+			0
+		],
+		"points": 0,
+		"spriteID": 9204,
+		"subcategory": 4891,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1000,
+				"varbit": 62542
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Obtain your ring of kinship.",
+		"id": 5185,
+		"name": "Obtain your ring of kinship",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 3032,
+		"subcategory": 4892,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62534
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Own the Master Farmer outfit.",
+		"id": 5186,
+		"name": "Buds of Life",
+		"op_2": [
+			0
+		],
+		"points": 10,
+		"spriteID": 30108,
+		"subcategory": 4893,
+		"subreq_count": [
+			5
+		],
+		"varbit_reqs": [
+			{
+				"description": "Head",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 41674
+			},
+			{
+				"description": "Jacket",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 41675
+			},
+			{
+				"description": "Gloves",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 41677
+			},
+			{
+				"description": "Legwear",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 41676
+			},
+			{
+				"description": "Boots",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 41678
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Burn any logs.",
+		"id": 5187,
+		"name": "Burn any logs",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1494,
+		"subcategory": 4896,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62501
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Make impious incense sticks.",
+		"id": 5188,
+		"name": "Make impious incense sticks",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1494,
+		"subcategory": 4896,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62517
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Burn 50 logs.",
+		"id": 5189,
+		"name": "Burn 50 logs",
+		"op_2": [
+			0
+		],
+		"op_32": [
+			2,
+			0,
+			0
+		],
+		"points": 0,
+		"spriteID": 1494,
+		"subcategory": 4896,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 50,
+				"varbit": 62518
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Burn oak logs.",
+		"id": 5190,
+		"name": "Burn oak logs",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1494,
+		"subcategory": 4896,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62519
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Catch 10 raw shrimp in Lumbridge Swamp.",
+		"id": 5191,
+		"name": "Catch 10 raw shrimp in Lumbridge Swamp",
+		"op_2": [
+			0
+		],
+		"op_32": [
+			2,
+			0,
+			0
+		],
+		"points": 0,
+		"spriteID": 1492,
+		"subcategory": 4897,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 10,
+				"varbit": 62502
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Catch 10 Sardines.",
+		"id": 5192,
+		"name": "Catch 10 Sardines",
+		"op_2": [
+			0
+		],
+		"op_32": [
+			2,
+			0,
+			0
+		],
+		"points": 0,
+		"spriteID": 1492,
+		"subcategory": 4897,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 10,
+				"varbit": 62514
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Catch 10 Herring.",
+		"id": 5193,
+		"name": "Catch 10 Herring",
+		"op_2": [
+			0
+		],
+		"op_32": [
+			2,
+			0,
+			0
+		],
+		"points": 0,
+		"spriteID": 1492,
+		"subcategory": 4897,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 10,
+				"varbit": 62515
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Catch 10 Anchovies.",
+		"id": 5194,
+		"name": "Catch 10 Anchovies",
+		"op_2": [
+			0
+		],
+		"op_32": [
+			2,
+			0,
+			0
+		],
+		"points": 0,
+		"spriteID": 1492,
+		"subcategory": 4897,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 10,
+				"varbit": 62516
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Enter the Fishing Guild.",
+		"id": 5195,
+		"name": "Visit the Fishing Guild",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1492,
+		"subcategory": 4897,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62568
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Fletch a wood box.",
+		"id": 5196,
+		"name": "Fletch a wood box",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1489,
+		"subcategory": 4898,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62522
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Fletch an oak wood box.",
+		"id": 5197,
+		"name": "Fletch an oak wood box",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1489,
+		"subcategory": 4898,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62523
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Make 10 Potions.",
+		"id": 5198,
+		"name": "Make 10 Potions",
+		"op_2": [
+			0
+		],
+		"op_32": [
+			2,
+			0,
+			0
+		],
+		"points": 0,
+		"spriteID": 1486,
+		"subcategory": 4899,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 10,
+				"varbit": 62525
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Own the Volcanic Trapper outfit.",
+		"id": 5199,
+		"name": "Shreds of the Wild",
+		"op_2": [
+			0
+		],
+		"points": 10,
+		"spriteID": 30108,
+		"subcategory": 4900,
+		"subreq_count": [
+			5
+		],
+		"varbit_reqs": [
+			{
+				"description": "Head",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 37023
+			},
+			{
+				"description": "Chest",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 37024
+			},
+			{
+				"description": "Arms",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 37025
+			},
+			{
+				"description": "Legguards",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 37026
+			},
+			{
+				"description": "Boots",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 37027
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Catch 10 Crimson Swifts.",
+		"id": 5200,
+		"name": "Catch 10 Crimson Swifts",
+		"op_2": [
+			0
+		],
+		"op_32": [
+			2,
+			0,
+			0
+		],
+		"points": 0,
+		"spriteID": 1501,
+		"subcategory": 4900,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 10,
+				"varbit": 62535
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Construct an oak birdhouse.",
+		"id": 5201,
+		"name": "Construct an oak birdhouse",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1501,
+		"subcategory": 4900,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62536
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Collect from 10 birdhouses.",
+		"id": 5202,
+		"name": "Collect from 10 birdhouses",
+		"op_2": [
+			0
+		],
+		"op_32": [
+			2,
+			0,
+			0
+		],
+		"points": 0,
+		"spriteID": 1501,
+		"subcategory": 4900,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 10,
+				"varbit": 62537
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Study an ancient gizmos blueprint and sign the Pact with Dagon.",
+		"id": 5203,
+		"name": "Unlock Ancient Gizmos and Ancient Summoning",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 30108,
+		"sub_achievements": [
+			2746
+		],
+		"subcategory": 4901,
+		"subreq_count": [
+			2
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 47121
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Mine 5 copper ore in Lumbridge Swamp.",
+		"id": 5204,
+		"name": "Mine 5 copper ore in Lumbridge Swamp",
+		"op_2": [
+			0
+		],
+		"op_32": [
+			2,
+			0,
+			0
+		],
+		"points": 0,
+		"spriteID": 1490,
+		"subcategory": 4903,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 5,
+				"varbit": 62495
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Mine 5 tin ore in Lumbridge Swamp.",
+		"id": 5205,
+		"name": "Mine 5 tin ore in Lumbridge Swamp",
+		"op_2": [
+			0
+		],
+		"op_32": [
+			2,
+			0,
+			0
+		],
+		"points": 0,
+		"spriteID": 1490,
+		"subcategory": 4903,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 5,
+				"varbit": 62496
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Complete 5 Necromancy Rituals.",
+		"id": 5206,
+		"name": "Complete 5 Necromancy Rituals",
+		"op_2": [
+			0
+		],
+		"op_32": [
+			2,
+			0,
+			0
+		],
+		"points": 0,
+		"spriteID": 30937,
+		"subcategory": 5350,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 5,
+				"varbit": 62507
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Kill 10 Creatures using Necromancy.",
+		"id": 5207,
+		"name": "Kill 10 Creatures using Necromancy",
+		"op_2": [
+			0
+		],
+		"op_32": [
+			2,
+			0,
+			0
+		],
+		"points": 0,
+		"spriteID": 30937,
+		"subcategory": 5350,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 10,
+				"varbit": 62508
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Bury 5 Bones.",
+		"id": 5208,
+		"name": "Bury 5 Bones",
+		"op_2": [
+			0
+		],
+		"op_32": [
+			2,
+			0,
+			0
+		],
+		"points": 0,
+		"spriteID": 1482,
+		"subcategory": 4904,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 5,
+				"varbit": 62505
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Activate Piety, Rigour, or Augury.",
+		"id": 5209,
+		"name": "Activate Piety, Rigour, or Augury",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1482,
+		"subcategory": 4904,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62566
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Enter the Runecrafting Guild.",
+		"id": 5210,
+		"name": "Visit the Runecrafting Guild",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1496,
+		"subcategory": 4905,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62570
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Complete a Slayer task.",
+		"id": 5211,
+		"name": "Complete a Slayer task",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1497,
+		"subcategory": 4906,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62504
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Complete 5 Slayer Tasks.",
+		"id": 5212,
+		"name": "Complete 5 Slayer Tasks",
+		"op_2": [
+			0
+		],
+		"op_32": [
+			2,
+			0,
+			0
+		],
+		"points": 0,
+		"previous_achievements": [
+			5211
+		],
+		"skill_req_count": [
+			1
+		],
+		"spriteID": 1497,
+		"subcategory": 4906,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 5,
+				"varbit": 62504
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Complete 15 Slayer Tasks.",
+		"id": 5213,
+		"name": "Complete 15 Slayer Tasks",
+		"op_2": [
+			0
+		],
+		"op_32": [
+			2,
+			0,
+			0
+		],
+		"points": 0,
+		"previous_achievements": [
+			5212
+		],
+		"skill_req_count": [
+			1
+		],
+		"spriteID": 1497,
+		"subcategory": 4906,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 15,
+				"varbit": 62504
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Complete 25 Slayer Tasks.",
+		"id": 5214,
+		"name": "Complete 25 Slayer Tasks",
+		"op_2": [
+			0
+		],
+		"op_32": [
+			2,
+			0,
+			0
+		],
+		"points": 0,
+		"previous_achievements": [
+			5213
+		],
+		"skill_req_count": [
+			1
+		],
+		"spriteID": 1497,
+		"subcategory": 4906,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 25,
+				"varbit": 62504
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Complete 50 Slayer Tasks.",
+		"id": 5215,
+		"name": "Complete 50 Slayer Tasks",
+		"op_2": [
+			0
+		],
+		"op_32": [
+			2,
+			0,
+			0
+		],
+		"points": 0,
+		"previous_achievements": [
+			5214
+		],
+		"skill_req_count": [
+			1
+		],
+		"spriteID": 1497,
+		"subcategory": 4906,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 50,
+				"varbit": 62504
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Complete 75 Slayer Tasks.",
+		"id": 5216,
+		"name": "Complete 75 Slayer Tasks",
+		"op_2": [
+			0
+		],
+		"op_32": [
+			2,
+			0,
+			0
+		],
+		"points": 0,
+		"previous_achievements": [
+			5215
+		],
+		"skill_req_count": [
+			1
+		],
+		"spriteID": 1497,
+		"subcategory": 4906,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 75,
+				"varbit": 62504
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Complete 100 Slayer Tasks.",
+		"id": 5217,
+		"name": "Complete 100 Slayer Tasks",
+		"op_2": [
+			0
+		],
+		"op_32": [
+			2,
+			0,
+			0
+		],
+		"points": 0,
+		"previous_achievements": [
+			5216
+		],
+		"skill_req_count": [
+			1
+		],
+		"spriteID": 1497,
+		"subcategory": 4906,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 100,
+				"varbit": 62504
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Complete 150 Slayer Tasks.",
+		"id": 5218,
+		"name": "Complete 150 Slayer Tasks",
+		"op_2": [
+			0
+		],
+		"op_32": [
+			2,
+			0,
+			0
+		],
+		"points": 0,
+		"previous_achievements": [
+			5217
+		],
+		"skill_req_count": [
+			1
+		],
+		"spriteID": 1497,
+		"subcategory": 4906,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 150,
+				"varbit": 62504
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Complete 200 Slayer Tasks.",
+		"id": 5219,
+		"name": "Complete 200 Slayer Tasks",
+		"op_2": [
+			0
+		],
+		"op_32": [
+			2,
+			0,
+			0
+		],
+		"points": 0,
+		"previous_achievements": [
+			5218
+		],
+		"skill_req_count": [
+			1
+		],
+		"spriteID": 1497,
+		"subcategory": 4906,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 200,
+				"varbit": 62504
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Complete 250 Slayer Tasks.",
+		"id": 5220,
+		"name": "Complete 250 Slayer Tasks",
+		"op_2": [
+			0
+		],
+		"op_32": [
+			2,
+			0,
+			0
+		],
+		"points": 0,
+		"previous_achievements": [
+			5219
+		],
+		"skill_req_count": [
+			1
+		],
+		"spriteID": 1497,
+		"subcategory": 4906,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 250,
+				"varbit": 62504
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Complete a Slayer task assigned by Turael or Spria.",
+		"id": 5221,
+		"name": "Complete a Slayer task from Turael",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1497,
+		"subcategory": 4906,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62546
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Complete a Slayer task assigned by Jacquelyn.",
+		"id": 5222,
+		"name": "Complete a Slayer task from Jacquelyn",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1497,
+		"subcategory": 4906,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62547
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Complete a Slayer task assigned by Mazchna.",
+		"id": 5223,
+		"name": "Complete a Slayer task from Mazchna",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1497,
+		"subcategory": 4906,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62548
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Complete a Slayer task assigned by the Raptor.",
+		"id": 5224,
+		"name": "Complete a Slayer task from the Raptor",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1497,
+		"subcategory": 4906,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62549
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Complete a Slayer task assigned by Vannaka.",
+		"id": 5225,
+		"name": "Complete a Slayer task from Vannaka",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1497,
+		"subcategory": 4906,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62550
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Complete a Slayer task assigned by Chaeldar.",
+		"id": 5226,
+		"name": "Complete a Slayer task from Chaeldar",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1497,
+		"subcategory": 4906,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62551
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Complete a Slayer task assigned by Sumona.",
+		"id": 5227,
+		"name": "Complete a Slayer task from Sumona",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1497,
+		"subcategory": 4906,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62552
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Complete a Slayer task assigned by Duradel or Lapalok.",
+		"id": 5228,
+		"name": "Complete a Slayer task from Duradel",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1497,
+		"subcategory": 4906,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62553
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Complete a Slayer task assigned by Kuradal.",
+		"id": 5229,
+		"name": "Complete a Slayer task from Kuradal",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1497,
+		"subcategory": 4906,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62554
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Complete a Slayer task assigned by Morvran.",
+		"id": 5230,
+		"name": "Complete a Slayer task from Morvran",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1497,
+		"subcategory": 4906,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62555
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Complete a Slayer task assigned by Mandrith.",
+		"id": 5231,
+		"name": "Complete a Slayer task from Mandrith",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1497,
+		"subcategory": 4906,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62556
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Complete a Slayer task assigned by Laniakea.",
+		"id": 5232,
+		"name": "Complete a Slayer task from Laniakea",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1497,
+		"subcategory": 4906,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62557
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Complete a Soul Reaper assignment.",
+		"id": 5233,
+		"name": "Complete a Soul Reaper Assignment",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1497,
+		"subcategory": 4906,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 23260
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Smelt a bronze bar.",
+		"id": 5234,
+		"name": "Smelt a bronze bar",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1491,
+		"subcategory": 4907,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62497
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Smith any metal item.",
+		"id": 5235,
+		"name": "Smith a metal item",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1491,
+		"subcategory": 4907,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62498
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Smith a bronze ore box.",
+		"id": 5236,
+		"name": "Smith a bronze ore box",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1491,
+		"subcategory": 4907,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62499
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Pickpocket 10 Pompous Merchants.",
+		"id": 5237,
+		"name": "Pickpocket 10 Pompous Merchants",
+		"op_2": [
+			0
+		],
+		"op_32": [
+			2,
+			0,
+			0
+		],
+		"points": 0,
+		"spriteID": 1487,
+		"subcategory": 4909,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 10,
+				"varbit": 62538
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Steal from any Stall.",
+		"id": 5238,
+		"name": "Steal from a Stall",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1487,
+		"subcategory": 4909,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62539
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Own the Nature's Sentinel outfit.",
+		"id": 5239,
+		"name": "Sap of the Sentinel",
+		"op_2": [
+			0
+		],
+		"points": 10,
+		"spriteID": 30108,
+		"subcategory": 4910,
+		"subreq_count": [
+			5
+		],
+		"varbit_reqs": [
+			{
+				"description": "Helm",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 35100
+			},
+			{
+				"description": "Chest",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 35101
+			},
+			{
+				"description": "Branch",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 35103
+			},
+			{
+				"description": "Trunks",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 35102
+			},
+			{
+				"description": "Boots",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 35104
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Cut a tree and obtain a log.",
+		"id": 5240,
+		"name": "Cut a tree",
+		"op_2": [
+			0
+		],
+		"points": 0,
+		"spriteID": 1495,
+		"subcategory": 4910,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 1,
+				"varbit": 62500
+			}
+		]
+	},
+	{
+		"category": 4815,
+		"description": "Cut 50 Oak logs.",
+		"id": 5241,
+		"name": "Cut 50 Oak logs",
+		"op_2": [
+			0
+		],
+		"op_32": [
+			2,
+			0,
+			0
+		],
+		"points": 0,
+		"spriteID": 1495,
+		"subcategory": 4910,
+		"subreq_count": [
+			1
+		],
+		"varbit_reqs": [
+			{
+				"description": "",
+				"unk_byte": 0,
+				"value": 50,
+				"varbit": 62524
 			}
 		]
 	}

@@ -45,6 +45,6 @@ function script2878(int0: number, int1: number, int2: number, int3: number, int4
     } else {
         IF_SETSCROLLSIZE(0, 0, int0);
     };
-    IF_SETTEXT(`Playlist: ${inttostring(int10, 10)} / ${inttostring(100, 10)}`, int5);
+    IF_SETTEXT(`Playlist: <col=FFFFFF>${inttostring(int10, 10)}/${inttostring(100, 10)}</col>`, int5);
     return;
 }

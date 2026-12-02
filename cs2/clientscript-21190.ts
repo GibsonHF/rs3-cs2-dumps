@@ -15,7 +15,7 @@ function script21190(): void {
     [string0, string1, string2, string3, int4, int5, string4, int6] = [];
     var int7 = 0;
     var int8 = 0;
-    unk12259();
+    unk11361();
     [int7, int8] = [];
     if (((int7 == int2) && (int8 == 3))) {
         int5 = 1;
@@ -39,7 +39,7 @@ function script21190(): void {
         script21130();
         script7918(4, 0, 0, 1, 112, 63, 0, 0, -1);
         stack(string3);
-        unk11564();
+        unk11784();
         stack(int11);
         script21130();
         script10485(120, 2, 0, 0, 300, 18, 0, 0, 17514, string0);

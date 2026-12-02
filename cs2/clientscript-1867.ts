@@ -1,9 +1,27 @@
 //
 function script1867(): void {
-    IF_SETGRAPHIC(2217 as graphic, comp(267, 14));  // qps:tab1_background
-    IF_SETGRAPHIC(30104 as graphic, comp(267, 25));  // qps:tab1_header_info_icon
-    script13310(17498130, 17498133, 32, 10000);
-    script1911();
-    script1912();
+    if ((int0 == -1)) {
+        stack(0);
+        return;
+    };
+    switch (int1) {
+        case 1: {
+            stack(item_getparam(int0, 641));
+            return;
+        }
+        case 2: {
+            stack(item_getparam(int0, 643));
+            return;
+        }
+        case 3: {
+            stack(item_getparam(int0, 965));
+            return;
+        }
+        case 17: {
+            stack(item_getparam(int0, 8881));
+            return;
+        }
+    };
+    stack(0);
     return;
 }

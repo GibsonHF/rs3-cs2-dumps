@@ -1,5 +1,8 @@
 //
 function script11801(int0: number, int1: number): void {
+    if (((int0 == 1003) && (script1931() == 1))) {
+        return;
+    };
     switch (int0) {
         case 1003: {
             varbitplayer_1893 = int1;

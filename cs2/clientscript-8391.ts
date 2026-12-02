@@ -2,6 +2,7 @@
 function script8391(int0: number, int1: number): void {
     if ((varbitplayer_60053 == 1)) {
         script20393(0, 2);
+        script20393(0, 8);
     };
     var int2 = script10405(int0);
     if ((int2 == -1)) {
@@ -42,6 +43,11 @@ function script8391(int0: number, int1: number): void {
         int7 = struct_getparam(int2, 3517);
     };
     if ((((int5 == comp(-1, 65535)) || (int6 == comp(-1, 65535))) || (int7 == comp(-1, 65535)))) {
+        return;
+    };
+    if ((int0 == 1056)) {
+        IF_SETONRESIZE(callback(script2141, int0, int1, -2147483645, IF_GETWIDTH(int6), IF_GETHEIGHT(int6)), int6);
+        IF_CALLONRESIZE(int6);
         return;
     };
     var int11 = 0;
@@ -108,6 +114,9 @@ function script8391(int0: number, int1: number): void {
     if ((varbitplayer_60053 == 1)) {
         if ((int0 == 1001)) {
             script20393(1, 2);
+        };
+        if ((int0 == 1056)) {
+            script20393(1, 8);
         };
         if ((int0 == 1007)) {
             script20393(1, 3);

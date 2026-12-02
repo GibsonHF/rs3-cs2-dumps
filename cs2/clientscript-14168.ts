@@ -1,6 +1,6 @@
 //
 function script14168(): void {
-    if ((varclient_6403 == 2)) {
+    if (((varclient_6403 == 2) || (varclient_6403 == 8))) {
         return;
     };
     if ((IF_FIND(struct_getparam(21303, 3503)) == 1)) {

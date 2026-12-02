@@ -8,7 +8,7 @@ function script8181(int0: number, int1: number): void {
             if ((script16266() == 1)) {
                 return;
             };
-            if ((IF_HASSUB(comp(1477, 757)) == 1)) {  // toplevel_v2:npc_chat_holder
+            if ((IF_HASSUB(comp(1477, 790)) == 1)) {  // toplevel_v2:com_791
                 script18123();
             } else {
                 if ((((script4550(1316) == 1) || (script9571(1316) == 1)) || (script4550(516) == 1))) {
@@ -20,7 +20,7 @@ function script8181(int0: number, int1: number): void {
                     return;
                 };
                 if ((script8292(-1, -1) == 1)) {
-                    if ((script8292(0, 4) == 1)) {
+                    if ((script8292(22, 2) == 1)) {
                         if (((varbitplayer_37069 == 4) && (IF_GETHIDE(comp(755, 87)) == false))) {  // area_task_sub:popup_window
                             IF_SETHIDE(true, comp(755, 87));  // area_task_sub:popup_window
                             return;
@@ -34,8 +34,13 @@ function script8181(int0: number, int1: number): void {
                             IF_SETHIDE(true, comp(1343, 30));  // jobs_main:reward_layer
                             return;
                         };
-                    } else if (((script8292(3, 1) == 1) && (IF_GETHIDE(comp(1284, 35)) == false))) {  // calendar_main:overlay_layer
-                        IF_SETHIDE(true, comp(1284, 35));  // calendar_main:overlay_layer
+                    } else if ((script8292(3, 1) == 1)) {
+                        if ((IF_GETHIDE(comp(870, 29)) == false)) {
+                            IF_TRIGGEROP(comp(1245, 14), -1, 1);  // dxp_token_info:dummy_regular_panel
+                            return;
+                        };
+                    } else if (((script8292(3, 2) == 1) && (IF_GETHIDE(comp(1628, 10)) == false))) {
+                        IF_TRIGGEROP(comp(1245, 14), -1, 1);  // dxp_token_info:dummy_regular_panel
                         return;
                     };
                     script8290(0);
@@ -48,16 +53,13 @@ function script8181(int0: number, int1: number): void {
                     if ((script6358() == 1)) {
                         return;
                     };
-                    if (((((script8081(1028, 1622) == 1) && (int0 != 93913160)) && (int0 != 93913103)) && (int0 != 93913131))) {
-                        return;
-                    };
                     if (((script8081(1045, 743) == 1) && (varplayer_9670 == 12))) {
                         return;
                     };
-                    if ((IF_HASSUB(comp(1477, 706)) == 1)) {  // toplevel_v2:bank_window_background
+                    if ((IF_HASSUB(comp(1477, 728)) == 1)) {  // toplevel_v2:parent_window_help_button
                         script675();
-                    } else if ((IF_GETHIDE(comp(1477, 800)) == false)) {  // toplevel_v2:context_menu_content_layer
-                        script2256(96797472);
+                    } else if ((IF_GETHIDE(comp(1477, 833)) == false)) {  // toplevel_v2:subscribe_button_window_background
+                        script2256(96797505);
                     } else if ((int0 == 93913160)) {
                         script4143();
                     } else if ((script6431() == 1)) {

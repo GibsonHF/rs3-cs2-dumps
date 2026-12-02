@@ -1,0 +1,30 @@
+//
+function script21791(): void {
+    stack(93716499);
+    script21790();
+    stack(98631684);
+    script21790();
+    stack(126025781);
+    script21790();
+    stack(93716493);
+    script21790();
+    stack(98566150);
+    script21790();
+    stack(126025737);
+    script21790();
+    stack(126025792);
+    script21790();
+    stack(93716506);
+    script21790();
+    stack(98697216);
+    script21790();
+    stack(126025741);
+    script21790();
+    stack(93716539);
+    script21790();
+    stack(126025740);
+    script21790();
+    stack(126025798);
+    script21790();
+    return;
+}

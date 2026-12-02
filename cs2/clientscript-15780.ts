@@ -14,7 +14,7 @@ function script15780(): [number, number, number, number, number] {
         int0 = 3925;
     } else if ((varbitplayer_39917 >= 42)) {
         int0 = 3924;
-    } else if ((varbitplayer_39917 >= 12)) {
+    } else if ((varbitplayer_39917 >= 11)) {
         int0 = 3923;
     } else if ((varbitplayer_39917 >= 10)) {
         int0 = 3922;

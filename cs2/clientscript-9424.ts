@@ -19,37 +19,37 @@ function script9424(int0: number): void {
         return;
     };
     if ((int0 >= 2)) {
-        IF_SETHIDE(true, comp(711, 144));  // 6awe2_rewards:tier2_locked
+        IF_SETHIDE(true, comp(711, 15));  // 6awe2_rewards:tier1_tab
     };
     if ((int0 >= 3)) {
-        IF_SETHIDE(true, comp(711, 149));  // 6awe2_rewards:tier3_locked
+        IF_SETHIDE(true, comp(711, 21));  // 6awe2_rewards:menu_layer
     };
-    IF_SETGRAPHIC(18090 as graphic, comp(711, 136));  // 6awe2_rewards:counter_1_tab_graphic_left
-    IF_SETGRAPHIC(18091 as graphic, comp(711, 137));  // 6awe2_rewards:counter_1_tab_graphic_mid
-    IF_SETGRAPHIC(18092 as graphic, comp(711, 138));  // 6awe2_rewards:counter_1_tab_graphic_right
-    IF_SETGRAPHIC(18090 as graphic, comp(711, 140));  // 6awe2_rewards:counter_2_tab_graphic_left
-    IF_SETGRAPHIC(18091 as graphic, comp(711, 141));  // 6awe2_rewards:counter_2_tab_graphic_mid
-    IF_SETGRAPHIC(18092 as graphic, comp(711, 142));  // 6awe2_rewards:counter_2_tab_graphic_right
-    IF_SETGRAPHIC(18090 as graphic, comp(711, 145));  // 6awe2_rewards:counter_3_tab_graphic_left
-    IF_SETGRAPHIC(18091 as graphic, comp(711, 146));  // 6awe2_rewards:counter_3_tab_graphic_mid
-    IF_SETGRAPHIC(18092 as graphic, comp(711, 147));  // 6awe2_rewards:counter_3_tab_graphic_right
+    IF_SETGRAPHIC(18090 as graphic, comp(711, 6));  // 6awe2_rewards:tier2_emotes_layer
+    IF_SETGRAPHIC(18091 as graphic, comp(711, 7));  // 6awe2_rewards:tier2_xp_layer
+    IF_SETGRAPHIC(18092 as graphic, comp(711, 8));  // 6awe2_rewards:layer_1
+    IF_SETGRAPHIC(18090 as graphic, comp(711, 11));  // 6awe2_rewards:tier1_armour_boots_name
+    IF_SETGRAPHIC(18091 as graphic, comp(711, 12));  // 6awe2_rewards:tier1_armour_boots_price
+    IF_SETGRAPHIC(18092 as graphic, comp(711, 13));  // 6awe2_rewards:tier1_armour_boots_button
+    IF_SETGRAPHIC(18090 as graphic, comp(711, 17));  // 6awe2_rewards:tier3_tab
+    IF_SETGRAPHIC(18091 as graphic, comp(711, 18));  // 6awe2_rewards:frame_layer
+    IF_SETGRAPHIC(18092 as graphic, comp(711, 19));  // 6awe2_rewards:confirm_purchase
     switch (int0) {
         case 1: {
-            IF_SETGRAPHIC(18087 as graphic, comp(711, 136));  // 6awe2_rewards:counter_1_tab_graphic_left
-            IF_SETGRAPHIC(18088 as graphic, comp(711, 137));  // 6awe2_rewards:counter_1_tab_graphic_mid
-            IF_SETGRAPHIC(18089 as graphic, comp(711, 138));  // 6awe2_rewards:counter_1_tab_graphic_right
+            IF_SETGRAPHIC(18087 as graphic, comp(711, 6));  // 6awe2_rewards:tier2_emotes_layer
+            IF_SETGRAPHIC(18088 as graphic, comp(711, 7));  // 6awe2_rewards:tier2_xp_layer
+            IF_SETGRAPHIC(18089 as graphic, comp(711, 8));  // 6awe2_rewards:layer_1
             break;
         }
         case 2: {
-            IF_SETGRAPHIC(18087 as graphic, comp(711, 140));  // 6awe2_rewards:counter_2_tab_graphic_left
-            IF_SETGRAPHIC(18088 as graphic, comp(711, 141));  // 6awe2_rewards:counter_2_tab_graphic_mid
-            IF_SETGRAPHIC(18089 as graphic, comp(711, 142));  // 6awe2_rewards:counter_2_tab_graphic_right
+            IF_SETGRAPHIC(18087 as graphic, comp(711, 11));  // 6awe2_rewards:tier1_armour_boots_name
+            IF_SETGRAPHIC(18088 as graphic, comp(711, 12));  // 6awe2_rewards:tier1_armour_boots_price
+            IF_SETGRAPHIC(18089 as graphic, comp(711, 13));  // 6awe2_rewards:tier1_armour_boots_button
             break;
         }
         case 3: {
-            IF_SETGRAPHIC(18087 as graphic, comp(711, 145));  // 6awe2_rewards:counter_3_tab_graphic_left
-            IF_SETGRAPHIC(18088 as graphic, comp(711, 146));  // 6awe2_rewards:counter_3_tab_graphic_mid
-            IF_SETGRAPHIC(18089 as graphic, comp(711, 147));  // 6awe2_rewards:counter_3_tab_graphic_right
+            IF_SETGRAPHIC(18087 as graphic, comp(711, 17));  // 6awe2_rewards:tier3_tab
+            IF_SETGRAPHIC(18088 as graphic, comp(711, 18));  // 6awe2_rewards:frame_layer
+            IF_SETGRAPHIC(18089 as graphic, comp(711, 19));  // 6awe2_rewards:confirm_purchase
             break;
         }
     };

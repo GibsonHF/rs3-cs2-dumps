@@ -36,7 +36,7 @@ function script777(int0: number, int1: number, int2: number, int3: number): void
     CC_SETSIZE(125, int4, 0, 0);
     CC_SETTEXTALIGN(1, 1, 0);
     CC_SETTEXTFONT(67 as fontmetrics);
-    CC_SETCOLOUR(16101953);
+    CC_SETCOLOUR(15777401);
     CC_SETTEXTSHADOW(false);
     CC_SETTEXT(`${inttostring(varplayer_1787, 10)}/60 special move points remaining`);
     return;

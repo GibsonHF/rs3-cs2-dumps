@@ -3,6 +3,10 @@ function script17442(int0: number, int1: number): number {
     if ((int0 == -1)) {
         return -1 as obj;
     };
+    var int2 = struct_getparam(int0, 7763);
+    if ((int2 != -1 as obj)) {
+        return int2;
+    };
     switch (int1) {
         case 1: {
             return struct_getparam(int0, 2655);

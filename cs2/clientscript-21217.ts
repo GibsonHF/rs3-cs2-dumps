@@ -14,7 +14,7 @@ function script21217(): void {
     script21130();
     if ((CC_FINDBYCATEGORY() == 1)) {
         stack(varclient_8503);
-        unk11536();
+        unk11556();
         if (BRANCH_EQUALS(1)) {
             script21206();
         } else {

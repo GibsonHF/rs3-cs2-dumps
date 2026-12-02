@@ -14,7 +14,7 @@ function script21231(): void {
         script21234();
         stack(150);
         stack(-1);
-        unk11539();
+        unk11899();
         if (BRANCH_GREATER_THAN(0)) {
             stack(1);
             return;

@@ -1,8 +1,8 @@
 //
 function script816(): void {
-    if ((IF_FIND(comp(1416, 7)) == 1)) {  // music_v3_child:unlock_counter
+    if ((IF_FIND(comp(1416, 26)) == 1)) {
         CC_SETONTIMER(callback());
     };
-    script3680(92798995, 92798999, 92798982, 92798979, 92798980, 92798983, 92798996);
+    script3680(92798987, 92799000, 92798983, 92798995, 92798996, 92799002, 92798985);
     return;
 }

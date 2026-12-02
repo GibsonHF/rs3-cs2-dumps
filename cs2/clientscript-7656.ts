@@ -5,7 +5,7 @@ function script7656(int0: number): string {
             return `${script10500()} near Burthorpe lodestone`;
         }
         case 47: {
-            return "Jacquelyn outside Lumbridge castle";
+            return "Jacquelyn in Lumbridge Market";
         }
         case 2: {
             return `${script10501()} near Canifis`;

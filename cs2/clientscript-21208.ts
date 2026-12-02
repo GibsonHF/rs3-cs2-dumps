@@ -1,7 +1,7 @@
 //
 function script21208(): void {
     stack(-1);
-    unk11541();
+    unk11777();
     if (BRANCH_EQUALS(1)) {
         IF_SETHIDE(true, comp(1604, 27));
         stack(int0);
@@ -27,7 +27,7 @@ function script21208(): void {
     };
     varclient_8511 = CLIENTCLOCK();
     IF_SETONTIMER(callback(), comp(1604, 1));  // toplevel_v2_plugin_content:init
-    unk11717();
+    unk12054();
     var int4 = [];
     if ((int4 < 1)) {
         stack(int0);
@@ -43,7 +43,7 @@ function script21208(): void {
     var int7 = -1;
     while ((int5 < int4)) {
         stack(int5);
-        unk12176();
+        unk12028();
         int7 = [];
         script14391(int0, int5, 0, int6, 0, 0, 0, 72, 1, 0);
         stack(int0);
