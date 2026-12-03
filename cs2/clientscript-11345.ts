@@ -5,7 +5,10 @@ function script11345(int0: number, int1: number): void {
     };
     script11346(int0);
     if ((varbitplayer_27168 == 1)) {
+        IF_SETHIDE(false, comp(1503, 16));  // combatv2_legacy_side:com_16
         script11348();
+    } else {
+        IF_SETHIDE(true, comp(1503, 16));  // combatv2_legacy_side:com_16
     };
     return;
 }

@@ -2,7 +2,7 @@
 function script10075(): number {
     switch (IF_GETTOP()) {
         case 906: {
-            return 59375783;
+            return 59375784;
         }
         case 744: {
             break;

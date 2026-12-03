@@ -3,7 +3,7 @@ function script10442(): void {
     var int0 = comp(1477, 938);
     switch (IF_GETTOP()) {
         case 906: {
-            int0 = comp(906, 159);  // lobbyscreen:dropdown_panel
+            int0 = comp(906, 160);  // lobbyscreen:dropdown_background
             break;
         }
         case 744: {

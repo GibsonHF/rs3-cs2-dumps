@@ -22,7 +22,7 @@ function script11348(): void {
     var int16 = IF_GETHEIGHT(int13);
     var int17 = true;
     var int18 = IF_GETWIDTH(int0);
-    var int19 = 0;
+    var int19 = IF_GETHEIGHT(int0);
     var int20 = INV_GETOBJ(94 as inv, 3);
     var int21 = 2;
     var int22 = varclient_5833;

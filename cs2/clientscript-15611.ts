@@ -5,7 +5,7 @@ function script15611(): void {
             return;
         }
     };
-    IF_SETONTIMER(callback(), comp(906, 8));  // lobbyscreen:pending_transaction_timer
+    IF_SETONTIMER(callback(), comp(906, 9));  // lobbyscreen:mute_message_listener
     script3097();
     return;
 }

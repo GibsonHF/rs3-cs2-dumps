@@ -319864,7 +319864,6 @@
 			"toplevel_v2_window_allow_title": 1, // 3545
 			"toplevel_v2_window_tab_legacy_icon": 31148, // 4394
 			"toplevel_v2_window_tab_legacy_icon_inactive": 31203, // 4395
-			"toplevel_v2_window_allow_lightweight": 1, // 5770
 			"toplevel_v2_window_tab_mobile_icon": 13341, // 8096
 			"toplevel_v2_window_tab_mobile_icon_selected": 13342 // 8097
 		},

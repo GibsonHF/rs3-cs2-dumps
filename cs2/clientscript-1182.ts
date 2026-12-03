@@ -23,7 +23,7 @@ function script1182(int0: number, int1: number): void {
         };
         if ((unk11027(int1, string1) == 1)) {
             varclient_547 = 0;
-            script3062(59375697);
+            script3062(59375698);
         } else {
             if ((script13749() == 0)) {
                 script3686(`Sorry, we couldn't contact world ${inttostring(int1, 10)}.<br>Please choose a different world.`);

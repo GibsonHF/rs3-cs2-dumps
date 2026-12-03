@@ -1,6 +1,6 @@
 //
 function script3203(): void {
-    IF_SETHIDE(false, comp(906, 146));  // lobbyscreen:report_abuse_ignore
+    IF_SETHIDE(false, comp(906, 147));  // lobbyscreen:logout_warning
     if ((IF_GETHIDE(enum_getvalue(0, 9, script17126(), 4)) == false)) {
         script3161(0);
     };

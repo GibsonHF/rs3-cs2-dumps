@@ -1,5 +1,5 @@
 //[proc,lobbyscreen_countdown]
 function script3090(): void {
-    IF_SETHIDE(false, comp(906, 100));  // lobbyscreen:windowmode_confirm
+    IF_SETHIDE(false, comp(906, 101));  // lobbyscreen:pvp_warning
     return;
 }

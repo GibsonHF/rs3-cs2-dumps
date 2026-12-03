@@ -3,7 +3,11 @@ function script8204(int0: number, int1: number): string {
     var int2 = -1;
     var string0 = "";
     if ((int0 == 21)) {
-        string0 = struct_getparam(script10405(int1), 3493);
+        if ((int1 == 29)) {
+            string0 = "Drops/Area Loot";
+        } else {
+            string0 = struct_getparam(script10405(int1), 3493);
+        };
     } else if ((int0 == 2)) {
         if ((int1 == 47)) {
             string0 = struct_getparam(script10405(int1), 3493);

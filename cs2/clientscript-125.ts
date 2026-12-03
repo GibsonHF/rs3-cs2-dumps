@@ -81,6 +81,7 @@ function script125(int0: number, int1: number): void {
         while ((int16 < 400)) {
             CC_CREATE(int2, 4, int16);
             CC_SETSIZE(int20, int25, 0, 0);
+            CC_SETMAXLINES(1);
             CC_CREATE(int3, 5, int16);
             CC_SETSIZE(14, 14, 0, 0);
             CC_CREATE(int5, 5, int16);

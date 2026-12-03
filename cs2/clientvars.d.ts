@@ -13462,6 +13462,7 @@ declare var varplayer_13743: int;
 declare var varplayer_13744: int;
 declare var varplayer_13745: int;
 declare var varplayer_13746: int;
+declare var varplayer_13747: long;
 declare var varplayer_13748: int;
 declare var varplayer_13749: int;
 declare var varplayer_13750: int;

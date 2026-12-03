@@ -4,7 +4,7 @@ function script5940(): void {
     varclient_2552 = "";
     varclient_2553 = "";
     varclient_1919 = 0;
-    IF_SETHIDE(false, comp(906, 148));  // lobbyscreen:email_validation
+    IF_SETHIDE(false, comp(906, 149));  // lobbyscreen:under_13
     IF_SETHIDE(false, comp(803, 32));  // lobbyscreen_evalid:request_email
     if ((varplayer_1749 >= 4163)) {
         if ((((DATE_RUNEDAY() - varplayer_1749) >= 5) && (varbitplayer_16464 == 2))) {

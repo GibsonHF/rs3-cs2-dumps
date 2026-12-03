@@ -9,7 +9,7 @@ function script1567(int0: number): void {
             break;
         }
         case 906: {
-            IF_SETHIDE(int0, comp(906, 172));  // lobbyscreen:softkeyboard_close_layer
+            IF_SETHIDE(int0, comp(906, 173));  // lobbyscreen:black_out_rect
             break;
         }
         case 744: {

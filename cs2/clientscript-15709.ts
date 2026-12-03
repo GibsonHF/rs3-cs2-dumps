@@ -6,7 +6,7 @@ function script15709(int0: number): number {
             return 48759156;
         }
         case 906: {
-            return 59375786;
+            return 59375787;
         }
     };
     if ((int0 == 1)) {

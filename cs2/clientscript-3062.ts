@@ -7,7 +7,7 @@ function script3062(int0: number): number {
     var int3 = 0;
     var int4 = 0;
     var string2 = "";
-    IF_SETHIDE(true, comp(906, 148));  // lobbyscreen:email_validation
+    IF_SETHIDE(true, comp(906, 149));  // lobbyscreen:under_13
     if (((varclient_1100 == 42) || (varclient_1100 == 43))) {
         return 0;
     };
@@ -32,15 +32,12 @@ function script3062(int0: number): number {
     script3097();
     varclient_1100 = -1;
     if (((script2727() == 1) && (varclient_547 == 0))) {
-        IF_SETHIDE(false, comp(906, 101));  // lobbyscreen:pvp_warning
+        IF_SETHIDE(false, comp(906, 102));  // lobbyscreen:beta_save_container
         unk11087(9265, 0, 160);
         return 0;
     };
     varclient_200 = 0;
     varclient_1745 = false;
-    if ((varplayer_1747 > 0)) {
-        script5861(varplayer_1747);
-    };
     script3064(0);
     LOBBY_ENTERGAME(varclient_4192, varclient_4193);
     DETAILGET_SOUNDVOL();

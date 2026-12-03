@@ -71,15 +71,16 @@ function script2963(int0: number, int1: number, int2: number): void {
     var int26 = FRIEND_COUNT();
     var int27 = (0 + (int18 * int26));
     while ((int24 < int26)) {
-        if ((CC_FIND(int4, int24) == 1)) {
-            [string0, string1] = FRIEND_GETNAME(int24);
-            if ((STRINGWIDTH(string0, int19) > int20)) {
-                while ((STRINGWIDTH(`${string0}...`, int19) > int20)) {
-                    string0 = SUBSTRING(string0, 0, (STRING_LENGTH(string0) - 1));
-                };
-                string0 = `${string0}...`;
+        if ((int20 <= 17)) {
+            if ((CC_FIND(int4, int24) == 1)) {
+                CC_SETTEXT("...");
+            } else if ((CC_FIND(int4, int24) == 1)) {
+                [string0, string1] = FRIEND_GETNAME(int24);
                 CC_SETTEXT(string0);
             };
+        } else if ((CC_FIND(int4, int24) == 1)) {
+            [string0, string1] = FRIEND_GETNAME(int24);
+            CC_SETTEXT(string0);
         };
         int25 = FRIEND_GETWORLD(int24);
         if (((CC_FIND(int7, int24) == 1) && (CC_FIND[1](int6, int24) == 1))) {

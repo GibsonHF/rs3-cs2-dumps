@@ -11,7 +11,7 @@ function script3097(): void {
     IF_SETTEXT("", comp(820, 10));  // lobbyscreen_popup:text
     IF_SETHIDE(true, comp(820, 9));  // lobbyscreen_popup:static_graphic
     IF_SETHIDE(true, comp(820, 6));  // lobbyscreen_popup:spinner
-    IF_SETONKEY(callback(), comp(906, 151));  // lobbyscreen:popup
-    IF_SETHIDE(true, comp(906, 151));  // lobbyscreen:popup
+    IF_SETONKEY(callback(), comp(906, 152));  // lobbyscreen:mobile_sidemenu_blackout
+    IF_SETHIDE(true, comp(906, 152));  // lobbyscreen:mobile_sidemenu_blackout
     return;
 }

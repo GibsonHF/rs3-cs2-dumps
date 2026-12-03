@@ -11,10 +11,10 @@ function script3067(int0: number, int1: number): void {
         return;
     };
     if ((WORLDLIST_FETCH() == 0)) {
-        IF_SETONTIMER(callback(script3067, int0, int1), comp(906, 92));  // lobbyscreen:login_favs
+        IF_SETONTIMER(callback(script3067, int0, int1), comp(906, 93));  // lobbyscreen:favs_icons
         return;
     };
-    IF_SETONTIMER(callback(), comp(906, 92));  // lobbyscreen:login_favs
+    IF_SETONTIMER(callback(), comp(906, 93));  // lobbyscreen:favs_icons
     var int2 = 0;
     var int3 = 0;
     var string0 = "";
@@ -58,7 +58,7 @@ function script3067(int0: number, int1: number): void {
                                 } else if ((unk11027(int2, string2) == 1)) {
                                     varclient_547 = 0;
                                     script3064(1);
-                                    script3062(59375697);
+                                    script3062(59375698);
                                     script3116();
                                 } else {
                                     script3064(1);
@@ -67,7 +67,7 @@ function script3067(int0: number, int1: number): void {
                             } else if ((unk11027(int2, string2) == 1)) {
                                 varclient_547 = 0;
                                 script3064(1);
-                                script3062(59375697);
+                                script3062(59375698);
                                 script3116();
                             } else {
                                 script3064(1);
@@ -76,7 +76,7 @@ function script3067(int0: number, int1: number): void {
                         } else if ((unk11027(int2, string2) == 1)) {
                             varclient_547 = 0;
                             script3064(1);
-                            script3062(59375697);
+                            script3062(59375698);
                             script3116();
                         } else {
                             script3064(1);
@@ -90,7 +90,7 @@ function script3067(int0: number, int1: number): void {
                             } else if ((unk11027(int2, string2) == 1)) {
                                 varclient_547 = 0;
                                 script3064(1);
-                                script3062(59375697);
+                                script3062(59375698);
                                 script3116();
                             } else {
                                 script3064(1);
@@ -99,7 +99,7 @@ function script3067(int0: number, int1: number): void {
                         } else if ((unk11027(int2, string2) == 1)) {
                             varclient_547 = 0;
                             script3064(1);
-                            script3062(59375697);
+                            script3062(59375698);
                             script3116();
                         } else {
                             script3064(1);
@@ -108,7 +108,7 @@ function script3067(int0: number, int1: number): void {
                     } else if ((unk11027(int2, string2) == 1)) {
                         varclient_547 = 0;
                         script3064(1);
-                        script3062(59375697);
+                        script3062(59375698);
                         script3116();
                     } else {
                         script3064(1);
@@ -122,7 +122,7 @@ function script3067(int0: number, int1: number): void {
                         } else if ((unk11027(int2, string2) == 1)) {
                             varclient_547 = 0;
                             script3064(1);
-                            script3062(59375697);
+                            script3062(59375698);
                             script3116();
                         } else {
                             script3064(1);
@@ -131,7 +131,7 @@ function script3067(int0: number, int1: number): void {
                     } else if ((unk11027(int2, string2) == 1)) {
                         varclient_547 = 0;
                         script3064(1);
-                        script3062(59375697);
+                        script3062(59375698);
                         script3116();
                     } else {
                         script3064(1);
@@ -140,14 +140,14 @@ function script3067(int0: number, int1: number): void {
                 } else if ((unk11027(int2, string2) == 1)) {
                     varclient_547 = 0;
                     script3064(1);
-                    script3062(59375697);
+                    script3062(59375698);
                     script3116();
                 } else {
                     script3064(1);
                     script3093(-5, 4036, "Connection Failed", "Could not connect you to the chosen world. Please choose another.", 2608, "", "Back");
                 };
             } else {
-                script3062(59375697);
+                script3062(59375698);
             };
         } else {
             script3093(-5, 4036, "Connection Failed", `World ${inttostring(int7, 10)} is running in a different language or is unavailable.`, 2608, "", "Back");
@@ -169,7 +169,7 @@ function script3067(int0: number, int1: number): void {
                             } else if ((unk11027(int2, string2) == 1)) {
                                 varclient_547 = 0;
                                 script3064(1);
-                                script3062(59375697);
+                                script3062(59375698);
                                 script3116();
                             } else {
                                 script3064(1);
@@ -178,7 +178,7 @@ function script3067(int0: number, int1: number): void {
                         } else if ((unk11027(int2, string2) == 1)) {
                             varclient_547 = 0;
                             script3064(1);
-                            script3062(59375697);
+                            script3062(59375698);
                             script3116();
                         } else {
                             script3064(1);
@@ -187,7 +187,7 @@ function script3067(int0: number, int1: number): void {
                     } else if ((unk11027(int2, string2) == 1)) {
                         varclient_547 = 0;
                         script3064(1);
-                        script3062(59375697);
+                        script3062(59375698);
                         script3116();
                     } else {
                         script3064(1);
@@ -201,7 +201,7 @@ function script3067(int0: number, int1: number): void {
                         } else if ((unk11027(int2, string2) == 1)) {
                             varclient_547 = 0;
                             script3064(1);
-                            script3062(59375697);
+                            script3062(59375698);
                             script3116();
                         } else {
                             script3064(1);
@@ -210,7 +210,7 @@ function script3067(int0: number, int1: number): void {
                     } else if ((unk11027(int2, string2) == 1)) {
                         varclient_547 = 0;
                         script3064(1);
-                        script3062(59375697);
+                        script3062(59375698);
                         script3116();
                     } else {
                         script3064(1);
@@ -219,7 +219,7 @@ function script3067(int0: number, int1: number): void {
                 } else if ((unk11027(int2, string2) == 1)) {
                     varclient_547 = 0;
                     script3064(1);
-                    script3062(59375697);
+                    script3062(59375698);
                     script3116();
                 } else {
                     script3064(1);
@@ -233,7 +233,7 @@ function script3067(int0: number, int1: number): void {
                     } else if ((unk11027(int2, string2) == 1)) {
                         varclient_547 = 0;
                         script3064(1);
-                        script3062(59375697);
+                        script3062(59375698);
                         script3116();
                     } else {
                         script3064(1);
@@ -242,7 +242,7 @@ function script3067(int0: number, int1: number): void {
                 } else if ((unk11027(int2, string2) == 1)) {
                     varclient_547 = 0;
                     script3064(1);
-                    script3062(59375697);
+                    script3062(59375698);
                     script3116();
                 } else {
                     script3064(1);
@@ -251,14 +251,14 @@ function script3067(int0: number, int1: number): void {
             } else if ((unk11027(int2, string2) == 1)) {
                 varclient_547 = 0;
                 script3064(1);
-                script3062(59375697);
+                script3062(59375698);
                 script3116();
             } else {
                 script3064(1);
                 script3093(-5, 4036, "Connection Failed", "Could not connect you to the chosen world. Please choose another.", 2608, "", "Back");
             };
         } else {
-            script3062(59375697);
+            script3062(59375698);
         };
     } else {
         script3093(-5, 4036, "Connection Failed", `World ${inttostring(int7, 10)} is running in a different language or is unavailable.`, 2608, "", "Back");

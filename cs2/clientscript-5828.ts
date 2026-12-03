@@ -237,7 +237,7 @@ function script5828(int0: number, int1: number, int2: number, int3: number, int4
                 string7 = string4;
             };
             if ((enum_hasoutput(0, 7339 as cs2enum, int13) == 1)) {
-                int45 = script7235(`Accuracy: ${string7}${TOSTRING_LOCALISED(int13, 1)}</col> `, string3, int2, int3, int4, int45);
+                int45 = script7235(`Accuracy: ${string7}${TOSTRING_LOCALISED(int13, 1)} (Tier ${inttostring(enum_getvalue(0, 0, 7338, int13), 10)})</col> `, string3, int2, int3, int4, int45);
             } else {
                 int45 = script7236("Accuracy", int13, int7, string7, int2, int3, int4, int45);
             };
@@ -257,7 +257,7 @@ function script5828(int0: number, int1: number, int2: number, int3: number, int4
             int42 = enum_getvalue(0, 26, 8289, OC_WEARPOS(int0));
             if ((int42 != -1)) {
                 if ((enum_hasoutput(0, int42, int15) == 1)) {
-                    int45 = script7235(`Armour: ${string7}${TOSTRING_LOCALISED(MAX(1, (int15 / 10)), 1)}</col>`, string3, int2, int3, int4, int45);
+                    int45 = script7235(`Armour: ${string7}${TOSTRING_LOCALISED(MAX(1, (int15 / 10)), 1)} (Tier ${inttostring(enum_getreverseindex(0, 0, int42, int15, 0), 10)})</col>`, string3, int2, int3, int4, int45);
                 } else {
                     int45 = script7236("Armour", MAX(1, (int15 / 10)), int7, string7, int2, int3, int4, int45);
                 };
@@ -773,6 +773,9 @@ function script5828(int0: number, int1: number, int2: number, int3: number, int4
     };
     if ((varbitplayer_42534 == 0)) {
         int39 = item_getparam(int0, 2281);
+        if (((int0 == 41081) && (varplayer_7253 != -1))) {
+            int39 = item_getparam(varplayer_7253, 2281);
+        };
         if ((int39 != -1)) {
             int39 = struct_getparam(int39, 7601);
             if ((int39 != -1)) {
@@ -781,6 +784,9 @@ function script5828(int0: number, int1: number, int2: number, int3: number, int4
             };
         } else {
             int39 = item_getparam(int0, 7601);
+            if (((int0 == 41081) && (varplayer_7253 != -1))) {
+                int39 = item_getparam(varplayer_7253, 7601);
+            };
             if ((int39 != -1)) {
                 int45 = script7235(script4744(int39, 1), string3, int2, int3, int4, int45);
                 int39 = -1;
@@ -2121,6 +2127,7 @@ function script5828(int0: number, int1: number, int2: number, int3: number, int4
                                         string13 = inttostring((enum_getvalue(33, 0, 6560, int0) + 2), 10);
                                     };
                                 };
+                                int45 = script7235(`Cutting power: Tier ${string13}`, string3, int2, int3, int4, int45);
                             };
                             break;
                         }

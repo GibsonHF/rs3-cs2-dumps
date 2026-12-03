@@ -1,6 +1,6 @@
 //
 function script2670(): void {
-    if ((IF_GETHIDE(comp(906, 124)) == true)) {  // lobbyscreen:email_validation_button_layer
+    if ((IF_GETHIDE(comp(906, 125)) == true)) {  // lobbyscreen:button_evalid
         return;
     };
     var string0 = "Email Registration";
@@ -44,9 +44,9 @@ function script2670(): void {
         }
     };
     if ((int0 == 1)) {
-        script10017(59375740, -1, 6, 1, "null", -1);
+        script10017(59375741, -1, 6, 1, "null", -1);
     };
-    script10059(string0, string1, string2, 59375741);
-    IF_SETONBUTTONCLICK(callback(script3088, int1), 59375741);
+    script10059(string0, string1, string2, 59375742);
+    IF_SETONBUTTONCLICK(callback(script3088, int1), 59375742);
     return;
 }

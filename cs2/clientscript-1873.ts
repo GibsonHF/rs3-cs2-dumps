@@ -6,7 +6,7 @@ function script1873(): void {
             varclient_1745 = false;
         };
         script3064(1);
-        IF_SETONTIMER(callback(), comp(906, 81));  // lobbyscreen:login_button
+        IF_SETONTIMER(callback(), comp(906, 82));  // lobbyscreen:login_button_text
         script3097();
     };
     return;

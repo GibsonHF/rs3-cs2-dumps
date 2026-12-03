@@ -11,7 +11,7 @@ function script12418(int0: number): void {
         };
         [int1, int2] = script8825(5, 102);
         if ((int1 == 0)) {
-            IF_SETOPKEY(1, 0, 0, comp(1678, 24));
+            IF_SETOPKEY(1, 0, 0, comp(1678, 22));
         } else {
             script8844(1, int1, int2, 109969430, -1);
         };

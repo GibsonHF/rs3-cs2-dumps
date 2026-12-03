@@ -46,16 +46,16 @@ function script2601(): void {
         int5 = 2517;
     };
     if ((int0 == 2)) {
-        script10017(59375752, -1, 6, 2, "null", -1);
+        script10017(59375753, -1, 6, 2, "null", -1);
     } else if ((int0 == 1)) {
-        script10017(59375752, -1, 6, 1, "null", -1);
+        script10017(59375753, -1, 6, 1, "null", -1);
     };
     if ((PLAYERMEMBER() == true)) {
-        script13959(59375754, 28696, 0);
+        script13959(59375755, 28696, 0);
     } else {
-        script13959(59375754, 28697, 0);
+        script13959(59375755, 28697, 0);
     };
-    script10059(string0, "", string1, 59375753);
-    IF_SETONBUTTONCLICK(callback(script3088, int5), 59375753);
+    script10059(string0, "", string1, 59375754);
+    IF_SETONBUTTONCLICK(callback(script3088, int5), 59375754);
     return;
 }

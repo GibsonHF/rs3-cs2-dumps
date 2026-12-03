@@ -12,8 +12,8 @@ function script10441(int0: number, int1: number, int2: number): void {
     var int8 = comp(1477, 944);
     switch (IF_GETTOP()) {
         case 906: {
-            int7 = comp(906, 164);  // lobbyscreen:dropdown_list
-            int8 = comp(906, 165);  // lobbyscreen:dropdown_build
+            int7 = comp(906, 165);  // lobbyscreen:dropdown_build
+            int8 = comp(906, 166);  // lobbyscreen:dropdown_scrollbar
             break;
         }
         case 744: {

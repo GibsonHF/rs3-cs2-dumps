@@ -4,8 +4,8 @@ function script10444(): void {
     var int1 = comp(1477, 943);
     switch (IF_GETTOP()) {
         case 906: {
-            int0 = comp(906, 159);  // lobbyscreen:dropdown_panel
-            int1 = comp(906, 164);  // lobbyscreen:dropdown_list
+            int0 = comp(906, 160);  // lobbyscreen:dropdown_background
+            int1 = comp(906, 165);  // lobbyscreen:dropdown_build
             break;
         }
         case 744: {

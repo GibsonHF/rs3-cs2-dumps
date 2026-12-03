@@ -4,7 +4,7 @@ function script3190(): void {
     var int1 = 59965481;
     var int2 = 59965443;
     var int3 = 28782;
-    IF_SETHIDE(false, comp(906, 145));  // lobbyscreen:report_abuse_stage2
+    IF_SETHIDE(false, comp(906, 146));  // lobbyscreen:report_abuse_ignore
     if ((IF_GETHIDE(enum_getvalue(0, 9, 14462 as cs2enum, 4)) == false)) {
         script3161(0);
     };

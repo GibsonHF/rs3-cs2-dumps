@@ -15,12 +15,12 @@ function script2649(): void {
     };
     if ((int1 == 1)) {
         if ((int0 < 100)) {
-            script10017(59375746, -1, 6, 0, inttostring(int0, 10), -1);
+            script10017(59375747, -1, 6, 0, inttostring(int0, 10), -1);
         } else {
-            script10017(59375746, -1, 6, 0, "*", -1);
+            script10017(59375747, -1, 6, 0, "*", -1);
         };
     };
-    script10059(string0, string1, string2, 59375747);
-    IF_SETONBUTTONCLICK(callback(script3088, 2501), 59375747);
+    script10059(string0, string1, string2, 59375748);
+    IF_SETONBUTTONCLICK(callback(script3088, 2501), 59375748);
     return;
 }

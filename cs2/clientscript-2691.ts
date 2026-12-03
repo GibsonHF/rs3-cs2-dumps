@@ -1,6 +1,6 @@
 //
 function script2691(): void {
-    if ((IF_GETHIDE(comp(906, 127)) == true)) {  // lobbyscreen:authenticator_button_layer
+    if ((IF_GETHIDE(comp(906, 128)) == true)) {  // lobbyscreen:button_authenticator
         return;
     };
     var string0 = "totp-authenticator";
@@ -21,9 +21,9 @@ function script2691(): void {
         int1 = 2507;
     };
     if ((int0 == 1)) {
-        script10017(59375743, -1, 6, 1, "null", -1);
+        script10017(59375744, -1, 6, 1, "null", -1);
     };
-    script10059(string2, string3, string4, 59375744);
-    IF_SETONBUTTONCLICK(callback(script3088, int1), 59375744);
+    script10059(string2, string3, string4, 59375745);
+    IF_SETONBUTTONCLICK(callback(script3088, int1), 59375745);
     return;
 }

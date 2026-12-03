@@ -11,14 +11,14 @@ function script10435(int0: number, int1: number, int2: number, int3: number, int
     SOUND_VORBIS_VOLUME(36961 as vorbis, 1, 0, 120);
     switch (IF_GETTOP()) {
         case 906: {
-            int10 = 59375775;
-            int11 = 59375780;
-            int12 = 59375781;
-            int13 = 59375779;
-            int14 = 59375777;
-            int15 = 59375776;
-            int16 = 59375782;
-            int17 = 59375778;
+            int10 = 59375776;
+            int11 = 59375781;
+            int12 = 59375782;
+            int13 = 59375780;
+            int14 = 59375778;
+            int15 = 59375777;
+            int16 = 59375783;
+            int17 = 59375779;
             break;
         }
         case 744: {

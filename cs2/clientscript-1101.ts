@@ -76,13 +76,11 @@ function script1101(int0: number, int1: number, int2: number, int3: number): voi
         CC_SETOP(8, "Delete");
         CC_SETONOP(callback(script126, -2147483644, "event_opbase", int1));
         string2 = string0;
-        if ((STRINGWIDTH(string0, int17) > int2)) {
-            while ((STRINGWIDTH(`${string0}...`, int17) > int2)) {
-                string0 = SUBSTRING(string0, 0, (STRING_LENGTH(string0) - 1));
-            };
-            string0 = `${string0}...`;
+        if ((int2 <= 17)) {
+            CC_SETTEXT("...");
+        } else {
+            CC_SETTEXT(string0);
         };
-        CC_SETTEXT(string0);
         if ((int8 == 1)) {
             string2 = `${string2}<br>Last known as: ${string1}`;
         };

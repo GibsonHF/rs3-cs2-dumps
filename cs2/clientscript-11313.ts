@@ -38,5 +38,12 @@ function script11313(int0: number, int1: number): void {
         };
         script8110(1003);
     };
+    if ((IF_FIND(comp(1503, 16)) == 1)) {  // combatv2_legacy_side:com_16
+        if ((varbitplayer_27168 == 1)) {
+            IF_SETHIDE(false, comp(1503, 16));  // combatv2_legacy_side:com_16
+        } else {
+            IF_SETHIDE(true, comp(1503, 16));  // combatv2_legacy_side:com_16
+        };
+    };
     return;
 }

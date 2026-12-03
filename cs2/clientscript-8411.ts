@@ -736,8 +736,14 @@ function script8411(int0: number, int1: number): void {
                                         IF_SETHIDE(true, int9);
                                     } else {
                                         if ((int0 == 17)) {
-                                            if ((varplayer_3871 == 0)) {
+                                            if ((int20 == 0)) {
                                                 IF_SETHIDE(true, int9);
+                                            } else if ((varplayer_3871 == 0)) {
+                                                if ((script9908() == 1)) {
+                                                    IF_SETHIDE(true, int9);
+                                                } else {
+                                                    IF_SETHIDE(false, int9);
+                                                };
                                             } else {
                                                 IF_SETHIDE(false, int9);
                                             };
@@ -760,8 +766,14 @@ function script8411(int0: number, int1: number): void {
                                     };
                                 } else {
                                     if ((int0 == 17)) {
-                                        if ((varplayer_3871 == 0)) {
+                                        if ((int20 == 0)) {
                                             IF_SETHIDE(true, int9);
+                                        } else if ((varplayer_3871 == 0)) {
+                                            if ((script9908() == 1)) {
+                                                IF_SETHIDE(true, int9);
+                                            } else {
+                                                IF_SETHIDE(false, int9);
+                                            };
                                         } else {
                                             IF_SETHIDE(false, int9);
                                         };
@@ -784,8 +796,14 @@ function script8411(int0: number, int1: number): void {
                                 };
                             } else {
                                 if ((int0 == 17)) {
-                                    if ((varplayer_3871 == 0)) {
+                                    if ((int20 == 0)) {
                                         IF_SETHIDE(true, int9);
+                                    } else if ((varplayer_3871 == 0)) {
+                                        if ((script9908() == 1)) {
+                                            IF_SETHIDE(true, int9);
+                                        } else {
+                                            IF_SETHIDE(false, int9);
+                                        };
                                     } else {
                                         IF_SETHIDE(false, int9);
                                     };
@@ -808,8 +826,14 @@ function script8411(int0: number, int1: number): void {
                             };
                         } else {
                             if ((int0 == 17)) {
-                                if ((varplayer_3871 == 0)) {
+                                if ((int20 == 0)) {
                                     IF_SETHIDE(true, int9);
+                                } else if ((varplayer_3871 == 0)) {
+                                    if ((script9908() == 1)) {
+                                        IF_SETHIDE(true, int9);
+                                    } else {
+                                        IF_SETHIDE(false, int9);
+                                    };
                                 } else {
                                     IF_SETHIDE(false, int9);
                                 };
@@ -832,8 +856,14 @@ function script8411(int0: number, int1: number): void {
                         };
                     } else {
                         if ((int0 == 17)) {
-                            if ((varplayer_3871 == 0)) {
+                            if ((int20 == 0)) {
                                 IF_SETHIDE(true, int9);
+                            } else if ((varplayer_3871 == 0)) {
+                                if ((script9908() == 1)) {
+                                    IF_SETHIDE(true, int9);
+                                } else {
+                                    IF_SETHIDE(false, int9);
+                                };
                             } else {
                                 IF_SETHIDE(false, int9);
                             };
@@ -856,8 +886,14 @@ function script8411(int0: number, int1: number): void {
                     };
                 } else {
                     if ((int0 == 17)) {
-                        if ((varplayer_3871 == 0)) {
+                        if ((int20 == 0)) {
                             IF_SETHIDE(true, int9);
+                        } else if ((varplayer_3871 == 0)) {
+                            if ((script9908() == 1)) {
+                                IF_SETHIDE(true, int9);
+                            } else {
+                                IF_SETHIDE(false, int9);
+                            };
                         } else {
                             IF_SETHIDE(false, int9);
                         };
@@ -880,8 +916,14 @@ function script8411(int0: number, int1: number): void {
                 };
             } else {
                 if ((int0 == 17)) {
-                    if ((varplayer_3871 == 0)) {
+                    if ((int20 == 0)) {
                         IF_SETHIDE(true, int9);
+                    } else if ((varplayer_3871 == 0)) {
+                        if ((script9908() == 1)) {
+                            IF_SETHIDE(true, int9);
+                        } else {
+                            IF_SETHIDE(false, int9);
+                        };
                     } else {
                         IF_SETHIDE(false, int9);
                     };
@@ -915,8 +957,14 @@ function script8411(int0: number, int1: number): void {
                                         IF_SETHIDE(true, int9);
                                     } else {
                                         if ((int0 == 17)) {
-                                            if ((varplayer_3871 == 0)) {
+                                            if ((int20 == 0)) {
                                                 IF_SETHIDE(true, int9);
+                                            } else if ((varplayer_3871 == 0)) {
+                                                if ((script9908() == 1)) {
+                                                    IF_SETHIDE(true, int9);
+                                                } else {
+                                                    IF_SETHIDE(false, int9);
+                                                };
                                             } else {
                                                 IF_SETHIDE(false, int9);
                                             };
@@ -962,8 +1010,14 @@ function script8411(int0: number, int1: number): void {
                                     };
                                 } else {
                                     if ((int0 == 17)) {
-                                        if ((varplayer_3871 == 0)) {
+                                        if ((int20 == 0)) {
                                             IF_SETHIDE(true, int9);
+                                        } else if ((varplayer_3871 == 0)) {
+                                            if ((script9908() == 1)) {
+                                                IF_SETHIDE(true, int9);
+                                            } else {
+                                                IF_SETHIDE(false, int9);
+                                            };
                                         } else {
                                             IF_SETHIDE(false, int9);
                                         };
@@ -1009,8 +1063,14 @@ function script8411(int0: number, int1: number): void {
                                 };
                             } else {
                                 if ((int0 == 17)) {
-                                    if ((varplayer_3871 == 0)) {
+                                    if ((int20 == 0)) {
                                         IF_SETHIDE(true, int9);
+                                    } else if ((varplayer_3871 == 0)) {
+                                        if ((script9908() == 1)) {
+                                            IF_SETHIDE(true, int9);
+                                        } else {
+                                            IF_SETHIDE(false, int9);
+                                        };
                                     } else {
                                         IF_SETHIDE(false, int9);
                                     };
@@ -1056,8 +1116,14 @@ function script8411(int0: number, int1: number): void {
                             };
                         } else {
                             if ((int0 == 17)) {
-                                if ((varplayer_3871 == 0)) {
+                                if ((int20 == 0)) {
                                     IF_SETHIDE(true, int9);
+                                } else if ((varplayer_3871 == 0)) {
+                                    if ((script9908() == 1)) {
+                                        IF_SETHIDE(true, int9);
+                                    } else {
+                                        IF_SETHIDE(false, int9);
+                                    };
                                 } else {
                                     IF_SETHIDE(false, int9);
                                 };
@@ -1103,8 +1169,14 @@ function script8411(int0: number, int1: number): void {
                         };
                     } else {
                         if ((int0 == 17)) {
-                            if ((varplayer_3871 == 0)) {
+                            if ((int20 == 0)) {
                                 IF_SETHIDE(true, int9);
+                            } else if ((varplayer_3871 == 0)) {
+                                if ((script9908() == 1)) {
+                                    IF_SETHIDE(true, int9);
+                                } else {
+                                    IF_SETHIDE(false, int9);
+                                };
                             } else {
                                 IF_SETHIDE(false, int9);
                             };
@@ -1150,8 +1222,14 @@ function script8411(int0: number, int1: number): void {
                     };
                 } else {
                     if ((int0 == 17)) {
-                        if ((varplayer_3871 == 0)) {
+                        if ((int20 == 0)) {
                             IF_SETHIDE(true, int9);
+                        } else if ((varplayer_3871 == 0)) {
+                            if ((script9908() == 1)) {
+                                IF_SETHIDE(true, int9);
+                            } else {
+                                IF_SETHIDE(false, int9);
+                            };
                         } else {
                             IF_SETHIDE(false, int9);
                         };
@@ -1197,8 +1275,14 @@ function script8411(int0: number, int1: number): void {
                 };
             } else {
                 if ((int0 == 17)) {
-                    if ((varplayer_3871 == 0)) {
+                    if ((int20 == 0)) {
                         IF_SETHIDE(true, int9);
+                    } else if ((varplayer_3871 == 0)) {
+                        if ((script9908() == 1)) {
+                            IF_SETHIDE(true, int9);
+                        } else {
+                            IF_SETHIDE(false, int9);
+                        };
                     } else {
                         IF_SETHIDE(false, int9);
                     };

@@ -1,6 +1,18 @@
 //
 function script5694(): void {
-    IF_SETTEXT("", comp(1218, 254));  // skillguide:members_locked_tooltip_text
-    IF_SETHIDE(true, comp(1218, 251));  // skillguide:members_locked_tooltip
+    if ((WORLDLIST_FETCH() == 0)) {
+        return;
+    };
+    IF_SETONTIMER(callback(), comp(906, 7));  // lobbyscreen:entry_checks_timer
+    var string0 = "";
+    var int0 = 0;
+    var string1 = "";
+    if ((varplayer_1747 > 0)) {
+        [int0, string1, int0, string1, int0, int0, string0] = WORLDLIST_SPECIFIC(varplayer_1747);
+        if ((unk11027(varplayer_1747, string0) == 1)) {
+            script3116();
+        };
+        varplayer_1747 = 0;
+    };
     return;
 }

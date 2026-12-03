@@ -27,6 +27,6 @@ function script2920(int0: number, int1: number, string0: string): void {
     } else {
         IF_SETHIDE(true, comp(914, 12));  // lobbyscreen_report_abuse_stage1:mute_checkbox
     };
-    IF_SETHIDE(false, comp(906, 144));  // lobbyscreen:report_abuse_stage1
+    IF_SETHIDE(false, comp(906, 145));  // lobbyscreen:report_abuse_stage2
     return;
 }

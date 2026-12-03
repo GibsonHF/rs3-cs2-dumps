@@ -1,6 +1,6 @@
 //[proc,lobby_popup]
 function script3093(int0: number, int1: number, int2: number, string0: string, string1: string, string2: string, string3: string): void {
-    if ((IF_GETHIDE(comp(906, 151)) == false)) {  // lobbyscreen:popup
+    if ((IF_GETHIDE(comp(906, 152)) == false)) {  // lobbyscreen:mobile_sidemenu_blackout
         return;
     };
     script3097();
@@ -102,7 +102,7 @@ function script3093(int0: number, int1: number, int2: number, string0: string, s
     IF_SETSIZE(124, 76, 1, 0, comp(820, 25));  // lobbyscreen_popup:title_bar_tile
     IF_SETTEXT(string0, comp(820, 28));  // lobbyscreen_popup:title
     IF_SETTEXT(string1, comp(820, 10));  // lobbyscreen_popup:text
-    IF_SETONKEY(callback(script3100, -2147483640), comp(906, 151));  // lobbyscreen:popup
-    IF_SETHIDE(false, comp(906, 151));  // lobbyscreen:popup
+    IF_SETONKEY(callback(script3100, -2147483640), comp(906, 152));  // lobbyscreen:mobile_sidemenu_blackout
+    IF_SETHIDE(false, comp(906, 152));  // lobbyscreen:mobile_sidemenu_blackout
     return;
 }

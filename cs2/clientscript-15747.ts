@@ -16,17 +16,15 @@ function script15747(int0: number, int1: number): number {
         switch (int1) {
             case 7081:
             case 7082:
-            case 7083:
-            case 2014:
-            case 2015:
-            case 2016: {
+            case 7083: {
                 if ((varclient_6911 == 1)) {
                     return 0;
                 };
                 break;
             }
             default: {
-                if (((PLAYERMEMBER() == true) || (varclient_6911 == 1))) {
+                script1930();
+                if ((BRANCH_EQUALS(1) || (varclient_6911 == 1))) {
                     return 0;
                 };
                 break;
