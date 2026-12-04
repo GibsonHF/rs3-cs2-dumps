@@ -17,7 +17,8 @@ function script7149(int0: number): number {
             break;
         }
         case 17575: {
-            if ((PLAYERMEMBER() == false)) {
+            script1930();
+            if (BRANCH_EQUALS(0)) {
                 return 0;
             };
             break;
@@ -259,6 +260,12 @@ function script7149(int0: number): number {
         case 12326: {
             script1930();
             if ((BRANCH_EQUALS(0) || (script15757() == 1))) {
+                return 0;
+            };
+            return 1;
+        }
+        case 18233: {
+            if ((varbitplayer_62642 == 1)) {
                 return 0;
             };
             return 1;

@@ -501137,6 +501137,14 @@
   },
   {
     "domain": "PLAYER",
+    "source": "10753 [login_returner]",
+    "lsb": 28,
+    "msb": 28,
+    "wiki_sync": false,
+    "id": "62642"
+  },
+  {
+    "domain": "PLAYER",
     "source": "12212 [invent_blueprint_unlocked_5]",
     "lsb": 0,
     "msb": 0,

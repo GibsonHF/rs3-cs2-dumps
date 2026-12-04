@@ -92431,6 +92431,7 @@ declare var varbitplayer_62638: number;
 declare var varbitplayer_62639: number;
 declare var varbitplayer_62640: number;
 declare var varbitplayer_62641: number;
+declare var varbitplayer_62642: number;
 declare var varbitplayer_62648: number;
 declare var varbitplayer_62649: number;
 declare var varbitplayer_62650: number;

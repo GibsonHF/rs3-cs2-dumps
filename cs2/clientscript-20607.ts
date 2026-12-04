@@ -54,7 +54,8 @@ function script20607(int0: number, int1: number, int2: number, int3: number, int
     var string5 = "";
     var int13 = -1;
     if ((int3 == 0)) {
-        if ((PLAYERMEMBER() == true)) {
+        script1930();
+        if (BRANCH_EQUALS(1)) {
             switch (int0) {
                 case 31861:
                 case 31867:
