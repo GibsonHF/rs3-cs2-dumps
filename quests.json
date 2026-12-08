@@ -16288,7 +16288,7 @@
 			"quest_release_year": 2023, // 7834
 			"quest_release_number": 20, // 7835 chisel:quest_nth_in_release_year
 			"quest_series": 3, // 7836
-			"quest_hidden": 1, // 7838 chisel:quest_is_subquest
+			"quest_hidden": 0, // 7838 chisel:quest_is_subquest
 			"quest_length": 2, // 7855
 			"quest_holiday_hub_signposting": "You can start it by speaking to Santa, near the entrance of the Christmas Village.", // 9392
 			"quest_start_location": 3 // 9393
@@ -16594,7 +16594,7 @@
 			"quest_age": 2, // 7831 chisel:quest_age_period
 			"quest_release_year": 2024, // 7834
 			"quest_series": 3, // 7836
-			"quest_hidden": 1, // 7838 chisel:quest_is_subquest
+			"quest_hidden": 0, // 7838 chisel:quest_is_subquest
 			"quest_length": 2, // 7855
 			"quest_holiday_hub_signposting": "You can start it by speaking to Diango or Cait, in Diango's Workshop.", // 9392
 			"quest_start_location": 3 // 9393
@@ -16894,7 +16894,7 @@
 			"quest_age": 2, // 7831 chisel:quest_age_period
 			"quest_release_year": 2025, // 7834
 			"quest_series": 3, // 7836
-			"quest_hidden": 1, // 7838 chisel:quest_is_subquest
+			"quest_hidden": 0, // 7838 chisel:quest_is_subquest
 			"quest_length": 2, // 7855
 			"quest_holiday_hub_signposting": "You can start it by speaking to the Queen of Snow, in the Snowball Arena.", // 9392
 			"quest_start_location": 3 // 9393
@@ -17399,6 +17399,40 @@
 				"endvalue": 100,
 				"startvalue": 1,
 				"varbit": 46463
+			}
+		]
+	},
+	{
+		"extra": {
+			"quest_id": 375, // 1345 chisel:quest_create_req61_id
+			"quest_description": "Angelo wants to find out if he's a part of Santa's personal rogues' gallery and plans to clear his name by any means necessary.", // 5968
+			"quest_timeline_category": 0, // 7159
+			"quest_name_first_letter_no_accents": "H", // 7219 chisel:quest_sort_char
+			"quest_start_point": "Speak to Angelo in the Land of Snow.", // 7814
+			"quest_rewards_other": "Angelo's Present delivery unlocked for members.<br>Giant Christmas Present Furniture Plans.<br>2000 Christmas Spirit.", // 7823 chisel:quest_reward
+			"quest_icon_big": 19605, // 7829 chisel:quest_icon_small_sprite
+			"quest_age": 2, // 7831 chisel:quest_age_period
+			"quest_release_year": 2026, // 7834
+			"quest_series": 3, // 7836
+			"quest_hidden": 0, // 7838 chisel:quest_is_subquest
+			"quest_length": 2, // 7855
+			"quest_holiday_hub_signposting": "You can start it by speaking to Angelo by the decorated tree outside of Santa's grotto.", // 9392
+			"quest_start_location": 3 // 9393
+		},
+		"id": 537,
+		"name": "Holiday Chicanery",
+		"quest_difficulty": 0,
+		"quest_item_sprite": 19606,
+		"quest_list_name": "Holiday Chicanery",
+		"quest_points": 0,
+		"start_location_path": [
+			85337694
+		],
+		"varbits": [
+			{
+				"endvalue": 100,
+				"startvalue": 5,
+				"varbit": 62685
 			}
 		]
 	}

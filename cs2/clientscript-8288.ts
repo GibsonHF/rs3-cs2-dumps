@@ -62,7 +62,7 @@ function script8288(int0: number): void {
         int25 = 0;
         int27 = (int27 + int26);
     };
-    if ((((varbitplayer_33661 == 1) && (int0 == 4)) && (int24 == 6))) {
+    if ((int0 == 4)) {
         int28 = script14441();
     };
     if ((varbitplayer_60053 == 1)) {
@@ -93,7 +93,7 @@ function script8288(int0: number): void {
             break;
         }
         case 4: {
-            if ((int24 == 6)) {
+            if ((int24 == 1)) {
                 IF_TRIGGEROP(comp(1477, 25), -1, 1);  // toplevel_v2:intern_notes_daily_challenge
             } else if (((varbitplayer_52957 > 0) && (script14441() == -1))) {
                 IF_TRIGGEROP(comp(1477, 25), -1, 1);  // toplevel_v2:intern_notes_daily_challenge

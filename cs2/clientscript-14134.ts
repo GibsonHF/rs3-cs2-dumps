@@ -28,15 +28,15 @@ function script14134(int0: number, int1: number, int2: number, int3: number, int
         string0 = `${string0} - Not stored`;
     };
     if ((CC_FIND(comp(1944, 7), (int3 - 1)) == 1)) {  // toolbelt_v2:toolbelt_click_layer
+        CC_CLEAROPS();
         CC_SETOP(1, `View ${string1}${OC_NAME(int6)}</col>`);
-        if ((struct_getparam(int5, 7765) == 1)) {
-            if ((int7 == 1)) {
-                CC_SETOP(2, `Remove ${string1}${OC_NAME(int6)}</col>`);
-            } else if (((int6 == 2574 as obj) && (int7 == 1))) {
-                CC_SETOP(2, `Look through ${string1}${OC_NAME(int6)}</col>`);
+        if (((struct_getparam(int5, 7765) == 1) && (int7 == 1))) {
+            CC_SETOP(2, `Remove ${string1}${OC_NAME(int6)}</col>`);
+        };
+        if (((int7 == 1) && (strcmp(struct_getparam(int5, 6986), "") != 0))) {
+            if (((MAP_MEMBERS() == 1) || (OC_MEMBERS(int6) == 0))) {
+                CC_SETOP(3, `${struct_getparam(int5, 6986)} ${string1}${OC_NAME(int6)}</col>`);
             };
-        } else if (((int6 == 2574 as obj) && (int7 == 1))) {
-            CC_SETOP(2, `Look through ${string1}${OC_NAME(int6)}</col>`);
         };
         CC_SETONOP(callback(script14099, int5, int6, int7, int2, (int2 - (14 + 20)), -2147483644));
     };

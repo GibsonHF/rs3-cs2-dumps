@@ -34,6 +34,11 @@ function script16001(int0: number, int1: number, int2: number, int3: number): vo
     if ((int4 == 31)) {
         return;
     };
+    if ((int4 == 1000000)) {
+        IF_SETOP(1, "S: Single-target", int0);
+        IF_SETOP(2, "M: Multi-target", int0);
+        return;
+    };
     var int5 = 18;
     if (((PLAYERMEMBER() == false) || (MAP_MEMBERS() == 0))) {
         int5 = 10;

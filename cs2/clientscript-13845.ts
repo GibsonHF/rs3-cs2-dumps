@@ -101,6 +101,9 @@ function script13845(int0: number, int1: number, int2: number, int3: number, int
         };
         if ((int6 == 139)) {
             string0 = "Events";
+            if (((int20 != -1) && (strcmp(struct_getparam(int20, 3493), "") != 0))) {
+                string0 = struct_getparam(int20, 3493);
+            };
         };
         if ((CC_FIND(int0, int4) == 1)) {
             cc_setparam(3536, int6);
@@ -275,7 +278,7 @@ function script13845(int0: number, int1: number, int2: number, int3: number, int
                 CC_SETTRANS(0);
             };
             if ((int6 == 139)) {
-                CC_SETGRAPHIC(27841 as graphic);
+                CC_SETGRAPHIC(script8582(27841));
                 CC_SETTRANS(0);
                 if ((int3 == 0)) {
                     if ((int19 > 32)) {

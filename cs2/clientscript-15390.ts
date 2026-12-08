@@ -1,6 +1,6 @@
 //
 function script15390(int0: number): number {
-    var int1 = 28;
+    var int1 = (28 - INV_FREESPACE(93 as inv));
     var int2 = -1;
     var int3 = -1 as obj;
     switch (OC_CATEGORY(int0)) {

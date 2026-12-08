@@ -1,7 +1,17 @@
 //
 function script2118(int0: number): void {
-    if ((((int0 == comp(1430, 265) /*toplevel_v2_combat_bar:fullscreen_arrow_text*/) || (int0 == comp(1436, 12) /*toplevel_v2_parent_suboverlay_action_bar:fullscreen_arrow_text*/)) || (int0 == comp(640, 23) /*combatv2_actionbar:fullscreen_arrow_text*/))) {
+    if ((((int0 == 93716745) || (int0 == 94109708)) || (int0 == 41943063))) {
         IF_SETONVARTRANSMIT(callback(script2120, -2147483645, 10160, 13846, 13847, 13848, 13849, 5860, 627, 3680, 3680, 9), int0);
+        switch (int0) {
+            case 93716745: {
+                script16001(93716741, 93716740, 93716739, 93716738);
+                break;
+            }
+            case 94109708: {
+                script16001(94109706, 94109705, 94109704, 94109703);
+                break;
+            }
+        };
         if ((script1931() == 1)) {
             if ((varplayer_13847 == 1)) {
                 IF_SETTEXT("M", int0);

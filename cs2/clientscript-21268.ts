@@ -16,7 +16,11 @@ function script21268(): void {
         case 11330:
         case 37762:
         case 37764:
-        case 37768: {
+        case 37768:
+        case 64837:
+        case 64838:
+        case 64839:
+        case 56165: {
             stack(1);
             return;
         }

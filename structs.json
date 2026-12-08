@@ -8692,7 +8692,7 @@
 	{
 		"extra": {
 			"rewardshop_item_name": "Snowman Plead", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 1000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 250, // 4850 chisel:rewards_interface_cost
 			"rewardshop_icon": 19618, // 4852 chisel:rewards_interface_sprite
 			"rewardshop_buy_option_1": 1, // 4854
 			"rewardshop_tooltip": "Unlocks the 'Snowman Plead' overhead emote.", // 4858 chisel:rewards_interface_item_desc
@@ -8703,7 +8703,7 @@
 	{
 		"extra": {
 			"rewardshop_item_name": "Snowman Holding Back Tears", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 1000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 250, // 4850 chisel:rewards_interface_cost
 			"rewardshop_icon": 19619, // 4852 chisel:rewards_interface_sprite
 			"rewardshop_buy_option_1": 1, // 4854
 			"rewardshop_tooltip": "Unlocks the 'Snowman Holding Back Tears' overhead emote.", // 4858 chisel:rewards_interface_item_desc
@@ -8714,7 +8714,7 @@
 	{
 		"extra": {
 			"rewardshop_item_name": "Snowman Melt", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 1000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 250, // 4850 chisel:rewards_interface_cost
 			"rewardshop_icon": 19620, // 4852 chisel:rewards_interface_sprite
 			"rewardshop_buy_option_1": 1, // 4854
 			"rewardshop_tooltip": "Unlocks the 'Snowman Melt' overhead emote.", // 4858 chisel:rewards_interface_item_desc
@@ -8725,7 +8725,7 @@
 	{
 		"extra": {
 			"rewardshop_item_name": "Snowman Despair", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 1000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 250, // 4850 chisel:rewards_interface_cost
 			"rewardshop_icon": 19621, // 4852 chisel:rewards_interface_sprite
 			"rewardshop_buy_option_1": 1, // 4854
 			"rewardshop_tooltip": "Unlocks the 'Snowman Despair' overhead emote.", // 4858 chisel:rewards_interface_item_desc
@@ -8736,7 +8736,7 @@
 	{
 		"extra": {
 			"rewardshop_item_name": "Santa Salute", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 1000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 250, // 4850 chisel:rewards_interface_cost
 			"rewardshop_icon": 19622, // 4852 chisel:rewards_interface_sprite
 			"rewardshop_buy_option_1": 1, // 4854
 			"rewardshop_tooltip": "Unlocks the 'Santa Salute' overhead emote.", // 4858 chisel:rewards_interface_item_desc
@@ -8748,7 +8748,7 @@
 		"extra": {
 			"mtxmgt_item_struct": 958, // 4414 chisel:outfit_info_vbId
 			"rewardshop_item_name": "'Warm mug of' title", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 1000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 250, // 4850 chisel:rewards_interface_cost
 			"rewardshop_icon": 17706, // 4852 chisel:rewards_interface_sprite
 			"rewardshop_buy_option_1": 1, // 4854
 			"rewardshop_tooltip": "Unlocks the 'Warm mug of' title.", // 4858 chisel:rewards_interface_item_desc
@@ -8760,7 +8760,7 @@
 		"extra": {
 			"mtxmgt_item_struct": 4095, // 4414 chisel:outfit_info_vbId
 			"rewardshop_item_name": "Festive Holly Guard", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 7500, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 500, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 57982, // 4851 chisel:rewards_interface_item
 			"rewardshop_buy_option_1": 1, // 4854
 			"rewardshop_tooltip": "Unlocks the 'Festive Holly Guard' cosmetic override.", // 4858 chisel:rewards_interface_item_desc
@@ -8772,7 +8772,7 @@
 		"extra": {
 			"mtxmgt_item_struct": 4096, // 4414 chisel:outfit_info_vbId
 			"rewardshop_item_name": "Festive Snowglobe Lantern", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 7500, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 500, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 57983, // 4851 chisel:rewards_interface_item
 			"rewardshop_buy_option_1": 1, // 4854
 			"rewardshop_tooltip": "Unlocks the 'Festive Snowglobe Lantern' cosmetic override.", // 4858 chisel:rewards_interface_item_desc
@@ -8791,7 +8791,7 @@
 		"extra": {
 			"mtxmgt_item_struct": 28923, // 4414 chisel:outfit_info_vbId
 			"rewardshop_item_name": "Oxfam Reindeer Antlers", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 3000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 1200, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 33587, // 4851 chisel:rewards_interface_item
 			"rewardshop_buy_option_1": 1, // 4854
 			"rewardshop_tooltip": "Unlocks the 'Oxfam Reindeer Antlers' cosmetic override.", // 4858 chisel:rewards_interface_item_desc
@@ -8803,7 +8803,7 @@
 		"extra": {
 			"mtxmgt_item_struct": 30437, // 4414 chisel:outfit_info_vbId
 			"rewardshop_item_name": "Nutyaker Outfit", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 5000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 500, // 4850 chisel:rewards_interface_cost
 			"rewardshop_icon": 17299, // 4852 chisel:rewards_interface_sprite
 			"rewardshop_buy_option_1": 1, // 4854
 			"rewardshop_tooltip": "Unlocks the 'Nutyaker Outfit' 5-piece cosmetic override, with both trouser and skirt variants.", // 4858 chisel:rewards_interface_item_desc
@@ -8815,7 +8815,7 @@
 		"extra": {
 			"mtxmgt_item_struct": 30443, // 4414 chisel:outfit_info_vbId
 			"rewardshop_item_name": "Snow Queen's Yeoman Outfit", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 5000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 500, // 4850 chisel:rewards_interface_cost
 			"rewardshop_icon": 17300, // 4852 chisel:rewards_interface_sprite
 			"rewardshop_buy_option_1": 1, // 4854
 			"rewardshop_tooltip": "Unlocks the 'Snow Queen's Yeoman Outfit' 5-piece cosmetic override, with both trouser and skirt variants.", // 4858 chisel:rewards_interface_item_desc
@@ -9063,8 +9063,8 @@
 			"mtxmgt_name": "Diango's Little Helper", // 2533 chisel:SGS_name
 			"mtxmgt_title_id": 737, // 2543 chisel:title_index_in_enum
 			"mtxmgt_source": 8, // 2546
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from the seasonal quest, 'A Christmas Reunion', during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8314 // 6628
 		},
@@ -9077,8 +9077,8 @@
 			"mtxmgt_name": "Warm mug of", // 2533 chisel:SGS_name
 			"mtxmgt_title_id": 738, // 2543 chisel:title_index_in_enum
 			"mtxmgt_source": 8, // 2546
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8314 // 6628
 		},
@@ -37405,6 +37405,208 @@
 	},
 	{
 		"extra": {
+			"toplevel_v2_parent_banner_left": 25907, // 3445
+			"toplevel_v2_parent_banner_right": 26132, // 3447
+			"toplevel_v2_window_name": "Christmas", // 3493 chisel:interface_name
+			"toplevel_v2_window_icon": 25906, // 3495
+			"ribbon_override_icon": 25906, // 5900
+			"side_tab_1_icon_neutral": 28983, // 5901
+			"side_tab_1_icon_highlight": 28983, // 5902
+			"side_tab_1_icon_selected": 28983, // 5903
+			"side_tab_1_layer": 12517385, // 5904
+			"side_tab_1_tooltip": "Advent Calendar", // 5905
+			"side_tab_2_icon_neutral": 25906, // 5906
+			"side_tab_2_icon_highlight": 25906, // 5907
+			"side_tab_2_icon_selected": 25906, // 5908
+			"side_tab_2_layer": 12517377, // 5909
+			"side_tab_2_tooltip": "Event Overview", // 5910
+			"side_tab_3_icon_neutral": 27844, // 5911
+			"side_tab_3_icon_highlight": 27844, // 5912
+			"side_tab_3_icon_selected": 27844, // 5913
+			"side_tab_3_layer": 12517388, // 5914
+			"side_tab_3_tooltip": "Winter Weeks", // 5915
+			"timed_event_start": 9050, // 6132
+			"timed_event_end": 9076, // 6133
+			"timed_event_cleanup": 9085, // 6134
+			"timed_event_name": "Christmas Village 2026", // 6135 chisel:tle_name
+			"timed_event_desc": "The Christmas Village is once again open for the festive season! Head over there to fight some snowmen, complete the seasonal quest, and more.", // 6136 chisel:tle_subtitle
+			"timed_event_id": 50, // 6145 chisel:mtx_tle_curr_host_id
+			"timed_event_interface_override": 191 // 8313
+		},
+		"id": 2890
+	},
+	{
+		"extra": {
+			"mtxmgt_item_struct": 2897, // 4414 chisel:outfit_info_vbId
+			"rewardshop_item_name": "Christmas jumper (Yak)", // 4849 chisel:rewards_interface_item_name
+			"rewardshop_cost": 500, // 4850 chisel:rewards_interface_cost
+			"rewardshop_obj": 64853, // 4851 chisel:rewards_interface_item
+			"rewardshop_buy_option_1": 1, // 4854
+			"rewardshop_tooltip": "Unlocks the 'Christmas jumper (Yak)' cosmetic override.", // 4858 chisel:rewards_interface_item_desc
+			"rewardshop_usetooltip": 1 // 4862 chisel:outfit_piece_4
+		},
+		"id": 2891
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 7, // 2531 chisel:solomons_category
+			"rewardshop_item_name": "Furniture plans: Santa's Lodge sign", // 4849 chisel:rewards_interface_item_name
+			"rewardshop_cost": 500, // 4850 chisel:rewards_interface_cost
+			"rewardshop_obj": 64879, // 4851 chisel:rewards_interface_item
+			"rewardshop_is_reward_obj": 0, // 4853
+			"rewardshop_buy_option_1": 1, // 4854
+			"rewardshop_tooltip": "Unlocks the Santa's Lodge sign furniture plans.", // 4858 chisel:rewards_interface_item_desc
+			"rewardshop_usetooltip": 1, // 4862 chisel:outfit_piece_4
+			"mtxmgt_interface_positioning": 20270, // 9254
+			"league_locality": 21696 // 9457
+		},
+		"id": 2892
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 7, // 2531 chisel:solomons_category
+			"rewardshop_item_name": "Furniture plans: Violet's Christmas Tree", // 4849 chisel:rewards_interface_item_name
+			"rewardshop_cost": 1500, // 4850 chisel:rewards_interface_cost
+			"rewardshop_obj": 64880, // 4851 chisel:rewards_interface_item
+			"rewardshop_is_reward_obj": 0, // 4853
+			"rewardshop_buy_option_1": 1, // 4854
+			"rewardshop_tooltip": "Unlocks Violet's Christmas Tree furniture plans.", // 4858 chisel:rewards_interface_item_desc
+			"rewardshop_requirements": "You must complete the Violet is Blue quest to be able to purchase this item.", // 4859
+			"rewardshop_usetooltip": 1, // 4862 chisel:outfit_piece_4
+			"mtxmgt_interface_positioning": 20269, // 9254
+			"league_locality": 21697 // 9457
+		},
+		"id": 2893
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 7, // 2531 chisel:solomons_category
+			"rewardshop_item_name": "Furniture plans: Snowman", // 4849 chisel:rewards_interface_item_name
+			"rewardshop_cost": 1000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_obj": 64881, // 4851 chisel:rewards_interface_item
+			"rewardshop_is_reward_obj": 0, // 4853
+			"rewardshop_buy_option_1": 1, // 4854
+			"rewardshop_tooltip": "Unlocks the Snowman furniture plans.", // 4858 chisel:rewards_interface_item_desc
+			"rewardshop_usetooltip": 1, // 4862 chisel:outfit_piece_4
+			"mtxmgt_interface_positioning": 20270, // 9254
+			"league_locality": 21698 // 9457
+		},
+		"id": 2894
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 7, // 2531 chisel:solomons_category
+			"rewardshop_item_name": "Furniture plans: Snowy Fir Tree", // 4849 chisel:rewards_interface_item_name
+			"rewardshop_cost": 250, // 4850 chisel:rewards_interface_cost
+			"rewardshop_obj": 64882, // 4851 chisel:rewards_interface_item
+			"rewardshop_is_reward_obj": 0, // 4853
+			"rewardshop_buy_option_1": 1, // 4854
+			"rewardshop_tooltip": "Unlocks the Snowy Fir Tree furniture plans.", // 4858 chisel:rewards_interface_item_desc
+			"rewardshop_usetooltip": 1, // 4862 chisel:outfit_piece_4
+			"mtxmgt_interface_positioning": 21695, // 9254
+			"league_locality": 21701 // 9457
+		},
+		"id": 2895
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 7, // 2531 chisel:solomons_category
+			"rewardshop_item_name": "Wintumber tree", // 4849 chisel:rewards_interface_item_name
+			"rewardshop_cost": 1000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_obj": 62389, // 4851 chisel:rewards_interface_item
+			"rewardshop_is_reward_obj": 1, // 4853
+			"rewardshop_buy_option_1": 1, // 4854
+			"rewardshop_tooltip": "A Wintumber tree for your player-owned house.", // 4858 chisel:rewards_interface_item_desc
+			"rewardshop_usetooltip": 1, // 4862 chisel:outfit_piece_4
+			"mtxmgt_interface_positioning": 20269, // 9254
+			"league_locality": 18746 // 9457
+		},
+		"id": 2896
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 2, // 2531 chisel:solomons_category
+			"mtxmgt_subcat": 4, // 2532 chisel:SGS_sub_group
+			"mtxmgt_name": "Christmas jumper (Yak)", // 2533 chisel:SGS_name
+			"mtxmgt_source": 8, // 2546
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
+			"mtxmgt_parent_id": 2569, // 4744
+			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 9050 // 6628
+		},
+		"id": 2897
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 2, // 2531 chisel:solomons_category
+			"mtxmgt_subcat": 0, // 2532 chisel:SGS_sub_group
+			"mtxmgt_name": "Cosy Bobble Hat (Christmas)", // 2533 chisel:SGS_name
+			"mtxmgt_source": 8, // 2546
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
+			"mtxmgt_parent_id": 2563, // 4744
+			"mtxmgt_source_custom": "This can be obtained from Santa's Lodge in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 9050 // 6628
+		},
+		"id": 2898
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 2, // 2531 chisel:solomons_category
+			"mtxmgt_subcat": 0, // 2532 chisel:SGS_sub_group
+			"mtxmgt_name": "Cosy Bobble Hat (Snowflake)", // 2533 chisel:SGS_name
+			"mtxmgt_source": 8, // 2546
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": -1, // 4743 chisel:available_till
+			"mtxmgt_parent_id": 2566, // 4744
+			"original_release_date": 9050 // 6628
+		},
+		"id": 2899
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 2, // 2531 chisel:solomons_category
+			"mtxmgt_subcat": 2, // 2532 chisel:SGS_sub_group
+			"mtxmgt_name": "Cosy Scarf (Christmas)", // 2533 chisel:SGS_name
+			"mtxmgt_source": 8, // 2546
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
+			"mtxmgt_parent_id": 2564, // 4744
+			"mtxmgt_source_custom": "This can be obtained from Santa's Lodge in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 9050 // 6628
+		},
+		"id": 2900
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 2, // 2531 chisel:solomons_category
+			"mtxmgt_subcat": 2, // 2532 chisel:SGS_sub_group
+			"mtxmgt_name": "Cosy Scarf (Snowflake)", // 2533 chisel:SGS_name
+			"mtxmgt_source": 8, // 2546
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": -1, // 4743 chisel:available_till
+			"mtxmgt_parent_id": 2567, // 4744
+			"original_release_date": 9050 // 6628
+		},
+		"id": 2901
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 2, // 2531 chisel:solomons_category
+			"mtxmgt_subcat": 9, // 2532 chisel:SGS_sub_group
+			"mtxmgt_name": "Cosy Mittens (Christmas)", // 2533 chisel:SGS_name
+			"mtxmgt_source": 8, // 2546
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
+			"mtxmgt_parent_id": 2565, // 4744
+			"mtxmgt_source_custom": "This can be obtained from Santa's Lodge in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 9050 // 6628
+		},
+		"id": 2902
+	},
+	{
+		"extra": {
 			"skillguide_name": "Ruinous crossbow", // 2210 chisel:skillguide_what
 			"skillguide_level": 90, // 2212 chisel:required_level?
 			"skillguide_item": 61460, // 2213
@@ -38612,6 +38814,37 @@
 	},
 	{
 		"extra": {
+			"mtxmgt_category": 2, // 2531 chisel:solomons_category
+			"mtxmgt_subcat": 9, // 2532 chisel:SGS_sub_group
+			"mtxmgt_name": "Cosy Mittens (Snowflake)", // 2533 chisel:SGS_name
+			"mtxmgt_source": 8, // 2546
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": -1, // 4743 chisel:available_till
+			"mtxmgt_parent_id": 2568, // 4744
+			"original_release_date": 9050 // 6628
+		},
+		"id": 3005
+	},
+	{
+		"extra": {
+			"skillguide_name": "Hearty Fir tree", // 2210 chisel:skillguide_what
+			"skillguide_level": 30, // 2212 chisel:required_level?
+			"skillguide_item": 57922, // 2213
+			"skillguide_skill": 18 // 2215
+		},
+		"id": 3006
+	},
+	{
+		"extra": {
+			"extra_0007CD": 10, // 1997
+			"fishingspot_anim": 24928, // 1998
+			"fishingspot_requiredlevel_1": 1, // 2001
+			"fishingspot_fish_1": 64837 // 2003
+		},
+		"id": 3007
+	},
+	{
+		"extra": {
 			"skillguide_name": "Daemonheim: Celestial surgebox", // 2210 chisel:skillguide_what
 			"skillguide_level": 70, // 2212 chisel:required_level?
 			"skillguide_item": 19889, // 2213
@@ -39261,6 +39494,72 @@
 			"mtxmgt_check_exception": 1 // 5047
 		},
 		"id": 3059
+	},
+	{
+		"extra": {
+			"extra_0007CD": 10, // 1997
+			"fishingspot_anim": 24928, // 1998
+			"fishingspot_requiredlevel_1": 50, // 2001
+			"fishingspot_fish_1": 64838 // 2003
+		},
+		"id": 3060
+	},
+	{
+		"extra": {
+			"extra_0007CD": 10, // 1997
+			"fishingspot_anim": 24928, // 1998
+			"fishingspot_requiredlevel_1": 76, // 2001
+			"fishingspot_fish_1": 64839 // 2003
+		},
+		"id": 3061
+	},
+	{
+		"extra": {
+			"toplevel_v2_parent_suboverlay_tab_text": "Advent Calendar", // 3455
+			"toplevel_v2_parent_tab_suboverlay_1": 267, // 3456
+			"toplevel_v2_parent_tab_suboverlay_1_x": 0, // 3457
+			"toplevel_v2_parent_tab_suboverlay_1_y": 0, // 3458
+			"toplevel_v2_parent_tab_suboverlay_1_width": 742, // 3459
+			"toplevel_v2_parent_tab_suboverlay_1_height": 450 // 3460
+		},
+		"id": 3062
+	},
+	{
+		"extra": {
+			"toplevel_v2_parent_suboverlay_tab_text": "Event Overview", // 3455
+			"toplevel_v2_parent_tab_suboverlay_1": 1662, // 3456
+			"toplevel_v2_parent_tab_suboverlay_1_x": 0, // 3457
+			"toplevel_v2_parent_tab_suboverlay_1_y": 0, // 3458
+			"toplevel_v2_parent_tab_suboverlay_1_width": 742, // 3459
+			"toplevel_v2_parent_tab_suboverlay_1_height": 450, // 3460
+			"toplevel_v2_parent_tab_hidden_if_locked": 1, // 5327
+			"timed_event_start": 9050 // 6132
+		},
+		"id": 3063
+	},
+	{
+		"extra": {
+			"toplevel_v2_parent_suboverlay_tab_text": "Winter Weeks", // 3455
+			"toplevel_v2_parent_tab_suboverlay_1": 1663, // 3456
+			"toplevel_v2_parent_tab_suboverlay_1_x": 0, // 3457
+			"toplevel_v2_parent_tab_suboverlay_1_y": 0, // 3458
+			"toplevel_v2_parent_tab_suboverlay_1_width": 742, // 3459
+			"toplevel_v2_parent_tab_suboverlay_1_height": 450 // 3460
+		},
+		"id": 3064
+	},
+	{
+		"extra": {
+			"skillguide_name": "Malachi's Tooth", // 2210 chisel:skillguide_what
+			"skillguide_info": "Ammo: Bolts up to primal bolts", // 2211 chisel:skillguide_req_items
+			"skillguide_level": 95, // 2212 chisel:required_level?
+			"skillguide_item": 64191, // 2213
+			"skillguide_skill": 3, // 2215
+			"skillguide_members": 1, // 2217 chisel:skillguide_is_members
+			"skillguide_is_milestone": 1, // 2218
+			"skillguide_filter": 5 // 2220 chisel:skill_ui_subcategory
+		},
+		"id": 3065
 	},
 	{
 		"extra": {
@@ -51565,8 +51864,8 @@
 			"mtxmgt_name": "Festive Holly Guard", // 2533 chisel:SGS_name
 			"mtxmgt_source": 5, // 2546
 			"mtxmgt_filters": 131072, // 4591
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 2011, // 4744
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8314 // 6628
@@ -51579,8 +51878,8 @@
 			"mtxmgt_subcat": 5, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Festive Snowglobe Lantern", // 2533 chisel:SGS_name
 			"mtxmgt_source": 5, // 2546
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 2012, // 4744
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8314 // 6628
@@ -52020,8 +52319,8 @@
 			"mtxmgt_name": "Cosy Pyjama Top (Trees)", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_parent_struct": 4105, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from Santa's Lodge in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8320 // 6628
 		},
@@ -52034,8 +52333,8 @@
 			"mtxmgt_name": "Cosy Pyjama Bottoms (Trees)", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_parent_struct": 4105, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from Santa's Lodge in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8320 // 6628
 		},
@@ -56864,8 +57163,8 @@
 			"mtxmgt_name": "the Merry", // 2533 chisel:SGS_name
 			"mtxmgt_title_id": 512, // 2543 chisel:title_index_in_enum
 			"mtxmgt_source": 8, // 2546
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 6501 // 6628
 		},
@@ -67091,7 +67390,7 @@
 			"toolbelt_object": 1265, // 6980
 			"toolbelt_upgradeable": 1, // 6981
 			"toolbelt_best_item": 57195, // 6982
-			"toolbelt_unlock_info": "Bought from a general store, or made with Smithing." // 6983
+			"toolbelt_unlock_info": "Bought from various stores, or made with Smithing." // 6983
 		},
 		"id": 5522
 	},
@@ -73253,7 +73552,7 @@
 			"toolbelt_object": 1351, // 6980
 			"toolbelt_upgradeable": 1, // 6981
 			"toolbelt_best_item": 58247, // 6982
-			"toolbelt_unlock_info": "Bought from a general store, or made with Smithing." // 6983
+			"toolbelt_unlock_info": "Bought from various stores, or made with Smithing." // 6983
 		},
 		"id": 6181
 	},
@@ -73333,8 +73632,8 @@
 			"mtxmgt_name": "Cosy Pyjama Socks (Trees)", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_parent_struct": 4105, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from Santa's Lodge in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8320 // 6628
 		},
@@ -94464,7 +94763,8 @@
 		"extra": {
 			"toolbelt_object": 2574, // 6980
 			"toolbelt_upgradeable": 0, // 6981
-			"toolbelt_unlock_info": "Obtained from Zaida south-west of the Grand Exchange. Used for Treasure Trails." // 6983
+			"toolbelt_unlock_info": "Obtained from Zaida south-west of the Grand Exchange. Used for Treasure Trails.", // 6983
+			"toolbelt_special_op": "Look through" // 6986
 		},
 		"id": 9720
 	},
@@ -99106,8 +99406,8 @@
 			"mtxmgt_name": "Cosy Pyjama Top (Snowflakes)", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_parent_struct": 7047, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from Santa's Lodge in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8327 // 6628
 		},
@@ -99120,8 +99420,8 @@
 			"mtxmgt_name": "Cosy Pyjama Bottoms (Snowflakes)", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_parent_struct": 7047, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from Santa's Lodge in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8327 // 6628
 		},
@@ -99152,8 +99452,8 @@
 			"mtxmgt_name": "Cosy Pyjama Socks (Snowflakes)", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_parent_struct": 7047, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from Santa's Lodge in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8327 // 6628
 		},
@@ -99177,8 +99477,8 @@
 			"mtxmgt_name": "Cosy Pyjama Top (Candy Canes)", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_parent_struct": 10468, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from Santa's Lodge in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8334 // 6628
 		},
@@ -108329,7 +108629,7 @@
 		"extra": {
 			"toolbelt_object": 49880, // 6980
 			"toolbelt_upgradeable": 0, // 6981
-			"toolbelt_unlock_info": "A damaged one can be excavated at Kharid-et, then restored back to working order." // 6983
+			"toolbelt_unlock_info": "A damaged one can be excavated at Kharid-et, then restored." // 6983
 		},
 		"id": 11744
 	},
@@ -108337,7 +108637,7 @@
 		"extra": {
 			"toolbelt_object": 49902, // 6980
 			"toolbelt_upgradeable": 0, // 6981
-			"toolbelt_unlock_info": "A damaged one can be excavated at Kharid-et, then restored back to working order." // 6983
+			"toolbelt_unlock_info": "A damaged one can be excavated at Kharid-et, then restored." // 6983
 		},
 		"id": 11745
 	},
@@ -137850,8 +138150,8 @@
 			"mtxmgt_name": "Cosy Pyjama Bottoms (Candy Canes)", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_parent_struct": 10468, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from Santa's Lodge in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8334 // 6628
 		},
@@ -156166,8 +156466,8 @@
 			"mtxmgt_name": "Santa", // 2533 chisel:SGS_name
 			"mtxmgt_title_id": 101, // 2543 chisel:title_index_in_enum
 			"mtxmgt_source": 8, // 2546
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas." // 4751 chisel:cosmetic_unlock_hint
 		},
 		"id": 19032
@@ -156769,8 +157069,8 @@
 			"mtxmgt_name": "Cosy Pyjama Socks (Candy Canes)", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_parent_struct": 10468, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from Santa's Lodge in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8334 // 6628
 		},
@@ -156794,8 +157094,8 @@
 			"mtxmgt_name": "Cosy Pyjama Top (Plaid)", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_parent_struct": 19096, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from Santa's Lodge in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8341 // 6628
 		},
@@ -156808,8 +157108,8 @@
 			"mtxmgt_name": "Cosy Pyjama Bottoms (Plaid)", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_parent_struct": 19096, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from Santa's Lodge in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8341 // 6628
 		},
@@ -156822,8 +157122,8 @@
 			"mtxmgt_name": "Cosy Pyjama Socks (Plaid)", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_parent_struct": 19096, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from Santa's Lodge in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8341 // 6628
 		},
@@ -156835,8 +157135,8 @@
 			"mtxmgt_subcat": 10, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Cosy Slippers (Zuk)", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 2017, // 4744
 			"mtxmgt_source_custom": "This can be obtained from Santa's Lodge in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8320 // 6628
@@ -156849,8 +157149,8 @@
 			"mtxmgt_subcat": 10, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Cosy Slippers (Plain)", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 2018, // 4744
 			"mtxmgt_source_custom": "This can be obtained from Santa's Lodge in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8327 // 6628
@@ -156863,8 +157163,8 @@
 			"mtxmgt_subcat": 10, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Cosy Slippers (Penguin)", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 2019, // 4744
 			"mtxmgt_source_custom": "This can be obtained from Santa's Lodge in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8334 // 6628
@@ -156877,8 +157177,8 @@
 			"mtxmgt_subcat": 10, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Cosy Slippers (Plaid)", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 2020, // 4744
 			"mtxmgt_source_custom": "This can be obtained from Santa's Lodge in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8341 // 6628
@@ -158086,8 +158386,8 @@
 			"mtxmgt_skill_end_anim": 36400, // 4175
 			"mtxmgt_preview_prevent_rotation": 1, // 4267
 			"mtxmgt_skill_baseanimset": 4778, // 4269
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 2009, // 4744
 			"mtxmgt_source_custom": "This can be obtained from the seasonal quest, 'A Christmas Reunion', during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8314 // 6628
@@ -158098,7 +158398,7 @@
 		"extra": {
 			"rs3tli_text_font": 26, // 4536
 			"rs3tli_text_colour": 8, // 4537
-			"rs3tli_text_line_height": 14 // 4538
+			"rs3tli_text_line_height": 16 // 4538
 		},
 		"id": 19249
 	},
@@ -158109,8 +158409,8 @@
 			"mtxmgt_name": "Nutyaker Skirt", // 2533 chisel:SGS_name
 			"mtxmgt_source": 9, // 2546
 			"mtxmgt_parent_struct": 30437, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 7215 // 6628
 		},
@@ -159792,8 +160092,8 @@
 			"mtxmgt_name": "Snow Queen's Yeoman Skirt", // 2533 chisel:SGS_name
 			"mtxmgt_source": 9, // 2546
 			"mtxmgt_parent_struct": 30443, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 7215 // 6628
 		},
@@ -168354,8 +168654,10 @@
 			"toplevel_v2_window_interface": 1448, // 3444
 			"toplevel_v2_parent_banner_left": 21667, // 3445
 			"toplevel_v2_parent_banner_right": 21670, // 3447
-			"toplevel_v2_parent_tab_struct_6": 34148, // 3453
-			"toplevel_v2_parent_tab_struct_default": 34148, // 3454
+			"toplevel_v2_parent_tab_struct_1": 3062, // 3448
+			"toplevel_v2_parent_tab_struct_2": 3063, // 3449
+			"toplevel_v2_parent_tab_struct_3": 3064, // 3450
+			"toplevel_v2_parent_tab_struct_default": 3062, // 3454
 			"toplevel_v2_parent_quick_children": 7704, // 3481
 			"toplevel_v2_window_name": "Community", // 3493 chisel:interface_name
 			"toplevel_v2_window_icon": 18726, // 3495
@@ -223310,8 +223612,8 @@
 			"mtxmgt_subcat": 0, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Oxfam Reindeer Antlers", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 4657 // 6628
 		},
@@ -230062,7 +230364,7 @@
 		"extra": {
 			"toolbelt_object": 49808, // 6980
 			"toolbelt_upgradeable": 0, // 6981
-			"toolbelt_unlock_info": "A damaged one can be excavated at the Infernal Source, then restored back to working order." // 6983
+			"toolbelt_unlock_info": "A damaged one can be excavated at the Infernal Source, then restored." // 6983
 		},
 		"id": 29549
 	},
@@ -230070,7 +230372,7 @@
 		"extra": {
 			"toolbelt_object": 49657, // 6980
 			"toolbelt_upgradeable": 0, // 6981
-			"toolbelt_unlock_info": "A damaged one can be excavated at Stormguard Citadel base camp, then restored back to working order." // 6983
+			"toolbelt_unlock_info": "A damaged one can be excavated at Stormguard Citadel base camp, then restored." // 6983
 		},
 		"id": 29550
 	},
@@ -230078,7 +230380,7 @@
 		"extra": {
 			"toolbelt_object": 49659, // 6980
 			"toolbelt_upgradeable": 0, // 6981
-			"toolbelt_unlock_info": "A damaged one can be excavated at Stormguard Citadel, then restored back to working order." // 6983
+			"toolbelt_unlock_info": "A damaged one can be excavated at Stormguard Citadel, then restored." // 6983
 		},
 		"id": 29551
 	},
@@ -230095,8 +230397,8 @@
 			"toolbelt_object": 50120, // 6980
 			"toolbelt_upgradeable": 1, // 6981
 			"toolbelt_best_item": 50122, // 6982
-			"toolbelt_unlock_info": "A damaged one can be found at Stormguard Citadel, restored back to working order (for v1) and then upgraded.", // 6983
-			"toolbelt_upgrade_info": "Upgraded by first finding two lightning conductors (for v2), then two gravitron repulsors (for v3), around Stormguard Citadel." // 6984
+			"toolbelt_unlock_info": "A damaged one can be found at Stormguard Citadel, restored (v1), and then upgraded.", // 6983
+			"toolbelt_upgrade_info": "Upgraded by finding 2 lightning conductors (v2), then 2 gravitron repulsors (v3)." // 6984
 		},
 		"id": 29553
 	},
@@ -232351,8 +232653,8 @@
 			"mtxmgt_name": "Snowverload", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_pack_item": 1, // 3532
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 4657 // 6628
 		},
@@ -232366,8 +232668,8 @@
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_pack_item": 1, // 3532
 			"mtxmgt_parent_struct": 29760, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 4657 // 6628
 		},
@@ -232381,8 +232683,8 @@
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_pack_item": 1, // 3532
 			"mtxmgt_parent_struct": 29760, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 4657 // 6628
 		},
@@ -232396,8 +232698,8 @@
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_pack_item": 1, // 3532
 			"mtxmgt_parent_struct": 29760, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 4657 // 6628
 		},
@@ -232411,8 +232713,8 @@
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_pack_item": 1, // 3532
 			"mtxmgt_parent_struct": 29760, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 4657 // 6628
 		},
@@ -232427,8 +232729,8 @@
 			"mtxmgt_pack_item": 1, // 3532
 			"mtxmgt_parent_struct": 29760, // 4419 chisel:outfit_parent_vbId
 			"mtxmgt_filters": 2048, // 4591
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 4657 // 6628
 		},
@@ -241502,8 +241804,8 @@
 			"mtxmgt_subcat": 20, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Nutyaker Outfit", // 2533 chisel:SGS_name
 			"mtxmgt_source": 9, // 2546
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1202, // 4744
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 7215 // 6628
@@ -241517,8 +241819,8 @@
 			"mtxmgt_name": "Nutyaker Hat", // 2533 chisel:SGS_name
 			"mtxmgt_source": 9, // 2546
 			"mtxmgt_parent_struct": 30437, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 7215 // 6628
 		},
@@ -241531,8 +241833,8 @@
 			"mtxmgt_name": "Nutyaker Top", // 2533 chisel:SGS_name
 			"mtxmgt_source": 9, // 2546
 			"mtxmgt_parent_struct": 30437, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 7215 // 6628
 		},
@@ -241545,8 +241847,8 @@
 			"mtxmgt_name": "Nutyaker Trousers", // 2533 chisel:SGS_name
 			"mtxmgt_source": 9, // 2546
 			"mtxmgt_parent_struct": 30437, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 7215 // 6628
 		},
@@ -241559,8 +241861,8 @@
 			"mtxmgt_name": "Nutyaker Gloves", // 2533 chisel:SGS_name
 			"mtxmgt_source": 9, // 2546
 			"mtxmgt_parent_struct": 30437, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 7215 // 6628
 		},
@@ -241573,8 +241875,8 @@
 			"mtxmgt_name": "Nutyaker Boots", // 2533 chisel:SGS_name
 			"mtxmgt_source": 9, // 2546
 			"mtxmgt_parent_struct": 30437, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 7215 // 6628
 		},
@@ -241586,8 +241888,8 @@
 			"mtxmgt_subcat": 20, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Snow Queen's Yeoman Outfit", // 2533 chisel:SGS_name
 			"mtxmgt_source": 9, // 2546
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1203, // 4744
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 7215 // 6628
@@ -241601,8 +241903,8 @@
 			"mtxmgt_name": "Snow Queen's Yeoman Hat", // 2533 chisel:SGS_name
 			"mtxmgt_source": 9, // 2546
 			"mtxmgt_parent_struct": 30443, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 7215 // 6628
 		},
@@ -241615,8 +241917,8 @@
 			"mtxmgt_name": "Snow Queen's Yeoman Top", // 2533 chisel:SGS_name
 			"mtxmgt_source": 9, // 2546
 			"mtxmgt_parent_struct": 30443, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 7215 // 6628
 		},
@@ -241638,8 +241940,8 @@
 			"mtxmgt_name": "Snow Queen's Yeoman Trousers", // 2533 chisel:SGS_name
 			"mtxmgt_source": 9, // 2546
 			"mtxmgt_parent_struct": 30443, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 7215 // 6628
 		},
@@ -241652,8 +241954,8 @@
 			"mtxmgt_name": "Snow Queen's Yeoman Gloves", // 2533 chisel:SGS_name
 			"mtxmgt_source": 9, // 2546
 			"mtxmgt_parent_struct": 30443, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 7215 // 6628
 		},
@@ -241666,8 +241968,8 @@
 			"mtxmgt_name": "Snow Queen's Yeoman Boots", // 2533 chisel:SGS_name
 			"mtxmgt_source": 9, // 2546
 			"mtxmgt_parent_struct": 30443, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 7215 // 6628
 		},
@@ -264379,8 +264681,8 @@
 			"mtxmgt_preview_y_offset": 70, // 2541
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_renameable": 0, // 4420
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 2033, // 4744
 			"mtxmgt_source_custom": "This can be obtained by feeding the hungry reindeer in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8314, // 6628
@@ -289479,8 +289781,8 @@
 			"mtxmgt_name": "Ice Bow", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_pack_structs": 11941, // 4717 chisel:sgs_pack_components
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 185, // 4744
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 5395 // 6628
@@ -289492,8 +289794,8 @@
 			"mtxmgt_name": "Ice Sword", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_pack_structs": 11942, // 4717 chisel:sgs_pack_components
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 184, // 4744
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 5395 // 6628
@@ -289505,8 +289807,8 @@
 			"mtxmgt_name": "Ice Shield", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_pack_structs": 11943, // 4717 chisel:sgs_pack_components
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 183, // 4744
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 5395 // 6628
@@ -290459,8 +290761,8 @@
 			"mtxmgt_name": "Ice Staff", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_pack_structs": 11944, // 4717 chisel:sgs_pack_components
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 182, // 4744
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 5395 // 6628
@@ -290475,8 +290777,8 @@
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_parent_struct": 34926, // 4419 chisel:outfit_parent_vbId
 			"mtxmgt_filters": 8192, // 4591
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 5395 // 6628
 		},
@@ -290490,8 +290792,8 @@
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_parent_struct": 34927, // 4419 chisel:outfit_parent_vbId
 			"mtxmgt_filters": 524292, // 4591
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 5395 // 6628
 		},
@@ -290505,8 +290807,8 @@
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_parent_struct": 34928, // 4419 chisel:outfit_parent_vbId
 			"mtxmgt_filters": 33554432, // 4591
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 5395 // 6628
 		},
@@ -290520,8 +290822,8 @@
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_parent_struct": 35017, // 4419 chisel:outfit_parent_vbId
 			"mtxmgt_filters": 32768, // 4591
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 5395 // 6628
 		},
@@ -292546,8 +292848,8 @@
 			"mtxmgt_preview_y_offset": 70, // 2541
 			"mtxmgt_source": 11, // 2546
 			"mtxmgt_renameable": 0, // 4420
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 181, // 4744
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 5391, // 6628
@@ -292569,8 +292871,8 @@
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_parent_struct": 34927, // 4419 chisel:outfit_parent_vbId
 			"mtxmgt_filters": 524292, // 4591
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 5395 // 6628
 		},
@@ -292592,8 +292894,8 @@
 			"mtxmgt_anim_preview_player_on_top": 0, // 3363
 			"mtxmgt_preview_spotanim_3": 29861, // 4295
 			"mtxmgt_preview_spotanim_model_3": 116180, // 4296
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 5395 // 6628
 		},
@@ -319821,8 +320123,8 @@
 			"mtxmgt_preview_y_offset": 70, // 2541
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_renameable": 0, // 4420
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 339, // 4744
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 5766 // 6628
@@ -355492,8 +355794,8 @@
 			"mtxmgt_subcat": 4, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Christmas jumper (Rudolph)", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 746, // 4744
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 6501 // 6628
@@ -355574,8 +355876,8 @@
 			"mtxmgt_preview_y_offset": 70, // 2541
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_renameable": 0, // 4420
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 751, // 4744
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 6494 // 6628
@@ -359219,8 +359521,8 @@
 			"mtxmgt_preview_y_offset": 70, // 2541
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_renameable": 0, // 4420
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 3583, // 6628
 			"trh_preview_pet_bas": 507 // 8692
@@ -374299,8 +374601,8 @@
 			"mtxmgt_subcat": 4, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Christmas jumper (KBD)", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 591, // 4744
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 6121 // 6628
@@ -416400,8 +416702,8 @@
 			"mtxmgt_name": "Horizon", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_filters": 256, // 4591
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1234, // 4744
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 9043 // 6628
@@ -429389,8 +429691,8 @@
 			"mtxmgt_subcat": 14, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Portable Snowfall", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1423, // 4744
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"trh_preview_outfit_anim": 35106, // 5406 chisel:th_item_amounts_15
@@ -450029,8 +450331,8 @@
 			"mtxmgt_subcat": 2, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Winter Scarf", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1742, // 4744
 			"mtxmgt_source_custom": "This can be obtained by combining the 6 unique winter scarves found during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 7900 // 6628
@@ -450043,8 +450345,8 @@
 			"mtxmgt_subcat": 0, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Winter Hat", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1743, // 4744
 			"mtxmgt_source_custom": "This can be obtained by combining the 6 unique winter hats found during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 7900 // 6628
@@ -450057,8 +450359,8 @@
 			"mtxmgt_subcat": 20, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Peppermint outfit", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1729, // 4744
 			"mtxmgt_source_custom": "This can be obtained from Santa's Lodge in the Christmas Village, during Christmas." // 4751 chisel:cosmetic_unlock_hint
 		},
@@ -450071,8 +450373,8 @@
 			"mtxmgt_name": "Peppermint top", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_parent_struct": 48833, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 2034, // 4744
 			"mtxmgt_source_custom": "This can be obtained from Santa's Lodge in the Christmas Village, during Christmas." // 4751 chisel:cosmetic_unlock_hint
 		},
@@ -450617,8 +450919,8 @@
 			"mtxmgt_name": "Peppermint legs", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_parent_struct": 48833, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 2035, // 4744
 			"mtxmgt_source_custom": "This can be obtained from Santa's Lodge in the Christmas Village, during Christmas." // 4751 chisel:cosmetic_unlock_hint
 		},
@@ -450631,8 +450933,8 @@
 			"mtxmgt_name": "Peppermint gloves", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_parent_struct": 48833, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 2036, // 4744
 			"mtxmgt_source_custom": "This can be obtained from Santa's Lodge in the Christmas Village, during Christmas." // 4751 chisel:cosmetic_unlock_hint
 		},
@@ -450645,8 +450947,8 @@
 			"mtxmgt_name": "Peppermint shoes", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
 			"mtxmgt_parent_struct": 48833, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 2037, // 4744
 			"mtxmgt_source_custom": "This can be obtained from Santa's Lodge in the Christmas Village, during Christmas." // 4751 chisel:cosmetic_unlock_hint
 		},
@@ -451522,8 +451824,9 @@
 		"extra": {
 			"toplevel_v2_parent_banner_left": 25907, // 3445
 			"toplevel_v2_parent_banner_right": 26132, // 3447
+			"toplevel_v2_window_name": "Christmas", // 3493 chisel:interface_name
 			"toplevel_v2_window_icon": 25906, // 3495
-			"ribbon_override_icon": 25904, // 5900
+			"ribbon_override_icon": 25906, // 5900
 			"side_tab_1_icon_neutral": 28983, // 5901
 			"side_tab_1_icon_highlight": 28983, // 5902
 			"side_tab_1_icon_selected": 28983, // 5903
@@ -451535,10 +451838,10 @@
 			"side_tab_2_layer": 12517387, // 5909
 			"side_tab_2_tooltip": "Coming Soon", // 5910
 			"timed_event_start": 9043, // 6132
-			"timed_event_end": 9066, // 6133
-			"timed_event_cleanup": 9076, // 6134
+			"timed_event_end": 9049, // 6133
+			"timed_event_cleanup": 9049, // 6134
 			"timed_event_name": "Advent Calendar 2026", // 6135 chisel:tle_name
-			"timed_event_id": 49, // 6145 chisel:mtx_tle_curr_host_id
+			"timed_event_id": 50, // 6145 chisel:mtx_tle_curr_host_id
 			"timed_event_interface_override": 191 // 8313
 		},
 		"id": 48943
@@ -451549,8 +451852,8 @@
 			"mtxmgt_subcat": 4, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Christmas jumper (Santa hat)", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 2543, // 4744
 			"mtxmgt_source_custom": "This can be obtained from the Advent Calendar during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 9050 // 6628
@@ -451563,8 +451866,8 @@
 			"mtxmgt_subcat": 4, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Christmas jumper (Present)", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 2544, // 4744
 			"mtxmgt_source_custom": "This can be obtained from the Advent Calendar during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 9050 // 6628
@@ -453643,7 +453946,7 @@
 			"rewardshop_item_list": 17236, // 4842 chisel:shop_inventory
 			"rewardshop_name": "Christmas Spirit Shop", // 4843 chisel:shop_name
 			"rewardshop_currency": "Christmas spirit", // 4844 chisel:shop_currency
-			"rewardshop_tab1": "2025 rewards", // 4845 chisel:shop_tab1_name
+			"rewardshop_tab1": "2026 rewards", // 4845 chisel:shop_tab1_name
 			"rewardshop_tab2": "Cosmetics", // 4846 chisel:shop_tab2_name
 			"rewardshop_tab3": "Pets", // 4847 chisel:shop_tab3_name
 			"rewardshop_tab4": "Miscellaneous", // 4848 chisel:shop_tab4_name
@@ -453697,7 +454000,7 @@
 	{
 		"extra": {
 			"rewardshop_item_name": "Christmas wand", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 2500, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 250, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 22985, // 4851 chisel:rewards_interface_item
 			"rewardshop_is_reward_obj": 1, // 4853
 			"rewardshop_buy_option_1": 1, // 4854
@@ -453709,7 +454012,7 @@
 	{
 		"extra": {
 			"rewardshop_item_name": "Santa beard", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 2000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 500, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 26517, // 4851 chisel:rewards_interface_item
 			"rewardshop_is_reward_obj": 1, // 4853
 			"rewardshop_buy_option_1": 1, // 4854
@@ -453721,7 +454024,7 @@
 	{
 		"extra": {
 			"rewardshop_item_name": "Santa sack", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 2000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 500, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 26518, // 4851 chisel:rewards_interface_item
 			"rewardshop_is_reward_obj": 1, // 4853
 			"rewardshop_buy_option_1": 1, // 4854
@@ -453733,7 +454036,7 @@
 	{
 		"extra": {
 			"rewardshop_item_name": "Tinsel scarf", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 1500, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 500, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 30395, // 4851 chisel:rewards_interface_item
 			"rewardshop_is_reward_obj": 1, // 4853
 			"rewardshop_buy_option_1": 1, // 4854
@@ -453745,7 +454048,7 @@
 	{
 		"extra": {
 			"rewardshop_item_name": "Festive jumper", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 2000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 500, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 30396, // 4851 chisel:rewards_interface_item
 			"rewardshop_is_reward_obj": 1, // 4853
 			"rewardshop_buy_option_1": 1, // 4854
@@ -453758,7 +454061,7 @@
 		"extra": {
 			"mtxmgt_item_struct": 42705, // 4414 chisel:outfit_info_vbId
 			"rewardshop_item_name": "Christmas jumper (KBD)", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 2500, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 250, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 44536, // 4851 chisel:rewards_interface_item
 			"rewardshop_buy_option_1": 1, // 4854
 			"rewardshop_tooltip": "Unlocks the 'Christmas jumper (KBD)' cosmetic override.", // 4858 chisel:rewards_interface_item_desc
@@ -453770,7 +454073,7 @@
 		"extra": {
 			"mtxmgt_item_struct": 40610, // 4414 chisel:outfit_info_vbId
 			"rewardshop_item_name": "Christmas jumper (Rudolph)", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 2500, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 250, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 49191, // 4851 chisel:rewards_interface_item
 			"rewardshop_buy_option_1": 1, // 4854
 			"rewardshop_tooltip": "Unlocks the 'Christmas jumper (Rudolph)' cosmetic override.", // 4858 chisel:rewards_interface_item_desc
@@ -453782,7 +454085,7 @@
 		"extra": {
 			"mtxmgt_item_struct": 29761, // 4414 chisel:outfit_info_vbId
 			"rewardshop_item_name": "Snowverload Head", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 1000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 250, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 33593, // 4851 chisel:rewards_interface_item
 			"rewardshop_buy_option_1": 1, // 4854
 			"rewardshop_tooltip": "Unlocks the 'Snowverload Head' cosmetic override.", // 4858 chisel:rewards_interface_item_desc
@@ -453794,7 +454097,7 @@
 		"extra": {
 			"mtxmgt_item_struct": 29762, // 4414 chisel:outfit_info_vbId
 			"rewardshop_item_name": "Snowverload Body", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 1000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 250, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 33594, // 4851 chisel:rewards_interface_item
 			"rewardshop_buy_option_1": 1, // 4854
 			"rewardshop_tooltip": "Unlocks the 'Snowverload Body' cosmetic override.", // 4858 chisel:rewards_interface_item_desc
@@ -453806,7 +454109,7 @@
 		"extra": {
 			"mtxmgt_item_struct": 29763, // 4414 chisel:outfit_info_vbId
 			"rewardshop_item_name": "Snowverload Legs", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 1000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 250, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 33595, // 4851 chisel:rewards_interface_item
 			"rewardshop_buy_option_1": 1, // 4854
 			"rewardshop_tooltip": "Unlocks the 'Snowverload Legs' cosmetic override.", // 4858 chisel:rewards_interface_item_desc
@@ -453818,7 +454121,7 @@
 		"extra": {
 			"mtxmgt_item_struct": 29764, // 4414 chisel:outfit_info_vbId
 			"rewardshop_item_name": "Snowverload Snowstormer", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 1000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 250, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 11951, // 4851 chisel:rewards_interface_item
 			"rewardshop_buy_option_1": 1, // 4854
 			"rewardshop_tooltip": "Unlocks the 'Snowverload Snowstormer' cosmetic override.", // 4858 chisel:rewards_interface_item_desc
@@ -453829,7 +454132,7 @@
 	{
 		"extra": {
 			"rewardshop_item_name": "Penguin outfit", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 3000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 1200, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 36082, // 4851 chisel:rewards_interface_item
 			"rewardshop_is_reward_obj": 1, // 4853
 			"rewardshop_buy_option_1": 1, // 4854
@@ -453916,7 +454219,7 @@
 		"extra": {
 			"mtxmgt_item_struct": 45965, // 4414 chisel:outfit_info_vbId
 			"rewardshop_item_name": "Horizon", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 2500, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 250, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 52729, // 4851 chisel:rewards_interface_item
 			"rewardshop_buy_option_1": 1, // 4854
 			"rewardshop_tooltip": "Unlocks the 'Horizon' cosmetic override.", // 4858 chisel:rewards_interface_item_desc
@@ -453928,7 +454231,7 @@
 		"extra": {
 			"mtxmgt_item_struct": 47067, // 4414 chisel:outfit_info_vbId
 			"rewardshop_item_name": "Portable Snowfall", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 3000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 1200, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 11951, // 4851 chisel:rewards_interface_item
 			"rewardshop_buy_option_1": 1, // 4854
 			"rewardshop_tooltip": "Unlocks the 'Portable Snowfall' cosmetic override.", // 4858 chisel:rewards_interface_item_desc
@@ -453940,7 +454243,7 @@
 		"extra": {
 			"mtxmgt_item_struct": 40965, // 4414 chisel:outfit_info_vbId
 			"rewardshop_item_name": "Sparkles", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 2500, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 250, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 22973, // 4851 chisel:rewards_interface_item
 			"rewardshop_buy_option_1": 1, // 4854
 			"rewardshop_tooltip": "Unlocks the 'Sparkles' follower pet.", // 4858 chisel:rewards_interface_item_desc
@@ -453951,7 +454254,7 @@
 	{
 		"extra": {
 			"rewardshop_item_name": "San'tar spawnling", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 2000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 500, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 30380, // 4851 chisel:rewards_interface_item
 			"rewardshop_is_reward_obj": 1, // 4853
 			"rewardshop_buy_option_1": 1, // 4854
@@ -453966,7 +454269,7 @@
 		"extra": {
 			"mtxmgt_item_struct": 35223, // 4414 chisel:outfit_info_vbId
 			"rewardshop_item_name": "Stringy", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 2500, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 250, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 39390, // 4851 chisel:rewards_interface_item
 			"rewardshop_buy_option_1": 1, // 4854
 			"rewardshop_tooltip": "Unlocks the 'Stringy' follower pet.", // 4858 chisel:rewards_interface_item_desc
@@ -453978,7 +454281,7 @@
 		"extra": {
 			"mtxmgt_item_struct": 37397, // 4414 chisel:outfit_info_vbId
 			"rewardshop_item_name": "Rudolph Reborn", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 2500, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 1000, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 41559, // 4851 chisel:rewards_interface_item
 			"rewardshop_buy_option_1": 1, // 4854
 			"rewardshop_tooltip": "Unlocks the 'Rudolph Reborn' companion pet.", // 4858 chisel:rewards_interface_item_desc
@@ -453990,7 +454293,7 @@
 		"extra": {
 			"mtxmgt_item_struct": 40616, // 4414 chisel:outfit_info_vbId
 			"rewardshop_item_name": "Merry", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 3000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 1200, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 49202, // 4851 chisel:rewards_interface_item
 			"rewardshop_buy_option_1": 1, // 4854
 			"rewardshop_tooltip": "Unlocks the 'Merry' companion pet.", // 4858 chisel:rewards_interface_item_desc
@@ -454171,7 +454474,7 @@
 	{
 		"extra": {
 			"rewardshop_item_name": "Ring of snow", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 2500, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 1000, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 36165, // 4851 chisel:rewards_interface_item
 			"rewardshop_is_reward_obj": 1, // 4853
 			"rewardshop_buy_option_1": 1, // 4854
@@ -454183,7 +454486,7 @@
 	{
 		"extra": {
 			"rewardshop_item_name": "Snow globe", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 2500, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 1000, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 11950, // 4851 chisel:rewards_interface_item
 			"rewardshop_is_reward_obj": 1, // 4853
 			"rewardshop_buy_option_1": 1, // 4854
@@ -454195,7 +454498,7 @@
 	{
 		"extra": {
 			"rewardshop_item_name": "Snowverload plushie", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 2000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 500, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 36117, // 4851 chisel:rewards_interface_item
 			"rewardshop_is_reward_obj": 1, // 4853
 			"rewardshop_buy_option_1": 1, // 4854
@@ -454207,7 +454510,7 @@
 	{
 		"extra": {
 			"rewardshop_item_name": "Sir Coalington Embers plushie", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 2000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 500, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 51079, // 4851 chisel:rewards_interface_item
 			"rewardshop_is_reward_obj": 1, // 4853
 			"rewardshop_buy_option_1": 1, // 4854
@@ -454220,7 +454523,7 @@
 		"extra": {
 			"mtxmgt_item_struct": 35226, // 4414 chisel:outfit_info_vbId
 			"rewardshop_item_name": "Santa-napped Teleport", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 2500, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 1000, // 4850 chisel:rewards_interface_cost
 			"rewardshop_icon": 14333, // 4852 chisel:rewards_interface_sprite
 			"rewardshop_buy_option_1": 1, // 4854
 			"rewardshop_tooltip": "Unlocks the 'Santa-napped Teleport' animation override.", // 4858 chisel:rewards_interface_item_desc
@@ -454863,12 +455166,8 @@
 		"extra": {
 			"extra_0007CD": 10, // 1997
 			"fishingspot_anim": 24928, // 1998
-			"fishingspot_requiredlevel_1": 1, // 2001
-			"fishingspot_fish_1": 56165, // 2003
-			"fishingspot_requiredlevel_2": 1, // 2008
-			"fishingspot_fish_2": 56166, // 2010
-			"fishingspot_requiredlevel_3": 1, // 2015
-			"fishingspot_fish_3": 56167 // 2017
+			"fishingspot_requiredlevel_1": 20, // 2001
+			"fishingspot_fish_1": 56165 // 2003
 		},
 		"id": 49252
 	},
@@ -463567,7 +463866,7 @@
 		"extra": {
 			"toolbelt_object": 56988, // 6980
 			"toolbelt_upgradeable": 0, // 6981
-			"toolbelt_unlock_info": "A damaged one can be excavated at Daemonheim, then restored back to working order." // 6983
+			"toolbelt_unlock_info": "A damaged one can be excavated at Daemonheim, then restored." // 6983
 		},
 		"id": 49905
 	},
@@ -494484,8 +494783,8 @@
 			"mtxmgt_name": "Chilly", // 2533 chisel:SGS_name
 			"mtxmgt_title_id": 806, // 2543 chisel:title_index_in_enum
 			"mtxmgt_source": 8, // 2546
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 2310, // 4744
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8678 // 6628
@@ -494499,8 +494798,8 @@
 			"mtxmgt_name": "the Snowman", // 2533 chisel:SGS_name
 			"mtxmgt_title_id": 807, // 2543 chisel:title_index_in_enum
 			"mtxmgt_source": 8, // 2546
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 2311, // 4744
 			"mtxmgt_source_custom": "This can be obtained from the seasonal quest, 'Cold Front', during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8678 // 6628
@@ -494952,7 +495251,7 @@
 		"extra": {
 			"mtxmgt_item_struct": 52616, // 4414 chisel:outfit_info_vbId
 			"rewardshop_item_name": "Christmas jumper (Snowman)", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 2500, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 250, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 60072, // 4851 chisel:rewards_interface_item
 			"rewardshop_buy_option_1": 1, // 4854
 			"rewardshop_tooltip": "Unlocks the 'Christmas jumper (Snowman)' cosmetic override.", // 4858 chisel:rewards_interface_item_desc
@@ -494964,7 +495263,7 @@
 		"extra": {
 			"mtxmgt_item_struct": 52617, // 4414 chisel:outfit_info_vbId
 			"rewardshop_item_name": "Christmas jumper (Snow imp)", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 2500, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 250, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 60073, // 4851 chisel:rewards_interface_item
 			"rewardshop_buy_option_1": 1, // 4854
 			"rewardshop_tooltip": "Unlocks the 'Christmas jumper (Snow imp)' cosmetic override.", // 4858 chisel:rewards_interface_item_desc
@@ -494976,7 +495275,7 @@
 		"extra": {
 			"mtxmgt_item_struct": 52562, // 4414 chisel:outfit_info_vbId
 			"rewardshop_item_name": "'Chilly' title", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 1000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 250, // 4850 chisel:rewards_interface_cost
 			"rewardshop_icon": 17706, // 4852 chisel:rewards_interface_sprite
 			"rewardshop_buy_option_1": 1, // 4854
 			"rewardshop_tooltip": "Unlocks the 'Chilly' title.", // 4858 chisel:rewards_interface_item_desc
@@ -494987,7 +495286,7 @@
 	{
 		"extra": {
 			"rewardshop_item_name": "Snowboard (Yeti)", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 1500, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 500, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 57957, // 4851 chisel:rewards_interface_item
 			"rewardshop_is_reward_obj": 1, // 4853
 			"rewardshop_buy_option_1": 1, // 4854
@@ -495001,9 +495300,8 @@
 			"rewardshop_item_name": "Letter to Santa", // 4849 chisel:rewards_interface_item_name
 			"rewardshop_cost": 400, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 56160, // 4851 chisel:rewards_interface_item
+			"rewardshop_is_reward_obj": 1, // 4853
 			"rewardshop_buy_option_1": 1, // 4854
-			"rewardshop_buy_option_2": 3, // 4855
-			"rewardshop_buy_option_3": 6, // 4856
 			"rewardshop_tooltip": "Letters to Santa can be posted in the letter box in the Christmas Village for various rewards and a chance at a black partyhat.", // 4858 chisel:rewards_interface_item_desc
 			"rewardshop_requirements": "If you have missed any letters to Santa during the event, they can be bought back here.", // 4859
 			"rewardshop_usetooltip": 1, // 4862 chisel:outfit_piece_4
@@ -495027,7 +495325,7 @@
 		"extra": {
 			"mtxmgt_item_struct": 44264, // 4414 chisel:outfit_info_vbId
 			"rewardshop_item_name": "Sleigher Armour", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 5000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 500, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 49212, // 4851 chisel:rewards_interface_item
 			"rewardshop_buy_option_1": 1, // 4854
 			"rewardshop_tooltip": "Unlocks the 'Sleigher Armour' 5-piece cosmetic override.", // 4858 chisel:rewards_interface_item_desc
@@ -495039,7 +495337,7 @@
 		"extra": {
 			"mtxmgt_item_struct": 28669, // 4414 chisel:outfit_info_vbId
 			"rewardshop_item_name": "Cheer Hunter outfit", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 5000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 500, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 41558, // 4851 chisel:rewards_interface_item
 			"rewardshop_buy_option_1": 1, // 4854
 			"rewardshop_tooltip": "Unlocks the 'Cheer Hunter' 6-piece cosmetic override.", // 4858 chisel:rewards_interface_item_desc
@@ -495050,7 +495348,7 @@
 	{
 		"extra": {
 			"rewardshop_item_name": "Santa costume", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 3000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 1200, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 14601, // 4851 chisel:rewards_interface_item
 			"rewardshop_is_reward_obj": 1, // 4853
 			"rewardshop_buy_option_1": 1, // 4854
@@ -495065,7 +495363,7 @@
 	{
 		"extra": {
 			"rewardshop_item_name": "Winter hat", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 2000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 500, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 56210, // 4851 chisel:rewards_interface_item
 			"rewardshop_is_reward_obj": 1, // 4853
 			"rewardshop_buy_option_1": 1, // 4854
@@ -495077,7 +495375,7 @@
 	{
 		"extra": {
 			"rewardshop_item_name": "Winter scarf", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 2000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 500, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 56217, // 4851 chisel:rewards_interface_item
 			"rewardshop_is_reward_obj": 1, // 4853
 			"rewardshop_buy_option_1": 1, // 4854
@@ -495089,7 +495387,7 @@
 	{
 		"extra": {
 			"rewardshop_item_name": "Winter hat", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 2000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 500, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 56211, // 4851 chisel:rewards_interface_item
 			"rewardshop_is_reward_obj": 1, // 4853
 			"rewardshop_buy_option_1": 1, // 4854
@@ -495101,7 +495399,7 @@
 	{
 		"extra": {
 			"rewardshop_item_name": "Winter scarf", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 2000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 500, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 56218, // 4851 chisel:rewards_interface_item
 			"rewardshop_is_reward_obj": 1, // 4853
 			"rewardshop_buy_option_1": 1, // 4854
@@ -495114,7 +495412,7 @@
 		"extra": {
 			"mtxmgt_item_struct": 52615, // 4414 chisel:outfit_info_vbId
 			"rewardshop_item_name": "Snowman loot beam", // 4849 chisel:rewards_interface_item_name
-			"rewardshop_cost": 3000, // 4850 chisel:rewards_interface_cost
+			"rewardshop_cost": 1200, // 4850 chisel:rewards_interface_cost
 			"rewardshop_obj": 60071, // 4851 chisel:rewards_interface_item
 			"rewardshop_buy_option_1": 1, // 4854
 			"rewardshop_tooltip": "Unlocks the Snowman loot beam override.", // 4858 chisel:rewards_interface_item_desc
@@ -495137,8 +495435,8 @@
 			"mtxmgt_subcat": 4, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Christmas jumper (Snowman)", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 2312, // 4744
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8678 // 6628
@@ -495151,8 +495449,8 @@
 			"mtxmgt_subcat": 4, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Christmas jumper (Snow imp)", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 2313, // 4744
 			"mtxmgt_source_custom": "This can be obtained from the Christmas Spirit Shop in the Christmas Village, during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8678 // 6628
@@ -495165,8 +495463,8 @@
 			"mtxmgt_subcat": 10, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Snowman slippers", // 2533 chisel:SGS_name
 			"mtxmgt_source": 8, // 2546
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 2314, // 4744
 			"mtxmgt_source_custom": "This can be obtained from the seasonal quest, 'Cold Front', during Christmas.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8678 // 6628
@@ -495191,7 +495489,7 @@
 			"mtxmgt_preview_spotanim_3": 37201, // 4295
 			"mtxmgt_preview_spotanim_model_3": 138049, // 4296
 			"release_date": 8702, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 2315, // 4744
 			"mtxmgt_source_custom": "This can be obtained from the giant present during Christmas 2025.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8702 // 6628
@@ -495216,8 +495514,8 @@
 			"mtxmgt_preview_y_offset": 50, // 2541
 			"mtxmgt_source": 5, // 2546
 			"mtxmgt_renameable": 0, // 4420
-			"release_date": 8678, // 4742 chisel:th_available_date
-			"withdraw_date": 8727, // 4743 chisel:available_till
+			"release_date": 9050, // 4742 chisel:th_available_date
+			"withdraw_date": 9085, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 2337, // 4744
 			"mtxmgt_source_custom": "This pet is a potential reward from defeating Snowverload.", // 4751 chisel:cosmetic_unlock_hint
 			"mtxmgt_pet_overridable": 1, // 5740

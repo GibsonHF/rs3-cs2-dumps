@@ -53,6 +53,18 @@ function script9928(int0: number, int1: number): void {
             stack(1);
             return;
         }
+        case 64862: {
+            stack(1);
+            return;
+        }
+        case 64863: {
+            stack(1);
+            return;
+        }
+        case 64864: {
+            stack(1);
+            return;
+        }
     };
     stack(0);
     return;

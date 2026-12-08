@@ -18,7 +18,7 @@ function script21728(): void {
         CC_SETHIDE(false);
         CC_SETSIZE[1](int6, int6, 0, 0);
         CC_SETPOSITION[1]((int0 + ((int2 - int6) / 2)), (int1 + ((int3 - int6) / 2)), 0, 0);
-        CC_SETGRAPHIC[1](27841 as graphic);
+        CC_SETGRAPHIC[1](script8582(27841));
         CC_SETHIDE[1](false);
         stack(int4);
         stack(int7);

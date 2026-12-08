@@ -40,6 +40,15 @@ function script7361(int0: number): number {
         case 64151: {
             return varplayer_13734;
         }
+        case 64862: {
+            return varplayer_13882;
+        }
+        case 64863: {
+            return varplayer_13883;
+        }
+        case 64864: {
+            return varplayer_13884;
+        }
     };
     return 0;
 }

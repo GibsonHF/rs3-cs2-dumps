@@ -1,4 +1,4 @@
 //
 function script18363(): number {
-    return 8712;
+    return 9076;
 }

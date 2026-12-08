@@ -42,7 +42,14 @@ function script5588(int0: number, int1: number): void {
                         if (BRANCH_EQUALS(0)) {
                             return;
                         };
-                        script20343(int2, 6);
+                        var int1 = script441(int2);
+                        if ((script8284(int2, int1) == 0)) {
+                            int1 = script8284(int2, -1);
+                        };
+                        if ((int1 == -1)) {
+                            return;
+                        };
+                        script20343(int2, int1);
                     };
                 } else {
                     script8159(18, 0);

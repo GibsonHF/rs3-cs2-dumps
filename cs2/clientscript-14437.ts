@@ -1,8 +1,5 @@
 //
 function script14437(int0: number, int1: number): number {
-    if (((int1 == 2) && (varbitplayer_42064 == 0))) {
-        return 0;
-    };
     switch (int1) {
         case 1: {
             if ((script13793(int0) == 0)) {

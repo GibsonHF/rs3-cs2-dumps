@@ -25,26 +25,13 @@ function script14110(int0: number, int1: number, int2: number, int3: number, int
     };
     CC_SETOP(1, `View ${string1}${OC_NAME(int8)}</col>`);
     CC_SETONOP(callback(script14099, int7, int8, int9, int4, (int4 - (14 + 20)), -2147483644));
-    if ((struct_getparam(int7, 7765) == 1)) {
-        if ((int9 == 1)) {
-            CC_SETOP(2, `Remove ${string1}${OC_NAME(int8)}</col>`);
-        } else if ((int8 == 2574 as obj)) {
-            if ((int9 == 1)) {
-                CC_SETOP(3, `Look through ${string1}${OC_NAME(int8)}</col>`);
-            } else if (((int8 == 53443 as obj) && (int9 == 1))) {
-                CC_SETOP(3, `Inspect ${string1}${OC_NAME(int8)}</col>`);
-            };
-        } else if (((int8 == 53443 as obj) && (int9 == 1))) {
-            CC_SETOP(3, `Inspect ${string1}${OC_NAME(int8)}</col>`);
+    if (((struct_getparam(int7, 7765) == 1) && (int9 == 1))) {
+        CC_SETOP(2, `Remove ${string1}${OC_NAME(int8)}</col>`);
+    };
+    if (((int9 == 1) && (strcmp(struct_getparam(int7, 6986), "") != 0))) {
+        if (((MAP_MEMBERS() == 1) || (OC_MEMBERS(int8) == 0))) {
+            CC_SETOP(3, `${struct_getparam(int7, 6986)} ${string1}${OC_NAME(int8)}</col>`);
         };
-    } else if ((int8 == 2574 as obj)) {
-        if ((int9 == 1)) {
-            CC_SETOP(3, `Look through ${string1}${OC_NAME(int8)}</col>`);
-        } else if (((int8 == 53443 as obj) && (int9 == 1))) {
-            CC_SETOP(3, `Inspect ${string1}${OC_NAME(int8)}</col>`);
-        };
-    } else if (((int8 == 53443 as obj) && (int9 == 1))) {
-        CC_SETOP(3, `Inspect ${string1}${OC_NAME(int8)}</col>`);
     };
     var int10 = IF_GETNEXTSUBID(comp(1944, 6));  // toolbelt_v2:toolbelt_build_layer
     CC_SETONVARTRANSMIT(callback(script14134, int0, int2, int4, int5, int10, 7863, 1103, 1102, 5699, 5987, 1107, 6));

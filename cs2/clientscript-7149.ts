@@ -265,7 +265,7 @@ function script7149(int0: number): number {
             return 1;
         }
         case 18233: {
-            if ((varbitplayer_62642 == 1)) {
+            if ((varbitplayer_62710 == 1)) {
                 return 0;
             };
             return 1;

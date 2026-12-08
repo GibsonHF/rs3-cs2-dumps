@@ -54,5 +54,8 @@ function script326(int0: number): [number, number, number] {
     if ((int3 == -1 as struct)) {
         int3 = int2;
     };
+    if (((struct_getparam(int0, 2531) != -1) && (int2 == -1 as struct))) {
+        return [int0, int0, struct_getparam(int0, 2531)];
+    };
     return [int2, int3, int1];
 }

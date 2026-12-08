@@ -15,7 +15,7 @@ function script20856(int0: number): [number, number, number, number] {
     var int10 = 0;
     var string0 = struct_getparam(int0, 4592);
     [int1, int2, int3, long0, long1, int4, long2, int5, int6, int7, int8, int9, int10] = unk11033(string0, 2);
-    if ((varbitplayer_62642 == 1)) {
+    if ((varbitplayer_62710 == 1)) {
         int4 = (int4 + int6);
     };
     return [int4, int8, int9, int10];

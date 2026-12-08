@@ -18,11 +18,24 @@ function script8284(int0: number, int1: number): number {
             };
             return 0;
         };
-        if ((int1 == -1)) {
-            return 6;
+        int5 = script13415(int0);
+        if ((int5 != -1)) {
+            if ((int1 == -1)) {
+                int4 = 6;
+            };
+            int3 = (int3 + 1);
+            while ((int3 <= int4)) {
+                int6 = script13416(int5, int3);
+                if ((((int6 != -1) && (int6 != 19073)) && (script12477() >= struct_getparam(int6, 6132)))) {
+                    if ((int1 == -1)) {
+                        return int3;
+                    };
+                    return 1;
+                };
+            };
         };
-        if ((int1 == 6)) {
-            return 1;
+        if ((int1 == -1)) {
+            return -1;
         };
         return 0;
     };

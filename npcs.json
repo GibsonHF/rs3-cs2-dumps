@@ -11949,6 +11949,612 @@
 		"scaleY": 90
 	},
 	{
+		"action_cursors": [
+			44,
+			null,
+			null,
+			null,
+			null,
+			null
+		],
+		"actions": [
+			"Talk to",
+			null,
+			"Exchange Split Fir Logs",
+			"Exchange Split Hearty Fir Logs",
+			"Exchange All Split Logs"
+		],
+		"alwaysontop": true,
+		"animation_group": 4503,
+		"boundSize": 1,
+		"color_replacements": {
+			"1820": 36386,
+			"2349": 36298,
+			"2847": 36390,
+			"2849": 36394,
+			"3256": 34235,
+			"59701": 37287,
+			"59815": 38172,
+			"59824": 38172,
+			"6069": 34771,
+			"663": 34235,
+			"7104": 33911
+		},
+		"combat": 0,
+		"headModels": [
+			120927,
+			120926
+		],
+		"id": 311,
+		"models": [
+			109872,
+			109897,
+			109880,
+			120930
+		],
+		"movementCapabilities": 1,
+		"name": "Dec",
+		"respawnDirection": 6,
+		"texture_replacements": {
+			"12632": 13209,
+			"12633": 13210,
+			"12634": 13208
+		},
+		"turnspeed": 0
+	},
+	{
+		"actions": [
+			"Catch",
+			null,
+			"Scout",
+			null,
+			null
+		],
+		"animation_group": 178,
+		"boundSize": 1,
+		"combat": 0,
+		"custombounding": [
+			-210,
+			0,
+			-210,
+			210,
+			546,
+			210
+		],
+		"drawMapDot": false,
+		"id": 312,
+		"models": [
+			106794
+		],
+		"movementCapabilities": 5,
+		"name": "Icy Swordfish fishing spot",
+		"unknown_184": 5
+	},
+	{
+		"actions": [
+			"Catch",
+			null,
+			"Scout",
+			null,
+			null
+		],
+		"animation_group": 178,
+		"boundSize": 1,
+		"combat": 0,
+		"custombounding": [
+			-210,
+			0,
+			-210,
+			210,
+			546,
+			210
+		],
+		"drawMapDot": false,
+		"id": 313,
+		"models": [
+			106794
+		],
+		"movementCapabilities": 5,
+		"name": "Icy Shark fishing spot",
+		"unknown_184": 5
+	},
+	{
+		"actions": [
+			"Catch",
+			null,
+			"Scout",
+			null,
+			null
+		],
+		"animation_group": 178,
+		"boundSize": 1,
+		"combat": 0,
+		"custombounding": [
+			-210,
+			0,
+			-210,
+			210,
+			546,
+			210
+		],
+		"drawMapDot": false,
+		"id": 314,
+		"models": [
+			106794
+		],
+		"movementCapabilities": 5,
+		"name": "Icy Shrimp fishing spot",
+		"unknown_184": 5
+	},
+	{
+		"alwaysontop": true,
+		"animation_group": 605,
+		"boundSize": 1,
+		"combat": 0,
+		"id": 315,
+		"morphs_1": {
+			"ids": [
+				319,
+				320,
+				319
+			],
+			"varbit": 62643,
+			"varp": -1
+		},
+		"movementCapabilities": 1
+	},
+	{
+		"alwaysontop": true,
+		"animation_group": 605,
+		"boundSize": 1,
+		"combat": 0,
+		"id": 316,
+		"morphs_1": {
+			"ids": [
+				319,
+				320,
+				319
+			],
+			"varbit": 62644,
+			"varp": -1
+		},
+		"movementCapabilities": 1,
+		"respawnDirection": 0
+	},
+	{
+		"alwaysontop": true,
+		"animation_group": 605,
+		"boundSize": 1,
+		"combat": 0,
+		"id": 317,
+		"morphs_1": {
+			"ids": [
+				319,
+				320,
+				319
+			],
+			"varbit": 62645,
+			"varp": -1
+		},
+		"movementCapabilities": 1
+	},
+	{
+		"alwaysontop": true,
+		"animation_group": 605,
+		"boundSize": 1,
+		"combat": 0,
+		"id": 318,
+		"morphs_1": {
+			"ids": [
+				319,
+				320,
+				319
+			],
+			"varbit": 62646,
+			"varp": -1
+		},
+		"movementCapabilities": 1
+	},
+	{
+		"actions": [
+			"Add perfectly globe-sized snowball to",
+			null,
+			null,
+			null,
+			null
+		],
+		"alwaysontop": true,
+		"animation_group": 605,
+		"boundSize": 1,
+		"combat": 0,
+		"headModels": [
+			71119
+		],
+		"id": 319,
+		"models": [
+			71119
+		],
+		"movementCapabilities": 1,
+		"name": "Snowman bottom",
+		"scaleXZ": 90,
+		"scaleY": 90
+	},
+	{
+		"action_cursors": [
+			44,
+			null,
+			null,
+			null,
+			null,
+			null
+		],
+		"actions": [
+			"Talk to",
+			null,
+			"Destroy",
+			null,
+			null
+		],
+		"alwaysontop": true,
+		"ambience": 25,
+		"animation_group": 605,
+		"boundSize": 1,
+		"combat": 0,
+		"contrast": 15,
+		"headModels": [
+			30280
+		],
+		"id": 320,
+		"models": [
+			30376
+		],
+		"movementCapabilities": 1,
+		"name": "Snowman"
+	},
+	{
+		"action_cursors": [
+			44,
+			null,
+			null,
+			null,
+			null,
+			null
+		],
+		"actions": [
+			"Talk to",
+			null,
+			null,
+			null,
+			null
+		],
+		"alwaysontop": true,
+		"animation_group": 4503,
+		"boundSize": 1,
+		"color_replacements": {
+			"1820": 36386,
+			"2349": 36298,
+			"2847": 36390,
+			"2849": 36394,
+			"3256": 34235,
+			"59701": 37287,
+			"59815": 38172,
+			"59824": 38172,
+			"6069": 34771,
+			"663": 34235,
+			"7104": 33911
+		},
+		"combat": 0,
+		"headModels": [
+			120927,
+			120926
+		],
+		"id": 321,
+		"models": [
+			109872,
+			109897,
+			109880,
+			120930
+		],
+		"movementCapabilities": 1,
+		"name": "Angelo",
+		"respawnDirection": 2,
+		"texture_replacements": {
+			"12632": 13209,
+			"12633": 13210,
+			"12634": 13208
+		},
+		"turnspeed": 0
+	},
+	{
+		"alwaysontop": true,
+		"animation_group": 4503,
+		"boundSize": 1,
+		"color_replacements": {
+			"1820": 36386,
+			"2349": 36298,
+			"2847": 36390,
+			"2849": 36394,
+			"3256": 34235,
+			"59701": 37287,
+			"59815": 38172,
+			"59824": 38172,
+			"6069": 34771,
+			"663": 34235,
+			"7104": 33911
+		},
+		"combat": 0,
+		"id": 322,
+		"morphs_1": {
+			"ids": [
+				323,
+				324,
+				325,
+				0
+			],
+			"varbit": 62692,
+			"varp": -1
+		},
+		"movementCapabilities": 1,
+		"respawnDirection": 6,
+		"texture_replacements": {
+			"12632": 13209,
+			"12633": 13210,
+			"12634": 13208
+		}
+	},
+	{
+		"action_cursors": [
+			44,
+			null,
+			null,
+			null,
+			null,
+			null
+		],
+		"actions": [
+			"Talk to",
+			null,
+			null,
+			null,
+			null
+		],
+		"animation_group": 4503,
+		"boundSize": 1,
+		"color_replacements": {
+			"1820": 36386,
+			"2349": 36298,
+			"2847": 36390,
+			"2849": 36394,
+			"3256": 34235,
+			"59701": 37287,
+			"59815": 38172,
+			"59824": 38172,
+			"6069": 34771,
+			"663": 34235,
+			"7104": 33911
+		},
+		"combat": 0,
+		"headModels": [
+			120927,
+			120926
+		],
+		"id": 323,
+		"models": [
+			109872,
+			109897,
+			109880,
+			120930
+		],
+		"movementCapabilities": 3,
+		"name": "Clive",
+		"texture_replacements": {
+			"12632": 13209,
+			"12633": 13210,
+			"12634": 13208
+		}
+	},
+	{
+		"actions": [
+			"Listen in",
+			null,
+			null,
+			null,
+			null
+		],
+		"animation_group": 4503,
+		"boundSize": 1,
+		"color_replacements": {
+			"1820": 36386,
+			"2349": 36298,
+			"2847": 36390,
+			"2849": 36394,
+			"3256": 34235,
+			"59701": 37287,
+			"59815": 38172,
+			"59824": 38172,
+			"6069": 34771,
+			"663": 34235,
+			"7104": 33911
+		},
+		"combat": 0,
+		"headModels": [
+			120927,
+			120926
+		],
+		"id": 324,
+		"models": [
+			109872,
+			109897,
+			109880,
+			120930
+		],
+		"movementCapabilities": 3,
+		"name": "Clive",
+		"texture_replacements": {
+			"12632": 13209,
+			"12633": 13210,
+			"12634": 13208
+		}
+	},
+	{
+		"action_cursors": [
+			44,
+			null,
+			null,
+			null,
+			null,
+			null
+		],
+		"actions": [
+			"Talk to",
+			null,
+			null,
+			null,
+			null
+		],
+		"animation_group": 4503,
+		"boundSize": 1,
+		"color_replacements": {
+			"1820": 36386,
+			"2349": 36298,
+			"2847": 36390,
+			"2849": 36394,
+			"3256": 34235,
+			"59701": 37287,
+			"59815": 38172,
+			"59824": 38172,
+			"6069": 34771,
+			"663": 34235,
+			"7104": 33911
+		},
+		"combat": 0,
+		"headModels": [
+			120927,
+			120926
+		],
+		"id": 325,
+		"models": [
+			109872,
+			109897,
+			109880,
+			120930
+		],
+		"movementCapabilities": 3,
+		"name": "Clive",
+		"texture_replacements": {
+			"12632": 13209,
+			"12633": 13210,
+			"12634": 13208
+		}
+	},
+	{
+		"alwaysontop": true,
+		"animation_group": 4463,
+		"boundSize": 1,
+		"combat": 0,
+		"id": 326,
+		"morphs_1": {
+			"ids": [
+				327,
+				0
+			],
+			"varbit": 62693,
+			"varp": -1
+		},
+		"movementCapabilities": 1,
+		"respawnDirection": 0
+	},
+	{
+		"actions": [
+			"Listen in",
+			null,
+			null,
+			null,
+			null
+		],
+		"alwaysontop": true,
+		"animation_group": 4463,
+		"boundSize": 1,
+		"combat": 0,
+		"headModels": [
+			3380
+		],
+		"id": 327,
+		"models": [
+			3351,
+			2948
+		],
+		"movementCapabilities": 1,
+		"name": "Thok",
+		"respawnDirection": 0
+	},
+	{
+		"alwaysontop": true,
+		"animation_group": 2699,
+		"boundSize": 1,
+		"color_replacements": {
+			"12": 20,
+			"16": 20,
+			"280": 156
+		},
+		"combat": 0,
+		"id": 328,
+		"morphs_1": {
+			"ids": [
+				329,
+				0
+			],
+			"varbit": 62694,
+			"varp": -1
+		},
+		"movementCapabilities": 1,
+		"respawnDirection": 2,
+		"texture_replacements": {
+			"604": 615,
+			"621": 617
+		}
+	},
+	{
+		"actions": [
+			"Listen in",
+			null,
+			null,
+			null,
+			null
+		],
+		"alwaysontop": true,
+		"animation_group": 2699,
+		"boundSize": 1,
+		"color_replacements": {
+			"12": 20,
+			"16": 20,
+			"280": 156
+		},
+		"combat": 0,
+		"headModels": [
+			141678,
+			39518,
+			143290
+		],
+		"id": 329,
+		"models": [
+			9981,
+			181,
+			253,
+			9983,
+			13893,
+			9980,
+			13896
+		],
+		"movementCapabilities": 1,
+		"name": "Evil Dave",
+		"respawnDirection": 2,
+		"texture_replacements": {
+			"604": 615,
+			"621": 617
+		}
+	},
+	{
 		"animation_group": 2,
 		"boundSize": 1,
 		"color_replacements": {
@@ -546252,7 +546858,7 @@
 			null,
 			null
 		],
-		"animation_group": 67,
+		"animation_group": 4685,
 		"attackCursor": 42,
 		"boundSize": 1,
 		"color_replacements": {
@@ -548652,7 +549258,7 @@
 			null,
 			null
 		],
-		"animation_group": 67,
+		"animation_group": 4685,
 		"attackCursor": 42,
 		"boundSize": 1,
 		"color_replacements": {
@@ -1046219,7 +1046825,7 @@
 			106794
 		],
 		"movementCapabilities": 5,
-		"name": "Icy fishing spot",
+		"name": "Icy Trout fishing spot",
 		"unknown_184": 5
 	},
 	{
@@ -1101198,7 +1101804,7 @@
 		"id": 32456,
 		"models": [
 			119833,
-			142487,
+			71984,
 			176,
 			141448,
 			138054,
@@ -1101207,7 +1101813,6 @@
 		"movementCapabilities": 1,
 		"name": "Snowman girl",
 		"texture_replacements": {
-			"10659": 23085,
 			"20078": 23082
 		}
 	},
@@ -1101236,7 +1101841,7 @@
 		"id": 32457,
 		"models": [
 			119836,
-			142488,
+			71985,
 			176,
 			141448,
 			138054,
@@ -1101246,8 +1101851,8 @@
 		"movementCapabilities": 1,
 		"name": "Snow imp boy",
 		"texture_replacements": {
-			"10659": 23084,
-			"20078": 23082
+			"20078": 23082,
+			"25406": 25405
 		}
 	},
 	{
@@ -1108022,6 +1108627,7 @@
 			139430
 		],
 		"movementCapabilities": 3,
+		"multivar": true,
 		"name": "Ivar, King of Bones",
 		"roughbounding": 1,
 		"texture_replacements": {
@@ -1108065,6 +1108671,7 @@
 			139430
 		],
 		"movementCapabilities": 3,
+		"multivar": true,
 		"name": "Ivar, King of Bones",
 		"texture_replacements": {
 			"23435": 23429,
@@ -1108130,6 +1108737,7 @@
 			139462
 		],
 		"movementCapabilities": 1,
+		"multivar": true,
 		"name": "Silverquill, the Dreadhog",
 		"respawnDirection": 2,
 		"scaleXZ": 896,
@@ -1108168,6 +1108776,7 @@
 			139462
 		],
 		"movementCapabilities": 1,
+		"multivar": true,
 		"name": "Silverquill, the Dreadhog",
 		"respawnDirection": 2,
 		"scaleXZ": 896,
@@ -1108205,6 +1108814,7 @@
 			139462
 		],
 		"movementCapabilities": 1,
+		"multivar": true,
 		"name": "Silverquill, the Dreadhog",
 		"respawnDirection": 2,
 		"scaleXZ": 896,
@@ -1119279,6 +1119889,7 @@
 			121926
 		],
 		"movementCapabilities": 1,
+		"multivar": true,
 		"name": "Lady Karmina Ghrazi",
 		"priorityoffset": 10,
 		"scaleXZ": 224,
@@ -1119335,6 +1119946,7 @@
 			121926
 		],
 		"movementCapabilities": 1,
+		"multivar": true,
 		"name": "Lord Vasily Ghrazi",
 		"priorityoffset": 10,
 		"scaleXZ": 224,
@@ -1119402,6 +1120014,7 @@
 			121926
 		],
 		"movementCapabilities": 1,
+		"multivar": true,
 		"name": "Lady Karmina Ghrazi",
 		"priorityoffset": 10,
 		"scaleXZ": 224,
@@ -1119466,6 +1120079,7 @@
 			121926
 		],
 		"movementCapabilities": 1,
+		"multivar": true,
 		"name": "Lord Vasily Ghrazi",
 		"priorityoffset": 10,
 		"scaleXZ": 224,
@@ -1119526,6 +1120140,7 @@
 			121926
 		],
 		"movementCapabilities": 1,
+		"multivar": true,
 		"name": "Lady Karmina Ghrazi",
 		"priorityoffset": 10,
 		"scaleXZ": 224,
@@ -1119580,6 +1120195,7 @@
 			121926
 		],
 		"movementCapabilities": 1,
+		"multivar": true,
 		"name": "Lord Vasily Ghrazi",
 		"priorityoffset": 10,
 		"scaleXZ": 224,
@@ -1119633,6 +1120249,7 @@
 			121926
 		],
 		"movementCapabilities": 1,
+		"multivar": true,
 		"name": "Lord Vasily Ghrazi",
 		"priorityoffset": 10,
 		"scaleXZ": 224,

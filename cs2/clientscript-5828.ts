@@ -1867,8 +1867,9 @@ function script5828(int0: number, int1: number, int2: number, int3: number, int4
                     int45 = script7235(string13, string3, int2, int3, int4, int45);
                     break;
                 }
-                case 56169: {
-                    int45 = script7235(`Progress: ${inttostring(varbitplayer_54795, 10)} / ${inttostring(50, 10)}`, string3, int2, int3, int4, int45);
+                case 56169:
+                case 64841: {
+                    int45 = script7235(`Progress: ${inttostring(varbitplayer_54795, 10)} / ${inttostring(10, 10)}`, string3, int2, int3, int4, int45);
                     break;
                 }
                 case 56552: {

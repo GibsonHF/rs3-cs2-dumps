@@ -15,7 +15,7 @@ function script15415(int0: number, int1: number, int2: number): void {
         }
         case 49807368: {
             switch (int2) {
-                case 59956: {
+                case 1965: {
                     string0 = "Various quantities of Christmas Wrapping Paper.";
                     break;
                 }

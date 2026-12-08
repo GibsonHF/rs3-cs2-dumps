@@ -54384,6 +54384,34 @@
     "id": "13879"
   },
   {
+    "domain": "PLAYER",
+    "id": "13880"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13881"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13882"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13883"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13884"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13885"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13886"
+  },
+  {
     "domain": "NPC",
     "id": "0"
   },
@@ -119493,6 +119521,14 @@
   },
   {
     "domain": "CONTROLLER",
+    "id": "743"
+  },
+  {
+    "domain": "CONTROLLER",
+    "id": "744"
+  },
+  {
+    "domain": "CONTROLLER",
     "id": "745"
   },
   {
@@ -119514,6 +119550,22 @@
   {
     "domain": "CONTROLLER",
     "id": "750"
+  },
+  {
+    "domain": "CONTROLLER",
+    "id": "751"
+  },
+  {
+    "domain": "CONTROLLER",
+    "id": "752"
+  },
+  {
+    "domain": "CONTROLLER",
+    "id": "753"
+  },
+  {
+    "domain": "CONTROLLER",
+    "id": "754"
   },
   {
     "domain": "CONTROLLER",

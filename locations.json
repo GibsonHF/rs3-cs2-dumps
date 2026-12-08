@@ -719809,7 +719809,7 @@
 			{
 				"type": 10,
 				"values": [
-					57891
+					138845
 				]
 			}
 		],
@@ -2082240,15 +2082240,16 @@
 			"construction_house_rename_op_flag": 1, // 1993
 			"construction_house_furniture_dbrow": 20610 // 4550
 		},
+		"forcedecor": true,
 		"id": 73775,
 		"length": 4,
 		"minimumlodleveloverride": 4,
 		"model": false,
 		"models": [
 			{
-				"type": 10,
+				"type": 22,
 				"values": [
-					127317
+					147613
 				]
 			}
 		],
@@ -2082271,14 +2082272,15 @@
 			"construction_house_rename_op_flag": 1, // 1993
 			"construction_house_furniture_dbrow": 20611 // 4550
 		},
+		"forcedecor": true,
 		"id": 73776,
 		"minimumlodleveloverride": 4,
 		"model": false,
 		"models": [
 			{
-				"type": 10,
+				"type": 22,
 				"values": [
-					132107
+					147614
 				]
 			}
 		],
@@ -2082300,14 +2082302,15 @@
 			"construction_house_rename_op_flag": 1, // 1993
 			"construction_house_furniture_dbrow": 20612 // 4550
 		},
+		"forcedecor": true,
 		"id": 73777,
 		"minimumlodleveloverride": 4,
 		"model": false,
 		"models": [
 			{
-				"type": 10,
+				"type": 22,
 				"values": [
-					132108
+					147615
 				]
 			}
 		],
@@ -2082329,15 +2082332,16 @@
 			"construction_house_rename_op_flag": 1, // 1993
 			"construction_house_furniture_dbrow": 20613 // 4550
 		},
+		"forcedecor": true,
 		"id": 73778,
 		"length": 2,
 		"minimumlodleveloverride": 4,
 		"model": false,
 		"models": [
 			{
-				"type": 10,
+				"type": 22,
 				"values": [
-					132109
+					147616
 				]
 			}
 		],
@@ -2082360,15 +2082364,16 @@
 			"construction_house_rename_op_flag": 1, // 1993
 			"construction_house_furniture_dbrow": 20614 // 4550
 		},
+		"forcedecor": true,
 		"id": 73779,
 		"length": 2,
 		"minimumlodleveloverride": 4,
 		"model": false,
 		"models": [
 			{
-				"type": 10,
+				"type": 22,
 				"values": [
-					132110
+					147617
 				]
 			}
 		],
@@ -3501411,10 +3501416,10 @@
 	},
 	{
 		"actions": [
-			"Create snowball",
-			"Take 1 snowball",
-			"Take 10 snowballs",
-			null,
+			"Roll",
+			"Roll snowballs",
+			"Roll snowboulders",
+			"Roll snowglobes",
 			null
 		],
 		"active": true,
@@ -3501445,6 +3501450,8 @@
 				"replacement": 14100
 			}
 		],
+		"translateX": -80,
+		"translateZ": 60,
 		"width": 2
 	},
 	{
@@ -3577336,7 +3577343,7 @@
 				]
 			}
 		],
-		"name": "Fir",
+		"name": "Hearty Fir",
 		"occludes_2": false
 	},
 	{
@@ -3577370,7 +3577377,7 @@
 				]
 			}
 		],
-		"name": "Fir",
+		"name": "Hearty Fir",
 		"occludes_2": false
 	},
 	{
@@ -3577493,16 +3577500,8 @@
 		"width": 2
 	},
 	{
-		"action_cursors": [
-			45,
-			0,
-			0,
-			0,
-			0,
-			0
-		],
 		"actions": [
-			"Take from",
+			"Dry split logs",
 			null,
 			null,
 			null,
@@ -3577520,7 +3577519,7 @@
 				]
 			}
 		],
-		"name": "Crate of wood",
+		"name": "Drying Box",
 		"occludes_2": false
 	},
 	{
@@ -3655749,7 +3655748,7 @@
 				134728,
 				134729
 			],
-			"varbit": 60293,
+			"varbit": 62689,
 			"varp": -1
 		}
 	},
@@ -3879534,7 +3879533,7 @@
 	{
 		"active": false,
 		"ambient": 0,
-		"blockwalk": false,
+		"blockwalk": true,
 		"colours": [
 			{
 				"original": 25650,
@@ -3896965,6 +3896964,26 @@
 	},
 	{
 		"active": false,
+		"ambient": 0,
+		"blockwalk": false,
+		"id": 142101,
+		"length": 9,
+		"minimumlodleveloverride": 4,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147606
+				]
+			}
+		],
+		"occludes_2": false,
+		"unknown_186": 2,
+		"width": 9
+	},
+	{
+		"active": false,
 		"blockrange": false,
 		"blockwalk": true,
 		"hillskew": true,
@@ -3903187,5 +3903206,635 @@
 		],
 		"name": "Elon's Locker",
 		"occludes_2": false
+	},
+	{
+		"active": true,
+		"ambient": 0,
+		"blockrange": false,
+		"blockwalk": true,
+		"id": 142338,
+		"length": 3,
+		"minimumlodleveloverride": 4,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147607
+				]
+			}
+		],
+		"name": "Rod",
+		"occludes_2": false,
+		"width": 3
+	},
+	{
+		"active": true,
+		"ambient": 0,
+		"blockwalk": true,
+		"id": 142339,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147608
+				]
+			}
+		],
+		"name": "Sign",
+		"occludes_2": false
+	},
+	{
+		"active": false,
+		"blockwalk": false,
+		"hillskew": true,
+		"id": 142340,
+		"length": 3,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					124743
+				]
+			}
+		],
+		"occludes_2": false,
+		"width": 3
+	},
+	{
+		"forcedecor": true,
+		"id": 142341,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					1105
+				]
+			}
+		],
+		"occludes_2": false,
+		"runetek5only": true
+	},
+	{
+		"forcedecor": true,
+		"id": 142342,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					1105
+				]
+			}
+		],
+		"occludes_2": false,
+		"runetek5only": true
+	},
+	{
+		"forcedecor": true,
+		"id": 142343,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					1105
+				]
+			}
+		],
+		"occludes_2": false,
+		"runetek5only": true
+	},
+	{
+		"actions": [
+			"Take snowball",
+			"Take 10 snowballs",
+			null,
+			null,
+			null
+		],
+		"active": true,
+		"ambient": 0,
+		"blockrange": false,
+		"blockwalk": true,
+		"hardshadow": false,
+		"hillskew": true,
+		"id": 142344,
+		"length": 2,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					132131
+				]
+			}
+		],
+		"name": "Free snowballs",
+		"occludes_2": false,
+		"scaleX": 200,
+		"scaleY": 200,
+		"scaleZ": 200,
+		"textures": [
+			{
+				"original": 7576,
+				"replacement": 14100
+			}
+		],
+		"width": 2
+	},
+	{
+		"action_cursors": [
+			45,
+			0,
+			0,
+			0,
+			0,
+			0
+		],
+		"actions": [
+			"Take from",
+			"Take 5",
+			"Take 10",
+			"Take all",
+			null
+		],
+		"active": true,
+		"blockrange": false,
+		"blockwalk": true,
+		"id": 142345,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					110446,
+					110454
+				]
+			}
+		],
+		"name": "Crate of unfinished fancy decorations",
+		"occludes_2": false
+	},
+	{
+		"action_cursors": [
+			62,
+			0,
+			0,
+			0,
+			0,
+			0
+		],
+		"actions": [
+			"Enchant",
+			null,
+			null,
+			null,
+			null
+		],
+		"active": true,
+		"ambient": 0,
+		"blockwalk": true,
+		"id": 142346,
+		"length": 2,
+		"minimumlodleveloverride": 4,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					69477,
+					69480,
+					121023
+				]
+			}
+		],
+		"name": "Enchantment well",
+		"occludes_2": false,
+		"textures": [
+			{
+				"original": 7576,
+				"replacement": 14066
+			}
+		],
+		"width": 2
+	},
+	{
+		"active": true,
+		"blockrange": false,
+		"blockwalk": true,
+		"id": 142347,
+		"morphs_1": {
+			"ids": [
+				142348,
+				142349,
+				142350,
+				0
+			],
+			"varbit": 62691,
+			"varp": -1
+		}
+	},
+	{
+		"action_cursors": [
+			45,
+			0,
+			0,
+			0,
+			0,
+			0
+		],
+		"actions": [
+			"Take",
+			null,
+			null,
+			null,
+			null
+		],
+		"ambient": 0,
+		"id": 142348,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					120947
+				]
+			}
+		],
+		"name": "Santa's list",
+		"occludes_2": false,
+		"scaleX": 135,
+		"scaleY": 135,
+		"scaleZ": 135
+	},
+	{
+		"actions": [
+			"Steal page",
+			null,
+			null,
+			null,
+			null
+		],
+		"ambient": 0,
+		"id": 142349,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					120947
+				]
+			}
+		],
+		"name": "Santa's list",
+		"occludes_2": false,
+		"scaleX": 135,
+		"scaleY": 135,
+		"scaleZ": 135
+	},
+	{
+		"action_cursors": [
+			50,
+			0,
+			0,
+			0,
+			0,
+			0
+		],
+		"actions": [
+			"Read",
+			null,
+			null,
+			null,
+			null
+		],
+		"ambient": 0,
+		"id": 142350,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					120947
+				]
+			}
+		],
+		"name": "Fake Santa's list",
+		"occludes_2": false,
+		"scaleX": 135,
+		"scaleY": 135,
+		"scaleZ": 135
+	},
+	{
+		"actions": [
+			null,
+			null,
+			null,
+			null,
+			"Move"
+		],
+		"active": true,
+		"ambient": 0,
+		"blockwalk": true,
+		"extra": {
+			"construction_house_rename_op_flag": 1, // 1993
+			"construction_house_furniture_dbrow": 21696 // 4550
+		},
+		"id": 142351,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147608
+				]
+			}
+		],
+		"name": "Santa's Lodge sign",
+		"occludes_2": false
+	},
+	{
+		"actions": [
+			null,
+			null,
+			null,
+			null,
+			"Move"
+		],
+		"active": true,
+		"animatedtexture": true,
+		"blockwalk": true,
+		"extra": {
+			"construction_house_rename_op_flag": 1, // 1993
+			"construction_house_furniture_dbrow": 21697 // 4550
+		},
+		"id": 142352,
+		"length": 2,
+		"minimumlodleveloverride": 4,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					71992,
+					71991,
+					71988,
+					71990
+				]
+			}
+		],
+		"name": "Violet's Christmas Tree",
+		"occludes_2": false,
+		"vfx_count": 7,
+		"width": 2
+	},
+	{
+		"actions": [
+			null,
+			null,
+			null,
+			null,
+			"Move"
+		],
+		"active": true,
+		"blockrange": false,
+		"blockwalk": true,
+		"extra": {
+			"construction_house_rename_op_flag": 1, // 1993
+			"construction_house_furniture_dbrow": 21698 // 4550
+		},
+		"id": 142353,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					132132
+				]
+			}
+		],
+		"name": "Snowman (1)",
+		"occludes_2": false
+	},
+	{
+		"actions": [
+			null,
+			null,
+			null,
+			null,
+			"Move"
+		],
+		"active": true,
+		"blockrange": false,
+		"blockwalk": true,
+		"extra": {
+			"construction_house_rename_op_flag": 1, // 1993
+			"construction_house_furniture_dbrow": 21699 // 4550
+		},
+		"id": 142354,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					132134
+				]
+			}
+		],
+		"name": "Snowman (2)",
+		"occludes_2": false
+	},
+	{
+		"actions": [
+			null,
+			null,
+			null,
+			null,
+			"Move"
+		],
+		"active": true,
+		"blockrange": false,
+		"blockwalk": true,
+		"extra": {
+			"construction_house_rename_op_flag": 1, // 1993
+			"construction_house_furniture_dbrow": 21700 // 4550
+		},
+		"id": 142355,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					132135
+				]
+			}
+		],
+		"name": "Snowman (3)",
+		"occludes_2": false
+	},
+	{
+		"actions": [
+			null,
+			null,
+			null,
+			null,
+			"Move"
+		],
+		"active": true,
+		"blockwalk": false,
+		"extra": {
+			"construction_house_rename_op_flag": 1, // 1993
+			"construction_house_furniture_dbrow": 21701 // 4550
+		},
+		"id": 142356,
+		"length": 2,
+		"minimumlodleveloverride": 4,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					124538,
+					124539
+				]
+			}
+		],
+		"name": "Snowy Fir Tree",
+		"occludes_2": false,
+		"width": 2
+	},
+	{
+		"actions": [
+			null,
+			null,
+			null,
+			null,
+			"Move"
+		],
+		"active": true,
+		"blockrange": false,
+		"blockwalk": true,
+		"extra": {
+			"construction_house_rename_op_flag": 1, // 1993
+			"construction_house_furniture_dbrow": 21702 // 4550
+		},
+		"id": 142357,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					132106
+				]
+			}
+		],
+		"name": "Giant Christmas Present",
+		"occludes_2": false
+	},
+	{
+		"actions": [
+			"Admire",
+			null,
+			null,
+			null,
+			"Move"
+		],
+		"active": true,
+		"blockwalk": false,
+		"extra": {
+			"construction_house_rename_op_flag": 1, // 1993
+			"construction_house_furniture_dbrow": 21706 // 4550
+		},
+		"id": 142358,
+		"model": false,
+		"models": [
+			{
+				"type": 4,
+				"values": [
+					147610
+				]
+			}
+		],
+		"name": "Runefest 2026 house competition painting",
+		"occludes_2": false,
+		"textures": [
+			{
+				"original": 12106,
+				"replacement": 25744
+			}
+		],
+		"translateY": -40
+	},
+	{
+		"actions": [
+			"Admire",
+			null,
+			null,
+			null,
+			"Move"
+		],
+		"active": true,
+		"blockwalk": false,
+		"extra": {
+			"construction_house_rename_op_flag": 1, // 1993
+			"construction_house_furniture_dbrow": 21706 // 4550
+		},
+		"id": 142359,
+		"model": false,
+		"models": [
+			{
+				"type": 4,
+				"values": [
+					147611
+				]
+			}
+		],
+		"name": "Runefest 2026 house competition painting",
+		"occludes_2": false,
+		"textures": [
+			{
+				"original": 12106,
+				"replacement": 25745
+			}
+		],
+		"translateY": -40
+	},
+	{
+		"actions": [
+			"Admire",
+			null,
+			null,
+			null,
+			"Move"
+		],
+		"active": true,
+		"blockwalk": false,
+		"extra": {
+			"construction_house_rename_op_flag": 1, // 1993
+			"construction_house_furniture_dbrow": 21706 // 4550
+		},
+		"id": 142360,
+		"model": false,
+		"models": [
+			{
+				"type": 4,
+				"values": [
+					147612
+				]
+			}
+		],
+		"name": "Runefest 2026 house competition painting",
+		"occludes_2": false,
+		"textures": [
+			{
+				"original": 12106,
+				"replacement": 25746
+			}
+		],
+		"translateY": -40
 	}
 ]

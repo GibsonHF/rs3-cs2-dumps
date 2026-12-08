@@ -10,8 +10,6 @@ function script8287(int0: number, int1: number): void {
     varbitplayer_18994 = int0;
     if ((int1 >= 0)) {
         script445(int0, int1);
-    } else if (((varbitplayer_33661 == 1) && (int0 == 4))) {
-        script445(int0, 6);
     };
     script8288(int0);
     script8193();
