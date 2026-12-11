@@ -10,7 +10,7 @@ function script7468(): void {
     varclient_2250 = "";
     script7791(90898472, 90898471);
     var string0 = "Diango's Item Retrieval";
-    IF_SETSIZE(0, 40, 1, 1, comp(1387, 37));  // diango_items:info_holder_active
+    IF_SETSIZE(0, 40, 1, 1, comp(1387, 37));  // diango_items:holiday_container
     IF_SETHIDE(false, comp(1387, 15));  // diango_items:tabs_layer
     if ((script6431() == 1)) {
         IF_SETPOSITION(4, 4, 0, 0, comp(1387, 4));  // diango_items:text_input_box

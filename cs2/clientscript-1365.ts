@@ -1,6 +1,6 @@
 //
 function script1365(int0: number): void {
-    var int1 = comp(1594, 96);  // rewardshop:item_cost
+    var int1 = comp(1594, 96);  // rewardshop:item_description
     var int2 = 104464481;
     var string0 = script17844(varplayer_5148, 3);
     var string1 = script17844(varplayer_5148, 4);

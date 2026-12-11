@@ -6,14 +6,14 @@ function script2244(): number {
     var int0 = 0;
     var int1 = 0;
     if ((script1931() == 1)) {
-        IF_SETHIDE(false, comp(1503, 13));  // combatv2_legacy_side:sp_attack_button
+        IF_SETHIDE(false, comp(1503, 13));  // combatv2_legacy_side:revolution_buttons
         if ((varplayer_13847 == 1)) {
             int1 = 1;
         } else {
             int0 = 1;
         };
     } else {
-        IF_SETHIDE(true, comp(1503, 13));  // combatv2_legacy_side:sp_attack_button
+        IF_SETHIDE(true, comp(1503, 13));  // combatv2_legacy_side:revolution_buttons
     };
     stack(98500672);
     stack(script3215(int0));

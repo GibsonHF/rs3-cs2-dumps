@@ -1,6 +1,6 @@
 //
 function script15616(): void {
-    if (((IF_GETHIDE(comp(906, 47)) == true) || (USERDETAIL_QUICKCHAT() == 1))) {  // lobbyscreen:friendschat_panel
+    if (((IF_GETHIDE(comp(906, 47)) == true) || (USERDETAIL_QUICKCHAT() == 1))) {  // lobbyscreen:friendslist_panel
         return;
     };
     if ((STRING_LENGTH(varclient_2505) == 0)) {

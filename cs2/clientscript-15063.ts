@@ -5,9 +5,9 @@ function script15063(int0: number): void {
     } else if ((int0 == false)) {
         if ((varclient_6403 != 0)) {
             int0 = true;
-        } else if ((IF_GETHIDE(comp(1477, 851)) == false)) {  // toplevel_v2:if_highlight_3_display
+        } else if ((IF_GETHIDE(comp(1477, 851)) == false)) {  // toplevel_v2:escape_menu_background
             int0 = true;
-        } else if ((IF_HASSUB(comp(1477, 728)) == 1)) {  // toplevel_v2:parent_window_help_button
+        } else if ((IF_HASSUB(comp(1477, 728)) == 1)) {  // toplevel_v2:bank_window_background
             int0 = true;
         } else if ((script9096() == 1)) {
             int0 = true;

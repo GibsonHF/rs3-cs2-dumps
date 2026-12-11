@@ -1,6 +1,6 @@
 //[proc,lobby_popup]
 function script3093(int0: number, int1: number, int2: number, string0: string, string1: string, string2: string, string3: string): void {
-    if ((IF_GETHIDE(comp(906, 152)) == false)) {  // lobbyscreen:mobile_sidemenu_blackout
+    if ((IF_GETHIDE(comp(906, 152)) == false)) {  // lobbyscreen:popup
         return;
     };
     script3097();
@@ -40,8 +40,13 @@ function script3093(int0: number, int1: number, int2: number, string0: string, s
             } else {
                 int18 = MAX(int18, (((int14 + int15) + int8) + int9));
             };
-            IF_SETPOSITION(0, 0, 0, 2, comp(820, 12));  // lobbyscreen_popup:left_button
-            IF_SETPOSITION(0, 0, 2, 2, comp(820, 13));  // lobbyscreen_popup:right_button
+            if ((int1 == 20329)) {
+                IF_SETPOSITION(0, 0, 2, 2, comp(820, 12));  // lobbyscreen_popup:left_button
+                IF_SETPOSITION(0, 0, 0, 2, comp(820, 13));  // lobbyscreen_popup:right_button
+            } else {
+                IF_SETPOSITION(0, 0, 0, 2, comp(820, 12));  // lobbyscreen_popup:left_button
+                IF_SETPOSITION(0, 0, 2, 2, comp(820, 13));  // lobbyscreen_popup:right_button
+            };
             IF_SETHIDE(false, comp(820, 12));  // lobbyscreen_popup:left_button
             IF_SETHIDE(false, comp(820, 13));  // lobbyscreen_popup:right_button
         } else if ((int14 > 0)) {
@@ -102,7 +107,7 @@ function script3093(int0: number, int1: number, int2: number, string0: string, s
     IF_SETSIZE(124, 76, 1, 0, comp(820, 25));  // lobbyscreen_popup:title_bar_tile
     IF_SETTEXT(string0, comp(820, 28));  // lobbyscreen_popup:title
     IF_SETTEXT(string1, comp(820, 10));  // lobbyscreen_popup:text
-    IF_SETONKEY(callback(script3100, -2147483640), comp(906, 152));  // lobbyscreen:mobile_sidemenu_blackout
-    IF_SETHIDE(false, comp(906, 152));  // lobbyscreen:mobile_sidemenu_blackout
+    IF_SETONKEY(callback(script3100, -2147483640), comp(906, 152));  // lobbyscreen:popup
+    IF_SETHIDE(false, comp(906, 152));  // lobbyscreen:popup
     return;
 }

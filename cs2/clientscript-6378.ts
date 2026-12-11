@@ -10,7 +10,7 @@ function script6378(int0: number): number {
         };
     };
     if ((script6431() == 1)) {
-        if ((((IF_GETHIDE(comp(1477, 851)) == false) && (script8292(-1, -1) == 0)) && (script15446(int0, 96797523) == 1))) {  // toplevel_v2:if_highlight_3_display
+        if ((((IF_GETHIDE(comp(1477, 851)) == false) && (script8292(-1, -1) == 0)) && (script15446(int0, 96797523) == 1))) {  // toplevel_v2:escape_menu_background
             return 1;
         };
         if ((script15076(int0) == 1)) {

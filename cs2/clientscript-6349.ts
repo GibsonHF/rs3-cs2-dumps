@@ -48,7 +48,7 @@ function script6349(int0: number, int1: number, int2: number): [number, number] 
                 case 155: {
                     [int3, int4] = script8064(4);
                     if ((int3 == comp(-1, 65535))) {
-                        int0 = comp(1458, 41);  // toplevel_v2_prayer:customise
+                        int0 = comp(1458, 41);  // toplevel_v2_prayer:prayer_buttons
                     } else if ((int3 == struct_getparam(script10405(4), 3514))) {
                         int0 = comp(1457, 16);  // toplevel_v2_parent_suboverlay_prayer:prayer_buttons
                     } else {
@@ -514,7 +514,7 @@ function script6349(int0: number, int1: number, int2: number): [number, number] 
             case 155: {
                 [int3, int4] = script8064(4);
                 if ((int3 == comp(-1, 65535))) {
-                    int0 = comp(1458, 41);  // toplevel_v2_prayer:customise
+                    int0 = comp(1458, 41);  // toplevel_v2_prayer:prayer_buttons
                 } else if ((int3 == struct_getparam(script10405(4), 3514))) {
                     int0 = comp(1457, 16);  // toplevel_v2_parent_suboverlay_prayer:prayer_buttons
                 } else {

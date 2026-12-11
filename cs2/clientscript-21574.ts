@@ -3,7 +3,7 @@ function script21574(): void {
     if ((int0 == 1)) {
         return;
     };
-    var int1 = comp(1218, 2);  // skillguide:skill_list_wrapper
+    var int1 = comp(1218, 2);  // skillguide:search_input
     var string0 = IF_GETTEXT(int1);
     if ((int0 == 3)) {
         string0 = "";
@@ -11,7 +11,7 @@ function script21574(): void {
         string0 = "";
     };
     if ((strcmp(IF_GETTEXT(int1), string0) != 0)) {
-        IF_SETTEXT(string0, comp(1218, 2));  // skillguide:skill_list_wrapper
+        IF_SETTEXT(string0, comp(1218, 2));  // skillguide:search_input
     };
     if ((strcmp(string0, varclient_8607) == 0)) {
         return;

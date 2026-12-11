@@ -18,7 +18,7 @@ function script21391(): void {
         stack(varbitclient_14888);
         stack(6);
         script21346();
-        IF_SETONTIMER(callback(), comp(870, 17));  // trh56_dragon_pendant_metalic_abilities:mainmodal_window_close_button
+        IF_SETONTIMER(callback(), comp(870, 17));
         return;
     };
     stack(21391);

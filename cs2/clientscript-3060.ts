@@ -40,14 +40,14 @@ function script3060(int0: number): void {
         WORLDLIST_PINGWORLDS(0);
     };
     if ((int0 == 5)) {
-        IF_SETHIDE(true, comp(906, 60));  // lobbyscreen:login_bg
+        IF_SETHIDE(true, comp(906, 60));  // lobbyscreen:bottom_bar
     } else {
         if ((WORLDLIST_FETCH() == 0)) {
             IF_SETONTIMER(callback(script13117, -2147483645), comp(906, 6));  // lobbyscreen:current_world_timer
         } else {
             script3116();
         };
-        IF_SETHIDE(false, comp(906, 60));  // lobbyscreen:login_bg
+        IF_SETHIDE(false, comp(906, 60));  // lobbyscreen:bottom_bar
     };
     IF_SETHIDE(false, int3);
     switch (int0) {

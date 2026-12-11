@@ -2,9 +2,9 @@
 function script6454(int0: number, int1: number, int2: number): void {
     var string0 = script4693(int1, int2);
     var int3 = (40 + STRINGWIDTH(string0, 28 as fontmetrics));
-    IF_SETTEXT(string0, comp(1311, 472));  // mtxmgt:toggle_button_layer
-    IF_SETSIZE(int3, 26, 0, 0, comp(1311, 471));  // mtxmgt:name_text
-    CC_DELETEALL(comp(1311, 523));  // mtxmgt:felix_claim_button_over_layer
+    IF_SETTEXT(string0, comp(1311, 472));  // mtxmgt:name_text
+    IF_SETSIZE(int3, 26, 0, 0, comp(1311, 471));  // mtxmgt:name_background
+    CC_DELETEALL(comp(1311, 523));  // mtxmgt:title_recolour_buttons
     var int4 = -1 as dbrow;
     var int5 = -1 as struct;
     if ((int0 != -1 as struct)) {

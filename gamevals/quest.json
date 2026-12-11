@@ -1,6 +1,6 @@
 {
-  "revision": 951,
-  "date": "2026-10-22",
+  "revision": 952,
+  "date": "2026-12-11",
   "entries": {
     "0": "cabinfever",
     "1": "tower_of_life",
@@ -537,6 +537,8 @@
     "532": "quest_construction_tutorial",
     "533": "quest_wendle_heralds",
     "534": "quest_halloween26",
-    "535": "quest_tut6"
+    "535": "quest_tut6",
+    "536": "quest_xmas26",
+    "537": "quest_archaeology_tutorial"
   }
 }

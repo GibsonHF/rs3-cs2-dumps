@@ -1,6 +1,6 @@
 //
 function script21415(): void {
-    var int4 = comp(870, 6);  // trh56_dragon_pendant_metalic_abilities:ability_name1
+    var int4 = comp(870, 6);
     var int5 = 0;
     var int6 = 0;
     var int7 = 0;

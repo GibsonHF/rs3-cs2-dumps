@@ -7,7 +7,7 @@ function script3062(int0: number): number {
     var int3 = 0;
     var int4 = 0;
     var string2 = "";
-    IF_SETHIDE(true, comp(906, 149));  // lobbyscreen:under_13
+    IF_SETHIDE(true, comp(906, 149));  // lobbyscreen:email_validation
     if (((varclient_1100 == 42) || (varclient_1100 == 43))) {
         return 0;
     };
@@ -32,7 +32,7 @@ function script3062(int0: number): number {
     script3097();
     varclient_1100 = -1;
     if (((script2727() == 1) && (varclient_547 == 0))) {
-        IF_SETHIDE(false, comp(906, 102));  // lobbyscreen:beta_save_container
+        IF_SETHIDE(false, comp(906, 102));  // lobbyscreen:pvp_warning
         unk11087(9265, 0, 160);
         return 0;
     };

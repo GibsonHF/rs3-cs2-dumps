@@ -1,9 +1,9 @@
 //
 function script13325(int0: number, int1: number, int2: number): void {
-    CC_DELETEALL(comp(1311, 543));  // mtxmgt:com_543
-    CC_DELETEALL(comp(1311, 544));  // mtxmgt:com_544
-    IF_SETHIDE(false, comp(1311, 542));  // mtxmgt:3x3_preview_layer_5
-    var int3 = IF_GETNEXTSUBID(comp(1311, 542));  // mtxmgt:3x3_preview_layer_5
+    CC_DELETEALL(comp(1311, 543));  // mtxmgt:modular_pet_armour_build
+    CC_DELETEALL(comp(1311, 544));  // mtxmgt:modular_pet_armour_control
+    IF_SETHIDE(false, comp(1311, 542));  // mtxmgt:modular_pet_buttons_slots
+    var int3 = IF_GETNEXTSUBID(comp(1311, 542));  // mtxmgt:modular_pet_buttons_slots
     var int4 = 1;
     var int5 = 1;
     var int6 = 0;
@@ -22,7 +22,7 @@ function script13325(int0: number, int1: number, int2: number): void {
             int4 = 1;
         };
         int3 = script11605(85918239, 85918240, 28222, 0, int8, int3, int4, "Select", "Unselect", script2412(int5, int0));
-        if ((CC_FIND(comp(1311, 544), int5) == 1)) {  // mtxmgt:com_544
+        if ((CC_FIND(comp(1311, 544), int5) == 1)) {  // mtxmgt:modular_pet_armour_control
             CC_SETOPCURSOR(1, 46);
         };
         script4512(85918239, (30 - (2 * 2)), (30 - (2 * 2)), 2, (int8 + 2), script2679(int0, int5));
@@ -31,11 +31,11 @@ function script13325(int0: number, int1: number, int2: number): void {
         int5 = (int5 + 1);
         int6 = (int6 + 1);
     };
-    CC_DELETEALL(comp(1311, 567));  // mtxmgt:appearance_button_juvi
-    CC_DELETEALL(comp(1311, 568));  // mtxmgt:appearance_button_graphic_2
+    CC_DELETEALL(comp(1311, 567));  // mtxmgt:modular_pet_texture_build
+    CC_DELETEALL(comp(1311, 568));  // mtxmgt:modular_pet_texture_control
     if ((struct_getparam(int0, 3849) > 1)) {
-        IF_SETHIDE(false, comp(1311, 566));  // mtxmgt:appearance_button_baby_icon
-        int3 = IF_GETNEXTSUBID(comp(1311, 566));  // mtxmgt:appearance_button_baby_icon
+        IF_SETHIDE(false, comp(1311, 566));  // mtxmgt:modular_pet_buttons_texture
+        int3 = IF_GETNEXTSUBID(comp(1311, 566));  // mtxmgt:modular_pet_buttons_texture
         int8 = 5;
         int5 = 1;
         while ((int5 <= struct_getparam(int0, 3849))) {
@@ -52,7 +52,7 @@ function script13325(int0: number, int1: number, int2: number): void {
             stack(int3);
             int3 = (int3 + 1);
             script11605(int4, "Select", "Unselect", script2431(int0, int5));
-            if ((CC_FIND(comp(1311, 568), int5) == 1)) {  // mtxmgt:appearance_button_graphic_2
+            if ((CC_FIND(comp(1311, 568), int5) == 1)) {  // mtxmgt:modular_pet_texture_control
                 CC_SETOPCURSOR(1, 46);
             };
             script4512(85918263, (30 - 8), (30 - 8), 4, (int8 + 4), script2737(int0, int5));

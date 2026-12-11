@@ -5,7 +5,7 @@ function script21143(): void {
     };
     switch (int0) {
         case 2: {
-            IF_SETSIZE(0, 0, 1, 1, comp(1604, 7));  // toplevel_v2_plugin_content:plugin_buttons_layer
+            IF_SETSIZE(0, 0, 1, 1, comp(1604, 7));  // toplevel_v2_plugin_content:footer_separator_layer
             stack(105119753);
             stack(105119748);
             stack(105119754);

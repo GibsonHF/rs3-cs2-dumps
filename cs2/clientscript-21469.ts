@@ -1,12 +1,12 @@
 //
 function script21469(): void {
     if ((script13749() == 0)) {
-        IF_SETHIDE(true, comp(744, 89));  // loginscreen:login
+        IF_SETHIDE(true, comp(744, 89));  // loginscreen:sso_dropdown
         return;
     };
     unk11627();
     if (BRANCH_NOT(2)) {
-        IF_SETHIDE(true, comp(744, 89));  // loginscreen:login
+        IF_SETHIDE(true, comp(744, 89));  // loginscreen:sso_dropdown
         return;
     };
     unk11653();
@@ -20,8 +20,8 @@ function script21469(): void {
     var int3 = 0;
     var int4 = -1;
     varclient_8606 = MIN(MAX(varclient_8606, 0), (int0 - 1));
-    if ((IF_FIND(comp(744, 89)) == 1)) {  // loginscreen:login
-        IF_SETHIDE(false, comp(744, 89));  // loginscreen:login
+    if ((IF_FIND(comp(744, 89)) == 1)) {  // loginscreen:sso_dropdown
+        IF_SETHIDE(false, comp(744, 89));  // loginscreen:sso_dropdown
         unk11058();
         while ((int2 < int0)) {
             stack(int2);

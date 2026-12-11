@@ -46,21 +46,21 @@ function script21352(): void {
     if ((int7 == 1)) {
         if ((int25 == 0)) {
             if ((int9 >= int10)) {
-                CC_CREATE(comp(870, 2), 4, int1);  // trh56_dragon_pendant_metalic_abilities:mainmodal_window_content
+                CC_CREATE(comp(870, 2), 4, int1);
                 CC_SETOP(1, "Node");
                 CC_TRIGGEROP(1);
             } else if (((int26 == 0) && (int11 >= int12))) {
-                CC_CREATE(comp(870, 2), 4, int1);  // trh56_dragon_pendant_metalic_abilities:mainmodal_window_content
+                CC_CREATE(comp(870, 2), 4, int1);
                 CC_SETOP(1, "Node");
                 CC_TRIGGEROP(1);
             };
         } else if (((int26 == 0) && (int11 >= int12))) {
-            CC_CREATE(comp(870, 2), 4, int1);  // trh56_dragon_pendant_metalic_abilities:mainmodal_window_content
+            CC_CREATE(comp(870, 2), 4, int1);
             CC_SETOP(1, "Node");
             CC_TRIGGEROP(1);
         };
     } else if (((int26 == 0) && (int11 >= int12))) {
-        CC_CREATE(comp(870, 2), 4, int1);  // trh56_dragon_pendant_metalic_abilities:mainmodal_window_content
+        CC_CREATE(comp(870, 2), 4, int1);
         CC_SETOP(1, "Node");
         CC_TRIGGEROP(1);
     };

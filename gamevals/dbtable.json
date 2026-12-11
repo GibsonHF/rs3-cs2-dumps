@@ -1,6 +1,6 @@
 {
-  "revision": 951,
-  "date": "2026-10-22",
+  "revision": 952,
+  "date": "2026-12-11",
   "entries": {
     "4": "invent_material_table",
     "5": "invent_blueprint_table",
@@ -265,6 +265,13 @@
     "386": "construction_house_furniture_skins_list",
     "387": "construction_house_furniture_skin",
     "388": "colossi_divination_murals",
-    "390": "marketplace_preview_custom_icon_data"
+    "390": "marketplace_preview_custom_icon_data",
+    "391": "adventure_guide_journey",
+    "392": "adventure_guide_tier",
+    "393": "adventure_guide_path",
+    "394": "adventure_guide_node",
+    "395": "adventure_guide_skill_training",
+    "396": "activity_site",
+    "397": "agility_site"
   }
 }

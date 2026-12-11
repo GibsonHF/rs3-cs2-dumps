@@ -17,7 +17,7 @@ function script2945(): void {
     };
     varclient_200 = 0;
     varclient_201 = 0;
-    IF_SETONCLICK(callback(), comp(744, 140));  // loginscreen:login_social_build
+    IF_SETONCLICK(callback(), comp(744, 140));  // loginscreen:login_button
     script15660();
     script15662("Signing in...", -1, 0);
     varclient_1100 = -3;
@@ -30,6 +30,6 @@ function script2945(): void {
         LOBBY_ENTERLOBBY(varclient_2576, varclient_2577, varclient_4192, varclient_4193);
     };
     varclient_4192 = "";
-    IF_SETONTIMER(callback(script2946, 0), comp(744, 174));  // loginscreen:com_174
+    IF_SETONTIMER(callback(script2946, 0), comp(744, 174));  // loginscreen:login_progress_popup
     return;
 }

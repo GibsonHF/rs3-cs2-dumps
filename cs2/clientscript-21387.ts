@@ -15,12 +15,12 @@ function script21387(): void {
     } else {
         return;
     };
-    var int5 = IF_GETSCROLLX(comp(870, 16));  // trh56_dragon_pendant_metalic_abilities:mainmodal_window_border
-    var int6 = IF_GETSCROLLY(comp(870, 16));  // trh56_dragon_pendant_metalic_abilities:mainmodal_window_border
-    var int7 = MAX(0, (IF_GETSCROLLWIDTH(comp(870, 16)) - IF_GETWIDTH(comp(870, 16))));  // trh56_dragon_pendant_metalic_abilities:mainmodal_window_border
-    var int8 = MAX(0, (IF_GETSCROLLHEIGHT(comp(870, 16)) - IF_GETHEIGHT(comp(870, 16))));  // trh56_dragon_pendant_metalic_abilities:mainmodal_window_border
-    var int9 = script12377(((int1 + (int3 / 2)) - (IF_GETWIDTH(comp(870, 16)) / 2)), 0, int7);  // trh56_dragon_pendant_metalic_abilities:mainmodal_window_border
-    var int10 = script12377(((int2 + (int4 / 2)) - (IF_GETHEIGHT(comp(870, 16)) / 2)), 0, int8);  // trh56_dragon_pendant_metalic_abilities:mainmodal_window_border
+    var int5 = IF_GETSCROLLX(comp(870, 16));
+    var int6 = IF_GETSCROLLY(comp(870, 16));
+    var int7 = MAX(0, (IF_GETSCROLLWIDTH(comp(870, 16)) - IF_GETWIDTH(comp(870, 16))));
+    var int8 = MAX(0, (IF_GETSCROLLHEIGHT(comp(870, 16)) - IF_GETHEIGHT(comp(870, 16))));
+    var int9 = script12377(((int1 + (int3 / 2)) - (IF_GETWIDTH(comp(870, 16)) / 2)), 0, int7);
+    var int10 = script12377(((int2 + (int4 / 2)) - (IF_GETHEIGHT(comp(870, 16)) / 2)), 0, int8);
     stack(21388);
     stack(int0);
     stack(int5);

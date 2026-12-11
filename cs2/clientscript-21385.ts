@@ -11,7 +11,7 @@ function script21385(): void {
     };
     if ((varbitclient_14908 >= int0)) {
         varbitclient_14911 = 1;
-        IF_SETONTIMER(callback(), comp(870, 17));  // trh56_dragon_pendant_metalic_abilities:mainmodal_window_close_button
+        IF_SETONTIMER(callback(), comp(870, 17));
     };
     return;
 }

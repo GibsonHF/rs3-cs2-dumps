@@ -29,7 +29,7 @@ function script9129(int0: number, int1: number, int2: number, int3: number, int4
             break;
         }
         case 9: {
-            IF_SETONVARTRANSMIT(callback(script9130, -2147483645, -2147483643, int0, int1, -1, 9083, 9084, 2), comp(1854, 2));  // cheevo_tracker:activity_tracker_content
+            IF_SETONVARTRANSMIT(callback(script9130, -2147483645, -2147483643, int0, int1, -1, 9083, 9084, 2), comp(1854, 2));  // cheevo_tracker:progress_bar_listener
             break;
         }
         case 10: {

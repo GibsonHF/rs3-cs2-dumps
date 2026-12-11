@@ -15,9 +15,9 @@ function script8177(): void {
     };
     if ((WORLDLIST_FETCH() == 0)) {
     };
-    IF_SETHIDE(false, comp(1477, 851));  // toplevel_v2:if_highlight_3_display
+    IF_SETHIDE(false, comp(1477, 851));  // toplevel_v2:escape_menu_background
     IF_SETHIDE(true, comp(1433, 62));  // escape_menu:logout_popup
-    IF_SETHIDE(true, comp(274, 157));  // escape_menu_mobile:com_157
+    IF_SETHIDE(true, comp(274, 157));  // escape_menu_mobile:logout_popup
     script6739(9);
     script8841(1, 1);
     script13831(1);

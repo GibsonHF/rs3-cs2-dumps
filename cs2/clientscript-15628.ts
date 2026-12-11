@@ -18,23 +18,23 @@ function script15628(): void {
         int0 = 1;
         int1 = 0;
     };
-    if ((IF_GETHIDE(comp(906, 54)) == false)) {  // lobbyscreen:com_54
+    if ((IF_GETHIDE(comp(906, 54)) == false)) {  // lobbyscreen:autologout_warning
         int4 = 30;
-        if ((IF_GETHIDE(comp(906, 57)) == true)) {  // lobbyscreen:com_57
-            IF_SETPOSITION(0, 0, 1, 1, comp(906, 54));  // lobbyscreen:com_54
+        if ((IF_GETHIDE(comp(906, 57)) == true)) {  // lobbyscreen:update_timer
+            IF_SETPOSITION(0, 0, 1, 1, comp(906, 54));  // lobbyscreen:autologout_warning
         } else {
-            IF_SETPOSITION(0, 0, 1, 0, comp(906, 54));  // lobbyscreen:com_54
-            IF_SETPOSITION(0, 0, 1, 2, comp(906, 57));  // lobbyscreen:com_57
+            IF_SETPOSITION(0, 0, 1, 0, comp(906, 54));  // lobbyscreen:autologout_warning
+            IF_SETPOSITION(0, 0, 1, 2, comp(906, 57));  // lobbyscreen:update_timer
         };
-    } else if ((IF_GETHIDE(comp(906, 57)) == false)) {  // lobbyscreen:com_57
+    } else if ((IF_GETHIDE(comp(906, 57)) == false)) {  // lobbyscreen:update_timer
         int4 = 30;
-        IF_SETPOSITION(0, 0, 1, 1, comp(906, 57));  // lobbyscreen:com_57
+        IF_SETPOSITION(0, 0, 1, 1, comp(906, 57));  // lobbyscreen:update_timer
     };
     var int6 = 0;
     var int7 = 0;
     var int8 = 0;
     var int9 = 0;
-    if ((IF_GETHIDE(comp(906, 52)) == false)) {  // lobbyscreen:text_warnings
+    if ((IF_GETHIDE(comp(906, 52)) == false)) {  // lobbyscreen:preload_cache
         [int6, int7, int8, int9] = script2956();
         IF_SETSIZE((int6 + int8), IF_GETHEIGHT(comp(826, 0)), 1, 0, comp(826, 0));  // preload_cache:base
         IF_SETPOSITION(int6, IF_GETY(comp(826, 0)), 0, 0, comp(826, 0));  // preload_cache:base
@@ -46,15 +46,15 @@ function script15628(): void {
     };
     if ((int5 == 0)) {
         if ((int0 == 0)) {
-            IF_SETSIZE(800, (int1 + int4), 0, 0, comp(906, 26));  // lobbyscreen:mainmodal_window_background
+            IF_SETSIZE(800, (int1 + int4), 0, 0, comp(906, 26));  // lobbyscreen:mainmodal_window
         } else {
-            IF_SETSIZE(800, int1, 0, 1, comp(906, 26));  // lobbyscreen:mainmodal_window_background
+            IF_SETSIZE(800, int1, 0, 1, comp(906, 26));  // lobbyscreen:mainmodal_window
         };
-        IF_SETPOSITION(0, 0, 1, 0, comp(906, 26));  // lobbyscreen:mainmodal_window_background
+        IF_SETPOSITION(0, 0, 1, 0, comp(906, 26));  // lobbyscreen:mainmodal_window
     };
-    IF_SETSIZE(0, (int2 + int4), 1, 1, comp(906, 29));  // lobbyscreen:tabs
-    IF_SETSIZE(0, int4, 1, 0, comp(906, 51));  // lobbyscreen:preload_cache
-    IF_SETPOSITION(0, int3, 1, 2, comp(906, 51));  // lobbyscreen:preload_cache
+    IF_SETSIZE(0, (int2 + int4), 1, 1, comp(906, 29));  // lobbyscreen:tabbed_content_panel
+    IF_SETSIZE(0, int4, 1, 0, comp(906, 51));  // lobbyscreen:warning_area
+    IF_SETPOSITION(0, int3, 1, 2, comp(906, 51));  // lobbyscreen:warning_area
     switch (varclient_4270) {
         case 0: {
             script15633();

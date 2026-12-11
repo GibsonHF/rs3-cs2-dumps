@@ -1,7 +1,7 @@
 //
 function script19465(): void {
-    var int0 = (IF_GETWIDTH(comp(1652, 9)) - 10);
-    CC_DELETEALL(comp(1652, 9));
+    var int0 = (IF_GETWIDTH(comp(1652, 9)) - 10);  // group_ironman_achievements_parent:separator_top_achievement
+    CC_DELETEALL(comp(1652, 9));  // group_ironman_achievements_parent:separator_top_achievement
     var int1 = 0;
     var int2 = ENUM_GETOUTPUTCOUNT(5975 as cs2enum);
     var int3 = 0;

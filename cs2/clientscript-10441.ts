@@ -12,13 +12,13 @@ function script10441(int0: number, int1: number, int2: number): void {
     var int8 = comp(1477, 944);
     switch (IF_GETTOP()) {
         case 906: {
-            int7 = comp(906, 165);  // lobbyscreen:dropdown_build
-            int8 = comp(906, 166);  // lobbyscreen:dropdown_scrollbar
+            int7 = comp(906, 165);  // lobbyscreen:dropdown_list
+            int8 = comp(906, 166);  // lobbyscreen:dropdown_build
             break;
         }
         case 744: {
-            int7 = comp(744, 369);  // loginscreen:32bit_warning_border
-            int8 = comp(744, 370);  // loginscreen:sso_play_graphic
+            int7 = comp(744, 369);  // loginscreen:dropdown_list
+            int8 = comp(744, 370);  // loginscreen:dropdown_build
             break;
         }
         default: {

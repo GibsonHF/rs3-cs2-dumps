@@ -5,7 +5,7 @@ function script4701(int0: number, int1: number, int2: number, string0: string): 
     varclient_2482 = string0;
     if ((int0 == 1)) {
         if (((varclient_1100 == 43) || (varclient_1100 == 42))) {
-            script3093(varclient_1100, 4038, "Leave Queue", `Are you sure you wish to leave the queue for World ${IF_GETTEXT(comp(906, 88))}? You will lose your position if you do.`, 2611, "Leave Queue", "Stay In Queue");  // lobbyscreen:com_88
+            script3093(varclient_1100, 4038, "Leave Queue", `Are you sure you wish to leave the queue for World ${IF_GETTEXT(comp(906, 88))}? You will lose your position if you do.`, 2611, "Leave Queue", "Stay In Queue");  // lobbyscreen:login_queue_world
             return;
         };
         script3141(int2, string0);

@@ -1,6 +1,6 @@
 //
 function script19430(): void {
-    var int0 = comp(1640, 11);
+    var int0 = comp(1640, 11);  // adventure_guide_paths:path_blackout
     CC_DELETEALL(int0);
     var int1 = 0;
     var int2 = ENUM_GETOUTPUTCOUNT(5984 as cs2enum);

@@ -1,6 +1,6 @@
 //
 function script5691(int0: number): void {
-    IF_SETHIDE(true, comp(1218, 252));  // skillguide:tooltip_fill
+    IF_SETHIDE(true, comp(1218, 252));  // skillguide:entry_list_tooltip_layer
     script21573();
     var int1 = [];
     if (((varclient_1754 == 0) && (int1 == 0))) {
@@ -18,8 +18,8 @@ function script5691(int0: number): void {
     var int8 = 0;
     var int9 = 1;
     var int10 = 0;
-    CC_DELETEALL(comp(1218, 251));  // skillguide:members_locked_tooltip
-    CC_DELETEALL(comp(1218, 247));  // skillguide:image_layer
+    CC_DELETEALL(comp(1218, 251));  // skillguide:entry_list_image_layer
+    CC_DELETEALL(comp(1218, 247));  // skillguide:entry_list_background_layer
     var int11 = 0;
     var int12 = STAT_BASE(enum_getvalue(0, 17, 681, varclient_1753));
     var int13 = 0;
@@ -37,8 +37,8 @@ function script5691(int0: number): void {
     int11 = int4;
     var int19 = -1;
     var int20 = -1;
-    IF_SETHIDE(true, comp(1218, 243));  // skillguide:members_filter_text
-    if ((IF_FIND(comp(1218, 249)) == 1)) {  // skillguide:info_holder_active_1
+    IF_SETHIDE(true, comp(1218, 243));  // skillguide:loading_text
+    if ((IF_FIND(comp(1218, 249)) == 1)) {  // skillguide:entry_list_content_layer
         switch (varclient_1755) {
             case 1: {
                 int3 = cc_getparam(2223);
@@ -59,7 +59,7 @@ function script5691(int0: number): void {
         };
     };
     while ((int3 != -1)) {
-        if ((CC_FIND(comp(1218, 249), int3) == 1)) {  // skillguide:info_holder_active_1
+        if ((CC_FIND(comp(1218, 249), int3) == 1)) {  // skillguide:entry_list_content_layer
             int19 = cc_getparam(2569);
             int20 = cc_getparam(2568);
             int17 = 0;
@@ -85,7 +85,7 @@ function script5691(int0: number): void {
                             switch (varclient_1755) {
                                 case 1: {
                                     if (((int15 >= int14) && (int15 <= int12))) {
-                                        int13 = (((int11 + (int16 * int7)) - IF_GETHEIGHT(comp(1218, 248))) + int16);  // skillguide:tooltip_layer
+                                        int13 = (((int11 + (int16 * int7)) - IF_GETHEIGHT(comp(1218, 248))) + int16);  // skillguide:entry_list_scrollbar_layer
                                         int14 = int15;
                                     };
                                     break;
@@ -106,7 +106,7 @@ function script5691(int0: number): void {
                             };
                             int8 = 44;
                             int6 = 0;
-                            CC_CREATE[1](comp(1218, 247), 5, IF_GETNEXTSUBID(comp(1218, 247)));  // skillguide:image_layer
+                            CC_CREATE[1](comp(1218, 247), 5, IF_GETNEXTSUBID(comp(1218, 247)));  // skillguide:entry_list_background_layer
                             CC_SETSIZE[1](0, int8, 1, 0);
                             CC_SETPOSITION[1](0, (int11 + (int16 * int7)), 0, 0);
                             switch (varbitplayer_22875) {
@@ -170,7 +170,7 @@ function script5691(int0: number): void {
                         switch (varclient_1755) {
                             case 1: {
                                 if (((int15 >= int14) && (int15 <= int12))) {
-                                    int13 = (((int11 + (int16 * int7)) - IF_GETHEIGHT(comp(1218, 248))) + int16);  // skillguide:tooltip_layer
+                                    int13 = (((int11 + (int16 * int7)) - IF_GETHEIGHT(comp(1218, 248))) + int16);  // skillguide:entry_list_scrollbar_layer
                                     int14 = int15;
                                 };
                                 break;
@@ -191,7 +191,7 @@ function script5691(int0: number): void {
                         };
                         int8 = 44;
                         int6 = 0;
-                        CC_CREATE[1](comp(1218, 247), 5, IF_GETNEXTSUBID(comp(1218, 247)));  // skillguide:image_layer
+                        CC_CREATE[1](comp(1218, 247), 5, IF_GETNEXTSUBID(comp(1218, 247)));  // skillguide:entry_list_background_layer
                         CC_SETSIZE[1](0, int8, 1, 0);
                         CC_SETPOSITION[1](0, (int11 + (int16 * int7)), 0, 0);
                         switch (varbitplayer_22875) {
@@ -280,71 +280,71 @@ function script5691(int0: number): void {
     };
     if ((int6 == 1)) {
         if ((int1 == 1)) {
-            IF_SETTEXT(`No results found for ${varclient_8607} in ${enum_getvalue(0, 36, 108, int0)}`, comp(1218, 244));  // skillguide:main_content_layer
-            IF_SETHIDE(false, comp(1218, 244));  // skillguide:main_content_layer
+            IF_SETTEXT(`No results found for ${varclient_8607} in ${enum_getvalue(0, 36, 108, int0)}`, comp(1218, 244));  // skillguide:members_filter_text
+            IF_SETHIDE(false, comp(1218, 244));  // skillguide:members_filter_text
         } else if ((varclient_1753 == 27)) {
             if ((varbitplayer_41394 == 1)) {
-                IF_SETTEXT("Invention is a members' only skill", comp(1218, 244));  // skillguide:main_content_layer
-                IF_SETHIDE(false, comp(1218, 244));  // skillguide:main_content_layer
+                IF_SETTEXT("Invention is a members' only skill", comp(1218, 244));  // skillguide:members_filter_text
+                IF_SETHIDE(false, comp(1218, 244));  // skillguide:members_filter_text
             } else if ((int6 == 1)) {
                 if ((varbitplayer_41394 == 1)) {
-                    IF_SETTEXT("No results found", comp(1218, 244));  // skillguide:main_content_layer
-                    IF_SETHIDE(false, comp(1218, 244));  // skillguide:main_content_layer
+                    IF_SETTEXT("No results found", comp(1218, 244));  // skillguide:members_filter_text
+                    IF_SETHIDE(false, comp(1218, 244));  // skillguide:members_filter_text
                 } else {
-                    IF_SETHIDE(true, comp(1218, 244));  // skillguide:main_content_layer
+                    IF_SETHIDE(true, comp(1218, 244));  // skillguide:members_filter_text
                 };
             } else {
-                IF_SETHIDE(true, comp(1218, 244));  // skillguide:main_content_layer
+                IF_SETHIDE(true, comp(1218, 244));  // skillguide:members_filter_text
             };
         } else if ((int6 == 1)) {
             if ((varbitplayer_41394 == 1)) {
-                IF_SETTEXT("No results found", comp(1218, 244));  // skillguide:main_content_layer
-                IF_SETHIDE(false, comp(1218, 244));  // skillguide:main_content_layer
+                IF_SETTEXT("No results found", comp(1218, 244));  // skillguide:members_filter_text
+                IF_SETHIDE(false, comp(1218, 244));  // skillguide:members_filter_text
             } else {
-                IF_SETHIDE(true, comp(1218, 244));  // skillguide:main_content_layer
+                IF_SETHIDE(true, comp(1218, 244));  // skillguide:members_filter_text
             };
         } else {
-            IF_SETHIDE(true, comp(1218, 244));  // skillguide:main_content_layer
+            IF_SETHIDE(true, comp(1218, 244));  // skillguide:members_filter_text
         };
     } else if ((varclient_1753 == 27)) {
         if ((varbitplayer_41394 == 1)) {
-            IF_SETTEXT("Invention is a members' only skill", comp(1218, 244));  // skillguide:main_content_layer
-            IF_SETHIDE(false, comp(1218, 244));  // skillguide:main_content_layer
+            IF_SETTEXT("Invention is a members' only skill", comp(1218, 244));  // skillguide:members_filter_text
+            IF_SETHIDE(false, comp(1218, 244));  // skillguide:members_filter_text
         } else if ((int6 == 1)) {
             if ((varbitplayer_41394 == 1)) {
-                IF_SETTEXT("No results found", comp(1218, 244));  // skillguide:main_content_layer
-                IF_SETHIDE(false, comp(1218, 244));  // skillguide:main_content_layer
+                IF_SETTEXT("No results found", comp(1218, 244));  // skillguide:members_filter_text
+                IF_SETHIDE(false, comp(1218, 244));  // skillguide:members_filter_text
             } else {
-                IF_SETHIDE(true, comp(1218, 244));  // skillguide:main_content_layer
+                IF_SETHIDE(true, comp(1218, 244));  // skillguide:members_filter_text
             };
         } else {
-            IF_SETHIDE(true, comp(1218, 244));  // skillguide:main_content_layer
+            IF_SETHIDE(true, comp(1218, 244));  // skillguide:members_filter_text
         };
     } else if ((int6 == 1)) {
         if ((varbitplayer_41394 == 1)) {
-            IF_SETTEXT("No results found", comp(1218, 244));  // skillguide:main_content_layer
-            IF_SETHIDE(false, comp(1218, 244));  // skillguide:main_content_layer
+            IF_SETTEXT("No results found", comp(1218, 244));  // skillguide:members_filter_text
+            IF_SETHIDE(false, comp(1218, 244));  // skillguide:members_filter_text
         } else {
-            IF_SETHIDE(true, comp(1218, 244));  // skillguide:main_content_layer
+            IF_SETHIDE(true, comp(1218, 244));  // skillguide:members_filter_text
         };
     } else {
-        IF_SETHIDE(true, comp(1218, 244));  // skillguide:main_content_layer
+        IF_SETHIDE(true, comp(1218, 244));  // skillguide:members_filter_text
     };
-    if ((int4 < IF_GETHEIGHT(comp(1218, 248)))) {  // skillguide:tooltip_layer
-        IF_SETSCROLLSIZE(0, 0, comp(1218, 246));  // skillguide:content_layer
+    if ((int4 < IF_GETHEIGHT(comp(1218, 248)))) {  // skillguide:entry_list_scrollbar_layer
+        IF_SETSCROLLSIZE(0, 0, comp(1218, 246));  // skillguide:entry_list_scroll_layer
     } else {
-        IF_SETSCROLLSIZE(0, int4, comp(1218, 246));  // skillguide:content_layer
+        IF_SETSCROLLSIZE(0, int4, comp(1218, 246));  // skillguide:entry_list_scroll_layer
     };
     if ((int11 > 0)) {
         int13 = 0;
     };
     if ((int1 == 1)) {
-        IF_SETSCROLLPOS(0, 0, comp(1218, 246));  // skillguide:content_layer
+        IF_SETSCROLLPOS(0, 0, comp(1218, 246));  // skillguide:entry_list_scroll_layer
     } else {
-        IF_SETSCROLLPOS(0, (int13 - 5), comp(1218, 246));  // skillguide:content_layer
+        IF_SETSCROLLPOS(0, (int13 - 5), comp(1218, 246));  // skillguide:entry_list_scroll_layer
     };
-    IF_SETSIZE(0, int4, 1, 0, comp(1218, 249));  // skillguide:info_holder_active_1
-    IF_SETSIZE(0, int4, 1, 0, comp(1218, 251));  // skillguide:members_locked_tooltip
+    IF_SETSIZE(0, int4, 1, 0, comp(1218, 249));  // skillguide:entry_list_content_layer
+    IF_SETSIZE(0, int4, 1, 0, comp(1218, 251));  // skillguide:entry_list_image_layer
     script31(79823096, 79823094, 5666, 5663, 5664, 5665, 5686, 5685);
     return;
 }

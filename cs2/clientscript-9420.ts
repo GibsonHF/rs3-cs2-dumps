@@ -1,31 +1,31 @@
 //
 function script9420(int0: number): void {
     SOUND_VORBIS_VOLUME(36961 as vorbis, 1, 0, 200);
-    IF_SETHIDE(false, comp(711, 496));  // 6awe2_rewards:com_496
+    IF_SETHIDE(false, comp(711, 496));  // 6awe2_rewards:confirm_purchase
     var int1 = enum_getvalue(0, 73, 8211 as cs2enum, int0);
     var int2 = struct_getparam(int1, 3931);
     var string0 = "Are you sure you want to claim this reward?";
     if ((STAT(1 as stat) < item_getparam(int2, 750))) {
         string0 = strconcat(string0, `<br><col=ff0000>You require ${inttostring(item_getparam(int2, 750), 10)} Defence to wear this armour.`);
     };
-    IF_SETTEXT(string0, comp(711, 513));  // 6awe2_rewards:cancel_button_centre
+    IF_SETTEXT(string0, comp(711, 513));  // 6awe2_rewards:confirm_details_areyousure
     if ((varbitplayer_21115 == 3)) {
-        IF_SETTEXT(OC_NAME(struct_getparam(int1, 3931)), comp(711, 511));  // 6awe2_rewards:confirm_button_text
+        IF_SETTEXT(OC_NAME(struct_getparam(int1, 3931)), comp(711, 511));  // 6awe2_rewards:confirm_details_name
         if ((struct_getparam(int1, 3941) == 1)) {
-            IF_SETOBJECT(-1 as obj, -1, comp(711, 512));  // 6awe2_rewards:cancel_button_left
-            IF_SETGRAPHIC(struct_getparam(int1, 3948), comp(711, 512));  // 6awe2_rewards:cancel_button_left
+            IF_SETOBJECT(-1 as obj, -1, comp(711, 512));  // 6awe2_rewards:confirm_details_item_image
+            IF_SETGRAPHIC(struct_getparam(int1, 3948), comp(711, 512));  // 6awe2_rewards:confirm_details_item_image
         } else {
-            IF_SETOBJECT(struct_getparam(int1, 3931), -1, comp(711, 512));  // 6awe2_rewards:cancel_button_left
+            IF_SETOBJECT(struct_getparam(int1, 3931), -1, comp(711, 512));  // 6awe2_rewards:confirm_details_item_image
         };
     } else {
-        IF_SETTEXT(OC_NAME(struct_getparam(int1, 3932)), comp(711, 511));  // 6awe2_rewards:confirm_button_text
+        IF_SETTEXT(OC_NAME(struct_getparam(int1, 3932)), comp(711, 511));  // 6awe2_rewards:confirm_details_name
         if ((struct_getparam(int1, 3941) == 1)) {
-            IF_SETOBJECT(-1 as obj, -1, comp(711, 512));  // 6awe2_rewards:cancel_button_left
-            IF_SETGRAPHIC(struct_getparam(int1, 3949), comp(711, 512));  // 6awe2_rewards:cancel_button_left
+            IF_SETOBJECT(-1 as obj, -1, comp(711, 512));  // 6awe2_rewards:confirm_details_item_image
+            IF_SETGRAPHIC(struct_getparam(int1, 3949), comp(711, 512));  // 6awe2_rewards:confirm_details_item_image
         } else {
-            IF_SETOBJECT(struct_getparam(int1, 3932), -1, comp(711, 512));  // 6awe2_rewards:cancel_button_left
+            IF_SETOBJECT(struct_getparam(int1, 3932), -1, comp(711, 512));  // 6awe2_rewards:confirm_details_item_image
         };
     };
-    IF_SETONOP(callback(script9411, int0, 1), comp(711, 505));  // 6awe2_rewards:tier3_hugexp_button_active_layer
+    IF_SETONOP(callback(script9411, int0, 1), comp(711, 505));  // 6awe2_rewards:confirm_button
     return;
 }

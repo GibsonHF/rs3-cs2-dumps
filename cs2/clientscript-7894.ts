@@ -100,9 +100,9 @@ function script7894(int0: number, int1: number): void {
         return;
     };
     varclient_3482 = int0;
-    if ((IF_GETHEIGHT(comp(1420, 123)) != 0)) {  // acc_create:colour_name_1
+    if ((IF_GETHEIGHT(comp(1420, 123)) != 0)) {  // acc_create:colours_sliding
         IF_SETONTIMER(callback(), comp(1420, 5));  // acc_create:colour_listener
-        IF_SETSIZE(0, 0, 1, 0, comp(1420, 123));  // acc_create:colour_name_1
+        IF_SETSIZE(0, 0, 1, 0, comp(1420, 123));  // acc_create:colours_sliding
     };
     script7867();
     return;

@@ -1,9 +1,9 @@
 //
 function script20417(): void {
-    var int0 = comp(1663, 59);
-    var int1 = comp(1663, 60);
-    var int2 = comp(1663, 61);
-    var int3 = comp(1663, 62);
+    var int0 = comp(1663, 59);  // christmas_weekends:winter_weeks_info_title
+    var int1 = comp(1663, 60);  // christmas_weekends:winter_weeks_info_date
+    var int2 = comp(1663, 61);  // christmas_weekends:winter_weeks_info_time
+    var int3 = comp(1663, 62);  // christmas_weekends:winter_weeks_info_text_layer
     var int4 = 0;
     var int5 = 4;
     var int6 = 4;

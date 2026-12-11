@@ -1,6 +1,6 @@
 //
 function script16878(): void {
-    IF_SETONVARTRANSMIT(callback(script16878, 6601, 10647, 9008, 10637, 10630, 10630, 6), comp(906, 14));  // lobbyscreen:email_validation_listener
+    IF_SETONVARTRANSMIT(callback(script16878, 6601, 10647, 9008, 10637, 10630, 10630, 6), comp(906, 14));  // lobbyscreen:fss_counter_next
     if ((script3112() == 0)) {
         return;
     };
@@ -9,8 +9,8 @@ function script16878(): void {
     var int2 = ((DATE_MINUTES_FROMRUNEDAY(int1) + 720) - 1);
     IF_SETTEXT(`Fresh Start Worlds: Week ${inttostring(int0, 10)} Boosts (ACTIVE)`, comp(907, 12));  // lobbyscreen_pane_playerinfo:fss_current_title
     IF_SETTEXT("Fresh Start Worlds: Next Week's Boosts", comp(907, 6));  // lobbyscreen_pane_playerinfo:fss_next_title
-    IF_SETONTIMER(callback(script12275, 59441161, 59375630, int2, varplayer_10647, -1, 1, 1, 1), comp(906, 14));  // lobbyscreen:email_validation_listener
-    IF_SETONTIMER(callback(script12275, 59441167, 59375629, int2, varplayer_10647, -1, 1, 1, 1), comp(906, 13));  // lobbyscreen:fss_counter_next
+    IF_SETONTIMER(callback(script12275, 59441161, 59375630, int2, varplayer_10647, -1, 1, 1, 1), comp(906, 14));  // lobbyscreen:fss_counter_next
+    IF_SETONTIMER(callback(script12275, 59441167, 59375629, int2, varplayer_10647, -1, 1, 1, 1), comp(906, 13));  // lobbyscreen:fss_counter_current
     var int3 = struct_getparam(11795, 6381);
     var int4 = struct_getparam(25706, 6381);
     switch (MAP_LANG()) {

@@ -1,7 +1,7 @@
 //
 function script3548(int0: number): void {
     IF_SETONVARTRANSMIT(callback(), comp(1503, 8));  // combatv2_legacy_side:buttons
-    IF_SETONVARTRANSMIT(callback(script3407, 13846, 13847, 627, 3680, 10160, 5), comp(1503, 12));  // combatv2_legacy_side:sp_attack_listener
+    IF_SETONVARTRANSMIT(callback(script3407, 13846, 13847, 627, 3680, 10160, 5), comp(1503, 12));  // combatv2_legacy_side:tooltip_bound
     var int0 = INV_GETOBJ(94 as inv, 3);
     var int1 = 0;
     var string0 = "Attack";
@@ -56,25 +56,25 @@ function script3548(int0: number): void {
         }
     };
     script9879(int1);
-    IF_SETHIDE(false, comp(1503, 40));  // combatv2_legacy_side:text1
+    IF_SETHIDE(false, comp(1503, 40));  // combatv2_legacy_side:button1
     if ((((int1 == 2) || (int1 == 3)) || (int1 == 4))) {
-        IF_SETHIDE(true, comp(1503, 44));  // combatv2_legacy_side:text2
+        IF_SETHIDE(true, comp(1503, 44));  // combatv2_legacy_side:button2
     } else {
-        IF_SETHIDE(false, comp(1503, 44));  // combatv2_legacy_side:text2
+        IF_SETHIDE(false, comp(1503, 44));  // combatv2_legacy_side:button2
     };
-    IF_SETHIDE(false, comp(1503, 48));  // combatv2_legacy_side:text3
+    IF_SETHIDE(false, comp(1503, 48));  // combatv2_legacy_side:button3
     script11348();
-    IF_SETGRAPHIC(int2, comp(1503, 42));  // combatv2_legacy_side:button2_back
-    IF_SETGRAPHIC(int3, comp(1503, 46));  // combatv2_legacy_side:button3_back
-    IF_SETGRAPHIC(int5, comp(1503, 50));  // combatv2_legacy_side:auto_retaliate
-    IF_SETGRAPHIC(int2, comp(1503, 32));  // combatv2_legacy_side:barbassault_icon2
-    IF_SETGRAPHIC(int2, comp(1503, 57));  // combatv2_legacy_side:barbassault_button3_back_tiny
-    IF_SETGRAPHIC(int4, comp(1503, 35));  // combatv2_legacy_side:barbassault_icon3
+    IF_SETGRAPHIC(int2, comp(1503, 42));  // combatv2_legacy_side:icon1
+    IF_SETGRAPHIC(int3, comp(1503, 46));  // combatv2_legacy_side:icon2
+    IF_SETGRAPHIC(int5, comp(1503, 50));  // combatv2_legacy_side:icon3
+    IF_SETGRAPHIC(int2, comp(1503, 32));  // combatv2_legacy_side:barbassault_icon1
+    IF_SETGRAPHIC(int2, comp(1503, 57));  // combatv2_legacy_side:barbassault_icon1_tiny
+    IF_SETGRAPHIC(int4, comp(1503, 35));  // combatv2_legacy_side:barbassault_icon2
     IF_SETGRAPHIC(int4, comp(1503, 59));
-    IF_SETGRAPHIC(int5, comp(1503, 38));  // combatv2_legacy_side:button1_back
+    IF_SETGRAPHIC(int5, comp(1503, 38));  // combatv2_legacy_side:barbassault_icon3
     IF_SETGRAPHIC(int5, comp(1503, 61));
-    IF_SETTEXT(string0, comp(1503, 43));  // combatv2_legacy_side:icon2
-    IF_SETONMOUSEREPEAT(callback(script8799, string1, -2147483645, -2147483643), comp(1503, 40));  // combatv2_legacy_side:text1
+    IF_SETTEXT(string0, comp(1503, 43));  // combatv2_legacy_side:text1
+    IF_SETONMOUSEREPEAT(callback(script8799, string1, -2147483645, -2147483643), comp(1503, 40));  // combatv2_legacy_side:button1
     IF_SETONMOUSEREPEAT(callback(script8799, string3, -2147483645, -2147483643), comp(1503, 11));  // combatv2_legacy_side:combat_icon
     script9877();
     return;

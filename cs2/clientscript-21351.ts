@@ -6,7 +6,7 @@ function script21351(): void {
     var string0 = "";
     var int5 = 0;
     var int6 = 0;
-    var int7 = comp(870, 8);  // trh56_dragon_pendant_metalic_abilities:ability2
+    var int7 = comp(870, 8);
     if ((IF_GETWIDTH(int7) < 220)) {
         int6 = 1;
     };
@@ -52,7 +52,7 @@ function script21351(): void {
             };
         };
     };
-    if ((IF_FIND(comp(870, 8)) == 1)) {  // trh56_dragon_pendant_metalic_abilities:ability2
+    if ((IF_FIND(comp(870, 8)) == 1)) {
         stack(57016329);
         stack(57016328);
         stack(cc_getparam(8060));

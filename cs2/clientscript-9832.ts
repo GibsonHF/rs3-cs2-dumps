@@ -74,11 +74,11 @@ function script9832(int0: number, string0: string): void {
         script13828((int14 + int9));
         return;
     };
-    if ((int9 > IF_GETHEIGHT(comp(1387, 39)))) {  // diango_items:holiday_scrollbar
-        IF_SETSCROLLSIZE(0, int9, comp(1387, 39));  // diango_items:holiday_scrollbar
-        script72(90898472, 90898471, IF_GETSCROLLY(comp(1387, 39)));  // diango_items:holiday_scrollbar
+    if ((int9 > IF_GETHEIGHT(comp(1387, 39)))) {  // diango_items:holiday_items
+        IF_SETSCROLLSIZE(0, int9, comp(1387, 39));  // diango_items:holiday_items
+        script72(90898472, 90898471, IF_GETSCROLLY(comp(1387, 39)));  // diango_items:holiday_items
     } else {
-        IF_SETSCROLLSIZE(0, 0, comp(1387, 39));  // diango_items:holiday_scrollbar
+        IF_SETSCROLLSIZE(0, 0, comp(1387, 39));  // diango_items:holiday_items
         script72(90898472, 90898471, 0);
     };
     return;

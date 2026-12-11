@@ -18,7 +18,7 @@ function script21311(): void {
     varclient_8558 = string0;
     varclient_8421 = 106692614;
     varclient_8422 = -1;
-    if ((IF_FIND(comp(1628, 6)) == 1)) {
+    if ((IF_FIND(comp(1628, 6)) == 1)) {  // adventure_guide_journey_main:main
         CC_SETTEXT(string0);
     };
     stack(0);

@@ -1,7 +1,7 @@
 //
 function script5690(): void {
     stack(21564);
-    IF_SETONRESIZE("", comp(1218, 250));  // skillguide:tooltip_text
+    IF_SETONRESIZE("", comp(1218, 250));  // skillguide:overview_scroll_layer
     if ((varclient_1753 <= 0)) {
         if ((varbitplayer_3264 > 0)) {
             varclient_1753 = varbitplayer_3264;
@@ -10,10 +10,10 @@ function script5690(): void {
         };
     };
     IF_SETHIDE(false, comp(1218, 271));
-    IF_SETHIDE(false, comp(1218, 261));  // skillguide:filter_click
-    CC_DELETEALL(comp(1218, 249));  // skillguide:info_holder_active_1
-    CC_DELETEALL(comp(1218, 251));  // skillguide:members_locked_tooltip
-    CC_DELETEALL(comp(1218, 247));  // skillguide:image_layer
+    IF_SETHIDE(false, comp(1218, 261));  // skillguide:filter_button
+    CC_DELETEALL(comp(1218, 249));  // skillguide:entry_list_content_layer
+    CC_DELETEALL(comp(1218, 251));  // skillguide:entry_list_image_layer
+    CC_DELETEALL(comp(1218, 247));  // skillguide:entry_list_background_layer
     var int0 = 0;
     var int1 = 0;
     var string0 = "";
@@ -214,20 +214,20 @@ function script5690(): void {
         if ((int3 > 0)) {
             script21569();
             script21576();
-            IF_SETHIDE(true, comp(1218, 261));  // skillguide:filter_click
-            IF_SETHIDE(true, comp(1218, 255));  // skillguide:main_content_scrollbar_layer
-            IF_SETHIDE(true, comp(1218, 258));  // skillguide:sort_click
-            IF_SETHIDE(true, comp(1218, 263));  // skillguide:members_filter_label
-            IF_SETHIDE(false, comp(1218, 241));  // skillguide:com_241
-            IF_SETHIDE(true, comp(1218, 243));  // skillguide:members_filter_text
-            if ((int3 < IF_GETHEIGHT(comp(1218, 248)))) {  // skillguide:tooltip_layer
-                IF_SETSCROLLSIZE(0, 0, comp(1218, 246));  // skillguide:content_layer
+            IF_SETHIDE(true, comp(1218, 261));  // skillguide:filter_button
+            IF_SETHIDE(true, comp(1218, 255));  // skillguide:sort_by_dropdown
+            IF_SETHIDE(true, comp(1218, 258));  // skillguide:filter_by_dropdown
+            IF_SETHIDE(true, comp(1218, 263));  // skillguide:search
+            IF_SETHIDE(false, comp(1218, 241));  // skillguide:new_unlocks_layer
+            IF_SETHIDE(true, comp(1218, 243));  // skillguide:loading_text
+            if ((int3 < IF_GETHEIGHT(comp(1218, 248)))) {  // skillguide:entry_list_scrollbar_layer
+                IF_SETSCROLLSIZE(0, 0, comp(1218, 246));  // skillguide:entry_list_scroll_layer
             } else {
-                IF_SETSCROLLSIZE(0, int3, comp(1218, 246));  // skillguide:content_layer
+                IF_SETSCROLLSIZE(0, int3, comp(1218, 246));  // skillguide:entry_list_scroll_layer
             };
-            IF_SETSCROLLPOS(0, 0, comp(1218, 246));  // skillguide:content_layer
-            IF_SETSIZE(0, int3, 1, 0, comp(1218, 249));  // skillguide:info_holder_active_1
-            IF_SETSIZE(0, int3, 1, 0, comp(1218, 251));  // skillguide:members_locked_tooltip
+            IF_SETSCROLLPOS(0, 0, comp(1218, 246));  // skillguide:entry_list_scroll_layer
+            IF_SETSIZE(0, int3, 1, 0, comp(1218, 249));  // skillguide:entry_list_content_layer
+            IF_SETSIZE(0, int3, 1, 0, comp(1218, 251));  // skillguide:entry_list_image_layer
             script7791(79823096, 79823094);
             return;
         };
@@ -236,7 +236,7 @@ function script5690(): void {
             script10428(79823107, 79823108, enum_getvalue(0, 26, 5421, varclient_1753), -1, "", varclient_1754, 0);
         };
     };
-    IF_SETHIDE(false, comp(1218, 248));  // skillguide:tooltip_layer
+    IF_SETHIDE(false, comp(1218, 248));  // skillguide:entry_list_scrollbar_layer
     stack(varclient_1753);
     stack(varclient_1754);
     stack(int3);

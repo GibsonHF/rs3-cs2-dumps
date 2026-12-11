@@ -5,7 +5,7 @@ function script19612(): void {
         varbitplayer_56619 = 0;
     };
     if ((script9096() == 1)) {
-        IF_SETHIDE(true, comp(1420, 182));  // acc_create:popups
+        IF_SETHIDE(true, comp(1420, 182));  // acc_create:game_mode
     };
     return;
 }

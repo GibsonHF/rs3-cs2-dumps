@@ -6,7 +6,7 @@ function script21390(): void {
     var int2 = 0;
     var int3 = 0;
     [int2, int3] = dbrow_getfield(int1, 1605744, 0);
-    var int4 = script12377(MIN((IF_GETWIDTH(comp(870, 16)) / int2), (IF_GETHEIGHT(comp(870, 16)) / (int3 + 1))), 80, 254);  // trh56_dragon_pendant_metalic_abilities:mainmodal_window_border
+    var int4 = script12377(MIN((IF_GETWIDTH(comp(870, 16)) / int2), (IF_GETHEIGHT(comp(870, 16)) / (int3 + 1))), 80, 254);
     if ((MODULO(int4, 2) == 1)) {
         int4 = (int4 + 1);
     };

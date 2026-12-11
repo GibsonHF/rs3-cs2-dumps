@@ -3,7 +3,7 @@ function script5694(): void {
     if ((WORLDLIST_FETCH() == 0)) {
         return;
     };
-    IF_SETONTIMER(callback(), comp(906, 7));  // lobbyscreen:entry_checks_timer
+    IF_SETONTIMER(callback(), comp(906, 7));  // lobbyscreen:forced_worldlist_transmit_timer
     var string0 = "";
     var int0 = 0;
     var string1 = "";

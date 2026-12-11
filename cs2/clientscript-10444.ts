@@ -4,13 +4,13 @@ function script10444(): void {
     var int1 = comp(1477, 943);
     switch (IF_GETTOP()) {
         case 906: {
-            int0 = comp(906, 160);  // lobbyscreen:dropdown_background
-            int1 = comp(906, 165);  // lobbyscreen:dropdown_build
+            int0 = comp(906, 160);  // lobbyscreen:dropdown_panel
+            int1 = comp(906, 165);  // lobbyscreen:dropdown_list
             break;
         }
         case 744: {
-            int0 = comp(744, 364);  // loginscreen:popup_content_layer_8
-            int1 = comp(744, 369);  // loginscreen:32bit_warning_border
+            int0 = comp(744, 364);  // loginscreen:dropdown_panel
+            int1 = comp(744, 369);  // loginscreen:dropdown_list
             break;
         }
         default: {

@@ -1,6 +1,6 @@
 //
 function script21409(): void {
-    var int0 = comp(870, 6);  // trh56_dragon_pendant_metalic_abilities:ability_name1
+    var int0 = comp(870, 6);
     var int1 = -1 as dbrow;
     var int2 = 0;
     var int3 = IF_GETWIDTH(int0);

@@ -9,11 +9,11 @@ function script1567(int0: number): void {
             break;
         }
         case 906: {
-            IF_SETHIDE(int0, comp(906, 173));  // lobbyscreen:black_out_rect
+            IF_SETHIDE(int0, comp(906, 173));  // lobbyscreen:softkeyboard_close_layer
             break;
         }
         case 744: {
-            IF_SETHIDE(int0, comp(744, 196));  // loginscreen:popup_content_layer
+            IF_SETHIDE(int0, comp(744, 196));  // loginscreen:softkeyboard_close_layer
             break;
         }
     };

@@ -1,6 +1,6 @@
 //
 function script11348(): void {
-    var int0 = comp(1503, 16);  // combatv2_legacy_side:com_16
+    var int0 = comp(1503, 16);  // combatv2_legacy_side:sp_attack_button
     var int1 = IF_GETPARENTLAYER(int0);
     if ((int1 == comp(-1, 65535))) {
         return;
@@ -10,7 +10,7 @@ function script11348(): void {
     var int4 = 52;
     var int5 = 10;
     var int6 = 0;
-    var int7 = comp(1503, 52);  // combatv2_legacy_side:auto_text
+    var int7 = comp(1503, 52);  // combatv2_legacy_side:auto_retaliate
     var int8 = IF_GETWIDTH(int7);
     var int9 = IF_GETHEIGHT(int7);
     var int10 = 98500621;
@@ -20,7 +20,7 @@ function script11348(): void {
     var int14 = 1;
     var int15 = 98500616;
     var int16 = 98500638;
-    var int17 = comp(1503, 40);  // combatv2_legacy_side:text1
+    var int17 = comp(1503, 40);  // combatv2_legacy_side:button1
     var int18 = 98500609;
     var int19 = IF_GETWIDTH(int17);
     var int20 = IF_GETHEIGHT(int17);
@@ -37,7 +37,7 @@ function script11348(): void {
     };
     var int27 = ((int4 + (int20 * int25)) + int23);
     if ((int26 == 1)) {
-        IF_SETHIDE(false, comp(1503, 30));  // combatv2_legacy_side:barbassault_text1
+        IF_SETHIDE(false, comp(1503, 30));  // combatv2_legacy_side:barbassault_buttons
         IF_SETHIDE(true, comp(1503, 8));  // combatv2_legacy_side:buttons
         if ((int27 <= int3)) {
             if (((int19 * 2) <= int2)) {
@@ -60,7 +60,7 @@ function script11348(): void {
             int27 = ((int4 + (int20 * int25)) + int23);
         };
     } else {
-        IF_SETHIDE(true, comp(1503, 30));  // combatv2_legacy_side:barbassault_text1
+        IF_SETHIDE(true, comp(1503, 30));  // combatv2_legacy_side:barbassault_buttons
     };
     if (((int27 <= int3) && ((int19 * 2) <= int2))) {
         int21 = 0;

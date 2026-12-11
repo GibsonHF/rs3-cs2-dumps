@@ -9,14 +9,14 @@ function script1364(): void {
         if ((script8314(1008) == -1)) {
             IF_SETHIDE(false, struct_getparam(21300, 3503));
             IF_SETHIDE(false, struct_getparam(21300, 3505));
-            IF_SETHIDE(true, comp(1477, 785));  // toplevel_v2:layout_guide_3_fill
+            IF_SETHIDE(true, comp(1477, 785));  // toplevel_v2:side_modal_window_content
             script10399(-1);
         };
-    } else if ((IF_HASSUB(comp(1477, 785)) == 1)) {  // toplevel_v2:layout_guide_3_fill
+    } else if ((IF_HASSUB(comp(1477, 785)) == 1)) {  // toplevel_v2:side_modal_window_content
         if ((script8314(1008) == -1)) {
             IF_SETHIDE(false, struct_getparam(21300, 3503));
             IF_SETHIDE(true, struct_getparam(21300, 3505));
-            IF_SETHIDE(false, comp(1477, 785));  // toplevel_v2:layout_guide_3_fill
+            IF_SETHIDE(false, comp(1477, 785));  // toplevel_v2:side_modal_window_content
             script10399(-1);
         };
     } else {
@@ -41,7 +41,7 @@ function script1364(): void {
             script8311(17);
         };
     } else {
-        if (((IF_FIND(comp(1661, 2)) == 1) && (IF_GETHIDE(int11) == false))) {
+        if (((IF_FIND(comp(1661, 2)) == 1) && (IF_GETHIDE(int11) == false))) {  // christmas_advent_calendar:calendar_layer
             int12 = 1;
         };
         if ((varbitplayer_27169 == 1)) {
@@ -63,7 +63,7 @@ function script1364(): void {
             IF_SETNOCLICKTHROUGH(1, struct_getparam(21303, 6121));
         };
         script14163();
-    } else if ((IF_HASSUB(comp(1477, 795)) == 1)) {  // toplevel_v2:tab_insert_pointer
+    } else if ((IF_HASSUB(comp(1477, 795)) == 1)) {  // toplevel_v2:mes_window_content
         if ((script8847(12) != -1)) {
             script8841(12, 0);
         };
@@ -146,7 +146,7 @@ function script1364(): void {
         };
         script20393(0, 5);
     };
-    if ((IF_HASSUB(comp(1477, 790)) == 1)) {  // toplevel_v2:com_791
+    if ((IF_HASSUB(comp(1477, 790)) == 1)) {  // toplevel_v2:npc_chat_holder
         script20393(1, 7);
     } else {
         script20393(0, 7);

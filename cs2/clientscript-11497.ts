@@ -203,7 +203,7 @@ function script11497(int0: number): void {
                                         CC_SETTEXTALIGN(0, 1, 0);
                                         int18 = TELEMETRY_GET_GRID_VALUE(int5, int12, int8);
                                         int2 = script12285(int6, int13);
-                                        if (((((int0 == 1) && (int9 == 1)) && (varbitclient_2053 == 1)) && (CC_FIND[1](comp(1477, 723), int2) == 1))) {  // toplevel_v2:parent_window_banner_overlay
+                                        if (((((int0 == 1) && (int9 == 1)) && (varbitclient_2053 == 1)) && (CC_FIND[1](comp(1477, 723), int2) == 1))) {  // toplevel_v2:ribbon_context_wrapper
                                             cc_setparam[1](5945, CLIENTCLOCK());
                                             CC_SETHIDE[1](false);
                                             cc_setparam[1](5848, int1);

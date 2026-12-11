@@ -16,65 +16,65 @@ function script2598(): void {
     var int1 = item_getparam(varplayer_8333, 7805);
     switch (int1) {
         case 0: {
-            IF_SETHIDE(true, comp(37, 142));  // ms_smithing_makex:accordion_button_selected_layer_9
-            IF_SETHIDE(true, comp(37, 145));  // ms_smithing_makex:accordion_button_text_layer_9
-            IF_SETHIDE(true, comp(37, 148));  // ms_smithing_makex:info_upgrade_base_build
-            IF_SETHIDE(true, comp(37, 151));  // ms_smithing_makex:info_upgrade_burial_click
-            IF_SETHIDE(true, comp(37, 154));  // ms_smithing_makex:info_upgrade_4_build
+            IF_SETHIDE(true, comp(37, 142));  // ms_smithing_makex:info_upgrade_1_button
+            IF_SETHIDE(true, comp(37, 145));  // ms_smithing_makex:info_upgrade_2_button
+            IF_SETHIDE(true, comp(37, 148));  // ms_smithing_makex:info_upgrade_3_button
+            IF_SETHIDE(true, comp(37, 151));  // ms_smithing_makex:info_upgrade_4_button
+            IF_SETHIDE(true, comp(37, 154));  // ms_smithing_makex:info_upgrade_5_button
             break;
         }
         case 1: {
-            IF_SETHIDE(false, comp(37, 142));  // ms_smithing_makex:accordion_button_selected_layer_9
-            IF_SETHIDE(true, comp(37, 145));  // ms_smithing_makex:accordion_button_text_layer_9
-            IF_SETHIDE(true, comp(37, 148));  // ms_smithing_makex:info_upgrade_base_build
-            IF_SETHIDE(true, comp(37, 151));  // ms_smithing_makex:info_upgrade_burial_click
-            IF_SETHIDE(true, comp(37, 154));  // ms_smithing_makex:info_upgrade_4_build
+            IF_SETHIDE(false, comp(37, 142));  // ms_smithing_makex:info_upgrade_1_button
+            IF_SETHIDE(true, comp(37, 145));  // ms_smithing_makex:info_upgrade_2_button
+            IF_SETHIDE(true, comp(37, 148));  // ms_smithing_makex:info_upgrade_3_button
+            IF_SETHIDE(true, comp(37, 151));  // ms_smithing_makex:info_upgrade_4_button
+            IF_SETHIDE(true, comp(37, 154));  // ms_smithing_makex:info_upgrade_5_button
             break;
         }
         case 2: {
-            IF_SETHIDE(false, comp(37, 142));  // ms_smithing_makex:accordion_button_selected_layer_9
-            IF_SETHIDE(false, comp(37, 145));  // ms_smithing_makex:accordion_button_text_layer_9
-            IF_SETHIDE(true, comp(37, 148));  // ms_smithing_makex:info_upgrade_base_build
-            IF_SETHIDE(true, comp(37, 151));  // ms_smithing_makex:info_upgrade_burial_click
-            IF_SETHIDE(true, comp(37, 154));  // ms_smithing_makex:info_upgrade_4_build
+            IF_SETHIDE(false, comp(37, 142));  // ms_smithing_makex:info_upgrade_1_button
+            IF_SETHIDE(false, comp(37, 145));  // ms_smithing_makex:info_upgrade_2_button
+            IF_SETHIDE(true, comp(37, 148));  // ms_smithing_makex:info_upgrade_3_button
+            IF_SETHIDE(true, comp(37, 151));  // ms_smithing_makex:info_upgrade_4_button
+            IF_SETHIDE(true, comp(37, 154));  // ms_smithing_makex:info_upgrade_5_button
             break;
         }
         case 3: {
-            IF_SETHIDE(false, comp(37, 142));  // ms_smithing_makex:accordion_button_selected_layer_9
-            IF_SETHIDE(false, comp(37, 145));  // ms_smithing_makex:accordion_button_text_layer_9
-            IF_SETHIDE(false, comp(37, 148));  // ms_smithing_makex:info_upgrade_base_build
-            IF_SETHIDE(true, comp(37, 151));  // ms_smithing_makex:info_upgrade_burial_click
-            IF_SETHIDE(true, comp(37, 154));  // ms_smithing_makex:info_upgrade_4_build
+            IF_SETHIDE(false, comp(37, 142));  // ms_smithing_makex:info_upgrade_1_button
+            IF_SETHIDE(false, comp(37, 145));  // ms_smithing_makex:info_upgrade_2_button
+            IF_SETHIDE(false, comp(37, 148));  // ms_smithing_makex:info_upgrade_3_button
+            IF_SETHIDE(true, comp(37, 151));  // ms_smithing_makex:info_upgrade_4_button
+            IF_SETHIDE(true, comp(37, 154));  // ms_smithing_makex:info_upgrade_5_button
             break;
         }
         case 4: {
-            IF_SETHIDE(false, comp(37, 142));  // ms_smithing_makex:accordion_button_selected_layer_9
-            IF_SETHIDE(false, comp(37, 145));  // ms_smithing_makex:accordion_button_text_layer_9
-            IF_SETHIDE(false, comp(37, 148));  // ms_smithing_makex:info_upgrade_base_build
-            IF_SETHIDE(false, comp(37, 151));  // ms_smithing_makex:info_upgrade_burial_click
-            IF_SETHIDE(true, comp(37, 154));  // ms_smithing_makex:info_upgrade_4_build
+            IF_SETHIDE(false, comp(37, 142));  // ms_smithing_makex:info_upgrade_1_button
+            IF_SETHIDE(false, comp(37, 145));  // ms_smithing_makex:info_upgrade_2_button
+            IF_SETHIDE(false, comp(37, 148));  // ms_smithing_makex:info_upgrade_3_button
+            IF_SETHIDE(false, comp(37, 151));  // ms_smithing_makex:info_upgrade_4_button
+            IF_SETHIDE(true, comp(37, 154));  // ms_smithing_makex:info_upgrade_5_button
             break;
         }
         case 5: {
-            IF_SETHIDE(false, comp(37, 142));  // ms_smithing_makex:accordion_button_selected_layer_9
-            IF_SETHIDE(false, comp(37, 145));  // ms_smithing_makex:accordion_button_text_layer_9
-            IF_SETHIDE(false, comp(37, 148));  // ms_smithing_makex:info_upgrade_base_build
-            IF_SETHIDE(false, comp(37, 151));  // ms_smithing_makex:info_upgrade_burial_click
-            IF_SETHIDE(false, comp(37, 154));  // ms_smithing_makex:info_upgrade_4_build
+            IF_SETHIDE(false, comp(37, 142));  // ms_smithing_makex:info_upgrade_1_button
+            IF_SETHIDE(false, comp(37, 145));  // ms_smithing_makex:info_upgrade_2_button
+            IF_SETHIDE(false, comp(37, 148));  // ms_smithing_makex:info_upgrade_3_button
+            IF_SETHIDE(false, comp(37, 151));  // ms_smithing_makex:info_upgrade_4_button
+            IF_SETHIDE(false, comp(37, 154));  // ms_smithing_makex:info_upgrade_5_button
             break;
         }
     };
     if ((DB_GETFIELDCOUNT(varplayer_8332, 458768) > 0)) {
         if ((int1 > 0)) {
-            IF_SETHIDE(false, comp(37, 157));  // ms_smithing_makex:info_upgrade_3_click
+            IF_SETHIDE(false, comp(37, 157));  // ms_smithing_makex:info_upgrade_burial_button
         } else {
-            IF_SETHIDE(true, comp(37, 157));  // ms_smithing_makex:info_upgrade_3_click
+            IF_SETHIDE(true, comp(37, 157));  // ms_smithing_makex:info_upgrade_burial_button
             if ((varbitplayer_43239 == 50)) {
                 varbitplayer_43239 = int1;
             };
         };
     } else {
-        IF_SETHIDE(true, comp(37, 157));  // ms_smithing_makex:info_upgrade_3_click
+        IF_SETHIDE(true, comp(37, 157));  // ms_smithing_makex:info_upgrade_burial_button
         if ((varbitplayer_43239 == 50)) {
             varbitplayer_43239 = int1;
         };
@@ -96,11 +96,11 @@ function script2598(): void {
         case 45439:
         case 45440:
         case 57437: {
-            IF_SETHIDE(true, comp(37, 139));  // ms_smithing_makex:accordion_button_on_layer_9
+            IF_SETHIDE(true, comp(37, 139));  // ms_smithing_makex:info_upgrade_base_button
             break;
         }
         default: {
-            IF_SETHIDE(false, comp(37, 139));  // ms_smithing_makex:accordion_button_on_layer_9
+            IF_SETHIDE(false, comp(37, 139));  // ms_smithing_makex:info_upgrade_base_button
             break;
         }
     };

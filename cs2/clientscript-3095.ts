@@ -26,7 +26,7 @@ function script3095(int0: number, int1: number, int2: number): void {
         case 30:
         case -2000:
         case -3000: {
-            IF_SETONOP(callback(script3088, 2517), int0);
+            IF_SETONOP(callback(script8583), int0);
             break;
         }
         case 21: {

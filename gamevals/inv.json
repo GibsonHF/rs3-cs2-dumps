@@ -1,6 +1,6 @@
 {
-  "revision": 951,
-  "date": "2026-10-22",
+  "revision": 952,
+  "date": "2026-12-11",
   "entries": {
     "0": "trawler_rewardinv",
     "1": "axeshop",
@@ -949,6 +949,7 @@
     "1015": "heathervein_pub",
     "1016": "heathervein_grocer",
     "1017": "heathervein_fish_trader",
-    "1018": "wild_essence_mine_essence_store"
+    "1018": "wild_essence_mine_essence_store",
+    "1019": "fenmoor_mushroom"
   }
 }

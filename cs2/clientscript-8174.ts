@@ -12,9 +12,9 @@ function script8174(int0: number, int1: number): void {
     var int7 = 0;
     var int8 = 0;
     var int9 = 0;
-    int4 = IF_GETX(comp(1477, 800));  // toplevel_v2:context_menu_content_layer
-    int5 = IF_GETY(comp(1477, 800));  // toplevel_v2:context_menu_content_layer
-    [int8, int9] = script8175(int0, IF_GETWIDTH(comp(1477, 800)), IF_GETHEIGHT(comp(1477, 800)));  // toplevel_v2:context_menu_content_layer
+    int4 = IF_GETX(comp(1477, 800));  // toplevel_v2:com_801
+    int5 = IF_GETY(comp(1477, 800));  // toplevel_v2:com_801
+    [int8, int9] = script8175(int0, IF_GETWIDTH(comp(1477, 800)), IF_GETHEIGHT(comp(1477, 800)));  // toplevel_v2:com_801
     [int6, int7] = script8140(int0, int8, int9);
     script8387(int4, int5, int6, int7, int0);
     stack(int0);

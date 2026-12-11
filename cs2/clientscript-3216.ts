@@ -13,7 +13,7 @@ function script3216(int0: number, int1: number): void {
         script7879();
         return;
     };
-    if ((IF_GETHIDE(comp(1420, 183)) == false)) {  // acc_create:graphics_options
+    if ((IF_GETHIDE(comp(1420, 183)) == false)) {  // acc_create:escape_confirm
         return;
     };
     var string0 = "";

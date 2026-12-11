@@ -119,7 +119,7 @@ function script14716(int0: number, string0: string): void {
         return;
     };
     string0 = strconcat(string1, string0);
-    CC_CREATE[1](comp(1218, 251), 4, IF_GETNEXTSUBID(comp(1218, 251)));  // skillguide:members_locked_tooltip
+    CC_CREATE[1](comp(1218, 251), 4, IF_GETNEXTSUBID(comp(1218, 251)));  // skillguide:entry_list_image_layer
     CC_SETPOSITION[1](109, (int0 + 22), 0, 0);
     CC_SETTEXTFONT[1](26 as fontmetrics);
     CC_SETTEXTSHADOW[1](true);

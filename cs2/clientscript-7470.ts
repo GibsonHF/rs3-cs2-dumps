@@ -117,15 +117,15 @@ function script7470(int0: number): void {
         CC_SETTEXTSHADOW(true);
         CC_SETTEXT("Nothing to retrieve.");
     };
-    if ((int0 == comp(1387, 39))) {  // diango_items:holiday_scrollbar
+    if ((int0 == comp(1387, 39))) {  // diango_items:holiday_items
         if ((int7 > 8)) {
             int8 = (int8 + int14);
         };
-        if ((int8 > IF_GETHEIGHT(comp(1387, 39)))) {  // diango_items:holiday_scrollbar
-            IF_SETSCROLLSIZE(0, int8, comp(1387, 39));  // diango_items:holiday_scrollbar
-            script72(90898472, 90898471, IF_GETSCROLLY(comp(1387, 39)));  // diango_items:holiday_scrollbar
+        if ((int8 > IF_GETHEIGHT(comp(1387, 39)))) {  // diango_items:holiday_items
+            IF_SETSCROLLSIZE(0, int8, comp(1387, 39));  // diango_items:holiday_items
+            script72(90898472, 90898471, IF_GETSCROLLY(comp(1387, 39)));  // diango_items:holiday_items
         } else {
-            IF_SETSCROLLSIZE(0, 0, comp(1387, 39));  // diango_items:holiday_scrollbar
+            IF_SETSCROLLSIZE(0, 0, comp(1387, 39));  // diango_items:holiday_items
             script72(90898472, 90898471, 0);
         };
     };

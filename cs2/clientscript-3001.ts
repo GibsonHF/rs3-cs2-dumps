@@ -36,20 +36,20 @@ function script3001(): void {
     IF_SETTEXT(CHAT_PLAYERNAME(), comp(814, 2));  // lobbyscreen_mobile_billing_info:player_name
     var int4 = USERDETAIL_LOBBY_LASTLOGINDAY();
     if ((int4 == 0)) {
-        IF_SETTEXT("Welcome to RuneScape!", comp(906, 120));  // lobbyscreen:buttons_layer
+        IF_SETTEXT("Welcome to RuneScape!", comp(906, 120));  // lobbyscreen:login_address
         IF_SETTEXT("Welcome to RuneScape!", comp(814, 4));  // lobbyscreen_mobile_billing_info:title_last
         IF_SETTEXT("", comp(814, 5));  // lobbyscreen_mobile_billing_info:last_date
         return;
     };
     var int5 = (DATE_RUNEDAY() - int4);
     if ((int5 < 1)) {
-        IF_SETTEXT("You last logged in earlier today.", comp(906, 120));  // lobbyscreen:buttons_layer
+        IF_SETTEXT("You last logged in earlier today.", comp(906, 120));  // lobbyscreen:login_address
         IF_SETTEXT("earlier today", comp(814, 5));  // lobbyscreen_mobile_billing_info:last_date
     } else if ((int5 == 1)) {
-        IF_SETTEXT("You last logged in yesterday.", comp(906, 120));  // lobbyscreen:buttons_layer
+        IF_SETTEXT("You last logged in yesterday.", comp(906, 120));  // lobbyscreen:login_address
         IF_SETTEXT("yesterday", comp(814, 5));  // lobbyscreen_mobile_billing_info:last_date
     } else {
-        IF_SETTEXT(`You last logged in ${inttostring(int5, 10)} days ago.`, comp(906, 120));  // lobbyscreen:buttons_layer
+        IF_SETTEXT(`You last logged in ${inttostring(int5, 10)} days ago.`, comp(906, 120));  // lobbyscreen:login_address
         IF_SETTEXT(`${inttostring(int5, 10)} days ago`, comp(814, 5));  // lobbyscreen_mobile_billing_info:last_date
     };
     var int6 = comp(814, 4);  // lobbyscreen_mobile_billing_info:title_last

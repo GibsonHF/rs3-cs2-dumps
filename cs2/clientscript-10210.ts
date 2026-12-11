@@ -77,7 +77,7 @@ function script10210(int0: number, int1: number, int2: number, int3: number, int
         } else {
             string1 = `You have only just left another world. Your profile will be transferred in<br>${inttostring(int9, 10)} seconds.`;
         };
-        if ((IF_GETHIDE(comp(906, 152)) == true)) {  // lobbyscreen:mobile_sidemenu_blackout
+        if ((IF_GETHIDE(comp(906, 152)) == true)) {  // lobbyscreen:popup
             script3093(int7, 4042, "World Change", string1, 2611, "Abort Login", "");
         } else {
             script1871(string1);
@@ -85,9 +85,9 @@ function script10210(int0: number, int1: number, int2: number, int3: number, int
         return;
     };
     if ((int7 == 42)) {
-        IF_SETHIDE(false, comp(906, 85));  // lobbyscreen:login_queue_bg
-        IF_SETTEXT(inttostring(int1, 10), comp(906, 88));  // lobbyscreen:com_88
-        IF_SETTEXT(inttostring(unk11160(), 10), comp(906, 90));  // lobbyscreen:login_queue_cancel_button
+        IF_SETHIDE(false, comp(906, 85));  // lobbyscreen:login_queue_info
+        IF_SETTEXT(inttostring(int1, 10), comp(906, 88));  // lobbyscreen:login_queue_world
+        IF_SETTEXT(inttostring(unk11160(), 10), comp(906, 90));  // lobbyscreen:login_queue_position
         if ((((varclient_1100 != 42) && (varclient_1100 != 43)) && (varclient_1100 != -1))) {
             script3093(int7, 4039, "World Full", `World ${inttostring(int1, 10)} is currently full.<br><br>You have been added to the queue for this world.`, 2611, "", "OK");
         };
@@ -95,13 +95,13 @@ function script10210(int0: number, int1: number, int2: number, int3: number, int
         return;
     };
     if ((int7 == 43)) {
-        IF_SETTEXT(inttostring(int1, 10), comp(906, 88));  // lobbyscreen:com_88
-        IF_SETTEXT(inttostring(unk11160(), 10), comp(906, 90));  // lobbyscreen:login_queue_cancel_button
+        IF_SETTEXT(inttostring(int1, 10), comp(906, 88));  // lobbyscreen:login_queue_world
+        IF_SETTEXT(inttostring(unk11160(), 10), comp(906, 90));  // lobbyscreen:login_queue_position
         varclient_1100 = 43;
         return;
     };
-    IF_SETHIDE(true, comp(906, 85));  // lobbyscreen:login_queue_bg
-    if (((int0 == comp(906, 0) /*lobbyscreen:base*/) || (int0 == comp(906, 21) /*lobbyscreen:blackout_timer*/))) {
+    IF_SETHIDE(true, comp(906, 85));  // lobbyscreen:login_queue_info
+    if (((int0 == comp(906, 0) /*lobbyscreen:base*/) || (int0 == comp(906, 21) /*lobbyscreen:straight_through*/))) {
         script1299();
     };
     script3097();
@@ -113,6 +113,8 @@ function script10210(int0: number, int1: number, int2: number, int3: number, int
     var string6 = "Back";
     var int15 = unk11159();
     var int16 = unk11158();
+    var int17 = 4035;
+    var string7 = "Login Failed";
     switch (int7) {
         case -2: {
             script3097();
@@ -437,10 +439,12 @@ function script10210(int0: number, int1: number, int2: number, int3: number, int
             break;
         }
         case 30: {
-            string0 = "This is not a member's account. Please choose a 'free' world from the website to play on this account.";
+            string0 = "This world requires a RuneScape membership. Subscribe now to access members' worlds or go back and select a free to play world.";
             if ((script13749() == 0)) {
                 string5 = "Subscribe";
             };
+            string7 = "Membership Required";
+            int17 = 20329;
             break;
         }
         case 19: {
@@ -448,33 +452,41 @@ function script10210(int0: number, int1: number, int2: number, int3: number, int
             if ((script13749() == 0)) {
                 string5 = "Subscribe";
             };
+            string7 = "Membership Required";
+            int17 = 20329;
             break;
         }
         case 12: {
-            string0 = "You need a member's account to log in to this world. Please use a free to play world.";
-            int14 = 10151;
-            break;
-        }
-        case 40: {
-            string0 = "You need a member's account to log in to this instance. Please subscribe or use a different world.";
+            string0 = "This world requires a RuneScape membership. Subscribe now to access members' worlds or go back and select a free to play world.";
             int14 = 10151;
             if ((script13749() == 0)) {
                 string5 = "Subscribe";
             };
+            string7 = "Membership Required";
+            int17 = 20329;
+            break;
+        }
+        case 40: {
+            string0 = "This instance world requires a RuneScape membership. Subscribe now to access members' worlds or go back and select a free to play world.";
+            int14 = 10151;
+            if ((script13749() == 0)) {
+                string5 = "Subscribe";
+            };
+            string7 = "Membership Required";
+            int17 = 20329;
             break;
         }
         case 32: {
             string0 = "The unpaid balance on your account needs to be settled before you can log into game.";
-            if ((script13749() == 0)) {
-                string5 = "Unpaid Balance";
-            };
+            string5 = "Unpaid Balance";
             string6 = "";
+            int17 = 20329;
             break;
         }
         case 47:
         case 51: {
             string0 = "You need to validate your email address to log in.";
-            IF_SETHIDE(false, comp(906, 149));  // lobbyscreen:under_13
+            IF_SETHIDE(false, comp(906, 149));  // lobbyscreen:email_validation
             break;
         }
         case 48: {
@@ -538,6 +550,6 @@ function script10210(int0: number, int1: number, int2: number, int3: number, int
         }
     };
     IF_TRIGGEROP(comp(906, 3), -1, 1);  // lobbyscreen:clear_autoworld_triggerop
-    script3093(int7, 4035, "Login Failed", string0, int14, string5, string6);
+    script3093(int7, int17, string7, string0, int14, string5, string6);
     return;
 }

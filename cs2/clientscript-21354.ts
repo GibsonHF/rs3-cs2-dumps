@@ -51,7 +51,7 @@ function script21354(): void {
     script21333();
     var int35 = [];
     var int36 = 0;
-    IF_SETTEXT(`Tier ${inttostring((int11 + 1), 10)}: ${dbrow_getfield(int1, 1605648, 0)}`, comp(870, 15));  // trh56_dragon_pendant_metalic_abilities:ability_desc3
+    IF_SETTEXT(`Tier ${inttostring((int11 + 1), 10)}: ${dbrow_getfield(int1, 1605648, 0)}`, comp(870, 15));
     stack(int0);
     stack(int1);
     stack(int9);
@@ -177,8 +177,8 @@ function script21354(): void {
         };
         int13 = (int13 + 1);
     };
-    var int37 = MAX(IF_GETWIDTH(comp(870, 16)), (MAX(int5, 3) * int9));  // trh56_dragon_pendant_metalic_abilities:mainmodal_window_border
-    var int38 = MAX(IF_GETHEIGHT(comp(870, 16)), ((int6 + 1) * int9));  // trh56_dragon_pendant_metalic_abilities:mainmodal_window_border
+    var int37 = MAX(IF_GETWIDTH(comp(870, 16)), (MAX(int5, 3) * int9));
+    var int38 = MAX(IF_GETHEIGHT(comp(870, 16)), ((int6 + 1) * int9));
     stack(57016337);
     stack(57016336);
     stack(int38);

@@ -13,7 +13,7 @@ function script5588(int0: number, int1: number): void {
         script8792();
         switch (int2) {
             case 9: {
-                if ((IF_GETHIDE(comp(1477, 851)) == 1)) {  // toplevel_v2:if_highlight_3_display
+                if ((IF_GETHIDE(comp(1477, 851)) == 1)) {  // toplevel_v2:escape_menu_background
                     script8290(1);
                 };
                 script8182();

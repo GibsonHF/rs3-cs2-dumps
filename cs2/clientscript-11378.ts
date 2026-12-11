@@ -1,6 +1,6 @@
 //
 function script11378(): void {
-    IF_SETHIDE(false, comp(906, 54));  // lobbyscreen:com_54
+    IF_SETHIDE(false, comp(906, 54));  // lobbyscreen:autologout_warning
     script15628();
     return;
 }

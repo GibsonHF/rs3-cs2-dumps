@@ -4,15 +4,15 @@ function script15651(int0: number): void {
         varclient_174 = int0;
         switch (varclient_174) {
             case 100: {
-                IF_SENDTOFRONT(comp(744, 99));  // loginscreen:username_bg_left_5
+                IF_SENDTOFRONT(comp(744, 99));  // loginscreen:username_input_group_graphic_active
                 break;
             }
             case 101: {
-                IF_SENDTOFRONT(comp(744, 122));  // loginscreen:username_bg_left_3
+                IF_SENDTOFRONT(comp(744, 122));  // loginscreen:password_input_group_graphic_active
                 break;
             }
             case 114: {
-                IF_SENDTOFRONT(comp(744, 153));  // loginscreen:com_153
+                IF_SENDTOFRONT(comp(744, 153));  // loginscreen:auth_input_group_graphic_active
                 break;
             }
         };

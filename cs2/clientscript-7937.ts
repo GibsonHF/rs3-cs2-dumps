@@ -1,6 +1,6 @@
 //
 function script7937(): void {
-    IF_SETHIDE(false, comp(1420, 191));  // acc_create:content_panel_blue
+    IF_SETHIDE(false, comp(1420, 191));  // acc_create:fade_layer
     IF_SETONRESIZE(callback(script7931), comp(1420, 0));  // acc_create:base
     varclient_3687 = GENDER();
     varclient_2563 = "";

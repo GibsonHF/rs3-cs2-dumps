@@ -13,11 +13,11 @@ function script15238(int0: number): void {
     var int2 = comp(1477, 4);  // toplevel_v2:steam_listener
     switch (IF_GETTOP()) {
         case 906: {
-            int2 = comp(906, 20);  // lobbyscreen:straight_through
+            int2 = comp(906, 20);  // lobbyscreen:rebilling_listener
             break;
         }
         case 744: {
-            int2 = comp(744, 193);  // loginscreen:popup_windows
+            int2 = comp(744, 193);  // loginscreen:preload_graphics_layer
             break;
         }
     };

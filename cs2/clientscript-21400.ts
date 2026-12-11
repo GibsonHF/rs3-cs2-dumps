@@ -1,6 +1,6 @@
 //
 function script21400(): void {
-    if ((IF_GETWIDTH(comp(1245, 2)) <= 0)) {  // dxp_token_info:info
+    if ((IF_GETWIDTH(comp(1245, 2)) <= 0)) {
         return;
     };
     stack(int0);

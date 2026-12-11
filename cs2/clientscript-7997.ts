@@ -14,8 +14,8 @@ function script7997(): void {
     } else {
         script9944();
     };
-    IF_SETHIDE(true, comp(1477, 850));  // toplevel_v2:if_highlight_3
+    IF_SETHIDE(true, comp(1477, 850));  // toplevel_v2:escape_menu
     script8702(-1, 9);
-    IF_SETHIDE(true, comp(1477, 851));  // toplevel_v2:if_highlight_3_display
+    IF_SETHIDE(true, comp(1477, 851));  // toplevel_v2:escape_menu_background
     return;
 }

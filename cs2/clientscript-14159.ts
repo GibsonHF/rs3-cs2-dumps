@@ -27,22 +27,22 @@ function script14159(): void {
             int5 = script8408(126156813);
         } else {
             int9 = 2;
-            int6 = (int5 + (IF_GETHEIGHT(comp(1477, 642)) + 4));  // toplevel_v2:hud_window
-            int7 = (int5 + (IF_GETHEIGHT(comp(1477, 642)) + 4));  // toplevel_v2:hud_window
-            int8 = (int8 - (IF_GETWIDTH(comp(1477, 714)) + 4));  // toplevel_v2:loot_inventory_layer
+            int6 = (int5 + (IF_GETHEIGHT(comp(1477, 642)) + 4));  // toplevel_v2:combat_status_window_background
+            int7 = (int5 + (IF_GETHEIGHT(comp(1477, 642)) + 4));  // toplevel_v2:combat_status_window_background
+            int8 = (int8 - (IF_GETWIDTH(comp(1477, 714)) + 4));  // toplevel_v2:channel_bar_window_background
         };
     } else {
         int5 = script8408(126025733);
     };
     if ((int9 == 0)) {
-        int5 = (int5 - (IF_GETHEIGHT(comp(1477, 642)) + 4));  // toplevel_v2:hud_window
+        int5 = (int5 - (IF_GETHEIGHT(comp(1477, 642)) + 4));  // toplevel_v2:combat_status_window_background
         int6 = ((int5 - struct_getparam(49465, 3485)) - 4);
         int7 = ((int5 - struct_getparam(40142, 3485)) - 4);
-        int8 = (int8 - (IF_GETWIDTH(comp(1477, 714)) + 4));  // toplevel_v2:loot_inventory_layer
+        int8 = (int8 - (IF_GETWIDTH(comp(1477, 714)) + 4));  // toplevel_v2:channel_bar_window_background
     };
-    IF_SETPOSITION(IF_GETX(comp(1477, 642)), int5, 0, int9, comp(1477, 642));  // toplevel_v2:hud_window
-    IF_SETPOSITION(IF_GETX(comp(1477, 638)), int5, 0, int9, comp(1477, 638));  // toplevel_v2:statusicons_window_content
-    IF_SETPOSITION(0, int6, 1, int9, comp(1477, 714));  // toplevel_v2:loot_inventory_layer
-    IF_SETPOSITION(int8, int7, 1, int9, comp(1477, 609));  // toplevel_v2:maindebug
+    IF_SETPOSITION(IF_GETX(comp(1477, 642)), int5, 0, int9, comp(1477, 642));  // toplevel_v2:combat_status_window_background
+    IF_SETPOSITION(IF_GETX(comp(1477, 638)), int5, 0, int9, comp(1477, 638));  // toplevel_v2:debuffs_window_background
+    IF_SETPOSITION(0, int6, 1, int9, comp(1477, 714));  // toplevel_v2:channel_bar_window_background
+    IF_SETPOSITION(int8, int7, 1, int9, comp(1477, 609));  // toplevel_v2:extra_action_button_window_background
     return;
 }

@@ -15,7 +15,7 @@ function script21336(): void {
     stack(8739);
     stack(8739);
     stack(10);
-    IF_SETONVARTRANSMIT("Y", comp(870, 16));  // trh56_dragon_pendant_metalic_abilities:mainmodal_window_border
+    IF_SETONVARTRANSMIT("Y", comp(870, 16));
     varclient_8560 = false;
     script21347();
     varbitclient_14909 = [];

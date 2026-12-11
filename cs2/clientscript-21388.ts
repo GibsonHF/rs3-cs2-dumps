@@ -3,7 +3,7 @@ function script21388(): void {
     var int5 = (int5 + 1);
     var int6 = (int1 + (((int3 - int1) * int5) / 20));
     var int7 = (int2 + (((int4 - int2) * int5) / 20));
-    IF_SETSCROLLPOS(int6, int7, comp(870, 16));  // trh56_dragon_pendant_metalic_abilities:mainmodal_window_border
+    IF_SETSCROLLPOS(int6, int7, comp(870, 16));
     stack(57016337);
     stack(57016336);
     script21526();
@@ -17,7 +17,7 @@ function script21388(): void {
             stack(int0);
             IF_SETONTIMER("i", 57016337);
         } else {
-            IF_SETONTIMER(callback(), comp(870, 17));  // trh56_dragon_pendant_metalic_abilities:mainmodal_window_close_button
+            IF_SETONTIMER(callback(), comp(870, 17));
         };
         return;
     };

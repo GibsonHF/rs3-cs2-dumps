@@ -3,11 +3,11 @@ function script10437(int0: number, int1: number): void {
     var int2 = comp(1477, 942);
     switch (IF_GETTOP()) {
         case 906: {
-            int2 = comp(906, 164);  // lobbyscreen:dropdown_list
+            int2 = comp(906, 164);  // lobbyscreen:dropdown_highlight
             break;
         }
         case 744: {
-            int2 = comp(744, 368);  // loginscreen:32bit_warning_okay
+            int2 = comp(744, 368);  // loginscreen:dropdown_highlight
             break;
         }
         default: {

@@ -1,6 +1,6 @@
 //
 function script21381(): void {
-    if ((CC_FINDBYCATEGORY(comp(870, 8), int1, 1) == 1)) {  // trh56_dragon_pendant_metalic_abilities:ability2
+    if ((CC_FINDBYCATEGORY(comp(870, 8), int1, 1) == 1)) {
         unk11234();
         CC_BUTTON_SETTOGGLED(script6430());
     };

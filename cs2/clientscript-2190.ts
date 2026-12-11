@@ -47,7 +47,7 @@ function script2190(int0: number, int1: number, int2: number, string0: string, s
         IF_SETPOSITION(75, 5, 1, 2, comp(808, 7));  // lobbyscreen_input:neutral
         IF_SETHIDE(false, comp(808, 7));  // lobbyscreen_input:neutral
     };
-    IF_SETHIDE(false, comp(906, 100));  // lobbyscreen:windowmode_confirm
+    IF_SETHIDE(false, comp(906, 100));  // lobbyscreen:input
     var int6 = 0;
     switch (int1) {
         case 1:

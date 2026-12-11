@@ -6772,7 +6772,7 @@
 		},
 		"extra": {
 			"levelrequire": 9, // 23 chisel:item_tier
-			"extra_000065": 125, // 101
+			"farming_givexp": 125, // 101
 			"drop_sound": 4170, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 15, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 1, // 771 chisel:pickaxe_mining_level_req
@@ -6824,7 +6824,7 @@
 		},
 		"extra": {
 			"levelrequire": 14, // 23 chisel:item_tier
-			"extra_000065": 150, // 101
+			"farming_givexp": 150, // 101
 			"drop_sound": 4170, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 15, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 9, // 771 chisel:pickaxe_mining_level_req
@@ -6874,7 +6874,7 @@
 		},
 		"extra": {
 			"levelrequire": 19, // 23 chisel:item_tier
-			"extra_000065": 180, // 101
+			"farming_givexp": 180, // 101
 			"drop_sound": 4170, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 15, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 5, // 771 chisel:pickaxe_mining_level_req
@@ -6925,7 +6925,7 @@
 		},
 		"extra": {
 			"levelrequire": 26, // 23 chisel:item_tier
-			"extra_000065": 240, // 101
+			"farming_givexp": 240, // 101
 			"drop_sound": 4170, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 15, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 20, // 771 chisel:pickaxe_mining_level_req
@@ -6977,7 +6977,7 @@
 		},
 		"extra": {
 			"levelrequire": 32, // 23 chisel:item_tier
-			"extra_000065": 305, // 101
+			"farming_givexp": 305, // 101
 			"drop_sound": 4170, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 15, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 25, // 771 chisel:pickaxe_mining_level_req
@@ -7028,7 +7028,7 @@
 		},
 		"extra": {
 			"levelrequire": 44, // 23 chisel:item_tier
-			"extra_000065": 485, // 101
+			"farming_givexp": 485, // 101
 			"drop_sound": 4170, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 15, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 40, // 771 chisel:pickaxe_mining_level_req
@@ -7078,7 +7078,7 @@
 		},
 		"extra": {
 			"levelrequire": 50, // 23 chisel:item_tier
-			"extra_000065": 615, // 101
+			"farming_givexp": 615, // 101
 			"drop_sound": 4170, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 15, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 48, // 771 chisel:pickaxe_mining_level_req
@@ -7129,7 +7129,7 @@
 		},
 		"extra": {
 			"levelrequire": 56, // 23 chisel:item_tier
-			"extra_000065": 780, // 101
+			"farming_givexp": 780, // 101
 			"drop_sound": 4170, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 15, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 54, // 771 chisel:pickaxe_mining_level_req
@@ -7179,7 +7179,7 @@
 		},
 		"extra": {
 			"levelrequire": 67, // 23 chisel:item_tier
-			"extra_000065": 1200, // 101
+			"farming_givexp": 1200, // 101
 			"drop_sound": 4170, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 15, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 65, // 771 chisel:pickaxe_mining_level_req
@@ -7230,7 +7230,7 @@
 		},
 		"extra": {
 			"levelrequire": 79, // 23 chisel:item_tier
-			"extra_000065": 1920, // 101
+			"farming_givexp": 1920, // 101
 			"drop_sound": 4170, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 15, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 70, // 771 chisel:pickaxe_mining_level_req
@@ -7280,7 +7280,7 @@
 		},
 		"extra": {
 			"levelrequire": 85, // 23 chisel:item_tier
-			"extra_000065": 2245, // 101
+			"farming_givexp": 2245, // 101
 			"drop_sound": 4170, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 15, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 75, // 771 chisel:pickaxe_mining_level_req
@@ -7398,7 +7398,7 @@
 		"category": 4426,
 		"extra": {
 			"levelrequire": 26, // 23 chisel:item_tier
-			"extra_000065": 1200, // 101
+			"farming_givexp": 1200, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
 			"ge_category": 13 // 2195
@@ -7542,7 +7542,7 @@
 		"category": 4429,
 		"extra": {
 			"levelrequire": 34, // 23 chisel:item_tier
-			"extra_000065": 340, // 101
+			"farming_givexp": 340, // 101
 			"drop_sound": 4170, // 537 chisel:drop_sound_id
 			"ge_category": 13 // 2195
 		},
@@ -7716,7 +7716,7 @@
 		},
 		"extra": {
 			"levelrequire": 59, // 23 chisel:item_tier
-			"extra_000065": 290, // 101
+			"farming_givexp": 290, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"ge_category": 13 // 2195
 		},
@@ -7885,7 +7885,7 @@
 		},
 		"extra": {
 			"levelrequire": 48, // 23 chisel:item_tier
-			"extra_000065": 190, // 101
+			"farming_givexp": 190, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"food_heal": 200, // 963 chisel:heal_amount_static
 			"ge_category": 13, // 2195
@@ -18574,7 +18574,7 @@
 		},
 		"extra": {
 			"levelrequire": 52, // 23 chisel:item_tier
-			"extra_000065": 2500, // 101
+			"farming_givexp": 2500, // 101
 			"drop_sound": 4184, // 537 chisel:drop_sound_id
 			"ge_category": 13 // 2195
 		},
@@ -24445,7 +24445,7 @@
 		},
 		"extra": {
 			"levelrequire": 22, // 23 chisel:item_tier
-			"extra_000065": 70, // 101
+			"farming_givexp": 70, // 101
 			"drop_sound": 4183, // 537 chisel:drop_sound_id
 			"ge_category": 10 // 2195
 		},
@@ -60628,7 +60628,7 @@
 			"recipe_ingredient_number_1": 1, // 2665 chisel:is_burial_item
 			"trh_extended_desc": "Leather for use in Crafting.", // 4085 chisel:th_text
 			"object_type": 1, // 5499
-			"extra_002554": "Can be used to make leather armour with 1 Crafting." // 9556
+			"recipe_custom_information": "Can be used to make leather armour with 1 Crafting." // 9556
 		},
 		"femaleModels": [
 			101603,
@@ -60701,7 +60701,7 @@
 			"recipe_ingredient_number_2": 3, // 2666 chisel:craft_quantity_2
 			"mtxmgt_allow_keepsake": 1, // 4196 chisel:is_terrasaur_maul
 			"object_type": 1, // 5499
-			"extra_002554": "Can be used to make hard leather armour with 10 Crafting." // 9556
+			"recipe_custom_information": "Can be used to make hard leather armour with 10 Crafting." // 9556
 		},
 		"ground_actions_cursor": [
 			null,
@@ -60763,7 +60763,7 @@
 			"recipe_ingredient_number_1": 1, // 2665 chisel:is_burial_item
 			"recipe_ingredient_number_2": 20, // 2666 chisel:craft_quantity_2
 			"object_type": 1, // 5499
-			"extra_002554": "Can be used to make green dragonhide armour with 40 Crafting." // 9556
+			"recipe_custom_information": "Can be used to make green dragonhide armour with 40 Crafting." // 9556
 		},
 		"ground_actions_cursor": [
 			null,
@@ -61882,7 +61882,7 @@
 		"category": 4426,
 		"extra": {
 			"levelrequire": 25, // 23 chisel:item_tier
-			"extra_000065": 1155, // 101
+			"farming_givexp": 1155, // 101
 			"drop_sound": 4170, // 537 chisel:drop_sound_id
 			"ge_category": 8 // 2195
 		},
@@ -63739,7 +63739,7 @@
 		"category": 120,
 		"contrast": 15,
 		"extra": {
-			"extra_000065": 215, // 101
+			"farming_givexp": 215, // 101
 			"protect_on_death": 1 // 1397 chisel:unknown_clue_scroll_boolean
 		},
 		"ground_actions_cursor": [
@@ -66380,7 +66380,7 @@
 		},
 		"extra": {
 			"levelrequire": 1, // 23 chisel:item_tier
-			"extra_000065": 90, // 101
+			"farming_givexp": 90, // 101
 			"cook_require": 1, // 319
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
@@ -66594,7 +66594,7 @@
 		"baseModel": 2358,
 		"extra": {
 			"levelrequire": 10, // 23 chisel:item_tier
-			"extra_000065": 45, // 101
+			"farming_givexp": 45, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
 			"ge_category": 6 // 2195
@@ -66672,7 +66672,7 @@
 		"baseModel": 2404,
 		"extra": {
 			"levelrequire": 27, // 23 chisel:item_tier
-			"extra_000065": 85, // 101
+			"farming_givexp": 85, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"ge_category": 6 // 2195
 		},
@@ -66710,7 +66710,7 @@
 		"description": "A strong smelling onion.",
 		"extra": {
 			"levelrequire": 5, // 23 chisel:item_tier
-			"extra_000065": 105, // 101
+			"farming_givexp": 105, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"food_heal": 200, // 963 chisel:heal_amount_static
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
@@ -66858,7 +66858,7 @@
 		"category": 86,
 		"extra": {
 			"levelrequire": 33, // 23 chisel:item_tier
-			"extra_000065": 105, // 101
+			"farming_givexp": 105, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"food_heal": 200, // 963 chisel:heal_amount_static
 			"ge_category": 12 // 2195
@@ -66928,7 +66928,7 @@
 		"description": "Yuck, I don't like cabbage.",
 		"extra": {
 			"levelrequire": 7, // 23 chisel:item_tier
-			"extra_000065": 115, // 101
+			"farming_givexp": 115, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"food_heal": 210, // 963 chisel:heal_amount_static
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
@@ -67421,7 +67421,7 @@
 		"description": "This would make good ketchup.",
 		"extra": {
 			"levelrequire": 12, // 23 chisel:item_tier
-			"extra_000065": 140, // 101
+			"farming_givexp": 140, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"food_heal": 200, // 963 chisel:heal_amount_static
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
@@ -67570,7 +67570,7 @@
 		},
 		"extra": {
 			"levelrequire": 49, // 23 chisel:item_tier
-			"extra_000065": 480, // 101
+			"farming_givexp": 480, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"ge_category": 6 // 2195
 		},
@@ -71232,7 +71232,7 @@
 		"category": 120,
 		"extra": {
 			"levelrequire": 39, // 23 chisel:item_tier
-			"extra_000065": 135, // 101
+			"farming_givexp": 135, // 101
 			"food_heal": 200, // 963 chisel:heal_amount_static
 			"ge_category": 6 // 2195
 		},
@@ -71395,7 +71395,7 @@
 		"description": "It can be cut up into something more manageable with a knife.",
 		"extra": {
 			"levelrequire": 51, // 23 chisel:item_tier
-			"extra_000065": 215, // 101
+			"farming_givexp": 215, // 101
 			"ge_category": 6 // 2195
 		},
 		"ground_actions_cursor": [
@@ -71722,7 +71722,7 @@
 		"category": 120,
 		"extra": {
 			"levelrequire": 36, // 23 chisel:item_tier
-			"extra_000065": 120, // 101
+			"farming_givexp": 120, // 101
 			"food_heal": 200, // 963 chisel:heal_amount_static
 			"ge_category": 6 // 2195
 		},
@@ -79774,7 +79774,7 @@
 		"category": 59,
 		"extra": {
 			"levelrequire": 63, // 23 chisel:item_tier
-			"extra_000065": 3300, // 101
+			"farming_givexp": 3300, // 101
 			"protect_on_death": 1 // 1397 chisel:unknown_clue_scroll_boolean
 		},
 		"ground_actions_cursor": [
@@ -82960,7 +82960,7 @@
 		},
 		"extra": {
 			"levelrequire": 73, // 23 chisel:item_tier
-			"extra_000065": 1515, // 101
+			"farming_givexp": 1515, // 101
 			"drop_sound": 4170, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 15, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 67, // 771 chisel:pickaxe_mining_level_req
@@ -83767,7 +83767,7 @@
 			"recipe_ingredient_number_2": 20, // 2666 chisel:craft_quantity_2
 			"trh_extended_desc": "Blue dragon leather for use in Crafting.", // 4085 chisel:th_text
 			"object_type": 1, // 5499
-			"extra_002554": "Can be used to make blue dragonhide armour with 50 Crafting." // 9556
+			"recipe_custom_information": "Can be used to make blue dragonhide armour with 50 Crafting." // 9556
 		},
 		"ground_actions_cursor": [
 			null,
@@ -83832,7 +83832,7 @@
 			"recipe_ingredient_number_2": 20, // 2666 chisel:craft_quantity_2
 			"trh_extended_desc": "Red dragon leather for use in Crafting.", // 4085 chisel:th_text
 			"object_type": 1, // 5499
-			"extra_002554": "Can be used to make red dragonhide armour with 55 Crafting." // 9556
+			"recipe_custom_information": "Can be used to make red dragonhide armour with 55 Crafting." // 9556
 		},
 		"ground_actions_cursor": [
 			null,
@@ -83897,7 +83897,7 @@
 			"recipe_ingredient_number_2": 20, // 2666 chisel:craft_quantity_2
 			"trh_extended_desc": "Black dragon leather for use in Crafting.", // 4085 chisel:th_text
 			"object_type": 1, // 5499
-			"extra_002554": "Can be used to make black dragonhide armour with 60 Crafting." // 9556
+			"recipe_custom_information": "Can be used to make black dragonhide armour with 60 Crafting." // 9556
 		},
 		"ground_actions_cursor": [
 			null,
@@ -105666,7 +105666,7 @@
 		},
 		"extra": {
 			"levelrequire": 38, // 23 chisel:item_tier
-			"extra_000065": 385, // 101
+			"farming_givexp": 385, // 101
 			"drop_sound": 4170, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 15, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 30, // 771 chisel:pickaxe_mining_level_req
@@ -105717,7 +105717,7 @@
 		},
 		"extra": {
 			"levelrequire": 62, // 23 chisel:item_tier
-			"extra_000065": 985, // 101
+			"farming_givexp": 985, // 101
 			"drop_sound": 4170, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 15, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 59, // 771 chisel:pickaxe_mining_level_req
@@ -108583,7 +108583,7 @@
 		"baseModel": 3822,
 		"extra": {
 			"levelrequire": 86, // 23 chisel:item_tier
-			"extra_000065": 930, // 101
+			"farming_givexp": 930, // 101
 			"ge_category": 13 // 2195
 		},
 		"ground_actions_cursor": [
@@ -112474,7 +112474,7 @@
 		},
 		"extra": {
 			"levelrequire": 29, // 23 chisel:item_tier
-			"extra_000065": 450 // 101
+			"farming_givexp": 450 // 101
 		},
 		"ground_actions_cursor": [
 			null,
@@ -181853,8 +181853,8 @@
 		"category": 137,
 		"extra": {
 			"levelrequire": 2, // 23 chisel:item_tier
-			"extra_00005A": 8, // 90
-			"extra_000065": 85, // 101
+			"farming_on_plant_in_patch": 8, // 90
+			"farming_givexp": 85, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 2, // 771 chisel:pickaxe_mining_level_req
@@ -181913,8 +181913,8 @@
 		"category": 137,
 		"extra": {
 			"levelrequire": 11, // 23 chisel:item_tier
-			"extra_00005A": 13, // 90
-			"extra_000065": 120, // 101
+			"farming_on_plant_in_patch": 13, // 90
+			"farming_givexp": 120, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 11, // 771 chisel:pickaxe_mining_level_req
@@ -181973,8 +181973,8 @@
 		"category": 137,
 		"extra": {
 			"levelrequire": 24, // 23 chisel:item_tier
-			"extra_00005A": 18, // 90
-			"extra_000065": 195, // 101
+			"farming_on_plant_in_patch": 18, // 90
+			"farming_givexp": 195, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 24, // 771 chisel:pickaxe_mining_level_req
@@ -182032,8 +182032,8 @@
 		"category": 137,
 		"extra": {
 			"levelrequire": 25, // 23 chisel:item_tier
-			"extra_00005A": 23, // 90
-			"extra_000065": 205, // 101
+			"farming_on_plant_in_patch": 23, // 90
+			"farming_givexp": 205, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 25, // 771 chisel:pickaxe_mining_level_req
@@ -182091,8 +182091,8 @@
 		"category": 137,
 		"extra": {
 			"levelrequire": 26, // 23 chisel:item_tier
-			"extra_00005A": 28, // 90
-			"extra_000065": 215, // 101
+			"farming_on_plant_in_patch": 28, // 90
+			"farming_givexp": 215, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 26, // 771 chisel:pickaxe_mining_level_req
@@ -182150,8 +182150,8 @@
 		"category": 138,
 		"extra": {
 			"levelrequire": 10, // 23 chisel:item_tier
-			"extra_00005A": 5, // 90
-			"extra_000065": 115, // 101
+			"farming_on_plant_in_patch": 5, // 90
+			"farming_givexp": 115, // 101
 			"assist_exception": 1, // 317
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
@@ -182214,8 +182214,8 @@
 		},
 		"extra": {
 			"levelrequire": 22, // 23 chisel:item_tier
-			"extra_00005A": 15, // 90
-			"extra_000065": 180, // 101
+			"farming_on_plant_in_patch": 15, // 90
+			"farming_givexp": 180, // 101
 			"assist_exception": 1, // 317
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
@@ -182277,8 +182277,8 @@
 		},
 		"extra": {
 			"levelrequire": 36, // 23 chisel:item_tier
-			"extra_00005A": 26, // 90
-			"extra_000065": 315, // 101
+			"farming_on_plant_in_patch": 26, // 90
+			"farming_givexp": 315, // 101
 			"assist_exception": 1, // 317
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
@@ -182340,8 +182340,8 @@
 		},
 		"extra": {
 			"levelrequire": 48, // 23 chisel:item_tier
-			"extra_00005A": 38, // 90
-			"extra_000065": 505, // 101
+			"farming_on_plant_in_patch": 38, // 90
+			"farming_givexp": 505, // 101
 			"assist_exception": 1, // 317
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
@@ -182403,8 +182403,8 @@
 		},
 		"extra": {
 			"levelrequire": 59, // 23 chisel:item_tier
-			"extra_00005A": 51, // 90
-			"extra_000065": 780, // 101
+			"farming_on_plant_in_patch": 51, // 90
+			"farming_givexp": 780, // 101
 			"assist_exception": 1, // 317
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
@@ -182466,8 +182466,8 @@
 		},
 		"extra": {
 			"levelrequire": 70, // 23 chisel:item_tier
-			"extra_00005A": 197, // 90
-			"extra_000065": 1200, // 101
+			"farming_on_plant_in_patch": 197, // 90
+			"farming_givexp": 1200, // 101
 			"assist_exception": 1, // 317
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
@@ -186675,8 +186675,8 @@
 		"category": 2932,
 		"extra": {
 			"levelrequire": 55, // 23 chisel:item_tier
-			"extra_00005A": 8, // 90
-			"extra_000065": 665, // 101
+			"farming_on_plant_in_patch": 8, // 90
+			"farming_givexp": 665, // 101
 			"assist_exception": 1, // 317
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
@@ -186737,8 +186737,8 @@
 		},
 		"extra": {
 			"levelrequire": 63, // 23 chisel:item_tier
-			"extra_00005A": 4, // 90
-			"extra_000065": 910, // 101
+			"farming_on_plant_in_patch": 4, // 90
+			"farming_givexp": 910, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 63, // 771 chisel:pickaxe_mining_level_req
@@ -186796,8 +186796,8 @@
 		"category": 4567,
 		"extra": {
 			"levelrequire": 53, // 23 chisel:item_tier
-			"extra_00005A": 4, // 90
-			"extra_000065": 615, // 101
+			"farming_on_plant_in_patch": 4, // 90
+			"farming_givexp": 615, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 53, // 771 chisel:pickaxe_mining_level_req
@@ -187318,8 +187318,8 @@
 		"category": 20,
 		"extra": {
 			"levelrequire": 9, // 23 chisel:item_tier
-			"extra_00005A": 4, // 90
-			"extra_000065": 110, // 101
+			"farming_on_plant_in_patch": 4, // 90
+			"farming_givexp": 110, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 9, // 771 chisel:pickaxe_mining_level_req
@@ -187382,8 +187382,8 @@
 		},
 		"extra": {
 			"levelrequire": 14, // 23 chisel:item_tier
-			"extra_00005A": 11, // 90
-			"extra_000065": 135, // 101
+			"farming_on_plant_in_patch": 11, // 90
+			"farming_givexp": 135, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 14, // 771 chisel:pickaxe_mining_level_req
@@ -187445,8 +187445,8 @@
 		},
 		"extra": {
 			"levelrequire": 19, // 23 chisel:item_tier
-			"extra_00005A": 18, // 90
-			"extra_000065": 160, // 101
+			"farming_on_plant_in_patch": 18, // 90
+			"farming_givexp": 160, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 19, // 771 chisel:pickaxe_mining_level_req
@@ -187509,8 +187509,8 @@
 		},
 		"extra": {
 			"levelrequire": 26, // 23 chisel:item_tier
-			"extra_00005A": 25, // 90
-			"extra_000065": 215, // 101
+			"farming_on_plant_in_patch": 25, // 90
+			"farming_givexp": 215, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 26, // 771 chisel:pickaxe_mining_level_req
@@ -187571,8 +187571,8 @@
 		},
 		"extra": {
 			"levelrequire": 32, // 23 chisel:item_tier
-			"extra_00005A": 32, // 90
-			"extra_000065": 270, // 101
+			"farming_on_plant_in_patch": 32, // 90
+			"farming_givexp": 270, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 32, // 771 chisel:pickaxe_mining_level_req
@@ -187634,8 +187634,8 @@
 		},
 		"extra": {
 			"levelrequire": 38, // 23 chisel:item_tier
-			"extra_00005A": 39, // 90
-			"extra_000065": 340, // 101
+			"farming_on_plant_in_patch": 39, // 90
+			"farming_givexp": 340, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 38, // 771 chisel:pickaxe_mining_level_req
@@ -187697,8 +187697,8 @@
 		},
 		"extra": {
 			"levelrequire": 44, // 23 chisel:item_tier
-			"extra_00005A": 46, // 90
-			"extra_000065": 430, // 101
+			"farming_on_plant_in_patch": 46, // 90
+			"farming_givexp": 430, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 44, // 771 chisel:pickaxe_mining_level_req
@@ -187759,8 +187759,8 @@
 		},
 		"extra": {
 			"levelrequire": 50, // 23 chisel:item_tier
-			"extra_00005A": 53, // 90
-			"extra_000065": 545, // 101
+			"farming_on_plant_in_patch": 53, // 90
+			"farming_givexp": 545, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 50, // 771 chisel:pickaxe_mining_level_req
@@ -187822,8 +187822,8 @@
 		},
 		"extra": {
 			"levelrequire": 56, // 23 chisel:item_tier
-			"extra_00005A": 68, // 90
-			"extra_000065": 690, // 101
+			"farming_on_plant_in_patch": 68, // 90
+			"farming_givexp": 690, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 56, // 771 chisel:pickaxe_mining_level_req
@@ -187884,8 +187884,8 @@
 		},
 		"extra": {
 			"levelrequire": 62, // 23 chisel:item_tier
-			"extra_00005A": 75, // 90
-			"extra_000065": 875, // 101
+			"farming_on_plant_in_patch": 75, // 90
+			"farming_givexp": 875, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 62, // 771 chisel:pickaxe_mining_level_req
@@ -187947,8 +187947,8 @@
 		},
 		"extra": {
 			"levelrequire": 67, // 23 chisel:item_tier
-			"extra_00005A": 82, // 90
-			"extra_000065": 1065, // 101
+			"farming_on_plant_in_patch": 82, // 90
+			"farming_givexp": 1065, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 67, // 771 chisel:pickaxe_mining_level_req
@@ -188010,8 +188010,8 @@
 		},
 		"extra": {
 			"levelrequire": 73, // 23 chisel:item_tier
-			"extra_00005A": 89, // 90
-			"extra_000065": 1345, // 101
+			"farming_on_plant_in_patch": 89, // 90
+			"farming_givexp": 1345, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 73, // 771 chisel:pickaxe_mining_level_req
@@ -188072,8 +188072,8 @@
 		},
 		"extra": {
 			"levelrequire": 79, // 23 chisel:item_tier
-			"extra_00005A": 96, // 90
-			"extra_000065": 1705, // 101
+			"farming_on_plant_in_patch": 96, // 90
+			"farming_givexp": 1705, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 79, // 771 chisel:pickaxe_mining_level_req
@@ -188134,8 +188134,8 @@
 		},
 		"extra": {
 			"levelrequire": 85, // 23 chisel:item_tier
-			"extra_00005A": 103, // 90
-			"extra_000065": 1995, // 101
+			"farming_on_plant_in_patch": 103, // 90
+			"farming_givexp": 1995, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 85, // 771 chisel:pickaxe_mining_level_req
@@ -188193,8 +188193,8 @@
 		"category": 139,
 		"extra": {
 			"levelrequire": 3, // 23 chisel:item_tier
-			"extra_00005A": 49, // 90
-			"extra_000065": 85, // 101
+			"farming_on_plant_in_patch": 49, // 90
+			"farming_givexp": 85, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 3, // 771 chisel:pickaxe_mining_level_req
@@ -188253,8 +188253,8 @@
 		"category": 139,
 		"extra": {
 			"levelrequire": 13, // 23 chisel:item_tier
-			"extra_00005A": 56, // 90
-			"extra_000065": 130, // 101
+			"farming_on_plant_in_patch": 56, // 90
+			"farming_givexp": 130, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 13, // 771 chisel:pickaxe_mining_level_req
@@ -188315,8 +188315,8 @@
 		},
 		"extra": {
 			"levelrequire": 4, // 23 chisel:item_tier
-			"extra_00005A": 4, // 90
-			"extra_000065": 90, // 101
+			"farming_on_plant_in_patch": 4, // 90
+			"farming_givexp": 90, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 4, // 771 chisel:pickaxe_mining_level_req
@@ -188378,8 +188378,8 @@
 		},
 		"extra": {
 			"levelrequire": 8, // 23 chisel:item_tier
-			"extra_00005A": 11, // 90
-			"extra_000065": 105, // 101
+			"farming_on_plant_in_patch": 11, // 90
+			"farming_givexp": 105, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 8, // 771 chisel:pickaxe_mining_level_req
@@ -188441,8 +188441,8 @@
 		},
 		"extra": {
 			"levelrequire": 16, // 23 chisel:item_tier
-			"extra_00005A": 19, // 90
-			"extra_000065": 145, // 101
+			"farming_on_plant_in_patch": 19, // 90
+			"farming_givexp": 145, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 16, // 771 chisel:pickaxe_mining_level_req
@@ -188504,8 +188504,8 @@
 		},
 		"extra": {
 			"levelrequire": 21, // 23 chisel:item_tier
-			"extra_00005A": 28, // 90
-			"extra_000065": 175, // 101
+			"farming_on_plant_in_patch": 28, // 90
+			"farming_givexp": 175, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 21, // 771 chisel:pickaxe_mining_level_req
@@ -188566,8 +188566,8 @@
 		},
 		"extra": {
 			"levelrequire": 28, // 23 chisel:item_tier
-			"extra_00005A": 38, // 90
-			"extra_000065": 230, // 101
+			"farming_on_plant_in_patch": 38, // 90
+			"farming_givexp": 230, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 28, // 771 chisel:pickaxe_mining_level_req
@@ -188982,8 +188982,8 @@
 		"category": 140,
 		"extra": {
 			"levelrequire": 1, // 23 chisel:item_tier
-			"extra_00005A": 6, // 90
-			"extra_000065": 80, // 101
+			"farming_on_plant_in_patch": 6, // 90
+			"farming_givexp": 80, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 1, // 771 chisel:pickaxe_mining_level_req
@@ -189041,8 +189041,8 @@
 		"category": 140,
 		"extra": {
 			"levelrequire": 5, // 23 chisel:item_tier
-			"extra_00005A": 13, // 90
-			"extra_000065": 95, // 101
+			"farming_on_plant_in_patch": 13, // 90
+			"farming_givexp": 95, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 5, // 771 chisel:pickaxe_mining_level_req
@@ -189101,8 +189101,8 @@
 		"category": 140,
 		"extra": {
 			"levelrequire": 20, // 23 chisel:item_tier
-			"extra_00005A": 34, // 90
-			"extra_000065": 170, // 101
+			"farming_on_plant_in_patch": 34, // 90
+			"farming_givexp": 170, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 20, // 771 chisel:pickaxe_mining_level_req
@@ -189162,8 +189162,8 @@
 		"category": 140,
 		"extra": {
 			"levelrequire": 47, // 23 chisel:item_tier
-			"extra_00005A": 52, // 90
-			"extra_000065": 485, // 101
+			"farming_on_plant_in_patch": 52, // 90
+			"farming_givexp": 485, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 47, // 771 chisel:pickaxe_mining_level_req
@@ -189221,8 +189221,8 @@
 		"category": 140,
 		"extra": {
 			"levelrequire": 12, // 23 chisel:item_tier
-			"extra_00005A": 27, // 90
-			"extra_000065": 125, // 101
+			"farming_on_plant_in_patch": 27, // 90
+			"farming_givexp": 125, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 12, // 771 chisel:pickaxe_mining_level_req
@@ -189284,8 +189284,8 @@
 		},
 		"extra": {
 			"levelrequire": 31, // 23 chisel:item_tier
-			"extra_00005A": 43, // 90
-			"extra_000065": 260, // 101
+			"farming_on_plant_in_patch": 43, // 90
+			"farming_givexp": 260, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 31, // 771 chisel:pickaxe_mining_level_req
@@ -189344,8 +189344,8 @@
 		"category": 140,
 		"extra": {
 			"levelrequire": 7, // 23 chisel:item_tier
-			"extra_00005A": 20, // 90
-			"extra_000065": 100, // 101
+			"farming_on_plant_in_patch": 20, // 90
+			"farming_givexp": 100, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 7, // 771 chisel:pickaxe_mining_level_req
@@ -190832,8 +190832,8 @@
 		"category": 141,
 		"extra": {
 			"levelrequire": 15, // 23 chisel:item_tier
-			"extra_00005A": 8, // 90
-			"extra_000065": 140, // 101
+			"farming_on_plant_in_patch": 8, // 90
+			"farming_givexp": 140, // 101
 			"assist_exception": 1, // 317
 			"lore_trade_to_bob": 1, // 2240 chisel:can_store_in_bob
 			"seed_to_return": 5312 // 4222 chisel:seedling_seed
@@ -190873,8 +190873,8 @@
 		"category": 141,
 		"extra": {
 			"levelrequire": 30, // 23 chisel:item_tier
-			"extra_00005A": 15, // 90
-			"extra_000065": 250, // 101
+			"farming_on_plant_in_patch": 15, // 90
+			"farming_givexp": 250, // 101
 			"assist_exception": 1, // 317
 			"lore_trade_to_bob": 1, // 2240 chisel:can_store_in_bob
 			"seed_to_return": 5313 // 4222 chisel:seedling_seed
@@ -190914,8 +190914,8 @@
 		"category": 141,
 		"extra": {
 			"levelrequire": 45, // 23 chisel:item_tier
-			"extra_00005A": 24, // 90
-			"extra_000065": 450, // 101
+			"farming_on_plant_in_patch": 24, // 90
+			"farming_givexp": 450, // 101
 			"assist_exception": 1, // 317
 			"lore_trade_to_bob": 1, // 2240 chisel:can_store_in_bob
 			"seed_to_return": 5314 // 4222 chisel:seedling_seed
@@ -190955,8 +190955,8 @@
 		"category": 141,
 		"extra": {
 			"levelrequire": 60, // 23 chisel:item_tier
-			"extra_00005A": 35, // 90
-			"extra_000065": 810, // 101
+			"farming_on_plant_in_patch": 35, // 90
+			"farming_givexp": 810, // 101
 			"assist_exception": 1, // 317
 			"lore_trade_to_bob": 1, // 2240 chisel:can_store_in_bob
 			"seed_to_return": 5315 // 4222 chisel:seedling_seed
@@ -190996,8 +190996,8 @@
 		"category": 141,
 		"extra": {
 			"levelrequire": 75, // 23 chisel:item_tier
-			"extra_00005A": 48, // 90
-			"extra_000065": 1455, // 101
+			"farming_on_plant_in_patch": 48, // 90
+			"farming_givexp": 1455, // 101
 			"assist_exception": 1, // 317
 			"lore_trade_to_bob": 1, // 2240 chisel:can_store_in_bob
 			"seed_to_return": 5316 // 4222 chisel:seedling_seed
@@ -191037,8 +191037,8 @@
 		"category": 5269,
 		"extra": {
 			"levelrequire": 83, // 23 chisel:item_tier
-			"extra_00005A": 8, // 90
-			"extra_000065": 1995, // 101
+			"farming_on_plant_in_patch": 8, // 90
+			"farming_givexp": 1995, // 101
 			"assist_exception": 1, // 317
 			"lore_trade_to_bob": 1, // 2240 chisel:can_store_in_bob
 			"seed_to_return": 5317 // 4222 chisel:seedling_seed
@@ -194084,8 +194084,8 @@
 		},
 		"extra": {
 			"levelrequire": 27, // 23 chisel:item_tier
-			"extra_00005A": 8, // 90
-			"extra_000065": 220, // 101
+			"farming_on_plant_in_patch": 8, // 90
+			"farming_givexp": 220, // 101
 			"assist_exception": 1, // 317
 			"lore_trade_to_bob": 1, // 2240 chisel:can_store_in_bob
 			"trh_extended_desc": "This sapling is ready to be replanted in a fruit tree patch.", // 4085 chisel:th_text
@@ -194129,8 +194129,8 @@
 		},
 		"extra": {
 			"levelrequire": 33, // 23 chisel:item_tier
-			"extra_00005A": 35, // 90
-			"extra_000065": 280, // 101
+			"farming_on_plant_in_patch": 35, // 90
+			"farming_givexp": 280, // 101
 			"assist_exception": 1, // 317
 			"lore_trade_to_bob": 1, // 2240 chisel:can_store_in_bob
 			"trh_extended_desc": "This sapling is ready to be replanted in a fruit tree patch.", // 4085 chisel:th_text
@@ -194174,8 +194174,8 @@
 		},
 		"extra": {
 			"levelrequire": 39, // 23 chisel:item_tier
-			"extra_00005A": 72, // 90
-			"extra_000065": 355, // 101
+			"farming_on_plant_in_patch": 72, // 90
+			"farming_givexp": 355, // 101
 			"assist_exception": 1, // 317
 			"lore_trade_to_bob": 1, // 2240 chisel:can_store_in_bob
 			"trh_extended_desc": "This sapling is ready to be replanted in a fruit tree patch.", // 4085 chisel:th_text
@@ -194219,8 +194219,8 @@
 		},
 		"extra": {
 			"levelrequire": 42, // 23 chisel:item_tier
-			"extra_00005A": 99, // 90
-			"extra_000065": 400, // 101
+			"farming_on_plant_in_patch": 99, // 90
+			"farming_givexp": 400, // 101
 			"assist_exception": 1, // 317
 			"lore_trade_to_bob": 1, // 2240 chisel:can_store_in_bob
 			"trh_extended_desc": "This sapling is ready to be replanted in a fruit tree patch.", // 4085 chisel:th_text
@@ -194264,8 +194264,8 @@
 		},
 		"extra": {
 			"levelrequire": 51, // 23 chisel:item_tier
-			"extra_00005A": 136, // 90
-			"extra_000065": 570, // 101
+			"farming_on_plant_in_patch": 136, // 90
+			"farming_givexp": 570, // 101
 			"assist_exception": 1, // 317
 			"lore_trade_to_bob": 1, // 2240 chisel:can_store_in_bob
 			"trh_extended_desc": "This sapling is ready to be replanted in a fruit tree patch.", // 4085 chisel:th_text
@@ -194309,8 +194309,8 @@
 		},
 		"extra": {
 			"levelrequire": 57, // 23 chisel:item_tier
-			"extra_00005A": 163, // 90
-			"extra_000065": 720, // 101
+			"farming_on_plant_in_patch": 163, // 90
+			"farming_givexp": 720, // 101
 			"assist_exception": 1, // 317
 			"lore_trade_to_bob": 1, // 2240 chisel:can_store_in_bob
 			"trh_extended_desc": "This sapling is ready to be replanted in a fruit tree patch.", // 4085 chisel:th_text
@@ -194354,8 +194354,8 @@
 		},
 		"extra": {
 			"levelrequire": 68, // 23 chisel:item_tier
-			"extra_00005A": 200, // 90
-			"extra_000065": 1105, // 101
+			"farming_on_plant_in_patch": 200, // 90
+			"farming_givexp": 1105, // 101
 			"assist_exception": 1, // 317
 			"lore_trade_to_bob": 1, // 2240 chisel:can_store_in_bob
 			"trh_extended_desc": "This sapling is ready to be replanted in a fruit tree patch.", // 4085 chisel:th_text
@@ -194399,8 +194399,8 @@
 		},
 		"extra": {
 			"levelrequire": 72, // 23 chisel:item_tier
-			"extra_00005A": 4, // 90
-			"extra_000065": 1295, // 101
+			"farming_on_plant_in_patch": 4, // 90
+			"farming_givexp": 1295, // 101
 			"assist_exception": 1, // 317
 			"lore_trade_to_bob": 1, // 2240 chisel:can_store_in_bob
 			"trh_extended_desc": "This sapling is ready to be replanted in a calquat tree patch.", // 4085 chisel:th_text
@@ -194442,7 +194442,7 @@
 		"category": 86,
 		"extra": {
 			"levelrequire": 31, // 23 chisel:item_tier
-			"extra_000065": 290, // 101
+			"farming_givexp": 290, // 101
 			"foodhealpercent": 6, // 642 chisel:heal_amount_percentage
 			"food_heal": 200, // 963 chisel:heal_amount_static
 			"ge_category": 12 // 2195
@@ -210885,7 +210885,7 @@
 		"baseModel": 7220,
 		"extra": {
 			"levelrequire": 13, // 23 chisel:item_tier
-			"extra_000065": 145, // 101
+			"farming_givexp": 145, // 101
 			"ge_category": 10 // 2195
 		},
 		"ground_actions_cursor": [
@@ -211983,7 +211983,7 @@
 		"baseModel": 7198,
 		"extra": {
 			"levelrequire": 42, // 23 chisel:item_tier
-			"extra_000065": 150, // 101
+			"farming_givexp": 150, // 101
 			"ge_category": 6 // 2195
 		},
 		"ground_actions_cursor": [
@@ -212022,7 +212022,7 @@
 		"category": 86,
 		"extra": {
 			"levelrequire": 57, // 23 chisel:item_tier
-			"extra_000065": 270, // 101
+			"farming_givexp": 270, // 101
 			"food_heal": 500, // 963 chisel:heal_amount_static
 			"ge_category": 12 // 2195
 		},
@@ -212076,7 +212076,7 @@
 		"category": 86,
 		"extra": {
 			"levelrequire": 68, // 23 chisel:item_tier
-			"extra_000065": 415, // 101
+			"farming_givexp": 415, // 101
 			"ge_category": 10 // 2195
 		},
 		"ground_actions_cursor": [
@@ -212200,7 +212200,7 @@
 		"category": 86,
 		"extra": {
 			"levelrequire": 72, // 23 chisel:item_tier
-			"extra_000065": 485, // 101
+			"farming_givexp": 485, // 101
 			"ge_category": 35 // 2195
 		},
 		"ground_actions_cursor": [
@@ -212246,7 +212246,7 @@
 		"category": 86,
 		"extra": {
 			"levelrequire": 47, // 23 chisel:item_tier
-			"extra_000065": 545, // 101
+			"farming_givexp": 545, // 101
 			"ge_category": 12 // 2195
 		},
 		"femaleModels": [
@@ -212360,7 +212360,7 @@
 		"baseModel": 7309,
 		"extra": {
 			"levelrequire": 20, // 23 chisel:item_tier
-			"extra_000065": 190, // 101
+			"farming_givexp": 190, // 101
 			"cook_require": 28, // 319
 			"ge_category": 6 // 2195
 		},
@@ -212579,7 +212579,7 @@
 		},
 		"extra": {
 			"levelrequire": 4, // 23 chisel:item_tier
-			"extra_000065": 100, // 101
+			"farming_givexp": 100, // 101
 			"ge_category": 6 // 2195
 		},
 		"ground_actions_cursor": [
@@ -212617,7 +212617,7 @@
 		"baseModel": 7208,
 		"extra": {
 			"levelrequire": 8, // 23 chisel:item_tier
-			"extra_000065": 120, // 101
+			"farming_givexp": 120, // 101
 			"ge_category": 6 // 2195
 		},
 		"ground_actions_cursor": [
@@ -212660,7 +212660,7 @@
 		},
 		"extra": {
 			"levelrequire": 16, // 23 chisel:item_tier
-			"extra_000065": 160, // 101
+			"farming_givexp": 160, // 101
 			"ge_category": 6 // 2195
 		},
 		"ground_actions_cursor": [
@@ -212703,7 +212703,7 @@
 		},
 		"extra": {
 			"levelrequire": 21, // 23 chisel:item_tier
-			"extra_000065": 175, // 101
+			"farming_givexp": 175, // 101
 			"ge_category": 6 // 2195
 		},
 		"ground_actions_cursor": [
@@ -212746,7 +212746,7 @@
 		},
 		"extra": {
 			"levelrequire": 28, // 23 chisel:item_tier
-			"extra_000065": 260, // 101
+			"farming_givexp": 260, // 101
 			"ge_category": 6 // 2195
 		},
 		"ground_actions_cursor": [
@@ -212784,7 +212784,7 @@
 		"baseModel": 7176,
 		"extra": {
 			"levelrequire": 53, // 23 chisel:item_tier
-			"extra_000065": 577, // 101
+			"farming_givexp": 577, // 101
 			"ge_category": 6 // 2195
 		},
 		"ground_actions_cursor": [
@@ -212821,7 +212821,7 @@
 		"baseModel": 7153,
 		"extra": {
 			"levelrequire": 3, // 23 chisel:item_tier
-			"extra_000065": 95, // 101
+			"farming_givexp": 95, // 101
 			"cook_require": 1, // 319
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
 			"ge_category": 6 // 2195
@@ -212908,7 +212908,7 @@
 		"category": 4426,
 		"extra": {
 			"levelrequire": 2, // 23 chisel:item_tier
-			"extra_000065": 470, // 101
+			"farming_givexp": 470, // 101
 			"ge_category": 10 // 2195
 		},
 		"ground_actions_cursor": [
@@ -212947,7 +212947,7 @@
 		"category": 4426,
 		"extra": {
 			"levelrequire": 24, // 23 chisel:item_tier
-			"extra_000065": 1110, // 101
+			"farming_givexp": 1110, // 101
 			"ge_category": 10 // 2195
 		},
 		"ground_actions_cursor": [
@@ -212986,7 +212986,7 @@
 		"category": 4426,
 		"extra": {
 			"levelrequire": 11, // 23 chisel:item_tier
-			"extra_000065": 665, // 101
+			"farming_givexp": 665, // 101
 			"ge_category": 10 // 2195
 		},
 		"ground_actions_cursor": [
@@ -213023,7 +213023,7 @@
 		"ambiance": 15,
 		"baseModel": 7188,
 		"extra": {
-			"extra_000065": 250, // 101
+			"farming_givexp": 250, // 101
 			"ge_category": 13 // 2195
 		},
 		"ground_actions_cursor": [
@@ -213065,7 +213065,7 @@
 		},
 		"extra": {
 			"levelrequire": 70, // 23 chisel:item_tier
-			"extra_000065": 450, // 101
+			"farming_givexp": 450, // 101
 			"ge_category": 13 // 2195
 		},
 		"ground_actions_cursor": [
@@ -216150,8 +216150,8 @@
 		},
 		"extra": {
 			"levelrequire": 17, // 23 chisel:item_tier
-			"extra_00005A": 4, // 90
-			"extra_000065": 90 // 101
+			"farming_on_plant_in_patch": 4, // 90
+			"farming_givexp": 90 // 101
 		},
 		"ground_actions_cursor": [
 			null,
@@ -216220,7 +216220,7 @@
 		},
 		"extra": {
 			"levelrequire": 17, // 23 chisel:item_tier
-			"extra_000065": 100 // 101
+			"farming_givexp": 100 // 101
 		},
 		"ground_actions_cursor": [
 			null,
@@ -222625,7 +222625,7 @@
 			"recipe_ingredient_number_1": 1, // 2665 chisel:is_burial_item
 			"recipe_ingredient_number_2": 15, // 2666 chisel:craft_quantity_2
 			"object_type": 1, // 5499
-			"extra_002554": "Can be used to make snakeskin armour with 30 Crafting." // 9556
+			"recipe_custom_information": "Can be used to make snakeskin armour with 30 Crafting." // 9556
 		},
 		"ground_actions_cursor": [
 			null,
@@ -223214,8 +223214,8 @@
 		"category": 20,
 		"extra": {
 			"levelrequire": 29, // 23 chisel:item_tier
-			"extra_00005A": 192, // 90
-			"extra_000065": 1050, // 101
+			"farming_on_plant_in_patch": 192, // 90
+			"farming_givexp": 1050, // 101
 			"food_heal": 400, // 963 chisel:heal_amount_static
 			"ge_category": 33 // 2195
 		},
@@ -227938,7 +227938,7 @@
 		},
 		"extra": {
 			"levelrequire": 10, // 23 chisel:item_tier
-			"extra_00005A": 4, // 90
+			"farming_on_plant_in_patch": 4, // 90
 			"protect_on_death": 1 // 1397 chisel:unknown_clue_scroll_boolean
 		},
 		"ground_actions_cursor": [
@@ -228004,7 +228004,7 @@
 		},
 		"extra": {
 			"levelrequire": 10, // 23 chisel:item_tier
-			"extra_00005A": 4, // 90
+			"farming_on_plant_in_patch": 4, // 90
 			"protect_on_death": 1 // 1397 chisel:unknown_clue_scroll_boolean
 		},
 		"ground_actions_cursor": [
@@ -228066,7 +228066,7 @@
 		"category": 78,
 		"extra": {
 			"levelrequire": 10, // 23 chisel:item_tier
-			"extra_00005A": 4, // 90
+			"farming_on_plant_in_patch": 4, // 90
 			"protect_on_death": 1 // 1397 chisel:unknown_clue_scroll_boolean
 		},
 		"ground_actions_cursor": [
@@ -228132,7 +228132,7 @@
 		},
 		"extra": {
 			"levelrequire": 10, // 23 chisel:item_tier
-			"extra_00005A": 4 // 90
+			"farming_on_plant_in_patch": 4 // 90
 		},
 		"ground_actions_cursor": [
 			null,
@@ -228197,7 +228197,7 @@
 		},
 		"extra": {
 			"levelrequire": 10, // 23 chisel:item_tier
-			"extra_00005A": 4, // 90
+			"farming_on_plant_in_patch": 4, // 90
 			"protect_on_death": 1 // 1397 chisel:unknown_clue_scroll_boolean
 		},
 		"ground_actions_cursor": [
@@ -228264,7 +228264,7 @@
 		},
 		"extra": {
 			"levelrequire": 10, // 23 chisel:item_tier
-			"extra_00005A": 4 // 90
+			"farming_on_plant_in_patch": 4 // 90
 		},
 		"ground_actions_cursor": [
 			null,
@@ -228330,7 +228330,7 @@
 		},
 		"extra": {
 			"levelrequire": 10, // 23 chisel:item_tier
-			"extra_00005A": 4, // 90
+			"farming_on_plant_in_patch": 4, // 90
 			"protect_on_death": 1 // 1397 chisel:unknown_clue_scroll_boolean
 		},
 		"ground_actions_cursor": [
@@ -228392,7 +228392,7 @@
 		"category": 78,
 		"extra": {
 			"levelrequire": 10, // 23 chisel:item_tier
-			"extra_00005A": 4 // 90
+			"farming_on_plant_in_patch": 4 // 90
 		},
 		"ground_actions_cursor": [
 			null,
@@ -228576,7 +228576,7 @@
 		},
 		"extra": {
 			"levelrequire": 10, // 23 chisel:item_tier
-			"extra_00005A": 4, // 90
+			"farming_on_plant_in_patch": 4, // 90
 			"protect_on_death": 1 // 1397 chisel:unknown_clue_scroll_boolean
 		},
 		"ground_actions_cursor": [
@@ -228772,7 +228772,7 @@
 		},
 		"extra": {
 			"levelrequire": 10, // 23 chisel:item_tier
-			"extra_000065": 120, // 101
+			"farming_givexp": 120, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"food_heal": 200 // 963 chisel:heal_amount_static
 		},
@@ -237231,8 +237231,8 @@
 		},
 		"extra": {
 			"levelrequire": 40, // 23 chisel:item_tier
-			"extra_00005A": 4, // 90
-			"extra_000065": 200, // 101
+			"farming_on_plant_in_patch": 4, // 90
+			"farming_givexp": 200, // 101
 			"protect_on_death": 1 // 1397 chisel:unknown_clue_scroll_boolean
 		},
 		"ground_actions_cursor": [
@@ -237287,7 +237287,7 @@
 		"baseModel": 9858,
 		"extra": {
 			"levelrequire": 40, // 23 chisel:item_tier
-			"extra_000065": 450, // 101
+			"farming_givexp": 450, // 101
 			"protect_on_death": 1 // 1397 chisel:unknown_clue_scroll_boolean
 		},
 		"ground_actions_cursor": [
@@ -355174,8 +355174,8 @@
 		"extra": {
 			"levelrequire": 30, // 23 chisel:item_tier
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_00005A": 15, // 90
-			"extra_000065": 250, // 101
+			"farming_on_plant_in_patch": 15, // 90
+			"farming_givexp": 250, // 101
 			"protect_on_death": 1 // 1397 chisel:unknown_clue_scroll_boolean
 		},
 		"ground_actions_cursor": [
@@ -356711,7 +356711,7 @@
 		"dummyItem": 1,
 		"extra": {
 			"levelrequire": 88, // 23 chisel:item_tier
-			"extra_000065": 2800 // 101
+			"farming_givexp": 2800 // 101
 		},
 		"ground_actions_cursor": [
 			null,
@@ -358112,7 +358112,7 @@
 		},
 		"extra": {
 			"levelrequire": 88, // 23 chisel:item_tier
-			"extra_000065": 2800, // 101
+			"farming_givexp": 2800, // 101
 			"ge_category": 15 // 2195
 		},
 		"ground_actions_cursor": [
@@ -426455,8 +426455,8 @@
 		"extra": {
 			"levelrequire": 53, // 23 chisel:item_tier
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_00005A": 4, // 90
-			"extra_000065": 2500, // 101
+			"farming_on_plant_in_patch": 4, // 90
+			"farming_givexp": 2500, // 101
 			"protect_on_death": 1 // 1397 chisel:unknown_clue_scroll_boolean
 		},
 		"ground_actions_cursor": [
@@ -436813,7 +436813,7 @@
 		"baseModel": 31528,
 		"category": 59,
 		"extra": {
-			"extra_000065": 460, // 101
+			"farming_givexp": 460, // 101
 			"food_heal": 1925, // 963 chisel:heal_amount_static
 			"ge_category": 10, // 2195
 			"food_portions": 3 // 2970 chisel:number_of_bites
@@ -437211,8 +437211,8 @@
 		},
 		"extra": {
 			"levelrequire": 42, // 23 chisel:item_tier
-			"extra_00005A": 4, // 90
-			"extra_000065": 410, // 101
+			"farming_on_plant_in_patch": 4, // 90
+			"farming_givexp": 410, // 101
 			"ge_category": 33 // 2195
 		},
 		"ground_actions_cursor": [
@@ -438085,7 +438085,7 @@
 		},
 		"extra": {
 			"levelrequire": 36, // 23 chisel:item_tier
-			"extra_000065": 360, // 101
+			"farming_givexp": 360, // 101
 			"use_requires_stat1": 15, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 35, // 771 chisel:pickaxe_mining_level_req
 			"ge_category": 13 // 2195
@@ -438135,8 +438135,8 @@
 		},
 		"extra": {
 			"levelrequire": 36, // 23 chisel:item_tier
-			"extra_00005A": 204, // 90
-			"extra_000065": 320, // 101
+			"farming_on_plant_in_patch": 204, // 90
+			"farming_givexp": 320, // 101
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 36, // 771 chisel:pickaxe_mining_level_req
 			"ge_category": 33 // 2195
@@ -531870,8 +531870,8 @@
 		"category": 137,
 		"extra": {
 			"levelrequire": 52, // 23 chisel:item_tier
-			"extra_00005A": 37, // 90
-			"extra_000065": 500, // 101
+			"farming_on_plant_in_patch": 37, // 90
+			"farming_givexp": 500, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 52 // 771 chisel:pickaxe_mining_level_req
@@ -541923,7 +541923,7 @@
 		},
 		"extra": {
 			"levelrequire": 46, // 23 chisel:item_tier
-			"extra_000065": 515, // 101
+			"farming_givexp": 515, // 101
 			"drop_sound": 4170, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 15, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 41, // 771 chisel:pickaxe_mining_level_req
@@ -542990,8 +542990,8 @@
 		},
 		"extra": {
 			"levelrequire": 46, // 23 chisel:item_tier
-			"extra_00005A": 60, // 90
-			"extra_000065": 528, // 101
+			"farming_on_plant_in_patch": 60, // 90
+			"farming_givexp": 528, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 46, // 771 chisel:pickaxe_mining_level_req
@@ -749292,8 +749292,8 @@
 		},
 		"extra": {
 			"levelrequire": 58, // 23 chisel:item_tier
-			"extra_00005A": 4, // 90
-			"extra_000065": 870, // 101
+			"farming_on_plant_in_patch": 4, // 90
+			"farming_givexp": 870, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
@@ -749471,8 +749471,8 @@
 		},
 		"extra": {
 			"levelrequire": 70, // 23 chisel:item_tier
-			"extra_00005A": 11, // 90
-			"extra_000065": 1350, // 101
+			"farming_on_plant_in_patch": 11, // 90
+			"farming_givexp": 1350, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
@@ -749650,8 +749650,8 @@
 		},
 		"extra": {
 			"levelrequire": 65, // 23 chisel:item_tier
-			"extra_00005A": 18, // 90
-			"extra_000065": 1100, // 101
+			"farming_on_plant_in_patch": 18, // 90
+			"farming_givexp": 1100, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
@@ -749829,8 +749829,8 @@
 		},
 		"extra": {
 			"levelrequire": 76, // 23 chisel:item_tier
-			"extra_00005A": 25, // 90
-			"extra_000065": 1405, // 101
+			"farming_on_plant_in_patch": 25, // 90
+			"farming_givexp": 1405, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
@@ -750008,8 +750008,8 @@
 		},
 		"extra": {
 			"levelrequire": 80, // 23 chisel:item_tier
-			"extra_00005A": 47, // 90
-			"extra_000065": 1700, // 101
+			"farming_on_plant_in_patch": 47, // 90
+			"farming_givexp": 1700, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
@@ -750187,8 +750187,8 @@
 		},
 		"extra": {
 			"levelrequire": 54, // 23 chisel:item_tier
-			"extra_00005A": 4, // 90
-			"extra_000065": 520, // 101
+			"farming_on_plant_in_patch": 4, // 90
+			"farming_givexp": 520, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
@@ -750366,8 +750366,8 @@
 		},
 		"extra": {
 			"levelrequire": 54, // 23 chisel:item_tier
-			"extra_00005A": 9, // 90
-			"extra_000065": 520, // 101
+			"farming_on_plant_in_patch": 9, // 90
+			"farming_givexp": 520, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
@@ -750545,8 +750545,8 @@
 		},
 		"extra": {
 			"levelrequire": 54, // 23 chisel:item_tier
-			"extra_00005A": 14, // 90
-			"extra_000065": 520, // 101
+			"farming_on_plant_in_patch": 14, // 90
+			"farming_givexp": 520, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
@@ -750724,8 +750724,8 @@
 		},
 		"extra": {
 			"levelrequire": 61, // 23 chisel:item_tier
-			"extra_00005A": 4, // 90
-			"extra_000065": 120, // 101
+			"farming_on_plant_in_patch": 4, // 90
+			"farming_givexp": 120, // 101
 			"assist_exception": 1, // 317
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
@@ -750904,8 +750904,8 @@
 		},
 		"extra": {
 			"levelrequire": 77, // 23 chisel:item_tier
-			"extra_00005A": 15, // 90
-			"extra_000065": 300, // 101
+			"farming_on_plant_in_patch": 15, // 90
+			"farming_givexp": 300, // 101
 			"assist_exception": 1, // 317
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
@@ -751543,7 +751543,7 @@
 		"category": 2068,
 		"extra": {
 			"levelrequire": 54, // 23 chisel:item_tier
-			"extra_000065": 2550, // 101
+			"farming_givexp": 2550, // 101
 			"no_alchemy": 1 // 689 chisel:is_crystal_mattock
 		},
 		"ground_actions_cursor": [
@@ -751582,7 +751582,7 @@
 		},
 		"extra": {
 			"levelrequire": 54, // 23 chisel:item_tier
-			"extra_000065": 2550, // 101
+			"farming_givexp": 2550, // 101
 			"no_alchemy": 1 // 689 chisel:is_crystal_mattock
 		},
 		"ground_actions_cursor": [
@@ -751622,7 +751622,7 @@
 		"category": 2068,
 		"extra": {
 			"levelrequire": 54, // 23 chisel:item_tier
-			"extra_000065": 2550, // 101
+			"farming_givexp": 2550, // 101
 			"no_alchemy": 1 // 689 chisel:is_crystal_mattock
 		},
 		"ground_actions_cursor": [
@@ -751755,7 +751755,7 @@
 		},
 		"extra": {
 			"levelrequire": 61, // 23 chisel:item_tier
-			"extra_000065": 315, // 101
+			"farming_givexp": 315, // 101
 			"drop_sound": 4183, // 537 chisel:drop_sound_id
 			"no_alchemy": 1 // 689 chisel:is_crystal_mattock
 		},
@@ -751797,7 +751797,7 @@
 		},
 		"extra": {
 			"levelrequire": 77, // 23 chisel:item_tier
-			"extra_000065": 525, // 101
+			"farming_givexp": 525, // 101
 			"drop_sound": 4183, // 537 chisel:drop_sound_id
 			"no_alchemy": 1 // 689 chisel:is_crystal_mattock
 		},
@@ -752312,7 +752312,7 @@
 		},
 		"extra": {
 			"levelrequire": 58, // 23 chisel:item_tier
-			"extra_000065": 870, // 101
+			"farming_givexp": 870, // 101
 			"drop_sound": 4170, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"use_requires_stat1": 15, // 770 chisel:skill_id_reference_2fd
@@ -752357,7 +752357,7 @@
 		},
 		"extra": {
 			"levelrequire": 65, // 23 chisel:item_tier
-			"extra_000065": 1250, // 101
+			"farming_givexp": 1250, // 101
 			"drop_sound": 4170, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"use_requires_stat1": 15, // 770 chisel:skill_id_reference_2fd
@@ -752402,7 +752402,7 @@
 		},
 		"extra": {
 			"levelrequire": 70, // 23 chisel:item_tier
-			"extra_000065": 1520, // 101
+			"farming_givexp": 1520, // 101
 			"drop_sound": 4170, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"use_requires_stat1": 15, // 770 chisel:skill_id_reference_2fd
@@ -752447,7 +752447,7 @@
 		},
 		"extra": {
 			"levelrequire": 76, // 23 chisel:item_tier
-			"extra_000065": 1600, // 101
+			"farming_givexp": 1600, // 101
 			"drop_sound": 4170, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"use_requires_stat1": 15, // 770 chisel:skill_id_reference_2fd
@@ -752492,7 +752492,7 @@
 		},
 		"extra": {
 			"levelrequire": 80, // 23 chisel:item_tier
-			"extra_000065": 1900, // 101
+			"farming_givexp": 1900, // 101
 			"drop_sound": 4170, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"use_requires_stat1": 15, // 770 chisel:skill_id_reference_2fd
@@ -821986,8 +821986,8 @@
 		},
 		"extra": {
 			"levelrequire": 74, // 23 chisel:item_tier
-			"extra_00005A": 26, // 90
-			"extra_000065": 1600, // 101
+			"farming_on_plant_in_patch": 26, // 90
+			"farming_givexp": 1600, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 74, // 771 chisel:pickaxe_mining_level_req
@@ -822048,8 +822048,8 @@
 		},
 		"extra": {
 			"levelrequire": 91, // 23 chisel:item_tier
-			"extra_00005A": 67, // 90
-			"extra_000065": 2250, // 101
+			"farming_on_plant_in_patch": 67, // 90
+			"farming_givexp": 2250, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 91, // 771 chisel:pickaxe_mining_level_req
@@ -822107,7 +822107,7 @@
 		"baseModel": 7322,
 		"extra": {
 			"levelrequire": 74, // 23 chisel:item_tier
-			"extra_000065": 777, // 101
+			"farming_givexp": 777, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"ge_category": 13 // 2195
 		},
@@ -822192,7 +822192,7 @@
 		},
 		"extra": {
 			"levelrequire": 91, // 23 chisel:item_tier
-			"extra_000065": 3156, // 101
+			"farming_givexp": 3156, // 101
 			"drop_sound": 4170, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 15, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 91, // 771 chisel:pickaxe_mining_level_req
@@ -926166,7 +926166,7 @@
 			"recipe_ingredient_number_1": 1, // 2665 chisel:is_burial_item
 			"recipe_ingredient_number_2": 20, // 2666 chisel:craft_quantity_2
 			"object_type": 1, // 5499
-			"extra_002554": "Can be used to make royal dragonhide armour with 65 Crafting." // 9556
+			"recipe_custom_information": "Can be used to make royal dragonhide armour with 65 Crafting." // 9556
 		},
 		"ground_actions_cursor": [
 			null,
@@ -1063181,8 +1063181,8 @@
 		"category": 2932,
 		"extra": {
 			"levelrequire": 86, // 23 chisel:item_tier
-			"extra_00005A": 54, // 90
-			"extra_000065": 2050, // 101
+			"farming_on_plant_in_patch": 54, // 90
+			"farming_givexp": 2050, // 101
 			"assist_exception": 1, // 317
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
@@ -1063241,8 +1063241,8 @@
 		"category": 2932,
 		"extra": {
 			"levelrequire": 76, // 23 chisel:item_tier
-			"extra_00005A": 32, // 90
-			"extra_000065": 1700, // 101
+			"farming_on_plant_in_patch": 32, // 90
+			"farming_givexp": 1700, // 101
 			"assist_exception": 1, // 317
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
@@ -1063302,8 +1063302,8 @@
 		"category": 140,
 		"extra": {
 			"levelrequire": 93, // 23 chisel:item_tier
-			"extra_00005A": 64, // 90
-			"extra_000065": 2250, // 101
+			"farming_on_plant_in_patch": 64, // 90
+			"farming_givexp": 2250, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 93, // 771 chisel:pickaxe_mining_level_req
@@ -1063362,8 +1063362,8 @@
 		"category": 140,
 		"extra": {
 			"levelrequire": 87, // 23 chisel:item_tier
-			"extra_00005A": 66, // 90
-			"extra_000065": 2080, // 101
+			"farming_on_plant_in_patch": 66, // 90
+			"farming_givexp": 2080, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 87, // 771 chisel:pickaxe_mining_level_req
@@ -1063422,8 +1063422,8 @@
 		"category": 140,
 		"extra": {
 			"levelrequire": 34, // 23 chisel:item_tier
-			"extra_00005A": 65, // 90
-			"extra_000065": 300, // 101
+			"farming_on_plant_in_patch": 65, // 90
+			"farming_givexp": 300, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 34, // 771 chisel:pickaxe_mining_level_req
@@ -1063482,8 +1063482,8 @@
 		"category": 139,
 		"extra": {
 			"levelrequire": 78, // 23 chisel:item_tier
-			"extra_00005A": 66, // 90
-			"extra_000065": 1800, // 101
+			"farming_on_plant_in_patch": 66, // 90
+			"farming_givexp": 1800, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 78, // 771 chisel:pickaxe_mining_level_req
@@ -1063537,8 +1063537,8 @@
 		"category": 139,
 		"extra": {
 			"levelrequire": 95, // 23 chisel:item_tier
-			"extra_00005A": 65, // 90
-			"extra_000065": 2450, // 101
+			"farming_on_plant_in_patch": 65, // 90
+			"farming_givexp": 2450, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 95, // 771 chisel:pickaxe_mining_level_req
@@ -1063596,8 +1063596,8 @@
 		"category": 137,
 		"extra": {
 			"levelrequire": 88, // 23 chisel:item_tier
-			"extra_00005A": 42, // 90
-			"extra_000065": 2100, // 101
+			"farming_on_plant_in_patch": 42, // 90
+			"farming_givexp": 2100, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 88, // 771 chisel:pickaxe_mining_level_req
@@ -1063656,8 +1063656,8 @@
 		"category": 138,
 		"extra": {
 			"levelrequire": 77, // 23 chisel:item_tier
-			"extra_00005A": 128, // 90
-			"extra_000065": 1750, // 101
+			"farming_on_plant_in_patch": 128, // 90
+			"farming_givexp": 1750, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 77, // 771 chisel:pickaxe_mining_level_req
@@ -1064653,7 +1064653,7 @@
 		"category": 2933,
 		"extra": {
 			"levelrequire": 95, // 23 chisel:item_tier
-			"extra_000065": 3300, // 101
+			"farming_givexp": 3300, // 101
 			"drop_sound": 4166 // 537 chisel:drop_sound_id
 		},
 		"ground_actions_cursor": [
@@ -1064685,7 +1064685,7 @@
 		"category": 2933,
 		"extra": {
 			"levelrequire": 95, // 23 chisel:item_tier
-			"extra_000065": 3300, // 101
+			"farming_givexp": 3300, // 101
 			"drop_sound": 4166 // 537 chisel:drop_sound_id
 		},
 		"ground_actions_cursor": [
@@ -1064717,7 +1064717,7 @@
 		"category": 2933,
 		"extra": {
 			"levelrequire": 95, // 23 chisel:item_tier
-			"extra_000065": 3300, // 101
+			"farming_givexp": 3300, // 101
 			"drop_sound": 4166 // 537 chisel:drop_sound_id
 		},
 		"ground_actions_cursor": [
@@ -1064781,7 +1064781,7 @@
 		"extra": {
 			"levelrequire": 78, // 23 chisel:item_tier
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 1900, // 101
+			"farming_givexp": 1900, // 101
 			"no_alchemy": 1 // 689 chisel:is_crystal_mattock
 		},
 		"ground_actions_cursor": [
@@ -1229261,8 +1229261,8 @@
 		"category": 5270,
 		"extra": {
 			"levelrequire": 90, // 23 chisel:item_tier
-			"extra_00005A": 8, // 90
-			"extra_000065": 3114, // 101
+			"farming_on_plant_in_patch": 8, // 90
+			"farming_givexp": 3114, // 101
 			"assist_exception": 1, // 317
 			"lore_trade_to_bob": 1, // 2240 chisel:can_store_in_bob
 			"seed_to_return": 31437 // 4222 chisel:seedling_seed
@@ -1246511,8 +1246511,8 @@
 		"baseModel": 100213,
 		"extra": {
 			"levelrequire": 75, // 23 chisel:item_tier
-			"extra_00005A": 3, // 90
-			"extra_000065": 1650, // 101
+			"farming_on_plant_in_patch": 3, // 90
+			"farming_givexp": 1650, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
@@ -1256194,7 +1256194,7 @@
 		"baseModel": 100245,
 		"extra": {
 			"levelrequire": 75, // 23 chisel:item_tier
-			"extra_000065": 34000, // 101
+			"farming_givexp": 34000, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"ge_category": 13 // 2195
 		},
@@ -1454621,7 +1454621,7 @@
 			"combatv2_ranged_weapon": 1, // 2826 chisel:is_ranged_weapon
 			"combatv2_travel_projanim": 215, // 2940
 			"mtxmgt_allow_keepsake": 1, // 4196 chisel:is_terrasaur_maul
-			"extra_001621": 1 // 5665
+			"combatv2_charged_thrown": 1 // 5665
 		},
 		"femaleModels": [
 			110476,
@@ -1454696,7 +1454696,7 @@
 			"combatv2_sheath_model": 110478, // 2820 chisel:sheathed_weapon_model
 			"combatv2_ranged_weapon": 1, // 2826 chisel:is_ranged_weapon
 			"combatv2_travel_projanim": 215, // 2940
-			"extra_001621": 1 // 5665
+			"combatv2_charged_thrown": 1 // 5665
 		},
 		"femaleModels": [
 			110476,
@@ -1454771,7 +1454771,7 @@
 			"combatv2_ranged_weapon": 1, // 2826 chisel:is_ranged_weapon
 			"combatv2_travel_projanim": 215, // 2940
 			"mtxmgt_allow_keepsake": 1, // 4196 chisel:is_terrasaur_maul
-			"extra_001621": 1 // 5665
+			"combatv2_charged_thrown": 1 // 5665
 		},
 		"femaleModels": [
 			110477,
@@ -1454846,7 +1454846,7 @@
 			"combatv2_sheath_model": 110479, // 2820 chisel:sheathed_weapon_model
 			"combatv2_ranged_weapon": 1, // 2826 chisel:is_ranged_weapon
 			"combatv2_travel_projanim": 215, // 2940
-			"extra_001621": 1 // 5665
+			"combatv2_charged_thrown": 1 // 5665
 		},
 		"femaleModels": [
 			110477,
@@ -1463224,7 +1463224,7 @@
 			"item_degrade_maxdegrade": 60000, // 3385 chisel:degrade_charges
 			"mtxmgt_allow_keepsake": 1, // 4196 chisel:is_terrasaur_maul
 			"invent_augmented_version": 37162, // 5551 chisel:augmented_id
-			"extra_001654": 80 // 5716
+			"combatv2_weapon_level_override": 80 // 5716
 		},
 		"femaleModels": [
 			111175,
@@ -1463310,7 +1463310,7 @@
 			"item_degrade_rechargecost": 3750000, // 3383 chisel:repair_cost
 			"item_degrade_maxdegrade": 60000, // 3385 chisel:degrade_charges
 			"item_degrade_fixedstate": 37070, // 5200 chisel:fully_repaired_item_id
-			"extra_001654": 80, // 5716
+			"combatv2_weapon_level_override": 80, // 5716
 			"item_degrade_used": 1 // 5771
 		},
 		"femaleModels": [
@@ -1463382,7 +1463382,7 @@
 			"item_degrade_nextstate": 37070, // 3382 chisel:degrades_to
 			"item_degrade_rechargecost": 3750000, // 3383 chisel:repair_cost
 			"item_degrade_broken_item": 1, // 3793 chisel:is_broken
-			"extra_001654": 80 // 5716
+			"combatv2_weapon_level_override": 80 // 5716
 		},
 		"femaleModels": [
 			111175,
@@ -1463447,7 +1463447,7 @@
 			"item_degrade_maxdegrade": 60000, // 3385 chisel:degrade_charges
 			"mtxmgt_allow_keepsake": 1, // 4196 chisel:is_terrasaur_maul
 			"invent_augmented_version": 37164, // 5551 chisel:augmented_id
-			"extra_001654": 80, // 5716
+			"combatv2_weapon_level_override": 80, // 5716
 			"combatv2_infinite_ammo": 1 // 5717
 		},
 		"femaleModels": [
@@ -1463536,7 +1463536,7 @@
 			"item_degrade_rechargecost": 2500000, // 3383 chisel:repair_cost
 			"item_degrade_maxdegrade": 60000, // 3385 chisel:degrade_charges
 			"item_degrade_fixedstate": 37075, // 5200 chisel:fully_repaired_item_id
-			"extra_001654": 80, // 5716
+			"combatv2_weapon_level_override": 80, // 5716
 			"combatv2_infinite_ammo": 1, // 5717
 			"item_degrade_used": 1 // 5771
 		},
@@ -1463610,7 +1463610,7 @@
 			"item_degrade_nextstate": 37075, // 3382 chisel:degrades_to
 			"item_degrade_rechargecost": 2500000, // 3383 chisel:repair_cost
 			"item_degrade_broken_item": 1, // 3793 chisel:is_broken
-			"extra_001654": 80, // 5716
+			"combatv2_weapon_level_override": 80, // 5716
 			"combatv2_infinite_ammo": 1 // 5717
 		},
 		"femaleModels": [
@@ -1463676,7 +1463676,7 @@
 			"item_degrade_maxdegrade": 60000, // 3385 chisel:degrade_charges
 			"mtxmgt_allow_keepsake": 1, // 4196 chisel:is_terrasaur_maul
 			"invent_augmented_version": 37166, // 5551 chisel:augmented_id
-			"extra_001654": 80, // 5716
+			"combatv2_weapon_level_override": 80, // 5716
 			"combatv2_infinite_ammo": 1 // 5717
 		},
 		"femaleModels": [
@@ -1463765,7 +1463765,7 @@
 			"item_degrade_rechargecost": 1250000, // 3383 chisel:repair_cost
 			"item_degrade_maxdegrade": 60000, // 3385 chisel:degrade_charges
 			"item_degrade_fixedstate": 37080, // 5200 chisel:fully_repaired_item_id
-			"extra_001654": 80, // 5716
+			"combatv2_weapon_level_override": 80, // 5716
 			"combatv2_infinite_ammo": 1, // 5717
 			"item_degrade_used": 1 // 5771
 		},
@@ -1463839,7 +1463839,7 @@
 			"item_degrade_nextstate": 37080, // 3382 chisel:degrades_to
 			"item_degrade_rechargecost": 1250000, // 3383 chisel:repair_cost
 			"item_degrade_broken_item": 1, // 3793 chisel:is_broken
-			"extra_001654": 80, // 5716
+			"combatv2_weapon_level_override": 80, // 5716
 			"combatv2_infinite_ammo": 1 // 5717
 		},
 		"femaleModels": [
@@ -1463904,7 +1463904,7 @@
 			"item_degrade_maxdegrade": 60000, // 3385 chisel:degrade_charges
 			"mtxmgt_allow_keepsake": 1, // 4196 chisel:is_terrasaur_maul
 			"invent_augmented_version": 37168, // 5551 chisel:augmented_id
-			"extra_001654": 80, // 5716
+			"combatv2_weapon_level_override": 80, // 5716
 			"smithing_masterwork_breakdown": 58463 // 7809 chisel:breaks_down_at_dkin_anvil
 		},
 		"femaleModels": [
@@ -1463992,7 +1463992,7 @@
 			"item_degrade_rechargecost": 2500000, // 3383 chisel:repair_cost
 			"item_degrade_maxdegrade": 60000, // 3385 chisel:degrade_charges
 			"item_degrade_fixedstate": 37085, // 5200 chisel:fully_repaired_item_id
-			"extra_001654": 80, // 5716
+			"combatv2_weapon_level_override": 80, // 5716
 			"item_degrade_used": 1, // 5771
 			"smithing_masterwork_breakdown": 58463 // 7809 chisel:breaks_down_at_dkin_anvil
 		},
@@ -1464066,7 +1464066,7 @@
 			"item_degrade_nextstate": 37085, // 3382 chisel:degrades_to
 			"item_degrade_rechargecost": 2500000, // 3383 chisel:repair_cost
 			"item_degrade_broken_item": 1, // 3793 chisel:is_broken
-			"extra_001654": 80 // 5716
+			"combatv2_weapon_level_override": 80 // 5716
 		},
 		"femaleModels": [
 			111203,
@@ -1468299,7 +1468299,7 @@
 			"destroyondrop_mes": "You must augment another one using an augmentor. In addition, you will lose all the item's XP and gizmos.", // 5417 chisel:destroy_msg
 			"invent_contraption_type": 1, // 5524
 			"invent_base_object": 37070, // 5525 chisel:unaugmented_id
-			"extra_001654": 80 // 5716
+			"combatv2_weapon_level_override": 80 // 5716
 		},
 		"femaleModels": [
 			111175,
@@ -1468377,7 +1468377,7 @@
 			"invent_contraption_type": 1, // 5524
 			"invent_base_object": 37070, // 5525 chisel:unaugmented_id
 			"invent_charged_version": 37162, // 5527 chisel:invention_levelable_item_id
-			"extra_001654": 80 // 5716
+			"combatv2_weapon_level_override": 80 // 5716
 		},
 		"femaleModels": [
 			111175,
@@ -1468454,7 +1468454,7 @@
 			"destroyondrop_mes": "You must augment another one using an augmentor. In addition, you will lose all the item's XP and gizmos.", // 5417 chisel:destroy_msg
 			"invent_contraption_type": 1, // 5524
 			"invent_base_object": 37075, // 5525 chisel:unaugmented_id
-			"extra_001654": 80, // 5716
+			"combatv2_weapon_level_override": 80, // 5716
 			"combatv2_infinite_ammo": 1 // 5717
 		},
 		"femaleModels": [
@@ -1468534,7 +1468534,7 @@
 			"invent_contraption_type": 1, // 5524
 			"invent_base_object": 37075, // 5525 chisel:unaugmented_id
 			"invent_charged_version": 37164, // 5527 chisel:invention_levelable_item_id
-			"extra_001654": 80, // 5716
+			"combatv2_weapon_level_override": 80, // 5716
 			"combatv2_infinite_ammo": 1 // 5717
 		},
 		"femaleModels": [
@@ -1468612,7 +1468612,7 @@
 			"destroyondrop_mes": "You must augment another one using an augmentor. In addition, you will lose all the item's XP and gizmos.", // 5417 chisel:destroy_msg
 			"invent_contraption_type": 1, // 5524
 			"invent_base_object": 37080, // 5525 chisel:unaugmented_id
-			"extra_001654": 80, // 5716
+			"combatv2_weapon_level_override": 80, // 5716
 			"combatv2_infinite_ammo": 1 // 5717
 		},
 		"femaleModels": [
@@ -1468692,7 +1468692,7 @@
 			"invent_contraption_type": 1, // 5524
 			"invent_base_object": 37080, // 5525 chisel:unaugmented_id
 			"invent_charged_version": 37166, // 5527 chisel:invention_levelable_item_id
-			"extra_001654": 80, // 5716
+			"combatv2_weapon_level_override": 80, // 5716
 			"combatv2_infinite_ammo": 1 // 5717
 		},
 		"femaleModels": [
@@ -1468769,7 +1468769,7 @@
 			"destroyondrop_mes": "You must augment another one using an augmentor. In addition, you will lose all the item's XP and gizmos.", // 5417 chisel:destroy_msg
 			"invent_contraption_type": 1, // 5524
 			"invent_base_object": 37085, // 5525 chisel:unaugmented_id
-			"extra_001654": 80 // 5716
+			"combatv2_weapon_level_override": 80 // 5716
 		},
 		"femaleModels": [
 			111203,
@@ -1468848,7 +1468848,7 @@
 			"invent_contraption_type": 1, // 5524
 			"invent_base_object": 37085, // 5525 chisel:unaugmented_id
 			"invent_charged_version": 37168, // 5527 chisel:invention_levelable_item_id
-			"extra_001654": 80 // 5716
+			"combatv2_weapon_level_override": 80 // 5716
 		},
 		"femaleModels": [
 			111203,
@@ -1473151,7 +1473151,7 @@
 			"item_degrade_rechargecost": 600000, // 3383 chisel:repair_cost
 			"item_degrade_maxdegrade": 30000, // 3385 chisel:degrade_charges
 			"invent_augmented_version": 37284, // 5551 chisel:augmented_id
-			"extra_001621": 1, // 5665
+			"combatv2_charged_thrown": 1, // 5665
 			"item_morph_struct": 33375 // 5729 chisel:tribrid_weapon_struct_id
 		},
 		"femaleModels": [
@@ -1473234,7 +1473234,7 @@
 			"item_degrade_nextstate": 37265, // 3382 chisel:degrades_to
 			"item_degrade_rechargecost": 600000, // 3383 chisel:repair_cost
 			"item_degrade_broken_item": 1, // 3793 chisel:is_broken
-			"extra_001621": 1, // 5665
+			"combatv2_charged_thrown": 1, // 5665
 			"item_morph_struct": 33376 // 5729 chisel:tribrid_weapon_struct_id
 		},
 		"femaleModels": [
@@ -1474326,7 +1474326,7 @@
 			"destroyondrop_mes": "You must augment another one using an augmentor. In addition, you will lose all the item's XP and gizmos.", // 5417 chisel:destroy_msg
 			"invent_contraption_type": 1, // 5524
 			"invent_base_object": 37265, // 5525 chisel:unaugmented_id
-			"extra_001621": 1, // 5665
+			"combatv2_charged_thrown": 1, // 5665
 			"item_morph_struct": 33377 // 5729 chisel:tribrid_weapon_struct_id
 		},
 		"femaleModels": [
@@ -1474416,7 +1474416,7 @@
 			"invent_contraption_type": 1, // 5524
 			"invent_base_object": 37265, // 5525 chisel:unaugmented_id
 			"invent_charged_version": 37284, // 5527 chisel:invention_levelable_item_id
-			"extra_001621": 1, // 5665
+			"combatv2_charged_thrown": 1, // 5665
 			"item_morph_struct": 33378 // 5729 chisel:tribrid_weapon_struct_id
 		},
 		"femaleModels": [
@@ -1496791,7 +1496791,7 @@
 		"category": 4002,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 458, // 101
+			"farming_givexp": 458, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
@@ -1504817,8 +1504817,8 @@
 		},
 		"extra": {
 			"levelrequire": 57, // 23 chisel:item_tier
-			"extra_00005A": 214, // 90
-			"extra_000065": 720, // 101
+			"farming_on_plant_in_patch": 214, // 90
+			"farming_givexp": 720, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 57, // 771 chisel:pickaxe_mining_level_req
@@ -1505515,7 +1505515,7 @@
 		},
 		"extra": {
 			"levelrequire": 57, // 23 chisel:item_tier
-			"extra_000065": 814, // 101
+			"farming_givexp": 814, // 101
 			"drop_sound": 4170, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 15, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 57, // 771 chisel:pickaxe_mining_level_req
@@ -1540362,7 +1540362,7 @@
 		"category": 4003,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 250, // 101
+			"farming_givexp": 250, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
@@ -1540411,7 +1540411,7 @@
 		"category": 4003,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 250, // 101
+			"farming_givexp": 250, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
@@ -1540459,7 +1540459,7 @@
 		"category": 4003,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 250, // 101
+			"farming_givexp": 250, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
@@ -1540502,7 +1540502,7 @@
 		"category": 4003,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 250, // 101
+			"farming_givexp": 250, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
@@ -1540549,7 +1540549,7 @@
 		"category": 4003,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 250, // 101
+			"farming_givexp": 250, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
@@ -1540592,7 +1540592,7 @@
 		"category": 4003,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 250, // 101
+			"farming_givexp": 250, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
@@ -1540639,7 +1540639,7 @@
 		"category": 4003,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 250, // 101
+			"farming_givexp": 250, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
@@ -1540686,7 +1540686,7 @@
 		"category": 4003,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 250, // 101
+			"farming_givexp": 250, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
@@ -1540733,7 +1540733,7 @@
 		"category": 4003,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 250, // 101
+			"farming_givexp": 250, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
@@ -1540776,7 +1540776,7 @@
 		"category": 4003,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 250, // 101
+			"farming_givexp": 250, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
@@ -1540819,7 +1540819,7 @@
 		"category": 4003,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 250, // 101
+			"farming_givexp": 250, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
@@ -1540871,7 +1540871,7 @@
 		"category": 4003,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 250, // 101
+			"farming_givexp": 250, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
@@ -1540914,7 +1540914,7 @@
 		"category": 4003,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 250, // 101
+			"farming_givexp": 250, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
@@ -1540957,7 +1540957,7 @@
 		"category": 4003,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 250, // 101
+			"farming_givexp": 250, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
@@ -1541004,7 +1541004,7 @@
 		"category": 4003,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 250, // 101
+			"farming_givexp": 250, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
@@ -1541051,7 +1541051,7 @@
 		"category": 4003,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 250, // 101
+			"farming_givexp": 250, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
@@ -1541106,8 +1541106,8 @@
 		"extra": {
 			"levelrequire": 86, // 23 chisel:item_tier
 			"destroyondrop": 2, // 31 chisel:death_flag_2
-			"extra_00005A": 4, // 90
-			"extra_000065": 250, // 101
+			"farming_on_plant_in_patch": 4, // 90
+			"farming_givexp": 250, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 86, // 771 chisel:pickaxe_mining_level_req
@@ -1541178,8 +1541178,8 @@
 		"extra": {
 			"levelrequire": 86, // 23 chisel:item_tier
 			"destroyondrop": 2, // 31 chisel:death_flag_2
-			"extra_00005A": 4, // 90
-			"extra_000065": 250, // 101
+			"farming_on_plant_in_patch": 4, // 90
+			"farming_givexp": 250, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 86, // 771 chisel:pickaxe_mining_level_req
@@ -1541249,8 +1541249,8 @@
 		"extra": {
 			"levelrequire": 86, // 23 chisel:item_tier
 			"destroyondrop": 2, // 31 chisel:death_flag_2
-			"extra_00005A": 4, // 90
-			"extra_000065": 250, // 101
+			"farming_on_plant_in_patch": 4, // 90
+			"farming_givexp": 250, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 86, // 771 chisel:pickaxe_mining_level_req
@@ -1541320,8 +1541320,8 @@
 		"extra": {
 			"levelrequire": 86, // 23 chisel:item_tier
 			"destroyondrop": 2, // 31 chisel:death_flag_2
-			"extra_00005A": 4, // 90
-			"extra_000065": 250, // 101
+			"farming_on_plant_in_patch": 4, // 90
+			"farming_givexp": 250, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 86, // 771 chisel:pickaxe_mining_level_req
@@ -1541391,8 +1541391,8 @@
 		"extra": {
 			"levelrequire": 86, // 23 chisel:item_tier
 			"destroyondrop": 2, // 31 chisel:death_flag_2
-			"extra_00005A": 4, // 90
-			"extra_000065": 250, // 101
+			"farming_on_plant_in_patch": 4, // 90
+			"farming_givexp": 250, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 86, // 771 chisel:pickaxe_mining_level_req
@@ -1541462,8 +1541462,8 @@
 		"extra": {
 			"levelrequire": 86, // 23 chisel:item_tier
 			"destroyondrop": 2, // 31 chisel:death_flag_2
-			"extra_00005A": 4, // 90
-			"extra_000065": 250, // 101
+			"farming_on_plant_in_patch": 4, // 90
+			"farming_givexp": 250, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 86, // 771 chisel:pickaxe_mining_level_req
@@ -1541534,8 +1541534,8 @@
 		"extra": {
 			"levelrequire": 86, // 23 chisel:item_tier
 			"destroyondrop": 2, // 31 chisel:death_flag_2
-			"extra_00005A": 4, // 90
-			"extra_000065": 250, // 101
+			"farming_on_plant_in_patch": 4, // 90
+			"farming_givexp": 250, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 86, // 771 chisel:pickaxe_mining_level_req
@@ -1541606,8 +1541606,8 @@
 		"extra": {
 			"levelrequire": 86, // 23 chisel:item_tier
 			"destroyondrop": 2, // 31 chisel:death_flag_2
-			"extra_00005A": 4, // 90
-			"extra_000065": 250, // 101
+			"farming_on_plant_in_patch": 4, // 90
+			"farming_givexp": 250, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 86, // 771 chisel:pickaxe_mining_level_req
@@ -1541678,8 +1541678,8 @@
 		"extra": {
 			"levelrequire": 86, // 23 chisel:item_tier
 			"destroyondrop": 2, // 31 chisel:death_flag_2
-			"extra_00005A": 4, // 90
-			"extra_000065": 250, // 101
+			"farming_on_plant_in_patch": 4, // 90
+			"farming_givexp": 250, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 86, // 771 chisel:pickaxe_mining_level_req
@@ -1541750,8 +1541750,8 @@
 		"extra": {
 			"levelrequire": 86, // 23 chisel:item_tier
 			"destroyondrop": 2, // 31 chisel:death_flag_2
-			"extra_00005A": 4, // 90
-			"extra_000065": 250, // 101
+			"farming_on_plant_in_patch": 4, // 90
+			"farming_givexp": 250, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 86, // 771 chisel:pickaxe_mining_level_req
@@ -1541822,8 +1541822,8 @@
 		"extra": {
 			"levelrequire": 86, // 23 chisel:item_tier
 			"destroyondrop": 2, // 31 chisel:death_flag_2
-			"extra_00005A": 4, // 90
-			"extra_000065": 250, // 101
+			"farming_on_plant_in_patch": 4, // 90
+			"farming_givexp": 250, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 86, // 771 chisel:pickaxe_mining_level_req
@@ -1541894,8 +1541894,8 @@
 		"extra": {
 			"levelrequire": 86, // 23 chisel:item_tier
 			"destroyondrop": 2, // 31 chisel:death_flag_2
-			"extra_00005A": 4, // 90
-			"extra_000065": 250, // 101
+			"farming_on_plant_in_patch": 4, // 90
+			"farming_givexp": 250, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 86, // 771 chisel:pickaxe_mining_level_req
@@ -1541966,8 +1541966,8 @@
 		"extra": {
 			"levelrequire": 86, // 23 chisel:item_tier
 			"destroyondrop": 2, // 31 chisel:death_flag_2
-			"extra_00005A": 4, // 90
-			"extra_000065": 250, // 101
+			"farming_on_plant_in_patch": 4, // 90
+			"farming_givexp": 250, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 86, // 771 chisel:pickaxe_mining_level_req
@@ -1542038,8 +1542038,8 @@
 		"extra": {
 			"levelrequire": 86, // 23 chisel:item_tier
 			"destroyondrop": 2, // 31 chisel:death_flag_2
-			"extra_00005A": 4, // 90
-			"extra_000065": 250, // 101
+			"farming_on_plant_in_patch": 4, // 90
+			"farming_givexp": 250, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 86, // 771 chisel:pickaxe_mining_level_req
@@ -1542110,8 +1542110,8 @@
 		"extra": {
 			"levelrequire": 86, // 23 chisel:item_tier
 			"destroyondrop": 2, // 31 chisel:death_flag_2
-			"extra_00005A": 4, // 90
-			"extra_000065": 250, // 101
+			"farming_on_plant_in_patch": 4, // 90
+			"farming_givexp": 250, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 86, // 771 chisel:pickaxe_mining_level_req
@@ -1542182,8 +1542182,8 @@
 		"extra": {
 			"levelrequire": 86, // 23 chisel:item_tier
 			"destroyondrop": 2, // 31 chisel:death_flag_2
-			"extra_00005A": 4, // 90
-			"extra_000065": 250, // 101
+			"farming_on_plant_in_patch": 4, // 90
+			"farming_givexp": 250, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 86, // 771 chisel:pickaxe_mining_level_req
@@ -1543916,7 +1543916,7 @@
 		"category": 4004,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 250, // 101
+			"farming_givexp": 250, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
 			"recipe_ingredient_number_1": 5, // 2665 chisel:is_burial_item
@@ -1543971,7 +1543971,7 @@
 		"category": 4004,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 250, // 101
+			"farming_givexp": 250, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
 			"recipe_ingredient_number_1": 5, // 2665 chisel:is_burial_item
@@ -1544019,7 +1544019,7 @@
 		"category": 4004,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 250, // 101
+			"farming_givexp": 250, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
 			"recipe_ingredient_number_1": 5, // 2665 chisel:is_burial_item
@@ -1544068,7 +1544068,7 @@
 		"category": 4004,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 250, // 101
+			"farming_givexp": 250, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
 			"recipe_ingredient_number_1": 5, // 2665 chisel:is_burial_item
@@ -1544121,7 +1544121,7 @@
 		"category": 4004,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 250, // 101
+			"farming_givexp": 250, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
 			"recipe_ingredient_number_1": 5, // 2665 chisel:is_burial_item
@@ -1544174,7 +1544174,7 @@
 		"category": 4004,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 260, // 101
+			"farming_givexp": 260, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
 			"recipe_ingredient_number_1": 1, // 2665 chisel:is_burial_item
@@ -1544226,7 +1544226,7 @@
 		"category": 4004,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 417, // 101
+			"farming_givexp": 417, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
 			"recipe_ingredient_number_1": 2, // 2665 chisel:is_burial_item
@@ -1544274,7 +1544274,7 @@
 		"category": 4004,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 250, // 101
+			"farming_givexp": 250, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
 			"recipe_ingredient_number_1": 5, // 2665 chisel:is_burial_item
@@ -1544322,7 +1544322,7 @@
 		"category": 4004,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 250, // 101
+			"farming_givexp": 250, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
 			"recipe_ingredient_number_1": 5, // 2665 chisel:is_burial_item
@@ -1544365,7 +1544365,7 @@
 		"category": 4004,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 417, // 101
+			"farming_givexp": 417, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
 			"recipe_ingredient_number_1": 2, // 2665 chisel:is_burial_item
@@ -1544409,7 +1544409,7 @@
 		"category": 4004,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 417, // 101
+			"farming_givexp": 417, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
 			"recipe_ingredient_number_1": 2, // 2665 chisel:is_burial_item
@@ -1544458,7 +1544458,7 @@
 		"category": 4004,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 260, // 101
+			"farming_givexp": 260, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
 			"recipe_ingredient_number_1": 1, // 2665 chisel:is_burial_item
@@ -1544511,7 +1544511,7 @@
 		"category": 4004,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 417, // 101
+			"farming_givexp": 417, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
 			"recipe_ingredient_number_1": 2, // 2665 chisel:is_burial_item
@@ -1544555,7 +1544555,7 @@
 		"category": 4004,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 417, // 101
+			"farming_givexp": 417, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
 			"recipe_ingredient_number_1": 2, // 2665 chisel:is_burial_item
@@ -1544603,7 +1544603,7 @@
 		"category": 4004,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 420, // 101
+			"farming_givexp": 420, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
 			"recipe_ingredient_number_1": 1, // 2665 chisel:is_burial_item
@@ -1544656,7 +1544656,7 @@
 		"category": 4004,
 		"extra": {
 			"destroyondrop": 1, // 31 chisel:death_flag_2
-			"extra_000065": 420, // 101
+			"farming_givexp": 420, // 101
 			"no_alchemy": 1, // 689 chisel:is_crystal_mattock
 			"protect_on_death": 1, // 1397 chisel:unknown_clue_scroll_boolean
 			"recipe_ingredient_number_1": 1, // 2665 chisel:is_burial_item
@@ -1563244,7 +1563244,7 @@
 			"combatv2_special_attack": 1, // 4329 chisel:spec_usable_outside_combat
 			"combatv2_special_attack_base_item": 13879, // 4338 chisel:copy_stats_from
 			"destroyondrop_mes": "If you destroy this item you will need to acquire a replacement, then upgrade it with a patch obtained from Wilderness slayer.", // 5417 chisel:destroy_msg
-			"extra_001621": 1, // 5665
+			"combatv2_charged_thrown": 1, // 5665
 			"item_degrade_ondeath": 1, // 5773
 			"item_degrade_freshitem_equip_confirm": 1, // 6174
 			"invent_nonstandard_augmented_version": 39141 // 7226 chisel:unk_augmented_item_id
@@ -1563324,7 +1563324,7 @@
 			"combatv2_special_attack": 1, // 4329 chisel:spec_usable_outside_combat
 			"combatv2_special_attack_base_item": 13879, // 4338 chisel:copy_stats_from
 			"destroyondrop_mes": "If you destroy this item you will need to acquire a replacement, then upgrade it with a patch obtained from Wilderness slayer.", // 5417 chisel:destroy_msg
-			"extra_001621": 1, // 5665
+			"combatv2_charged_thrown": 1, // 5665
 			"item_degrade_ondeath": 1 // 5773
 		},
 		"femaleModels": [
@@ -1563422,7 +1563422,7 @@
 			"invent_contraption_type": 1, // 5524
 			"invent_base_object": 39139, // 5525 chisel:unaugmented_id
 			"invent_charge_drain_rate": 0, // 5528
-			"extra_001621": 1, // 5665
+			"combatv2_charged_thrown": 1, // 5665
 			"item_degrade_use_alternate_var": 1 // 5772
 		},
 		"femaleModels": [
@@ -1563572,7 +1563572,7 @@
 			"combatv2_special_attack": 1, // 4329 chisel:spec_usable_outside_combat
 			"combatv2_special_attack_base_item": 13883, // 4338 chisel:copy_stats_from
 			"destroyondrop_mes": "If you destroy this item you will need to acquire a replacement, then upgrade it with a patch obtained from Wilderness slayer.", // 5417 chisel:destroy_msg
-			"extra_001621": 1, // 5665
+			"combatv2_charged_thrown": 1, // 5665
 			"item_degrade_ondeath": 1, // 5773
 			"item_degrade_freshitem_equip_confirm": 1, // 6174
 			"invent_nonstandard_augmented_version": 39145 // 7226 chisel:unk_augmented_item_id
@@ -1563655,7 +1563655,7 @@
 			"combatv2_special_attack": 1, // 4329 chisel:spec_usable_outside_combat
 			"combatv2_special_attack_base_item": 13883, // 4338 chisel:copy_stats_from
 			"destroyondrop_mes": "If you destroy this item you will need to acquire a replacement, then upgrade it with a patch obtained from Wilderness slayer.", // 5417 chisel:destroy_msg
-			"extra_001621": 1, // 5665
+			"combatv2_charged_thrown": 1, // 5665
 			"item_degrade_ondeath": 1 // 5773
 		},
 		"femaleModels": [
@@ -1563757,7 +1563757,7 @@
 			"invent_contraption_type": 1, // 5524
 			"invent_base_object": 39143, // 5525 chisel:unaugmented_id
 			"invent_charge_drain_rate": 0, // 5528
-			"extra_001621": 1, // 5665
+			"combatv2_charged_thrown": 1, // 5665
 			"item_degrade_use_alternate_var": 1 // 5772
 		},
 		"femaleModels": [
@@ -1626038,7 +1626038,7 @@
 			"item_degrade_maxdegrade": 60000, // 3385 chisel:degrade_charges
 			"mtxmgt_allow_keepsake": 1, // 4196 chisel:is_terrasaur_maul
 			"invent_augmented_version": 40605, // 5551 chisel:augmented_id
-			"extra_001654": 80, // 5716
+			"combatv2_weapon_level_override": 80, // 5716
 			"smithing_masterwork_breakdown": 58463 // 7809 chisel:breaks_down_at_dkin_anvil
 		},
 		"femaleModels": [
@@ -1626125,7 +1626125,7 @@
 			"item_degrade_rechargecost": 1250000, // 3383 chisel:repair_cost
 			"item_degrade_maxdegrade": 60000, // 3385 chisel:degrade_charges
 			"item_degrade_fixedstate": 40600, // 5200 chisel:fully_repaired_item_id
-			"extra_001654": 80, // 5716
+			"combatv2_weapon_level_override": 80, // 5716
 			"item_degrade_used": 1, // 5771
 			"smithing_masterwork_breakdown": 58463 // 7809 chisel:breaks_down_at_dkin_anvil
 		},
@@ -1626198,7 +1626198,7 @@
 			"item_degrade_nextstate": 40600, // 3382 chisel:degrades_to
 			"item_degrade_rechargecost": 1250000, // 3383 chisel:repair_cost
 			"item_degrade_broken_item": 1, // 3793 chisel:is_broken
-			"extra_001654": 80 // 5716
+			"combatv2_weapon_level_override": 80 // 5716
 		},
 		"femaleModels": [
 			119636,
@@ -1626258,7 +1626258,7 @@
 			"destroyondrop_mes": "You must augment another one using an augmentor. In addition, you will lose all the item's XP and gizmos.", // 5417 chisel:destroy_msg
 			"invent_contraption_type": 1, // 5524
 			"invent_base_object": 40600, // 5525 chisel:unaugmented_id
-			"extra_001654": 80 // 5716
+			"combatv2_weapon_level_override": 80 // 5716
 		},
 		"femaleModels": [
 			119635,
@@ -1626336,7 +1626336,7 @@
 			"invent_contraption_type": 1, // 5524
 			"invent_base_object": 40600, // 5525 chisel:unaugmented_id
 			"invent_charged_version": 40605, // 5527 chisel:invention_levelable_item_id
-			"extra_001654": 80 // 5716
+			"combatv2_weapon_level_override": 80 // 5716
 		},
 		"femaleModels": [
 			119635,
@@ -1931941,7 +1931941,7 @@
 			"recipe_ingredient_number_1": 1, // 2665 chisel:is_burial_item
 			"recipe_ingredient_number_2": 25, // 2666 chisel:craft_quantity_2
 			"object_type": 1, // 5499
-			"extra_002554": "Can be used to make dinosaurhide armour with 93 Crafting." // 9556
+			"recipe_custom_information": "Can be used to make dinosaurhide armour with 93 Crafting." // 9556
 		},
 		"ground_actions_cursor": [
 			null,
@@ -1935081,7 +1935081,7 @@
 			"combatv2_sheath_model": 47448, // 2820 chisel:sheathed_weapon_model
 			"combatv2_ranged_item": 1, // 2822 chisel:is_surface_hexhunter_bow
 			"combatv2_ranged_weapon": 1, // 2826 chisel:is_ranged_weapon
-			"extra_001621": 1 // 5665
+			"combatv2_charged_thrown": 1 // 5665
 		},
 		"femaleModels": [
 			47447,
@@ -1935185,7 +1935185,7 @@
 			"mtxmgt_allow_keepsake": 1, // 4196 chisel:is_terrasaur_maul
 			"recipe_cycles": 4, // 5446 chisel:is_biscuit_dough
 			"invent_augmented_version": 48101, // 5551 chisel:augmented_id
-			"extra_001621": 1, // 5665
+			"combatv2_charged_thrown": 1, // 5665
 			"combatv2_item_effect_struct": 7339 // 6186 chisel:hover_text_id
 		},
 		"femaleModels": [
@@ -1935273,7 +1935273,7 @@
 			"mtxmgt_allow_keepsake": 1, // 4196 chisel:is_terrasaur_maul
 			"item_degrade_fixedstate": 48097, // 5200 chisel:fully_repaired_item_id
 			"invent_augmented_version": 48101, // 5551 chisel:augmented_id
-			"extra_001621": 1, // 5665
+			"combatv2_charged_thrown": 1, // 5665
 			"item_degrade_used": 1, // 5771
 			"combatv2_item_effect_struct": 7339 // 6186 chisel:hover_text_id
 		},
@@ -1935346,7 +1935346,7 @@
 			"item_degrade_maxdegrade": 60000, // 3385 chisel:degrade_charges
 			"item_degrade_broken_item": 1, // 3793 chisel:is_broken
 			"mtxmgt_allow_keepsake": 1, // 4196 chisel:is_terrasaur_maul
-			"extra_001621": 1 // 5665
+			"combatv2_charged_thrown": 1 // 5665
 		},
 		"femaleModels": [
 			47447,
@@ -1935411,7 +1935411,7 @@
 			"invent_contraption_type": 1, // 5524
 			"invent_base_object": 48097, // 5525 chisel:unaugmented_id
 			"invent_augmented_version": 48101, // 5551 chisel:augmented_id
-			"extra_001621": 1, // 5665
+			"combatv2_charged_thrown": 1, // 5665
 			"combatv2_item_effect_struct": 7339 // 6186 chisel:hover_text_id
 		},
 		"femaleModels": [
@@ -1935496,7 +1935496,7 @@
 			"invent_base_object": 48097, // 5525 chisel:unaugmented_id
 			"invent_charged_version": 48101, // 5527 chisel:invention_levelable_item_id
 			"invent_augmented_version": 48101, // 5551 chisel:augmented_id
-			"extra_001621": 1 // 5665
+			"combatv2_charged_thrown": 1 // 5665
 		},
 		"femaleModels": [
 			47447,
@@ -1935583,7 +1935583,7 @@
 			"item_degrade_maxdegrade": 100000, // 3385 chisel:degrade_charges
 			"mtxmgt_allow_keepsake": 1, // 4196 chisel:is_terrasaur_maul
 			"invent_augmented_version": 51475, // 5551 chisel:augmented_id
-			"extra_001654": 90, // 5716
+			"combatv2_weapon_level_override": 90, // 5716
 			"combatv2_item_effect_struct": 45000, // 6186 chisel:hover_text_id
 			"recipe_use_gamelogevent": 1 // 8319
 		},
@@ -1939031,8 +1939031,8 @@
 		},
 		"extra": {
 			"levelrequire": 77, // 23 chisel:item_tier
-			"extra_00005A": 179, // 90
-			"extra_000065": 1850, // 101
+			"farming_on_plant_in_patch": 179, // 90
+			"farming_givexp": 1850, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 77, // 771 chisel:pickaxe_mining_level_req
@@ -1940379,7 +1940379,7 @@
 		},
 		"extra": {
 			"levelrequire": 77, // 23 chisel:item_tier
-			"extra_000065": 2056, // 101
+			"farming_givexp": 2056, // 101
 			"drop_sound": 4170, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 15, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 77, // 771 chisel:pickaxe_mining_level_req
@@ -1952059,7 +1952059,7 @@
 		"category": 86,
 		"extra": {
 			"levelrequire": 99, // 23 chisel:item_tier
-			"extra_000065": 3851, // 101
+			"farming_givexp": 3851, // 101
 			"food_heal": 1950, // 963 chisel:heal_amount_static
 			"ge_category": 13 // 2195
 		},
@@ -1952112,7 +1952112,7 @@
 		"category": 86,
 		"extra": {
 			"levelrequire": 105, // 23 chisel:item_tier
-			"extra_000065": 5400, // 101
+			"farming_givexp": 5400, // 101
 			"food_heal": 1950, // 963 chisel:heal_amount_static
 			"ge_category": 13 // 2195
 		},
@@ -1952160,7 +1952160,7 @@
 		"category": 86,
 		"extra": {
 			"levelrequire": 111, // 23 chisel:item_tier
-			"extra_000065": 6014, // 101
+			"farming_givexp": 6014, // 101
 			"food_heal": 1950, // 963 chisel:heal_amount_static
 			"ge_category": 13 // 2195
 		},
@@ -1952213,7 +1952213,7 @@
 		"category": 86,
 		"extra": {
 			"levelrequire": 101, // 23 chisel:item_tier
-			"extra_000065": 10488, // 101
+			"farming_givexp": 10488, // 101
 			"food_heal": 1950, // 963 chisel:heal_amount_static
 			"ge_category": 13 // 2195
 		},
@@ -1952266,7 +1952266,7 @@
 		"category": 86,
 		"extra": {
 			"levelrequire": 113, // 23 chisel:item_tier
-			"extra_000065": 17950, // 101
+			"farming_givexp": 17950, // 101
 			"food_heal": 1950, // 963 chisel:heal_amount_static
 			"ge_category": 13 // 2195
 		},
@@ -1952319,7 +1952319,7 @@
 		"category": 86,
 		"extra": {
 			"levelrequire": 107, // 23 chisel:item_tier
-			"extra_000065": 13398, // 101
+			"farming_givexp": 13398, // 101
 			"food_heal": 1950, // 963 chisel:heal_amount_static
 			"ge_category": 13 // 2195
 		},
@@ -1955733,8 +1955733,8 @@
 		},
 		"extra": {
 			"levelrequire": 107, // 23 chisel:item_tier
-			"extra_00005A": 194, // 90
-			"extra_000065": 5900, // 101
+			"farming_on_plant_in_patch": 194, // 90
+			"farming_givexp": 5900, // 101
 			"assist_exception": 1, // 317
 			"lore_trade_to_bob": 1, // 2240 chisel:can_store_in_bob
 			"trh_extended_desc": "This sapling is ready to be replanted in a fruit tree patch.", // 4085 chisel:th_text
@@ -1955785,8 +1955785,8 @@
 		},
 		"extra": {
 			"levelrequire": 113, // 23 chisel:item_tier
-			"extra_00005A": 134, // 90
-			"extra_000065": 8100, // 101
+			"farming_on_plant_in_patch": 134, // 90
+			"farming_givexp": 8100, // 101
 			"assist_exception": 1, // 317
 			"lore_trade_to_bob": 1, // 2240 chisel:can_store_in_bob
 			"trh_extended_desc": "This sapling is ready to be replanted in a fruit tree patch.", // 4085 chisel:th_text
@@ -1955837,8 +1955837,8 @@
 		},
 		"extra": {
 			"levelrequire": 101, // 23 chisel:item_tier
-			"extra_00005A": 70, // 90
-			"extra_000065": 4700, // 101
+			"farming_on_plant_in_patch": 70, // 90
+			"farming_givexp": 4700, // 101
 			"assist_exception": 1, // 317
 			"lore_trade_to_bob": 1, // 2240 chisel:can_store_in_bob
 			"trh_extended_desc": "This sapling is ready to be replanted in a fruit tree patch.", // 4085 chisel:th_text
@@ -1955886,7 +1955886,7 @@
 		"baseModel": 79609,
 		"extra": {
 			"levelrequire": 109, // 23 chisel:item_tier
-			"extra_000065": 90324, // 101
+			"farming_givexp": 90324, // 101
 			"ge_category": 13 // 2195
 		},
 		"ground_actions_cursor": [
@@ -1955917,7 +1955917,7 @@
 		"baseModel": 83123,
 		"extra": {
 			"levelrequire": 103, // 23 chisel:item_tier
-			"extra_000065": 80766, // 101
+			"farming_givexp": 80766, // 101
 			"ge_category": 13 // 2195
 		},
 		"ground_actions_cursor": [
@@ -1956094,8 +1956094,8 @@
 		"category": 138,
 		"extra": {
 			"levelrequire": 105, // 23 chisel:item_tier
-			"extra_00005A": 86, // 90
-			"extra_000065": 4478, // 101
+			"farming_on_plant_in_patch": 86, // 90
+			"farming_givexp": 4478, // 101
 			"assist_exception": 1, // 317
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
@@ -1956154,8 +1956154,8 @@
 		"category": 138,
 		"extra": {
 			"levelrequire": 111, // 23 chisel:item_tier
-			"extra_00005A": 75, // 90
-			"extra_000065": 7200, // 101
+			"farming_on_plant_in_patch": 75, // 90
+			"farming_givexp": 7200, // 101
 			"assist_exception": 1, // 317
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
@@ -1956214,8 +1956214,8 @@
 		"category": 138,
 		"extra": {
 			"levelrequire": 99, // 23 chisel:item_tier
-			"extra_00005A": 64, // 90
-			"extra_000065": 4500, // 101
+			"farming_on_plant_in_patch": 64, // 90
+			"farming_givexp": 4500, // 101
 			"assist_exception": 1, // 317
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
@@ -1957330,8 +1957330,8 @@
 		"category": 2932,
 		"extra": {
 			"levelrequire": 95, // 23 chisel:item_tier
-			"extra_00005A": 78, // 90
-			"extra_000065": 4000, // 101
+			"farming_on_plant_in_patch": 78, // 90
+			"farming_givexp": 4000, // 101
 			"assist_exception": 1, // 317
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
@@ -1957393,8 +1957393,8 @@
 		},
 		"extra": {
 			"levelrequire": 116, // 23 chisel:item_tier
-			"extra_00005A": 102, // 90
-			"extra_000065": 9200, // 101
+			"farming_on_plant_in_patch": 102, // 90
+			"farming_givexp": 9200, // 101
 			"assist_exception": 1, // 317
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
@@ -1957453,8 +1957453,8 @@
 		"category": 4567,
 		"extra": {
 			"levelrequire": 103, // 23 chisel:item_tier
-			"extra_00005A": 68, // 90
-			"extra_000065": 5000, // 101
+			"farming_on_plant_in_patch": 68, // 90
+			"farming_givexp": 5000, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 103, // 771 chisel:pickaxe_mining_level_req
@@ -1957512,8 +1957512,8 @@
 		"category": 4567,
 		"extra": {
 			"levelrequire": 109, // 23 chisel:item_tier
-			"extra_00005A": 51, // 90
-			"extra_000065": 6500, // 101
+			"farming_on_plant_in_patch": 51, // 90
+			"farming_givexp": 6500, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 109, // 771 chisel:pickaxe_mining_level_req
@@ -1957816,7 +1957816,7 @@
 		"category": 86,
 		"extra": {
 			"levelrequire": 95, // 23 chisel:item_tier
-			"extra_000065": 2594, // 101
+			"farming_givexp": 2594, // 101
 			"food_heal": 1950, // 963 chisel:heal_amount_static
 			"ge_category": 13 // 2195
 		},
@@ -1957875,7 +1957875,7 @@
 		},
 		"extra": {
 			"levelrequire": 116, // 23 chisel:item_tier
-			"extra_000065": 27196, // 101
+			"farming_givexp": 27196, // 101
 			"food_heal": 2225, // 963 chisel:heal_amount_static
 			"ge_category": 13 // 2195
 		},
@@ -1963693,7 +1963693,7 @@
 		"baseModel": 79783,
 		"extra": {
 			"levelrequire": 12, // 23 chisel:item_tier
-			"extra_000065": 140, // 101
+			"farming_givexp": 140, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1 // 689 chisel:is_crystal_mattock
 		},
@@ -1963731,7 +1963731,7 @@
 		"baseModel": 79887,
 		"extra": {
 			"levelrequire": 1, // 23 chisel:item_tier
-			"extra_000065": 90, // 101
+			"farming_givexp": 90, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1 // 689 chisel:is_crystal_mattock
 		},
@@ -1963770,7 +1963770,7 @@
 		"baseModel": 79716,
 		"extra": {
 			"levelrequire": 7, // 23 chisel:item_tier
-			"extra_000065": 115, // 101
+			"farming_givexp": 115, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1 // 689 chisel:is_crystal_mattock
 		},
@@ -1963804,7 +1963804,7 @@
 		"baseModel": 79866,
 		"extra": {
 			"levelrequire": 20, // 23 chisel:item_tier
-			"extra_000065": 190, // 101
+			"farming_givexp": 190, // 101
 			"no_alchemy": 1 // 689 chisel:is_crystal_mattock
 		},
 		"ground_actions_cursor": [
@@ -1963837,7 +1963837,7 @@
 		"baseModel": 79766,
 		"extra": {
 			"levelrequire": 47, // 23 chisel:item_tier
-			"extra_000065": 545, // 101
+			"farming_givexp": 545, // 101
 			"no_alchemy": 1 // 689 chisel:is_crystal_mattock
 		},
 		"ground_actions_cursor": [
@@ -1963870,7 +1963870,7 @@
 		"baseModel": 80084,
 		"extra": {
 			"levelrequire": 31, // 23 chisel:item_tier
-			"extra_000065": 290, // 101
+			"farming_givexp": 290, // 101
 			"no_alchemy": 1 // 689 chisel:is_crystal_mattock
 		},
 		"ground_actions_cursor": [
@@ -1963903,7 +1963903,7 @@
 		"baseModel": 79867,
 		"extra": {
 			"levelrequire": 5, // 23 chisel:item_tier
-			"extra_000065": 105, // 101
+			"farming_givexp": 105, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"no_alchemy": 1 // 689 chisel:is_crystal_mattock
 		},
@@ -2061991,7 +2061991,7 @@
 			"item_degrade_maxdegrade": 100000, // 3385 chisel:degrade_charges
 			"item_degrade_fixedstate": 48103, // 5200 chisel:fully_repaired_item_id
 			"invent_augmented_version": 51475, // 5551 chisel:augmented_id
-			"extra_001654": 90, // 5716
+			"combatv2_weapon_level_override": 90, // 5716
 			"item_degrade_used": 1, // 5771
 			"combatv2_item_effect_struct": 45000 // 6186 chisel:hover_text_id
 		},
@@ -2062068,7 +2062068,7 @@
 			"item_degrade_maxdegrade": 100000, // 3385 chisel:degrade_charges
 			"item_degrade_broken_item": 1, // 3793 chisel:is_broken
 			"mtxmgt_allow_keepsake": 3, // 4196 chisel:is_terrasaur_maul
-			"extra_001654": 90 // 5716
+			"combatv2_weapon_level_override": 90 // 5716
 		},
 		"femaleModels": [
 			47474,
@@ -2062141,7 +2062141,7 @@
 			"destroyondrop_mes": "You must augment another one using an augmentor. In addition, you will lose all the item's XP and gizmos.", // 5417 chisel:destroy_msg
 			"invent_contraption_type": 1, // 5524
 			"invent_base_object": 48103, // 5525 chisel:unaugmented_id
-			"extra_001654": 90, // 5716
+			"combatv2_weapon_level_override": 90, // 5716
 			"combatv2_item_effect_struct": 45000 // 6186 chisel:hover_text_id
 		},
 		"femaleModels": [
@@ -2062224,7 +2062224,7 @@
 			"invent_contraption_type": 1, // 5524
 			"invent_base_object": 48103, // 5525 chisel:unaugmented_id
 			"invent_charged_version": 51475, // 5527 chisel:invention_levelable_item_id
-			"extra_001654": 90 // 5716
+			"combatv2_weapon_level_override": 90 // 5716
 		},
 		"femaleModels": [
 			47474,
@@ -2151074,7 +2151074,7 @@
 			"combatv2_travel_projanim": 7776, // 2940
 			"diango_return_fee": 2000, // 3322 chisel:reclaim_cost_2
 			"destroyondrop_mes": "You will be able to reclaim this item from Diango in Draynor or via the bank interface, for a fee.", // 5417 chisel:destroy_msg
-			"extra_001621": 1, // 5665
+			"combatv2_charged_thrown": 1, // 5665
 			"item_morph_struct": 34375 // 5729 chisel:tribrid_weapon_struct_id
 		},
 		"femaleModels": [
@@ -2151153,7 +2151153,7 @@
 			"combatv2_travel_projanim": 7777, // 2940
 			"diango_return_fee": 10000, // 3322 chisel:reclaim_cost_2
 			"destroyondrop_mes": "You will be able to reclaim this item from Diango in Draynor or via the bank interface, for a fee.", // 5417 chisel:destroy_msg
-			"extra_001621": 1, // 5665
+			"combatv2_charged_thrown": 1, // 5665
 			"item_morph_struct": 34811 // 5729 chisel:tribrid_weapon_struct_id
 		},
 		"femaleModels": [
@@ -2151232,7 +2151232,7 @@
 			"combatv2_travel_projanim": 7778, // 2940
 			"diango_return_fee": 50000, // 3322 chisel:reclaim_cost_2
 			"destroyondrop_mes": "You will be able to reclaim this item from Diango in Draynor or via the bank interface, for a fee.", // 5417 chisel:destroy_msg
-			"extra_001621": 1, // 5665
+			"combatv2_charged_thrown": 1, // 5665
 			"item_morph_struct": 34812 // 5729 chisel:tribrid_weapon_struct_id
 		},
 		"femaleModels": [
@@ -2151311,7 +2151311,7 @@
 			"combatv2_travel_projanim": 7779, // 2940
 			"diango_return_fee": 750000, // 3322 chisel:reclaim_cost_2
 			"destroyondrop_mes": "You will be able to reclaim this item from Diango in Draynor or via the bank interface, for a fee.", // 5417 chisel:destroy_msg
-			"extra_001621": 1, // 5665
+			"combatv2_charged_thrown": 1, // 5665
 			"item_morph_struct": 34889 // 5729 chisel:tribrid_weapon_struct_id
 		},
 		"femaleModels": [
@@ -2261777,7 +2261777,7 @@
 			"recipe_ingredient_number_1": 1, // 2665 chisel:is_burial_item
 			"recipe_ingredient_number_2": 20, // 2666 chisel:craft_quantity_2
 			"object_type": 1, // 5499
-			"extra_002554": "Can be used to make undead dragonhide armour with 75 Crafting." // 9556
+			"recipe_custom_information": "Can be used to make undead dragonhide armour with 75 Crafting." // 9556
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2383659,8 +2383659,8 @@
 		},
 		"extra": {
 			"levelrequire": 49, // 23 chisel:item_tier
-			"extra_00005A": 67, // 90
-			"extra_000065": 440, // 101
+			"farming_on_plant_in_patch": 67, // 90
+			"farming_givexp": 440, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 49, // 771 chisel:pickaxe_mining_level_req
@@ -2388754,7 +2388754,7 @@
 		"category": 5565,
 		"extra": {
 			"levelrequire": 100, // 23 chisel:item_tier
-			"extra_000065": 5290, // 101
+			"farming_givexp": 5290, // 101
 			"drop_sound": 4170, // 537 chisel:drop_sound_id
 			"ge_category": 10 // 2195
 		},
@@ -2388878,8 +2388878,8 @@
 		"category": 137,
 		"extra": {
 			"levelrequire": 100, // 23 chisel:item_tier
-			"extra_00005A": 47, // 90
-			"extra_000065": 4630, // 101
+			"farming_on_plant_in_patch": 47, // 90
+			"farming_givexp": 4630, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 100, // 771 chisel:pickaxe_mining_level_req
@@ -2410706,7 +2410706,7 @@
 			"combatv2_travel_projanim": 200, // 2940
 			"huntcharm_staff": 1, // 3329 chisel:is_yaktwee_stick
 			"destroyondrop_mes": "You can reclaim another from the Sage in Lumbridge.", // 5417 chisel:destroy_msg
-			"extra_001621": 1 // 5665
+			"combatv2_charged_thrown": 1 // 5665
 		},
 		"femaleModels": [
 			137169,
@@ -2454986,7 +2454986,7 @@
 		},
 		"extra": {
 			"levelrequire": 11, // 23 chisel:item_tier
-			"extra_000065": 135, // 101
+			"farming_givexp": 135, // 101
 			"ge_category": 6 // 2195
 		},
 		"ground_actions_cursor": [
@@ -2455131,8 +2455131,8 @@
 		},
 		"extra": {
 			"levelrequire": 11, // 23 chisel:item_tier
-			"extra_00005A": 139, // 90
-			"extra_000065": 120, // 101
+			"farming_on_plant_in_patch": 139, // 90
+			"farming_givexp": 120, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 11, // 771 chisel:pickaxe_mining_level_req
@@ -2458616,7 +2458616,7 @@
 			"object_type": 1, // 5499
 			"crafting_progress_needed": 125, // 9122
 			"crafting_progress_product": 60541, // 9123
-			"extra_002554": "Can be used to make apex hide armour with 100 Crafting." // 9556
+			"recipe_custom_information": "Can be used to make apex hide armour with 100 Crafting." // 9556
 		},
 		"femaleModels": [
 			2338,
@@ -2495137,7 +2495137,7 @@
 			"meleeattack": 3100, // 3267 chisel:accuracy_melee_weapon
 			"mtxmgt_allow_keepsake": 1, // 4196 chisel:is_terrasaur_maul
 			"invent_augmented_version": 61474, // 5551 chisel:augmented_id
-			"extra_001654": 90, // 5716
+			"combatv2_weapon_level_override": 90, // 5716
 			"combat_set_effect": 39, // 7238 chisel:set_effect_group_id
 			"combatv2_item_passive_struct": 2908 // 8928
 		},
@@ -2495307,7 +2495307,7 @@
 			"meleeattack": 3100, // 3267 chisel:accuracy_melee_weapon
 			"mtxmgt_allow_keepsake": 1, // 4196 chisel:is_terrasaur_maul
 			"invent_augmented_version": 61476, // 5551 chisel:augmented_id
-			"extra_001654": 90, // 5716
+			"combatv2_weapon_level_override": 90, // 5716
 			"combat_set_effect": 39, // 7238 chisel:set_effect_group_id
 			"combatv2_item_passive_struct": 2908 // 8928
 		},
@@ -2495475,7 +2495475,7 @@
 			"meleeattack": 3100, // 3267 chisel:accuracy_melee_weapon
 			"mtxmgt_allow_keepsake": 1, // 4196 chisel:is_terrasaur_maul
 			"invent_augmented_version": 61472, // 5551 chisel:augmented_id
-			"extra_001654": 90, // 5716
+			"combatv2_weapon_level_override": 90, // 5716
 			"combat_set_effect": 39, // 7238 chisel:set_effect_group_id
 			"combatv2_item_passive_struct": 2908, // 8928
 			"combat_set_effect_item_piece_count": 2 // 9374
@@ -2495645,7 +2495645,7 @@
 			"combatv2_magic_weapon": 1, // 2827 chisel:unk_obliteration_val_9d9
 			"mtxmgt_allow_keepsake": 1, // 4196 chisel:is_terrasaur_maul
 			"invent_augmented_version": 61478, // 5551 chisel:augmented_id
-			"extra_001654": 90, // 5716
+			"combatv2_weapon_level_override": 90, // 5716
 			"combat_set_effect": 39, // 7238 chisel:set_effect_group_id
 			"combatv2_item_passive_struct": 2908, // 8928
 			"combat_set_effect_item_piece_count": 2 // 9374
@@ -2495825,7 +2495825,7 @@
 			"combatv2_ranged_weapon": 1, // 2826 chisel:is_ranged_weapon
 			"mtxmgt_allow_keepsake": 1, // 4196 chisel:is_terrasaur_maul
 			"invent_augmented_version": 61480, // 5551 chisel:augmented_id
-			"extra_001654": 90, // 5716
+			"combatv2_weapon_level_override": 90, // 5716
 			"combat_set_effect": 39, // 7238 chisel:set_effect_group_id
 			"combatv2_item_passive_struct": 2908 // 8928
 		},
@@ -2496007,7 +2496007,7 @@
 			"combatv2_ranged_weapon": 1, // 2826 chisel:is_ranged_weapon
 			"mtxmgt_allow_keepsake": 1, // 4196 chisel:is_terrasaur_maul
 			"invent_augmented_version": 61482, // 5551 chisel:augmented_id
-			"extra_001654": 90, // 5716
+			"combatv2_weapon_level_override": 90, // 5716
 			"combat_set_effect": 39, // 7238 chisel:set_effect_group_id
 			"combatv2_item_passive_struct": 2908 // 8928
 		},
@@ -2496178,7 +2496178,7 @@
 			"combatv2_sheath_model": 140243, // 2820 chisel:sheathed_weapon_model
 			"mtxmgt_allow_keepsake": 1, // 4196 chisel:is_terrasaur_maul
 			"invent_augmented_version": 61484, // 5551 chisel:augmented_id
-			"extra_001654": 90, // 5716
+			"combatv2_weapon_level_override": 90, // 5716
 			"combat_set_effect": 39, // 7238 chisel:set_effect_group_id
 			"necromancyattack": 3100, // 8879 chisel:accuracy_necromancy
 			"necromancy_strength": 13410, // 8881 chisel:damage_necromancy
@@ -2496347,7 +2496347,7 @@
 			"combatv2_sheath_model": 140283, // 2820 chisel:sheathed_weapon_model
 			"mtxmgt_allow_keepsake": 1, // 4196 chisel:is_terrasaur_maul
 			"invent_augmented_version": 61486, // 5551 chisel:augmented_id
-			"extra_001654": 90, // 5716
+			"combatv2_weapon_level_override": 90, // 5716
 			"combat_set_effect": 39, // 7238 chisel:set_effect_group_id
 			"necromancyattack": 3100, // 8879 chisel:accuracy_necromancy
 			"necromancy_strength": 13410, // 8881 chisel:damage_necromancy
@@ -2496872,7 +2496872,7 @@
 			"destroyondrop_mes": "You must augment another one using an augmentor. In addition, you will lose all the item's XP and gizmos.", // 5417 chisel:destroy_msg
 			"invent_contraption_type": 1, // 5524
 			"invent_base_object": 61456, // 5525 chisel:unaugmented_id
-			"extra_001654": 90, // 5716
+			"combatv2_weapon_level_override": 90, // 5716
 			"combat_set_effect": 39, // 7238 chisel:set_effect_group_id
 			"combatv2_item_passive_struct": 2908, // 8928
 			"combat_set_effect_item_piece_count": 2 // 9374
@@ -2497048,7 +2497048,7 @@
 			"destroyondrop_mes": "You must augment another one using an augmentor. In addition, you will lose all the item's XP and gizmos.", // 5417 chisel:destroy_msg
 			"invent_contraption_type": 1, // 5524
 			"invent_base_object": 61452, // 5525 chisel:unaugmented_id
-			"extra_001654": 90, // 5716
+			"combatv2_weapon_level_override": 90, // 5716
 			"combat_set_effect": 39, // 7238 chisel:set_effect_group_id
 			"combatv2_item_passive_struct": 2908 // 8928
 		},
@@ -2497224,7 +2497224,7 @@
 			"destroyondrop_mes": "You must augment another one using an augmentor. In addition, you will lose all the item's XP and gizmos.", // 5417 chisel:destroy_msg
 			"invent_contraption_type": 1, // 5524
 			"invent_base_object": 61454, // 5525 chisel:unaugmented_id
-			"extra_001654": 90, // 5716
+			"combatv2_weapon_level_override": 90, // 5716
 			"combat_set_effect": 39, // 7238 chisel:set_effect_group_id
 			"combatv2_item_passive_struct": 2908 // 8928
 		},
@@ -2497400,7 +2497400,7 @@
 			"destroyondrop_mes": "You must augment another one using an augmentor. In addition, you will lose all the item's XP and gizmos.", // 5417 chisel:destroy_msg
 			"invent_contraption_type": 1, // 5524
 			"invent_base_object": 61458, // 5525 chisel:unaugmented_id
-			"extra_001654": 90, // 5716
+			"combatv2_weapon_level_override": 90, // 5716
 			"combat_set_effect": 39, // 7238 chisel:set_effect_group_id
 			"combatv2_item_passive_struct": 2908, // 8928
 			"combat_set_effect_item_piece_count": 2 // 9374
@@ -2497585,7 +2497585,7 @@
 			"destroyondrop_mes": "You must augment another one using an augmentor. In addition, you will lose all the item's XP and gizmos.", // 5417 chisel:destroy_msg
 			"invent_contraption_type": 1, // 5524
 			"invent_base_object": 61460, // 5525 chisel:unaugmented_id
-			"extra_001654": 90, // 5716
+			"combatv2_weapon_level_override": 90, // 5716
 			"combat_set_effect": 39, // 7238 chisel:set_effect_group_id
 			"combatv2_item_passive_struct": 2908 // 8928
 		},
@@ -2497774,7 +2497774,7 @@
 			"destroyondrop_mes": "You must augment another one using an augmentor. In addition, you will lose all the item's XP and gizmos.", // 5417 chisel:destroy_msg
 			"invent_contraption_type": 1, // 5524
 			"invent_base_object": 61462, // 5525 chisel:unaugmented_id
-			"extra_001654": 90, // 5716
+			"combatv2_weapon_level_override": 90, // 5716
 			"combat_set_effect": 39, // 7238 chisel:set_effect_group_id
 			"combatv2_item_passive_struct": 2908 // 8928
 		},
@@ -2497952,7 +2497952,7 @@
 			"destroyondrop_mes": "You must augment another one using an augmentor. In addition, you will lose all the item's XP and gizmos.", // 5417 chisel:destroy_msg
 			"invent_contraption_type": 1, // 5524
 			"invent_base_object": 61464, // 5525 chisel:unaugmented_id
-			"extra_001654": 90, // 5716
+			"combatv2_weapon_level_override": 90, // 5716
 			"combat_set_effect": 39, // 7238 chisel:set_effect_group_id
 			"necromancyattack": 3100, // 8879 chisel:accuracy_necromancy
 			"necromancy_strength": 13410, // 8881 chisel:damage_necromancy
@@ -2498129,7 +2498129,7 @@
 			"destroyondrop_mes": "You must augment another one using an augmentor. In addition, you will lose all the item's XP and gizmos.", // 5417 chisel:destroy_msg
 			"invent_contraption_type": 1, // 5524
 			"invent_base_object": 61466, // 5525 chisel:unaugmented_id
-			"extra_001654": 90, // 5716
+			"combatv2_weapon_level_override": 90, // 5716
 			"combat_set_effect": 39, // 7238 chisel:set_effect_group_id
 			"necromancyattack": 3100, // 8879 chisel:accuracy_necromancy
 			"necromancy_strength": 13410, // 8881 chisel:damage_necromancy
@@ -2557837,7 +2557837,7 @@
 			"combatv2_ranged_weapon": 1, // 2826 chisel:is_ranged_weapon
 			"combatv2_travel_projanim": 200, // 2940
 			"destroyondrop_mes": "You can reclaim another from the Sage in Lumbridge.", // 5417 chisel:destroy_msg
-			"extra_001621": 1, // 5665
+			"combatv2_charged_thrown": 1, // 5665
 			"combatv2_item_effect_struct": 3655 // 6186 chisel:hover_text_id
 		},
 		"femaleModels": [
@@ -2571371,7 +2571371,7 @@
 		"baseModel": 139072,
 		"extra": {
 			"levelrequire": 69, // 23 chisel:item_tier
-			"extra_000065": 686, // 101
+			"farming_givexp": 686, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"ge_category": 13 // 2195
 		},
@@ -2571404,7 +2571404,7 @@
 		"baseModel": 139469,
 		"extra": {
 			"levelrequire": 96, // 23 chisel:item_tier
-			"extra_000065": 9390, // 101
+			"farming_givexp": 9390, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"ge_category": 13 // 2195
 		},
@@ -2571653,8 +2571653,8 @@
 		},
 		"extra": {
 			"levelrequire": 96, // 23 chisel:item_tier
-			"extra_00005A": 17, // 90
-			"extra_000065": 2570, // 101
+			"farming_on_plant_in_patch": 17, // 90
+			"farming_givexp": 2570, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 96, // 771 chisel:pickaxe_mining_level_req
@@ -2571715,8 +2571715,8 @@
 		},
 		"extra": {
 			"levelrequire": 69, // 23 chisel:item_tier
-			"extra_00005A": 85, // 90
-			"extra_000065": 1215, // 101
+			"farming_on_plant_in_patch": 85, // 90
+			"farming_givexp": 1215, // 101
 			"drop_sound": 4166, // 537 chisel:drop_sound_id
 			"use_requires_stat1": 19, // 770 chisel:skill_id_reference_2fd
 			"use_requires_stat_level1": 69, // 771 chisel:pickaxe_mining_level_req
@@ -2587479,7 +2587479,7 @@
 			"recipe_non_dummy_obj": 5096, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2587519,7 +2587519,7 @@
 			"recipe_non_dummy_obj": 5097, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2587559,7 +2587559,7 @@
 			"recipe_non_dummy_obj": 5098, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2587599,7 +2587599,7 @@
 			"recipe_non_dummy_obj": 5099, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2587639,7 +2587639,7 @@
 			"recipe_non_dummy_obj": 5100, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2587679,7 +2587679,7 @@
 			"recipe_non_dummy_obj": 14589, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2587719,7 +2587719,7 @@
 			"recipe_non_dummy_obj": 28265, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2587761,7 +2587761,7 @@
 			"recipe_non_dummy_obj": 58976, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2587800,7 +2587800,7 @@
 			"recipe_non_dummy_obj": 5305, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2587840,7 +2587840,7 @@
 			"recipe_non_dummy_obj": 5306, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2587882,7 +2587882,7 @@
 			"recipe_non_dummy_obj": 5307, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2587925,7 +2587925,7 @@
 			"recipe_non_dummy_obj": 5308, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2587968,7 +2587968,7 @@
 			"recipe_non_dummy_obj": 60670, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2588011,7 +2588011,7 @@
 			"recipe_non_dummy_obj": 5309, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2588054,7 +2588054,7 @@
 			"recipe_non_dummy_obj": 5310, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2588097,7 +2588097,7 @@
 			"recipe_non_dummy_obj": 5311, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2588137,7 +2588137,7 @@
 			"recipe_non_dummy_obj": 28263, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2588173,7 +2588173,7 @@
 			"recipe_non_dummy_obj": 28264, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2588217,7 +2588217,7 @@
 			"recipe_non_dummy_obj": 58882, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2588257,7 +2588257,7 @@
 			"recipe_non_dummy_obj": 5101, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2588300,7 +2588300,7 @@
 			"recipe_non_dummy_obj": 5102, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2588343,7 +2588343,7 @@
 			"recipe_non_dummy_obj": 5103, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2588386,7 +2588386,7 @@
 			"recipe_non_dummy_obj": 5104, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2588429,7 +2588429,7 @@
 			"recipe_non_dummy_obj": 5105, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2588472,7 +2588472,7 @@
 			"recipe_non_dummy_obj": 5106, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2588512,7 +2588512,7 @@
 			"recipe_non_dummy_obj": 28266, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2588552,7 +2588552,7 @@
 			"recipe_non_dummy_obj": 48716, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2588592,7 +2588592,7 @@
 			"recipe_non_dummy_obj": 48717, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2588632,7 +2588632,7 @@
 			"recipe_non_dummy_obj": 48718, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2588667,7 +2588667,7 @@
 			"recipe_non_dummy_obj": 5318, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2588706,7 +2588706,7 @@
 			"recipe_non_dummy_obj": 5319, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2588746,7 +2588746,7 @@
 			"recipe_non_dummy_obj": 5324, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2588786,7 +2588786,7 @@
 			"recipe_non_dummy_obj": 5322, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2588827,7 +2588827,7 @@
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"trh_extended_desc": "A sweetcorn seed - plant in an allotment patch. Used in Farming (20).", // 4085 chisel:th_text
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2588871,7 +2588871,7 @@
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"trh_extended_desc": "A strawberry seed - plant in an allotment patch. Used in Farming (31).", // 4085 chisel:th_text
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2588911,7 +2588911,7 @@
 			"recipe_non_dummy_obj": 5321, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2588951,7 +2588951,7 @@
 			"recipe_non_dummy_obj": 28260, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2588991,7 +2588991,7 @@
 			"recipe_non_dummy_obj": 28261, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2589032,7 +2589032,7 @@
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"trh_extended_desc": "A snape grass seed - plant in an allotment patch. Used in Farming (80).", // 4085 chisel:th_text
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2589073,7 +2589073,7 @@
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"trh_extended_desc": "A guam seed - plant in a herb patch.", // 4085 chisel:th_text
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2589116,7 +2589116,7 @@
 			"recipe_non_dummy_obj": 5292, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2589160,7 +2589160,7 @@
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"trh_extended_desc": "A tarromin seed - plant in a herb patch.", // 4085 chisel:th_text
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2589203,7 +2589203,7 @@
 			"recipe_non_dummy_obj": 5294, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2589247,7 +2589247,7 @@
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"trh_extended_desc": "A ranarr seed - plant in a herb patch.", // 4085 chisel:th_text
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2589291,7 +2589291,7 @@
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"trh_extended_desc": "A toadflax seed - plant in a herb patch.", // 4085 chisel:th_text
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2589334,7 +2589334,7 @@
 			"recipe_non_dummy_obj": 5297, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2589377,7 +2589377,7 @@
 			"recipe_non_dummy_obj": 14870, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2589421,7 +2589421,7 @@
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"trh_extended_desc": "An avantoe seed - plant in a herb patch.", // 4085 chisel:th_text
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2589464,7 +2589464,7 @@
 			"recipe_non_dummy_obj": 5299, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2589507,7 +2589507,7 @@
 			"recipe_non_dummy_obj": 37952, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2589551,7 +2589551,7 @@
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"trh_extended_desc": "A snapdragon seed - plant in a herb patch.", // 4085 chisel:th_text
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2589595,7 +2589595,7 @@
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"trh_extended_desc": "A cadantine seed - plant in a herb patch.", // 4085 chisel:th_text
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2589638,7 +2589638,7 @@
 			"recipe_non_dummy_obj": 5302, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2589681,7 +2589681,7 @@
 			"recipe_non_dummy_obj": 48201, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2589724,7 +2589724,7 @@
 			"recipe_non_dummy_obj": 5303, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2589768,7 +2589768,7 @@
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"trh_extended_desc": "A torstol seed - plant in a herb patch.", // 4085 chisel:th_text
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2589811,7 +2589811,7 @@
 			"recipe_non_dummy_obj": 21621, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2589854,7 +2589854,7 @@
 			"recipe_non_dummy_obj": 5281, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2589897,7 +2589897,7 @@
 			"recipe_non_dummy_obj": 64002, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2589937,7 +2589937,7 @@
 			"recipe_non_dummy_obj": 5282, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2589980,7 +2589980,7 @@
 			"recipe_non_dummy_obj": 64003, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2590023,7 +2590023,7 @@
 			"recipe_non_dummy_obj": 21620, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2590063,7 +2590063,7 @@
 			"recipe_non_dummy_obj": 48765, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2590103,7 +2590103,7 @@
 			"recipe_non_dummy_obj": 48766, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2590143,7 +2590143,7 @@
 			"recipe_non_dummy_obj": 5280, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2590183,7 +2590183,7 @@
 			"recipe_non_dummy_obj": 28258, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2590223,7 +2590223,7 @@
 			"recipe_non_dummy_obj": 28259, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2590263,7 +2590263,7 @@
 			"recipe_non_dummy_obj": 48763, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2590306,7 +2590306,7 @@
 			"recipe_non_dummy_obj": 48764, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2590345,7 +2590345,7 @@
 			"recipe_non_dummy_obj": 5370, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2590384,7 +2590384,7 @@
 			"recipe_non_dummy_obj": 5371, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2590423,7 +2590423,7 @@
 			"recipe_non_dummy_obj": 5372, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2590462,7 +2590462,7 @@
 			"recipe_non_dummy_obj": 5373, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2590501,7 +2590501,7 @@
 			"recipe_non_dummy_obj": 5374, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2590540,7 +2590540,7 @@
 			"recipe_non_dummy_obj": 5375, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2590579,7 +2590579,7 @@
 			"recipe_non_dummy_obj": 32294, // 2989 chisel:crafting_real_created_itemId
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2590622,7 +2590622,7 @@
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"trh_extended_desc": "This sapling is ready to be replanted in a fruit tree patch.", // 4085 chisel:th_text
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2590665,7 +2590665,7 @@
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"trh_extended_desc": "This sapling is ready to be replanted in a fruit tree patch.", // 4085 chisel:th_text
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2590708,7 +2590708,7 @@
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"trh_extended_desc": "This sapling is ready to be replanted in a fruit tree patch.", // 4085 chisel:th_text
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2590751,7 +2590751,7 @@
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"trh_extended_desc": "This sapling is ready to be replanted in a fruit tree patch.", // 4085 chisel:th_text
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2590794,7 +2590794,7 @@
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"trh_extended_desc": "This sapling is ready to be replanted in a fruit tree patch.", // 4085 chisel:th_text
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2590837,7 +2590837,7 @@
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"trh_extended_desc": "This sapling is ready to be replanted in a fruit tree patch.", // 4085 chisel:th_text
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2590880,7 +2590880,7 @@
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"trh_extended_desc": "This sapling is ready to be replanted in a fruit tree patch.", // 4085 chisel:th_text
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2590923,7 +2590923,7 @@
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"trh_extended_desc": "This sapling is ready to be replanted in a calquat tree patch.", // 4085 chisel:th_text
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2590966,7 +2590966,7 @@
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"trh_extended_desc": "This sapling is ready to be replanted in a fruit tree patch.", // 4085 chisel:th_text
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2591009,7 +2591009,7 @@
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"trh_extended_desc": "This sapling is ready to be replanted in a fruit tree patch.", // 4085 chisel:th_text
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,
@@ -2591052,7 +2591052,7 @@
 			"recipe_override_stack_make_limit": 1, // 2995 chisel:crafting_produced_quantity
 			"trh_extended_desc": "This sapling is ready to be replanted in a fruit tree patch.", // 4085 chisel:th_text
 			"recipe_add_to_inv": 0, // 8878
-			"extra_002555": 1 // 9557
+			"toplevel_v2_parent_resizeable": 1 // 9557
 		},
 		"ground_actions_cursor": [
 			null,

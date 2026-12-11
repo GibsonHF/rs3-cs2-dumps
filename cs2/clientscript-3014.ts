@@ -12,7 +12,7 @@ function script3014(int0: number): void {
     IF_SETONOP(callback(), comp(907, 37));  // lobbyscreen_pane_playerinfo:message_of_the_week
     IF_SETONOP(callback(), comp(907, 38));  // lobbyscreen_pane_playerinfo:special_gfx
     IF_SETOP(callback(script1), comp(907, 38));  // lobbyscreen_pane_playerinfo:special_gfx
-    IF_SETONTIMER(callback(), comp(906, 12));  // lobbyscreen:fss_counter_current
+    IF_SETONTIMER(callback(), comp(906, 12));  // lobbyscreen:bonus_xp_counter
     CC_DELETEALL(comp(907, 39));  // lobbyscreen_pane_playerinfo:message_of_the_week_dynamic
     IF_SETTEXT("", comp(907, 40));  // lobbyscreen_pane_playerinfo:message_text1
     var int7 = 0;
@@ -441,7 +441,7 @@ function script3014(int0: number): void {
                 } else {
                     int11 = ((DATE_MINUTES_FROMRUNEDAY(9018) + 720) - 1);
                     script3568(59441191, 59375628, int11, DATE_MINUTES(), -1, -1, 0, 0);
-                    IF_SETONTIMER(callback(script12275, 59441191, 59375628, int11, DATE_MINUTES(), -1, -1, 0, 0), comp(906, 12));  // lobbyscreen:fss_counter_current
+                    IF_SETONTIMER(callback(script12275, 59441191, 59375628, int11, DATE_MINUTES(), -1, -1, 0, 0), comp(906, 12));  // lobbyscreen:bonus_xp_counter
                 };
             } else if ((varbitplayer_48641 == 0)) {
                 if ((varplayer_6601 > 0)) {
@@ -637,7 +637,7 @@ function script3014(int0: number): void {
             } else {
                 int11 = ((DATE_MINUTES_FROMRUNEDAY(9018) + 720) - 1);
                 script3568(59441191, 59375628, int11, DATE_MINUTES(), -1, -1, 0, 0);
-                IF_SETONTIMER(callback(script12275, 59441191, 59375628, int11, DATE_MINUTES(), -1, -1, 0, 0), comp(906, 12));  // lobbyscreen:fss_counter_current
+                IF_SETONTIMER(callback(script12275, 59441191, 59375628, int11, DATE_MINUTES(), -1, -1, 0, 0), comp(906, 12));  // lobbyscreen:bonus_xp_counter
             };
         } else if (((varplayer_6601 > 9018) || (varplayer_6601 < 7922))) {
             if ((varplayer_6601 > 0)) {
@@ -1025,7 +1025,7 @@ function script3014(int0: number): void {
             } else {
                 int11 = ((DATE_MINUTES_FROMRUNEDAY(9018) + 720) - 1);
                 script3568(59441191, 59375628, int11, DATE_MINUTES(), -1, -1, 0, 0);
-                IF_SETONTIMER(callback(script12275, 59441191, 59375628, int11, DATE_MINUTES(), -1, -1, 0, 0), comp(906, 12));  // lobbyscreen:fss_counter_current
+                IF_SETONTIMER(callback(script12275, 59441191, 59375628, int11, DATE_MINUTES(), -1, -1, 0, 0), comp(906, 12));  // lobbyscreen:bonus_xp_counter
             };
         } else if ((varbitplayer_48641 == 0)) {
             if ((varplayer_6601 > 0)) {
@@ -1221,7 +1221,7 @@ function script3014(int0: number): void {
         } else {
             int11 = ((DATE_MINUTES_FROMRUNEDAY(9018) + 720) - 1);
             script3568(59441191, 59375628, int11, DATE_MINUTES(), -1, -1, 0, 0);
-            IF_SETONTIMER(callback(script12275, 59441191, 59375628, int11, DATE_MINUTES(), -1, -1, 0, 0), comp(906, 12));  // lobbyscreen:fss_counter_current
+            IF_SETONTIMER(callback(script12275, 59441191, 59375628, int11, DATE_MINUTES(), -1, -1, 0, 0), comp(906, 12));  // lobbyscreen:bonus_xp_counter
         };
     } else if ((varplayer_6601 == 9018)) {
         if ((((DATE_MINUTES() >= (DATE_MINUTES_FROMRUNEDAY(9018) + 720)) || (varplayer_6601 > 9018)) || (varplayer_6601 < 7922))) {
@@ -1610,7 +1610,7 @@ function script3014(int0: number): void {
             } else {
                 int11 = ((DATE_MINUTES_FROMRUNEDAY(9018) + 720) - 1);
                 script3568(59441191, 59375628, int11, DATE_MINUTES(), -1, -1, 0, 0);
-                IF_SETONTIMER(callback(script12275, 59441191, 59375628, int11, DATE_MINUTES(), -1, -1, 0, 0), comp(906, 12));  // lobbyscreen:fss_counter_current
+                IF_SETONTIMER(callback(script12275, 59441191, 59375628, int11, DATE_MINUTES(), -1, -1, 0, 0), comp(906, 12));  // lobbyscreen:bonus_xp_counter
             };
         } else if ((varbitplayer_48641 == 0)) {
             if ((varplayer_6601 > 0)) {
@@ -1806,7 +1806,7 @@ function script3014(int0: number): void {
         } else {
             int11 = ((DATE_MINUTES_FROMRUNEDAY(9018) + 720) - 1);
             script3568(59441191, 59375628, int11, DATE_MINUTES(), -1, -1, 0, 0);
-            IF_SETONTIMER(callback(script12275, 59441191, 59375628, int11, DATE_MINUTES(), -1, -1, 0, 0), comp(906, 12));  // lobbyscreen:fss_counter_current
+            IF_SETONTIMER(callback(script12275, 59441191, 59375628, int11, DATE_MINUTES(), -1, -1, 0, 0), comp(906, 12));  // lobbyscreen:bonus_xp_counter
         };
     } else if (((varplayer_6601 > 9018) || (varplayer_6601 < 7922))) {
         if ((varplayer_6601 > 0)) {
@@ -2194,7 +2194,7 @@ function script3014(int0: number): void {
         } else {
             int11 = ((DATE_MINUTES_FROMRUNEDAY(9018) + 720) - 1);
             script3568(59441191, 59375628, int11, DATE_MINUTES(), -1, -1, 0, 0);
-            IF_SETONTIMER(callback(script12275, 59441191, 59375628, int11, DATE_MINUTES(), -1, -1, 0, 0), comp(906, 12));  // lobbyscreen:fss_counter_current
+            IF_SETONTIMER(callback(script12275, 59441191, 59375628, int11, DATE_MINUTES(), -1, -1, 0, 0), comp(906, 12));  // lobbyscreen:bonus_xp_counter
         };
     } else if ((varbitplayer_48641 == 0)) {
         if ((varplayer_6601 > 0)) {
@@ -2390,7 +2390,7 @@ function script3014(int0: number): void {
     } else {
         int11 = ((DATE_MINUTES_FROMRUNEDAY(9018) + 720) - 1);
         script3568(59441191, 59375628, int11, DATE_MINUTES(), -1, -1, 0, 0);
-        IF_SETONTIMER(callback(script12275, 59441191, 59375628, int11, DATE_MINUTES(), -1, -1, 0, 0), comp(906, 12));  // lobbyscreen:fss_counter_current
+        IF_SETONTIMER(callback(script12275, 59441191, 59375628, int11, DATE_MINUTES(), -1, -1, 0, 0), comp(906, 12));  // lobbyscreen:bonus_xp_counter
     };
     return;
 }

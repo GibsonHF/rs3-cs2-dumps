@@ -1,6 +1,6 @@
 {
-  "revision": 951,
-  "date": "2026-10-22",
+  "revision": 952,
+  "date": "2026-12-11",
   "entries": {
     "0": "gloves",
     "1": "weapon_staff",
@@ -5876,6 +5876,29 @@
     "5871": "quest_wendle_heralds_blood_knight_boss_minion_sanguine_heart",
     "5872": "hogfish",
     "5873": "claret_crab",
-    "5874": "blood_knight_boss"
+    "5874": "blood_knight_boss",
+    "5875": "clover_necklace_cosmetic",
+    "5876": "mtx163_arcane_scholar_outfit",
+    "5877": "necromancy_training_icon",
+    "5878": "agility_course_icon",
+    "5879": "dungeoneering_dungeon_icon",
+    "5880": "omge_skill_master_necromancy_mapelement",
+    "5881": "hunter_site_icon",
+    "5882": "fai_lumbridge_lumberjack",
+    "5883": "saltfish_net",
+    "5884": "saltfish_bait",
+    "5885": "memberfish_net",
+    "5886": "memberfish_harpoon",
+    "5887": "rarefish_cage",
+    "5888": "rarefish_harpoon",
+    "5889": "dwarf_mines_mining",
+    "5890": "lumbcat_mage",
+    "5891": "freshfish_lure",
+    "5892": "freshfish_bait",
+    "5893": "monkfish_net",
+    "5894": "monkfish_harpoon",
+    "5895": "cavefish_net",
+    "5896": "cavefish_bait",
+    "5897": "onboarding"
   }
 }

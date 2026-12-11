@@ -18,7 +18,7 @@ function script6455(int0: number): void {
     script6454(-1, -1, varbitplayer_34341);
     varclient_2699 = -1;
     script10993(22);
-    IF_SETHIDE(true, comp(1311, 483));  // mtxmgt:neutral_button_on_layer
+    IF_SETHIDE(true, comp(1311, 483));  // mtxmgt:toggle_button_layer
     IF_SETHIDE(true, comp(1311, 447));  // mtxmgt:no_activate_layer
     script6876(varbitplayer_673);
     script6873();

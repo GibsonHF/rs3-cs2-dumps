@@ -1,6 +1,6 @@
 //
 function script21570(): void {
-    CC_CREATE[1](comp(1218, 251), 5, IF_GETNEXTSUBID(comp(1218, 251)));  // skillguide:members_locked_tooltip
+    CC_CREATE[1](comp(1218, 251), 5, IF_GETNEXTSUBID(comp(1218, 251)));  // skillguide:entry_list_image_layer
     CC_SETSIZE[1](36, 32, 0, 0);
     CC_SETPOSITION[1](6, (int1 + 6), 0, 0);
     var int4 = 0;
@@ -48,7 +48,7 @@ function script21570(): void {
     if (((int6 != -1 as stat) && (script11863(int6) < int7))) {
         int10 = 1;
     };
-    CC_CREATE[1](comp(1218, 251), 4, IF_GETNEXTSUBID(comp(1218, 251)));  // skillguide:members_locked_tooltip
+    CC_CREATE[1](comp(1218, 251), 4, IF_GETNEXTSUBID(comp(1218, 251)));  // skillguide:entry_list_image_layer
     CC_SETPOSITION[1](42, int1, 0, 0);
     CC_SETTEXTFONT[1](28 as fontmetrics);
     CC_SETTEXTSHADOW[1](true);
@@ -61,12 +61,12 @@ function script21570(): void {
     CC_SETTEXTALIGN[1](1, 1, 13);
     CC_SETSIZE[1](26, 44, 0, 0);
     if ((int8 == 1)) {
-        CC_CREATE[1](comp(1218, 251), 4, IF_GETNEXTSUBID(comp(1218, 251)));  // skillguide:members_locked_tooltip
+        CC_CREATE[1](comp(1218, 251), 4, IF_GETNEXTSUBID(comp(1218, 251)));  // skillguide:entry_list_image_layer
         CC_SETPOSITION[1](75, (int1 + 6), 0, 0);
         CC_SETSIZE[1](30, 30, 0, 0);
         script14928("Members' only");
     };
-    CC_CREATE[1](comp(1218, 251), 4, IF_GETNEXTSUBID(comp(1218, 251)));  // skillguide:members_locked_tooltip
+    CC_CREATE[1](comp(1218, 251), 4, IF_GETNEXTSUBID(comp(1218, 251)));  // skillguide:entry_list_image_layer
     CC_SETPOSITION[1](109, int1, 0, 0);
     CC_SETTEXT[1](string0);
     if ((int2 != -1)) {
@@ -117,14 +117,14 @@ function script21570(): void {
     stack(int2);
     script21602();
     if ((BRANCH_EQUALS(1) || (int3 != -1))) {
-        CC_CREATE[1](comp(1218, 251), 5, IF_GETNEXTSUBID(comp(1218, 251)));  // skillguide:members_locked_tooltip
+        CC_CREATE[1](comp(1218, 251), 5, IF_GETNEXTSUBID(comp(1218, 251)));  // skillguide:entry_list_image_layer
         CC_SETPOSITION[1](3, (int1 + 10), 2, 0);
         CC_SETGRAPHIC[1](27844 as graphic);
         CC_SETSIZE[1](24, 24, 0, 0);
         CC_SETONMOUSEOVER[1](callback(script5336, -2147483645, -2147483643, int11));
         CC_SETONMOUSELEAVE[1](callback(script5336, -2147483645, -2147483643, int12));
     };
-    if ((CC_FIND(comp(1218, 249), int0) == 1)) {  // skillguide:info_holder_active_1
+    if ((CC_FIND(comp(1218, 249), int0) == 1)) {  // skillguide:entry_list_content_layer
         CC_SETPOSITION(5, int1, 0, 0);
         CC_SETONTIMER(callback());
     };

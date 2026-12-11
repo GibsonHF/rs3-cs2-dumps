@@ -1,6 +1,6 @@
 {
-  "revision": 951,
-  "date": "2026-10-22",
+  "revision": 952,
+  "date": "2026-12-11",
   "entries": {
     "0": "human_climbing",
     "1": "human_1",
@@ -2560,6 +2560,22 @@
     "2555": "mtx_scimitar_bas",
     "2556": "mtx_crossbow_bas",
     "2557": "mtx_achievement_banner_2012",
+    "2558": "dragon_hatchling",
+    "2559": "bat_standard_large",
+    "2560": "wolf_dire",
+    "2561": "wolf_juvenile_dire",
+    "2562": "domestic_cat_scaled_down",
+    "2563": "domestic_cat_titanic_front",
+    "2564": "domestic_cat_titanic_rear",
+    "2565": "domestic_cat_sleeping",
+    "2566": "dragon_boss_vorkath_tut_island_custcene",
+    "2567": "dragon_adult_elvarg_pet",
+    "2568": "human_skeleton_sitting",
+    "2569": "human_skeleton_sitting_floor",
+    "2570": "human_zombie_combat_armed",
+    "2571": "imp_2023_armed",
+    "2572": "lotg_high_priest_ready_26_update",
+    "2573": "ra4_dwarf_mining_lfm_2",
     "2574": "mtx_dh_sword_bas",
     "2575": "wof13_player_water_balloon",
     "2576": "wof13_beachball",
@@ -4936,6 +4952,11 @@
     "4947": "strigoi_scaled_down",
     "4948": "werewolf_combat",
     "4949": "sanguine_werewolf_combat",
-    "4950": "sanguine_werewolf_elite_combat"
+    "4950": "sanguine_werewolf_elite_combat",
+    "4951": "ra4_dwarf_mining_lfm_3",
+    "4952": "ra4_dwarf_mining_lfm_4",
+    "4953": "ra4_dwarf_mining_lfm_5",
+    "4954": "ra4_dwarf_mining_lfm_6",
+    "4955": "vampire_slayer_qip_count_draynor_remaster"
   }
 }

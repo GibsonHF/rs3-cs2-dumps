@@ -176,7 +176,7 @@ function script7869(int0: number, int1: number, int2: number, int3: number, int4
             CC_DELETEALL(comp(1420, 98));  // acc_create:items_bg
             CC_DELETEALL(comp(1420, 99));  // acc_create:items_icon
             CC_DELETEALL(comp(1420, 100));  // acc_create:items_member
-            CC_DELETEALL(comp(1420, 126));  // acc_create:colour_border_2
+            CC_DELETEALL(comp(1420, 126));  // acc_create:colours
             CC_DELETEALL(comp(1420, 101));  // acc_create:menu_scrollbar
             return;
         }
@@ -252,15 +252,15 @@ function script7869(int0: number, int1: number, int2: number, int3: number, int4
         IF_SETSCROLLSIZE(0, 0, comp(1420, 97));  // acc_create:items_scrolling
         CC_DELETEALL(comp(1420, 101));  // acc_create:menu_scrollbar
     };
-    CC_DELETEALL(comp(1420, 126));  // acc_create:colour_border_2
+    CC_DELETEALL(comp(1420, 126));  // acc_create:colours
     var int34 = -1;
     int28 = -1;
     int21 = 0;
     var int35 = (45 + 15);
-    var int36 = ((IF_GETWIDTH(comp(1420, 126)) - (5 * 45)) / 2);  // acc_create:colour_border_2
+    var int36 = ((IF_GETWIDTH(comp(1420, 126)) - (5 * 45)) / 2);  // acc_create:colours
     var int37 = ((int35 * 5) - 15);
-    int37 = ((IF_GETWIDTH(comp(1420, 126)) - int37) / 2);  // acc_create:colour_border_2
-    var int38 = (IF_GETHEIGHT(comp(1420, 126)) / int35);  // acc_create:colour_border_2
+    int37 = ((IF_GETWIDTH(comp(1420, 126)) - int37) / 2);  // acc_create:colours
+    var int38 = (IF_GETHEIGHT(comp(1420, 126)) / int35);  // acc_create:colours
     var int39 = 0;
     var int40 = 19;
     var int41 = 0;
@@ -278,11 +278,11 @@ function script7869(int0: number, int1: number, int2: number, int3: number, int4
                             int40 = (int40 + 50);
                         };
                     };
-                    CC_CREATE(comp(1420, 126), 3, (int21 * 2));  // acc_create:colour_border_2
+                    CC_CREATE(comp(1420, 126), 3, (int21 * 2));  // acc_create:colours
                     CC_SETSIZE(45, 45, 0, 0);
                     CC_SETPOSITION((int37 + (MODULO(int21, 5) * int35)), (int40 + 5), 0, 0);
                     CC_SETFILL(1);
-                    CC_CREATE[1](comp(1420, 126), 5, ((int21 * 2) + 1));  // acc_create:colour_border_2
+                    CC_CREATE[1](comp(1420, 126), 5, ((int21 * 2) + 1));  // acc_create:colours
                     CC_SETSIZE[1]((CC_GETWIDTH() + 7), (CC_GETHEIGHT() + 7), 0, 0);
                     CC_SETPOSITION[1]((CC_GETX() - (7 / 2)), (CC_GETY() - (7 / 2)), 0, 0);
                     CC_SETGRAPHIC[1](19663 as graphic);
@@ -329,7 +329,7 @@ function script7869(int0: number, int1: number, int2: number, int3: number, int4
     } else {
         int23 = 0;
     };
-    IF_SETSIZE(0, int41, 1, 0, comp(1420, 123));  // acc_create:colour_name_1
+    IF_SETSIZE(0, int41, 1, 0, comp(1420, 123));  // acc_create:colours_sliding
     script15575(int28);
     script15576();
     int23 = (int23 * 2);
@@ -339,7 +339,7 @@ function script7869(int0: number, int1: number, int2: number, int3: number, int4
     int23 = (int23 + 1);
     CC_CREATE[1]();
     if ((int28 != -1)) {
-        if ((CC_FIND(comp(1420, 126), int28) == 1)) {  // acc_create:colour_border_2
+        if ((CC_FIND(comp(1420, 126), int28) == 1)) {  // acc_create:colours
             CC_SETSIZE[1]((CC_GETWIDTH() + 0), (CC_GETHEIGHT() + 0), 0, 0);
             CC_SETPOSITION[1]((CC_GETX() - (0 / 2)), (CC_GETY() - (0 / 2)), 0, 0);
             CC_SETGRAPHIC[1](19634 as graphic);

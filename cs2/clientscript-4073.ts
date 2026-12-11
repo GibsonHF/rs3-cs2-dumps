@@ -20,10 +20,10 @@ function script4073(): void {
             LOBBY_ENTERLOBBY_SSO(varclient_4192, varclient_4193);
         };
         varclient_3708 = 1;
-        IF_SETHIDE(true, comp(744, 94));  // loginscreen:username_input_group_graphic_active
+        IF_SETHIDE(true, comp(744, 94));  // loginscreen:login
         script15662("Signing in...", -1, 0);
         varclient_1100 = -3;
-        IF_SETONTIMER(callback(script2946, 0), comp(744, 174));  // loginscreen:com_174
+        IF_SETONTIMER(callback(script2946, 0), comp(744, 174));  // loginscreen:login_progress_popup
     } else {
         unk11627();
         if (BRANCH_EQUALS(2)) {
@@ -44,10 +44,10 @@ function script4073(): void {
                     LOBBY_ENTERLOBBY_SSO(varclient_4192, varclient_4193);
                 };
                 varclient_3708 = 1;
-                IF_SETHIDE(true, comp(744, 94));  // loginscreen:username_input_group_graphic_active
+                IF_SETHIDE(true, comp(744, 94));  // loginscreen:login
                 script15662("Signing in...", -1, 0);
                 varclient_1100 = -3;
-                IF_SETONTIMER(callback(script2946, 0), comp(744, 174));  // loginscreen:com_174
+                IF_SETONTIMER(callback(script2946, 0), comp(744, 174));  // loginscreen:login_progress_popup
             };
         };
     };

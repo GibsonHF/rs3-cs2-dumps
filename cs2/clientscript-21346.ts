@@ -1,6 +1,6 @@
 //
 function script21346(): void {
-    if ((IF_GETWIDTH(comp(870, 6)) <= 0)) {  // trh56_dragon_pendant_metalic_abilities:ability_name1
+    if ((IF_GETWIDTH(comp(870, 6)) <= 0)) {
         return;
     };
     if ((varbitclient_14896 == 1)) {

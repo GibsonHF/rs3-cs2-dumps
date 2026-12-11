@@ -15,7 +15,7 @@ function script7198(): void {
         IF_SETHIDE(true, comp(1477, 94));  // toplevel_v2:minimap_window_background
         IF_SETHIDE(true, comp(1477, 69));  // toplevel_v2:action_window_background
         IF_SETHIDE(true, comp(1477, 63));  // toplevel_v2:buttons_window_background
-        IF_SETHIDE(true, comp(1477, 665));  // toplevel_v2:calendar_window_border
+        IF_SETHIDE(true, comp(1477, 665));  // toplevel_v2:hud_window_background
     };
     if ((varclient_4667 < 64)) {
         varclient_4667 = (64 + ((1024 - 64) / 2));

@@ -41,20 +41,20 @@ function script19464(): void {
         var int14 = -1;
         if ((int2 == -1)) {
             script19444(108003364, 108003363, 108003362, 108003367, 108003366, 108003365);
-            IF_SETHIDE(false, comp(1648, 36));
-            IF_SETNPCMODEL(31413 as npc, comp(1648, 36));
-            IF_SETMODELANIM(27114 as seq, comp(1648, 36));
-            IF_SETMODELANGLE(0, 100, 0, 0, 0, 700, comp(1648, 36));
-            IF_SETHIDE(false, comp(1648, 35));
-            IF_SETNPCMODEL(31414 as npc, comp(1648, 35));
-            IF_SETMODELANIM(20949 as seq, comp(1648, 35));
-            IF_SETMODELANGLE(-80, 60, 0, 0, 0, 800, comp(1648, 35));
-            IF_SETHIDE(false, comp(1648, 34));
-            IF_SETNPCMODEL(31413 as npc, comp(1648, 34));
-            IF_SETMODELANIM(20949 as seq, comp(1648, 34));
-            IF_SETMODELANGLE(80, 60, 0, 0, 0, 800, comp(1648, 34));
+            IF_SETHIDE(false, comp(1648, 36));  // adventure_guide_template:node_blocker_5
+            IF_SETNPCMODEL(31413 as npc, comp(1648, 36));  // adventure_guide_template:node_blocker_5
+            IF_SETMODELANIM(27114 as seq, comp(1648, 36));  // adventure_guide_template:node_blocker_5
+            IF_SETMODELANGLE(0, 100, 0, 0, 0, 700, comp(1648, 36));  // adventure_guide_template:node_blocker_5
+            IF_SETHIDE(false, comp(1648, 35));  // adventure_guide_template:node_size_fix_4
+            IF_SETNPCMODEL(31414 as npc, comp(1648, 35));  // adventure_guide_template:node_size_fix_4
+            IF_SETMODELANIM(20949 as seq, comp(1648, 35));  // adventure_guide_template:node_size_fix_4
+            IF_SETMODELANGLE(-80, 60, 0, 0, 0, 800, comp(1648, 35));  // adventure_guide_template:node_size_fix_4
+            IF_SETHIDE(false, comp(1648, 34));  // adventure_guide_template:com_34
+            IF_SETNPCMODEL(31413 as npc, comp(1648, 34));  // adventure_guide_template:com_34
+            IF_SETMODELANIM(20949 as seq, comp(1648, 34));  // adventure_guide_template:com_34
+            IF_SETMODELANGLE(80, 60, 0, 0, 0, 800, comp(1648, 34));  // adventure_guide_template:com_34
             string0 = "Congratulations - you have completed all the Group Ironman Journey Achievements!";
-            IF_SETHIDE(true, comp(1648, 32));
+            IF_SETHIDE(true, comp(1648, 32));  // adventure_guide_template:nameplate_4
         } else {
             int3 = DB_GETFIELDCOUNT(int2, 1253408);
             int4 = DB_GETFIELDCOUNT(int2, 1253440);
@@ -99,10 +99,10 @@ function script19464(): void {
                 script21456();
             };
         };
-        int11 = IF_GETWIDTH(comp(1648, 40));
+        int11 = IF_GETWIDTH(comp(1648, 40));  // adventure_guide_template:com_40
         int12 = MAX(30, (10 + script15891(string0, int11, 41, 0)));
-        IF_SETTEXT(string0, comp(1648, 42));
-        IF_SETSIZE(0, int12, 1, 0, comp(1648, 40));
+        IF_SETTEXT(string0, comp(1648, 42));  // adventure_guide_template:node_size_fix_5
+        IF_SETSIZE(0, int12, 1, 0, comp(1648, 40));  // adventure_guide_template:com_40
         return;
     };
     int3 = 0;
@@ -120,20 +120,20 @@ function script19464(): void {
     int14 = -1;
     if ((int2 == -1)) {
         script19444(108003364, 108003363, 108003362, 108003367, 108003366, 108003365);
-        IF_SETHIDE(false, comp(1648, 36));
-        IF_SETNPCMODEL(31413 as npc, comp(1648, 36));
-        IF_SETMODELANIM(27114 as seq, comp(1648, 36));
-        IF_SETMODELANGLE(0, 100, 0, 0, 0, 700, comp(1648, 36));
-        IF_SETHIDE(false, comp(1648, 35));
-        IF_SETNPCMODEL(31414 as npc, comp(1648, 35));
-        IF_SETMODELANIM(20949 as seq, comp(1648, 35));
-        IF_SETMODELANGLE(-80, 60, 0, 0, 0, 800, comp(1648, 35));
-        IF_SETHIDE(false, comp(1648, 34));
-        IF_SETNPCMODEL(31413 as npc, comp(1648, 34));
-        IF_SETMODELANIM(20949 as seq, comp(1648, 34));
-        IF_SETMODELANGLE(80, 60, 0, 0, 0, 800, comp(1648, 34));
+        IF_SETHIDE(false, comp(1648, 36));  // adventure_guide_template:node_blocker_5
+        IF_SETNPCMODEL(31413 as npc, comp(1648, 36));  // adventure_guide_template:node_blocker_5
+        IF_SETMODELANIM(27114 as seq, comp(1648, 36));  // adventure_guide_template:node_blocker_5
+        IF_SETMODELANGLE(0, 100, 0, 0, 0, 700, comp(1648, 36));  // adventure_guide_template:node_blocker_5
+        IF_SETHIDE(false, comp(1648, 35));  // adventure_guide_template:node_size_fix_4
+        IF_SETNPCMODEL(31414 as npc, comp(1648, 35));  // adventure_guide_template:node_size_fix_4
+        IF_SETMODELANIM(20949 as seq, comp(1648, 35));  // adventure_guide_template:node_size_fix_4
+        IF_SETMODELANGLE(-80, 60, 0, 0, 0, 800, comp(1648, 35));  // adventure_guide_template:node_size_fix_4
+        IF_SETHIDE(false, comp(1648, 34));  // adventure_guide_template:com_34
+        IF_SETNPCMODEL(31413 as npc, comp(1648, 34));  // adventure_guide_template:com_34
+        IF_SETMODELANIM(20949 as seq, comp(1648, 34));  // adventure_guide_template:com_34
+        IF_SETMODELANGLE(80, 60, 0, 0, 0, 800, comp(1648, 34));  // adventure_guide_template:com_34
         string0 = "Congratulations - you have completed all the Group Ironman Journey Achievements!";
-        IF_SETHIDE(true, comp(1648, 32));
+        IF_SETHIDE(true, comp(1648, 32));  // adventure_guide_template:nameplate_4
     } else {
         int3 = DB_GETFIELDCOUNT(int2, 1253408);
         int4 = DB_GETFIELDCOUNT(int2, 1253440);
@@ -178,9 +178,9 @@ function script19464(): void {
             script21456();
         };
     };
-    int11 = IF_GETWIDTH(comp(1648, 40));
+    int11 = IF_GETWIDTH(comp(1648, 40));  // adventure_guide_template:com_40
     int12 = MAX(30, (10 + script15891(string0, int11, 41, 0)));
-    IF_SETTEXT(string0, comp(1648, 42));
-    IF_SETSIZE(0, int12, 1, 0, comp(1648, 40));
+    IF_SETTEXT(string0, comp(1648, 42));  // adventure_guide_template:node_size_fix_5
+    IF_SETSIZE(0, int12, 1, 0, comp(1648, 40));  // adventure_guide_template:com_40
     return;
 }

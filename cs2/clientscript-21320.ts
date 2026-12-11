@@ -16,11 +16,11 @@ function script21320(): void {
         int4 = script19840(int3);
     };
     varbitclient_14894 = int4;
-    if (((int3 == -1) || (IF_FIND(comp(1245, 2)) == 0))) {  // dxp_token_info:info
+    if (((int3 == -1) || (IF_FIND(comp(1245, 2)) == 0))) {
         script21395();
         return;
     };
-    IF_SETHIDE(false, comp(1628, 10));
+    IF_SETHIDE(false, comp(1628, 10));  // adventure_guide_journey_main:left_panel
     stack(int3);
     stack(int4);
     stack(106692618);

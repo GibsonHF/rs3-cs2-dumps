@@ -20,7 +20,7 @@ function script3236(int0: number, int1: number, int2: number, int3: number, int4
             break;
         }
     };
-    if ((IF_GETHIDE(comp(744, 196)) == true)) {  // loginscreen:popup_content_layer
+    if ((IF_GETHIDE(comp(744, 196)) == true)) {  // loginscreen:softkeyboard_close_layer
         script315();
     };
     if ((script13749() == 1)) {

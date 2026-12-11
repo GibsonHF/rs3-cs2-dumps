@@ -1,6 +1,6 @@
 //
 function script21370(): void {
-    var int9 = comp(870, 16);  // trh56_dragon_pendant_metalic_abilities:mainmodal_window_border
+    var int9 = comp(870, 16);
     var int10 = 57016330;
     var int4 = (int4 + 1);
     IF_SETPOSITION((int0 + (((int2 - int0) / int5) * int4)), (int1 + (((int3 - int1) / int5) * int4)), 0, 0, int9);

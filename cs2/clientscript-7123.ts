@@ -7,12 +7,12 @@ function script7123(): void {
     if ((int0 == -1 as obj)) {
         IF_SETHIDE(true, comp(1370, 5));  // makex2012:info_overview
         IF_SETHIDE(true, comp(1370, 15));  // makex2012:info_listing
-        IF_SETHIDE(true, comp(1370, 24));  // makex2012:make_layer
+        IF_SETHIDE(true, comp(1370, 24));  // makex2012:info_scrollbar
         return;
     };
     IF_SETHIDE(false, comp(1370, 5));  // makex2012:info_overview
     IF_SETHIDE(false, comp(1370, 15));  // makex2012:info_listing
-    IF_SETHIDE(false, comp(1370, 24));  // makex2012:make_layer
+    IF_SETHIDE(false, comp(1370, 24));  // makex2012:info_scrollbar
     var int1 = item_getparam(int0, 2989);
     if ((int1 == -1 as obj)) {
         int1 = int0;
@@ -82,35 +82,35 @@ function script7123(): void {
     var int4 = ((IF_GETY(comp(1370, 16)) + IF_GETHEIGHT(comp(1370, 16))) + 2);  // makex2012:info_value
     var int5 = 0;
     var int6 = ((IF_GETY(comp(1370, 34)) + IF_GETHEIGHT(comp(1370, 34))) + 2);
-    IF_SETPOSITION(IF_GETX(comp(1370, 19)), int4, 0, 0, comp(1370, 19));  // makex2012:info_requirements
+    IF_SETPOSITION(IF_GETX(comp(1370, 19)), int4, 0, 0, comp(1370, 19));  // makex2012:info_information
     stack(int0);
     stack(int6);
     stack(89784339);
     script21641();
     int5 = [];
     if ((int5 > int6)) {
-        IF_SETHIDE(false, comp(1370, 19));  // makex2012:info_requirements
+        IF_SETHIDE(false, comp(1370, 19));  // makex2012:info_information
         int4 = ((int4 + int5) + 2);
     } else {
-        IF_SETHIDE(true, comp(1370, 19));  // makex2012:info_requirements
+        IF_SETHIDE(true, comp(1370, 19));  // makex2012:info_information
     };
-    int6 = ((IF_GETY(comp(1370, 21)) + IF_GETHEIGHT(comp(1370, 21))) + 2);  // makex2012:info_materials
-    IF_SETPOSITION(IF_GETX(comp(1370, 20)), int4, 0, 0, comp(1370, 20));  // makex2012:info_requirements_header
+    int6 = ((IF_GETY(comp(1370, 21)) + IF_GETHEIGHT(comp(1370, 21))) + 2);  // makex2012:info_requirements_header
+    IF_SETPOSITION(IF_GETX(comp(1370, 20)), int4, 0, 0, comp(1370, 20));  // makex2012:info_requirements
     int5 = script7127(int0, int6, 89784340);
     if ((int5 > int6)) {
-        IF_SETHIDE(false, comp(1370, 20));  // makex2012:info_requirements_header
+        IF_SETHIDE(false, comp(1370, 20));  // makex2012:info_requirements
         int4 = ((int4 + int5) + 2);
     } else {
-        IF_SETHIDE(true, comp(1370, 20));  // makex2012:info_requirements_header
+        IF_SETHIDE(true, comp(1370, 20));  // makex2012:info_requirements
     };
-    IF_SETPOSITION(IF_GETX(comp(1370, 22)), int4, 0, 0, comp(1370, 22));  // makex2012:info_materials_header
-    int6 = ((IF_GETY(comp(1370, 23)) + IF_GETHEIGHT(comp(1370, 23))) + 2);  // makex2012:info_scrollbar
+    IF_SETPOSITION(IF_GETX(comp(1370, 22)), int4, 0, 0, comp(1370, 22));  // makex2012:info_materials
+    int6 = ((IF_GETY(comp(1370, 23)) + IF_GETHEIGHT(comp(1370, 23))) + 2);  // makex2012:info_materials_header
     int5 = script7129(int0, int6, 89784342);
     if ((int5 > int6)) {
-        IF_SETHIDE(false, comp(1370, 22));  // makex2012:info_materials_header
+        IF_SETHIDE(false, comp(1370, 22));  // makex2012:info_materials
         int4 = (int4 + int5);
     } else {
-        IF_SETHIDE(true, comp(1370, 22));  // makex2012:info_materials_header
+        IF_SETHIDE(true, comp(1370, 22));  // makex2012:info_materials
     };
     if ((IF_GETHEIGHT(comp(1370, 15)) < int4)) {  // makex2012:info_listing
         IF_SETSCROLLSIZE(IF_GETWIDTH(comp(1370, 15)), int4, comp(1370, 15));  // makex2012:info_listing

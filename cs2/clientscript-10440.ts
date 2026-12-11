@@ -10,11 +10,11 @@ function script10440(int0: number, int1: number, int2: number, int3: number, int
     var int7 = comp(1477, 938);
     switch (IF_GETTOP()) {
         case 906: {
-            int7 = comp(906, 160);  // lobbyscreen:dropdown_background
+            int7 = comp(906, 160);  // lobbyscreen:dropdown_panel
             break;
         }
         case 744: {
-            int7 = comp(744, 364);  // loginscreen:popup_content_layer_8
+            int7 = comp(744, 364);  // loginscreen:dropdown_panel
             break;
         }
         default: {

@@ -39,8 +39,8 @@ function script9886(int0: number): void {
     IF_SETONVARTRANSMIT(callback(), int3);
     int15 = script16549(int5, int16, int14, int15, 0);
     if ((int5 != -1)) {
-        IF_SETOP(1, "Open", comp(1678, 14));  // droplog:reset_button_graphic
-        IF_SETONOP(callback(script11857, 3), comp(1678, 14));  // droplog:reset_button_graphic
+        IF_SETOP(1, "Open", comp(1678, 14));  // droplog:open_parent_button_click
+        IF_SETONOP(callback(script11857, 3), comp(1678, 14));  // droplog:open_parent_button_click
         stack(109969422);
         stack("Open drop log");
         script21693();

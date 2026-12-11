@@ -1,14 +1,14 @@
 //
 function script21313(): void {
-    var int2 = IF_GETWIDTH(comp(1628, 4));
-    var int3 = IF_GETHEIGHT(comp(1628, 4));
+    var int2 = IF_GETWIDTH(comp(1628, 4));  // adventure_guide_journey_main:onvar
+    var int3 = IF_GETHEIGHT(comp(1628, 4));  // adventure_guide_journey_main:onvar
     if (((int2 <= 0) || (int3 <= 0))) {
         return;
     };
     if ((int1 == 0)) {
         varplayer_13772 = 0;
-        CC_DELETEALL(comp(1628, 16));
-        CC_DELETEALL(comp(1628, 15));
+        CC_DELETEALL(comp(1628, 16));  // adventure_guide_journey_main:journey_scroll_layer
+        CC_DELETEALL(comp(1628, 15));  // adventure_guide_journey_main:mid_panel_name
     };
     stack(106692615);
     script21314();

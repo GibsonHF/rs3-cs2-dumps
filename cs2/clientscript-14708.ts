@@ -25,7 +25,7 @@ function script14708(int0: number, int1: number, string0: string, string1: strin
     };
     if ((int1 != -1 as graphic)) {
         int7 = 58;
-        IF_SETGRAPHIC(int1, comp(512, 9));  // info_popup:bespoke_window_border
+        IF_SETGRAPHIC(int1, comp(512, 9));  // info_popup:graphic
     };
     if ((int2 != -1 as obj)) {
         int7 = 58;
@@ -34,14 +34,14 @@ function script14708(int0: number, int1: number, string0: string, string1: strin
             script13959(33554441, 11954, 0);
         };
     };
-    IF_SETSIZE(((2 * 4) + int7), int4, 1, 0, comp(512, 7));  // info_popup:graphic
-    IF_SETSIZE(((2 * 4) + int7), int6, 1, 1, comp(512, 8));  // info_popup:obj
+    IF_SETSIZE(((2 * 4) + int7), int4, 1, 0, comp(512, 7));  // info_popup:subtitle
+    IF_SETSIZE(((2 * 4) + int7), int6, 1, 1, comp(512, 8));  // info_popup:description
     var int8 = MIN(200, MAX(112, (((40 + 4) + int6) + int5)));
     IF_SETSIZE(300, int8, 0, 0, comp(512, 0));  // info_popup:bespoke_window
-    IF_SETGRAPHIC(int0, comp(512, 3));  // info_popup:header_layer
+    IF_SETGRAPHIC(int0, comp(512, 3));  // info_popup:title_graphic
     IF_SETTEXT(string0, comp(512, 4));  // info_popup:title
-    IF_SETTEXT(string1, comp(512, 7));  // info_popup:graphic
-    IF_SETTEXT(string2, comp(512, 8));  // info_popup:obj
+    IF_SETTEXT(string1, comp(512, 7));  // info_popup:subtitle
+    IF_SETTEXT(string2, comp(512, 8));  // info_popup:description
     IF_SETONTIMER(callback(script14709, CLIENTCLOCK()), comp(512, 2));  // info_popup:bespoke_window_content
     return;
 }

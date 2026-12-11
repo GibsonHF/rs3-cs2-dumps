@@ -1,9 +1,9 @@
 //
 function script13153(int0: number): void {
     IF_LIST_SETISSELECTED(varbitplayer_54611, 1, 0, int0);
-    var int1 = comp(590, 8);  // emotes2:emotes_filter
+    var int1 = comp(590, 8);  // emotes2:main
     var int2 = comp(590, 1);  // emotes2:transmog
-    var int3 = comp(590, 9);  // emotes2:layer_2
+    var int3 = comp(590, 9);  // emotes2:overhead
     if ((int0 == comp(1438, 18))) {  // toplevel_v2_parent_suboverlay_emotes:emotes_category
         int1 = comp(1438, 12);  // toplevel_v2_parent_suboverlay_emotes:main
         int2 = comp(1438, 10);  // toplevel_v2_parent_suboverlay_emotes:transmog

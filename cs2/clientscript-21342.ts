@@ -1,7 +1,7 @@
 //
 function script21342(): void {
-    IF_SETONTIMER(callback(), comp(870, 1));  // trh56_dragon_pendant_metalic_abilities:mainmodal_window_background
-    if ((IF_FIND(comp(870, 8)) == 1)) {  // trh56_dragon_pendant_metalic_abilities:ability2
+    IF_SETONTIMER(callback(), comp(870, 1));
+    if ((IF_FIND(comp(870, 8)) == 1)) {
         stack(57016329);
         stack(57016328);
         stack(cc_getparam(8060));

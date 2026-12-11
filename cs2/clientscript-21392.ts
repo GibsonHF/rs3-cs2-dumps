@@ -21,7 +21,7 @@ function script21392(): void {
     if ((int1 != varbitclient_14894)) {
         varbitclient_14894 = int1;
     };
-    IF_SETHIDE(false, comp(1245, 2));  // dxp_token_info:info
+    IF_SETHIDE(false, comp(1245, 2));
     stack(varclient_8559);
     stack(0);
     script21399();

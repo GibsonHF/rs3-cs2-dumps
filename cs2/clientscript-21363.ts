@@ -31,7 +31,7 @@ function script21363(): void {
         stack(9);
         IF_SETONTIMER("ii", 57016336);
     } else {
-        IF_SETONTIMER(callback(), comp(870, 16));  // trh56_dragon_pendant_metalic_abilities:mainmodal_window_border
+        IF_SETONTIMER(callback(), comp(870, 16));
     };
     return;
 }

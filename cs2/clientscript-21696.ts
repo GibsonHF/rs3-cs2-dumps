@@ -62,11 +62,11 @@ function script21696(): void {
     };
     if ((int9 != -1)) {
         IF_SETHIDE(false, int9);
-        stack(IF_GETTEXT(comp(1678, 13)));  // droplog:loot_button_graphic
+        stack(IF_GETTEXT(comp(1678, 13)));  // droplog:loot_value_text
         script21699();
     };
     IF_SETSIZE(0, 0, 1, 1, int1);
-    IF_SETOP(1, "Loot Settings", comp(1678, 14));  // droplog:reset_button_graphic
+    IF_SETOP(1, "Loot Settings", comp(1678, 14));  // droplog:open_parent_button_click
     stack(109969422);
     stack("Loot settings");
     script21693();
@@ -88,7 +88,7 @@ function script21696(): void {
         stack("Loot custom");
         script21693();
     };
-    IF_SETONOP(callback(), comp(1678, 14));  // droplog:reset_button_graphic
+    IF_SETONOP(callback(), comp(1678, 14));  // droplog:open_parent_button_click
     IF_SETGRAPHIC(19381 as graphic, comp(1678, 19));
     stack(1);
     stack(0);

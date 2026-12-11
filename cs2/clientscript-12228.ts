@@ -3,8 +3,8 @@ function script12228(int0: number, int1: number, int2: number): void {
     if (((int1 == 0) && (CLIENTCLOCK() < (varclient_1795 + 200)))) {
         return;
     };
-    IF_SETONTIMER(callback(), comp(906, 17));  // lobbyscreen:bonds_listener
-    IF_SETONVARTRANSMIT(callback(script5951, 1751, 1), comp(906, 17));  // lobbyscreen:bonds_listener
+    IF_SETONTIMER(callback(), comp(906, 17));  // lobbyscreen:subscribe_timer
+    IF_SETONVARTRANSMIT(callback(script5951, 1751, 1), comp(906, 17));  // lobbyscreen:subscribe_timer
     script3097();
     if ((int2 == 1)) {
         if ((int0 == 1)) {

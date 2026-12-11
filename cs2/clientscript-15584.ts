@@ -9,11 +9,11 @@ function script15584(): void {
             varbitplayer_56619 = 1;
         } else {
             varbitplayer_49039 = varbitplayer_25406;
-            IF_SETHIDE(true, comp(1420, 182));  // acc_create:popups
+            IF_SETHIDE(true, comp(1420, 182));  // acc_create:game_mode
         };
     } else {
         varbitplayer_49039 = varbitplayer_25406;
-        IF_SETHIDE(true, comp(1420, 182));  // acc_create:popups
+        IF_SETHIDE(true, comp(1420, 182));  // acc_create:game_mode
     };
     script15585();
     return;

@@ -329,8 +329,8 @@ function script13892(): void {
         };
         int1 = (int1 + 1);
     };
-    IF_SETPOSITION(int14, int15, 0, 0, comp(1477, 862));  // toplevel_v2:if_highlight_6
-    IF_SETSIZE((int14 + int16), (int15 + int17), 1, 1, comp(1477, 862));  // toplevel_v2:if_highlight_6
+    IF_SETPOSITION(int14, int15, 0, 0, comp(1477, 862));  // toplevel_v2:bond_overlays
+    IF_SETSIZE((int14 + int16), (int15 + int17), 1, 1, comp(1477, 862));  // toplevel_v2:bond_overlays
     if (((varbitclient_49616 == 0) && (script2384(0, 1) < 0))) {
         script1159();
     };

@@ -2,7 +2,7 @@
 function script6192(): void {
     if ((varclient_1919 < 1)) {
         if ((varbitplayer_16467 < 1)) {
-            IF_SETHIDE(false, comp(906, 149));  // lobbyscreen:under_13
+            IF_SETHIDE(false, comp(906, 149));  // lobbyscreen:email_validation
             IF_SETHIDE(true, comp(803, 32));  // lobbyscreen_evalid:request_email
             IF_SETHIDE(false, comp(803, 33));  // lobbyscreen_evalid:success
             IF_SETTEXT("You have successfully validated your email address.<br> This gives you access to all these perks.", comp(803, 18));  // lobbyscreen_evalid:body_text

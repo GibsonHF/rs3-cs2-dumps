@@ -27,9 +27,9 @@ function script4752(): void {
     script7852(0, int3, 0, 0, 0, 36, 1, 0, 17062, "Download Launcher");
     CC_SETONBUTTONCLICK(callback(script15228, 31));
     int3 = (int3 + 36);
-    IF_SETENABLED(false, comp(744, 93));  // loginscreen:username_input_group_graphic
-    IF_SETHIDE(true, comp(744, 93));  // loginscreen:username_input_group_graphic
+    IF_SETENABLED(false, comp(744, 93));  // loginscreen:launcher_warning_later
+    IF_SETHIDE(true, comp(744, 93));  // loginscreen:launcher_warning_later
     IF_SETHIDE(true, comp(744, 59));  // loginscreen:desktop_background_lower
-    IF_SETSIZE(300, int3, 0, 0, comp(744, 92));  // loginscreen:username_input_group
+    IF_SETSIZE(300, int3, 0, 0, comp(744, 92));  // loginscreen:launcher_warning_build
     return;
 }

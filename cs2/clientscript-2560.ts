@@ -64,7 +64,7 @@ function script2560(int0: number): void {
             break;
         }
     };
-    IF_SETTEXT(string0, comp(1615, 380));  // trh53_spring_cleaner_updated:info_holder_active_43
-    IF_SETTEXT(string1, comp(1615, 381));  // trh53_spring_cleaner_updated:current_rect_10
+    IF_SETTEXT(string0, comp(1615, 380));  // trh53_spring_cleaner_updated:upgrade_name_box
+    IF_SETTEXT(string1, comp(1615, 381));  // trh53_spring_cleaner_updated:upgrade_name_discription
     return;
 }

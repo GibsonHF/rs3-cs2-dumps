@@ -6,10 +6,10 @@ function script2610(int0: number): void {
         script8844(1, 16, 0, 2424901, -1);
         script8844(1, 17, 0, 2424905, -1);
     } else {
-        IF_SETOPKEY(1, 0, 0, comp(37, 137));  // ms_smithing_makex:accordion_group_layer_9
+        IF_SETOPKEY(1, 0, 0, comp(37, 137));  // ms_smithing_makex:info_make_button_click
         IF_SETOPKEY(1, 0, 0, comp(37, 179));
-        IF_SETOPKEY(1, 0, 0, comp(37, 69));  // ms_smithing_makex:accordion_button_disabled_layer_2
-        IF_SETOPKEY(1, 0, 0, comp(37, 73));  // ms_smithing_makex:accordion_button_layer_3
+        IF_SETOPKEY(1, 0, 0, comp(37, 69));  // ms_smithing_makex:hopper_deposit_click
+        IF_SETOPKEY(1, 0, 0, comp(37, 73));  // ms_smithing_makex:hopper_withdraw_click
     };
     return;
 }

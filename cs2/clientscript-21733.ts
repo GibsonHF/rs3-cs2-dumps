@@ -1,6 +1,6 @@
 //
 function script21733(): void {
-    if (((IF_GETHIDE(comp(1477, 833)) == false) && (script6354(93847555) == 1))) {  // toplevel_v2:subscribe_button_window_background
+    if (((IF_GETHIDE(comp(1477, 833)) == false) && (script6354(93847555) == 1))) {  // toplevel_v2:context_menu_content_layer
         return;
     };
     if (((script15532(0) == 1) || (varbitplayer_27169 == 1))) {
@@ -62,7 +62,7 @@ function script21733(): void {
     } else {
         return;
     };
-    IF_OPENSUBCLIENT(comp(1477, 834), 1432);  // toplevel_v2:subscribe_button_window_content
+    IF_OPENSUBCLIENT(comp(1477, 834), 1432);  // toplevel_v2:yak_track
     script8421(93847553, 93847555, 93847554, -1, "", 21259, -1, 0, -1, 38884);
     if ((IF_FIND(comp(1432, 4)) == 1)) {  // toplevel_v2_parents_quickchildren:quickchild
         cc_setparam(3642, int2);

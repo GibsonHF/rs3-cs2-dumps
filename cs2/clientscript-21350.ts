@@ -1,6 +1,6 @@
 //
 function script21350(): void {
-    var int1 = comp(870, 8);  // trh56_dragon_pendant_metalic_abilities:ability2
+    var int1 = comp(870, 8);
     if ((IF_FIND(int1) == 1)) {
         if ((cc_getparam(2530) == int0)) {
             stack(int0);

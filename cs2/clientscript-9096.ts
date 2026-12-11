@@ -1,4 +1,4 @@
 //
 function script9096(): number {
-    return IF_HASSUBOVERLAY(comp(1477, 861), 1420 as overlayinterface);  // toplevel_v2:flash_white_5
+    return IF_HASSUBOVERLAY(comp(1477, 861), 1420 as overlayinterface);  // toplevel_v2:fixed_overlay_windows
 }

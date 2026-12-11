@@ -3,11 +3,11 @@ function script10442(): void {
     var int0 = comp(1477, 938);
     switch (IF_GETTOP()) {
         case 906: {
-            int0 = comp(906, 160);  // lobbyscreen:dropdown_background
+            int0 = comp(906, 160);  // lobbyscreen:dropdown_panel
             break;
         }
         case 744: {
-            int0 = comp(744, 364);  // loginscreen:popup_content_layer_8
+            int0 = comp(744, 364);  // loginscreen:dropdown_panel
             break;
         }
         default: {

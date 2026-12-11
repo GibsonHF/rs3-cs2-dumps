@@ -1,11 +1,11 @@
 //
 function script9058(int0: number): void {
-    var int1 = comp(1854, 5);  // cheevo_tracker:mobile_highlights
-    var int2 = comp(1854, 10);  // cheevo_tracker:activity_tracker_frame
-    var int3 = comp(1854, 9);  // cheevo_tracker:scrollbar_layer
+    var int1 = comp(1854, 5);  // cheevo_tracker:scrollable_layer
+    var int2 = comp(1854, 10);  // cheevo_tracker:build_layer
+    var int3 = comp(1854, 9);  // cheevo_tracker:click_layer
     var int4 = 121503752;
     var int5 = 121503751;
-    var int6 = comp(1854, 6);  // cheevo_tracker:find_more_click
+    var int6 = comp(1854, 6);  // cheevo_tracker:scrollbar_layer
     var int7 = IF_GETSCROLLY(int1);
     if ((int0 == 1)) {
         int1 = 121569285;

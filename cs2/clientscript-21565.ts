@@ -1,6 +1,6 @@
 //
 function script21565(): void {
-    var int1 = comp(1218, 250);  // skillguide:tooltip_text
+    var int1 = comp(1218, 250);  // skillguide:overview_scroll_layer
     CC_DELETEALL(int1);
     stack(int0);
     script21610();

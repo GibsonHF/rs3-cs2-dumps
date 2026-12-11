@@ -1,10 +1,10 @@
 //
 function script6209(): void {
-    var int0 = IF_GETWIDTH(comp(1110, 2));  // clan_chat:ignore_list_parent_layer
+    var int0 = IF_GETWIDTH(comp(1110, 2));  // clan_chat:clan_list_parent_layer
     if ((int0 < 199)) {
-        IF_SETHIDE(true, comp(1110, 184));  // clan_chat:bottom_line
+        IF_SETHIDE(true, comp(1110, 184));  // clan_chat:clan_buttons_layer
     } else {
-        IF_SETHIDE(false, comp(1110, 184));  // clan_chat:bottom_line
+        IF_SETHIDE(false, comp(1110, 184));  // clan_chat:clan_buttons_layer
     };
     if ((int0 < 153)) {
         script7816(72744960, 0);

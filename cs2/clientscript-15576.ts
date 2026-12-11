@@ -7,6 +7,6 @@ function script15576(): void {
             break;
         }
     };
-    IF_SETTEXT(string0, comp(1420, 129));  // acc_create:com_129
+    IF_SETTEXT(string0, comp(1420, 129));  // acc_create:random_text
     return;
 }

@@ -24,22 +24,22 @@ function script7488(int0: number): void {
     var int3 = 0;
     var int4 = 0;
     IF_SETHIDE(true, comp(1311, 447));  // mtxmgt:no_activate_layer
-    IF_SETHIDE(true, comp(1311, 483));  // mtxmgt:neutral_button_on_layer
-    IF_SETHIDE(true, comp(1311, 625));  // mtxmgt:recol_sel12
+    IF_SETHIDE(true, comp(1311, 483));  // mtxmgt:toggle_button_layer
+    IF_SETHIDE(true, comp(1311, 625));  // mtxmgt:recolour_colour_pane
     IF_SETHIDE(true, comp(1311, 196));  // mtxmgt:selected_item
     IF_SETHIDE(true, comp(1311, 380));  // mtxmgt:pet_panel
-    IF_SETHIDE(true, comp(1311, 530));  // mtxmgt:modular_pet_buttons_slots
-    IF_SETHIDE(true, comp(1311, 600));  // mtxmgt:mtx_legendary_pet_override_checkbox
-    IF_SETHIDE(true, comp(1311, 605));  // mtxmgt:pet_cycle_checkbox
-    IF_SETHIDE(true, comp(1311, 615));  // mtxmgt:recolour_pane_border
-    IF_SETHIDE(true, comp(1311, 522));  // mtxmgt:felix_claim_button_on_layer
+    IF_SETHIDE(true, comp(1311, 530));  // mtxmgt:pet_options
+    IF_SETHIDE(true, comp(1311, 600));  // mtxmgt:menagerie_layer
+    IF_SETHIDE(true, comp(1311, 605));  // mtxmgt:familiar_override_layer
+    IF_SETHIDE(true, comp(1311, 615));  // mtxmgt:pet_cycle_layer
+    IF_SETHIDE(true, comp(1311, 522));  // mtxmgt:title_options
     if ((int0 == 5)) {
         IF_SETHIDE(true, comp(1311, 380));  // mtxmgt:pet_panel
-        IF_SETHIDE(true, comp(1311, 530));  // mtxmgt:modular_pet_buttons_slots
+        IF_SETHIDE(true, comp(1311, 530));  // mtxmgt:pet_options
         IF_SETHIDE(true, comp(1311, 363));  // mtxmgt:recolour_layer
-        IF_SETHIDE(true, comp(1311, 605));  // mtxmgt:pet_cycle_checkbox
-        IF_SETHIDE(true, comp(1311, 615));  // mtxmgt:recolour_pane_border
-        IF_SETHIDE(true, comp(1311, 600));  // mtxmgt:mtx_legendary_pet_override_checkbox
+        IF_SETHIDE(true, comp(1311, 605));  // mtxmgt:familiar_override_layer
+        IF_SETHIDE(true, comp(1311, 615));  // mtxmgt:pet_cycle_layer
+        IF_SETHIDE(true, comp(1311, 600));  // mtxmgt:menagerie_layer
         IF_SETHIDE(true, comp(1311, 345));  // mtxmgt:preview_background_nw
         IF_SETHIDE(true, comp(1311, 346));  // mtxmgt:preview_background_ne
         IF_SETHIDE(true, comp(1311, 347));  // mtxmgt:preview_background_w
