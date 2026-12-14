@@ -1,5 +1,12 @@
 //
 function script21571(): void {
+    if ((IF_GETHIDE(comp(1218, 241)) == true)) {  // skillguide:new_unlocks_layer
+        stack(21824);
+        stack(varclient_1753);
+        stack(0);
+        stack(IF_GETWIDTH(comp(1218, 251)));  // skillguide:entry_list_image_layer
+        IF_SETONTIMER("iii", comp(1218, 251));  // skillguide:entry_list_image_layer
+    };
     var int2 = IF_GETWIDTH(comp(1218, 251));  // skillguide:entry_list_image_layer
     var int3 = 60;
     var int4 = 0;

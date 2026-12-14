@@ -54412,6 +54412,74 @@
     "id": "13886 [combatv2_auto_revolution_slot_6_int]"
   },
   {
+    "domain": "PLAYER",
+    "id": "13887 [combatv2_auto_revolution_slot_6_obj]"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13888 [combatv2_auto_revolution_slot_7_int]"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13889 [combatv2_auto_revolution_slot_7_obj]"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13890 [combatv2_auto_revolution_slot_8_int]"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13891 [combatv2_auto_revolution_slot_8_obj]"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13892 [combatv2_auto_revolution_slot_9_int]"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13893 [combatv2_auto_revolution_slot_9_obj]"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13894 [combatv2_auto_revolution_slot_10_int]"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13895 [combatv2_auto_revolution_slot_10_obj]"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13896 [combatv2_auto_revolution_slot_11_int]"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13897 [combatv2_auto_revolution_slot_11_obj]"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13898 [combatv2_auto_revolution_slot_12_int]"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13899 [combatv2_auto_revolution_slot_12_obj]"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13900 [combatv2_auto_revolution_slot_13_int]"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13901 [combatv2_auto_revolution_slot_13_obj]"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13902 [combatv2_auto_revolution_slot_14_int]"
+  },
+  {
+    "domain": "PLAYER",
+    "id": "13903 [combatv2_auto_revolution_slot_14_obj]"
+  },
+  {
     "domain": "NPC",
     "id": "0"
   },
@@ -89810,6 +89878,42 @@
   {
     "domain": "CLIENT",
     "id": "8609 [skillguide_search_text]"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8610 [mobile_shop_reignited_packages]"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8611"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8612"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8613"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8614"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8615"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8616"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8617"
+  },
+  {
+    "domain": "CLIENT",
+    "id": "8618"
   },
   {
     "domain": "WORLD",

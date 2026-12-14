@@ -1,27 +1,36 @@
 //
 function script19423(int0: number, int1: number, int2: number, int3: number, int4: number): void {
-    stack(1249280);
-    stack(int0);
-    DB_FIND(0);
-    var int5 = dbrow_findnext();
-    if ((int5 == -1)) {
-        IF_SETHIDE(true, int1);
-        IF_SETHIDE(true, int4);
+    if ((script9908() == 1)) {
+        if ((varclient_8613 == 3)) {
+            stack(1);
+            return;
+        };
+        if ((script8785() == 1)) {
+            stack(1);
+            return;
+        };
+        script19421();
+        if (((varclient_8613 == 1) && (script14245() == 0))) {
+            if ((script8314(17) == 17)) {
+                varclient_8613 = 2;
+            } else {
+                script8311(17);
+            };
+        };
+        stack(1);
         return;
     };
-    var int6 = 18100;
-    var string0 = dbrow_getfield(int5, 1249296, 0);
-    var int7 = dbrow_getfield(int5, 1249312, 0);
-    var int8 = script9464(int0, varbitplayer_56563);
-    if ((int0 == varbitplayer_56563)) {
-        int6 = 18102;
-        IF_SETTEXT(string0, comp(1302, 3));  // group_ironman_parent:tab_title
+    if ((varclient_8613 == 3)) {
+        varclient_8613 = 0;
+        stack(1);
+        return;
     };
-    IF_SETGRAPHIC(int6, int2);
-    IF_SETGRAPHIC(int7, int3);
-    IF_SETOP(1, string0, int1);
-    IF_SETPOSITION(0, (int0 * 72), 0, 0, int1);
-    IF_SETONOP(callback(script19421, int0), int1);
-    IF_SETHIDE(int8, int4);
+    if ((varclient_8613 != 0)) {
+        stack(0);
+        stack(script19662());
+        stack(1);
+        return;
+    };
+    stack(0);
     return;
 }

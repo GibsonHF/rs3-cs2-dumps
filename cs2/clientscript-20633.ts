@@ -78,7 +78,9 @@ function script20633(int0: number): void {
         if ((int0 != 0)) {
             if ((int0 != 1)) {
                 int2 = script20635(int1);
-                int7 = script20642(int2, 0);
+                stack(int2);
+                stack(0);
+                int7 = script20642(int0, int4);
                 int1 = script20637(int1, int7, int2);
             } else {
                 [int7, int1] = script20860(int0, int1);
@@ -100,7 +102,9 @@ function script20633(int0: number): void {
                 int5 = int1;
                 int1 = (int1 + 20);
                 int2 = script20635(int1);
-                int8 = script20642(int2, 0);
+                stack(int2);
+                stack(0);
+                int8 = script20642(int0, int4);
                 int1 = script20637(int1, int8, int2);
                 if ((int8 > 0)) {
                     stack(int0);

@@ -2082284,7 +2082284,7 @@
 				]
 			}
 		],
-		"name": "Pile of presents (1)",
+		"name": "Pile of presents",
 		"occludes_2": false
 	},
 	{
@@ -2082314,7 +2082314,7 @@
 				]
 			}
 		],
-		"name": "Pile of presents (2)",
+		"name": "Pile of presents",
 		"occludes_2": false
 	},
 	{
@@ -2082345,7 +2082345,7 @@
 				]
 			}
 		],
-		"name": "Big pile of presents (1)",
+		"name": "Big pile of presents",
 		"occludes_2": false,
 		"width": 2
 	},
@@ -2082377,7 +2082377,7 @@
 				]
 			}
 		],
-		"name": "Big pile of presents (2)",
+		"name": "Big pile of presents",
 		"occludes_2": false,
 		"width": 2
 	},
@@ -3890589,6 +3890589,7 @@
 	{
 		"active": true,
 		"ambient": 0,
+		"forcedecor": true,
 		"id": 141871,
 		"model": false,
 		"models": [
@@ -3890605,12 +3890606,13 @@
 				]
 			}
 		],
-		"name": "Scroll Pile",
+		"name": "Pile of Scrolls",
 		"occludes_2": false
 	},
 	{
 		"active": true,
 		"ambient": 0,
+		"forcedecor": true,
 		"id": 141872,
 		"model": false,
 		"models": [
@@ -3890627,12 +3890629,13 @@
 				]
 			}
 		],
-		"name": "Scroll Pile",
+		"name": "Pile of Scrolls",
 		"occludes_2": false
 	},
 	{
 		"active": true,
 		"ambient": 0,
+		"forcedecor": true,
 		"id": 141873,
 		"model": false,
 		"models": [
@@ -3890649,7 +3890652,7 @@
 				]
 			}
 		],
-		"name": "Scroll Pile",
+		"name": "Pile of Scrolls",
 		"occludes_2": false
 	},
 	{
@@ -3903617,7 +3903620,7 @@
 				]
 			}
 		],
-		"name": "Snowman (1)",
+		"name": "Snowman",
 		"occludes_2": false
 	},
 	{
@@ -3903645,7 +3903648,7 @@
 				]
 			}
 		],
-		"name": "Snowman (2)",
+		"name": "Snowman",
 		"occludes_2": false
 	},
 	{
@@ -3903673,7 +3903676,7 @@
 				]
 			}
 		],
-		"name": "Snowman (3)",
+		"name": "Snowman",
 		"occludes_2": false
 	},
 	{
@@ -3903836,5 +3903839,1938 @@
 			}
 		],
 		"translateY": -40
+	},
+	{
+		"active": true,
+		"anim": 38507,
+		"blockwalk": false,
+		"colours": [
+			{
+				"original": 663,
+				"replacement": 15248
+			},
+			{
+				"original": -1135,
+				"replacement": 15246
+			},
+			{
+				"original": -1763,
+				"replacement": 14745
+			},
+			{
+				"original": -1759,
+				"replacement": 15248
+			},
+			{
+				"original": -1755,
+				"replacement": 15251
+			}
+		],
+		"id": 142361,
+		"length": 21,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147676,
+					147685,
+					147681,
+					147684
+				]
+			}
+		],
+		"name": "Green dragon",
+		"occludes_2": false,
+		"randomanimframe": false,
+		"textures": [
+			{
+				"original": 25792,
+				"replacement": 25789
+			},
+			{
+				"original": 25805,
+				"replacement": 25802
+			}
+		],
+		"width": 21
+	},
+	{
+		"active": true,
+		"anim": 38506,
+		"blockwalk": false,
+		"id": 142362,
+		"length": 21,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147676,
+					147685,
+					147681,
+					147687
+				]
+			}
+		],
+		"name": "Red dragon",
+		"occludes_2": false,
+		"randomanimframe": false,
+		"width": 21
+	},
+	{
+		"active": true,
+		"anim": 38508,
+		"blockwalk": false,
+		"colours": [
+			{
+				"original": 663,
+				"replacement": -28783
+			},
+			{
+				"original": -1135,
+				"replacement": -27761
+			},
+			{
+				"original": -1763,
+				"replacement": -27238
+			},
+			{
+				"original": -1759,
+				"replacement": -28781
+			},
+			{
+				"original": -1755,
+				"replacement": -28779
+			}
+		],
+		"id": 142363,
+		"length": 21,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147676,
+					147685,
+					147681,
+					147682
+				]
+			}
+		],
+		"name": "Blue dragon",
+		"occludes_2": false,
+		"randomanimframe": false,
+		"textures": [
+			{
+				"original": 25792,
+				"replacement": 25786
+			},
+			{
+				"original": 25805,
+				"replacement": 25799
+			}
+		],
+		"width": 21
+	},
+	{
+		"active": true,
+		"anim": 38507,
+		"blockwalk": false,
+		"colours": [
+			{
+				"original": 4398,
+				"replacement": 62
+			},
+			{
+				"original": 663,
+				"replacement": -1014
+			},
+			{
+				"original": -1135,
+				"replacement": -1017
+			},
+			{
+				"original": -1763,
+				"replacement": -1010
+			},
+			{
+				"original": -1759,
+				"replacement": -1014
+			},
+			{
+				"original": -1755,
+				"replacement": -1014
+			}
+		],
+		"id": 142364,
+		"length": 21,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147676,
+					147685,
+					147681,
+					147686
+				]
+			}
+		],
+		"name": "Black dragon",
+		"occludes_2": false,
+		"randomanimframe": false,
+		"textures": [
+			{
+				"original": 25792,
+				"replacement": 25783
+			},
+			{
+				"original": 25805,
+				"replacement": 25796
+			}
+		],
+		"width": 21
+	},
+	{
+		"active": false,
+		"anim": 38506,
+		"blockwalk": false,
+		"id": 142365,
+		"length": 21,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					596
+				]
+			}
+		],
+		"occludes_2": false,
+		"randomanimframe": false,
+		"runetek5only": true,
+		"width": 21
+	},
+	{
+		"active": true,
+		"ambient": 0,
+		"colours": [
+			{
+				"original": 16335,
+				"replacement": 699
+			}
+		],
+		"forcedecor": true,
+		"id": 142366,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147640
+				]
+			}
+		],
+		"name": "Scroll",
+		"occludes_2": false
+	},
+	{
+		"active": true,
+		"ambient": 0,
+		"colours": [
+			{
+				"original": 16335,
+				"replacement": 699
+			}
+		],
+		"forcedecor": true,
+		"id": 142367,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147651
+				]
+			}
+		],
+		"name": "Scroll",
+		"occludes_2": false
+	},
+	{
+		"active": true,
+		"ambient": 0,
+		"forcedecor": true,
+		"id": 142368,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147641
+				]
+			}
+		],
+		"name": "Scroll",
+		"occludes_2": false
+	},
+	{
+		"active": true,
+		"ambient": 0,
+		"forcedecor": true,
+		"id": 142369,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147646
+				]
+			}
+		],
+		"name": "Scroll",
+		"occludes_2": false
+	},
+	{
+		"active": true,
+		"ambient": 0,
+		"forcedecor": true,
+		"id": 142370,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147647
+				]
+			}
+		],
+		"name": "Scroll",
+		"occludes_2": false
+	},
+	{
+		"active": true,
+		"ambient": 0,
+		"forcedecor": true,
+		"id": 142371,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147648
+				]
+			}
+		],
+		"name": "Scroll",
+		"occludes_2": false
+	},
+	{
+		"active": true,
+		"ambient": 0,
+		"forcedecor": true,
+		"id": 142372,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147642
+				]
+			}
+		],
+		"name": "Scroll",
+		"occludes_2": false
+	},
+	{
+		"active": true,
+		"ambient": 0,
+		"forcedecor": true,
+		"id": 142373,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147643
+				]
+			}
+		],
+		"name": "Scroll",
+		"occludes_2": false
+	},
+	{
+		"active": true,
+		"ambient": 0,
+		"forcedecor": true,
+		"id": 142374,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147644
+				]
+			}
+		],
+		"name": "Scroll",
+		"occludes_2": false
+	},
+	{
+		"active": true,
+		"ambient": 0,
+		"forcedecor": true,
+		"id": 142375,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147645
+				]
+			}
+		],
+		"name": "Scroll",
+		"occludes_2": false
+	},
+	{
+		"active": true,
+		"ambient": 0,
+		"forcedecor": true,
+		"id": 142376,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147649
+				]
+			}
+		],
+		"name": "The List",
+		"occludes_2": false
+	},
+	{
+		"active": true,
+		"ambient": 0,
+		"forcedecor": true,
+		"id": 142377,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147650
+				]
+			}
+		],
+		"name": "The List",
+		"occludes_2": false
+	},
+	{
+		"actions": [
+			"Sit on",
+			null,
+			null,
+			null,
+			null
+		],
+		"active": true,
+		"blockrange": false,
+		"blockwalk": true,
+		"extra": {
+			"construction_house_furniture_dbrow": 19554 // 4550
+		},
+		"forceapproach": 11,
+		"id": 142378,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147652
+				]
+			}
+		],
+		"name": "ph",
+		"occludes_2": false,
+		"width": 2
+	},
+	{
+		"active": true,
+		"forcedecor": true,
+		"id": 142379,
+		"length": 2,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147657
+				]
+			},
+			{
+				"type": 22,
+				"values": [
+					147658
+				]
+			}
+		],
+		"name": "ph",
+		"occludes_2": false,
+		"translateY": -5,
+		"width": 2
+	},
+	{
+		"active": true,
+		"forcedecor": true,
+		"id": 142380,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147659
+				]
+			},
+			{
+				"type": 22,
+				"values": [
+					147660
+				]
+			}
+		],
+		"name": "ph",
+		"occludes_2": false,
+		"translateY": -5
+	},
+	{
+		"active": true,
+		"blockrange": false,
+		"blockwalk": true,
+		"id": 142381,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147653
+				]
+			}
+		],
+		"name": "ph",
+		"occludes_2": false
+	},
+	{
+		"active": true,
+		"blockrange": false,
+		"blockwalk": true,
+		"id": 142382,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147653,
+					147654
+				]
+			}
+		],
+		"name": "ph",
+		"occludes_2": false
+	},
+	{
+		"active": true,
+		"blockrange": false,
+		"blockwalk": true,
+		"id": 142383,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147655
+				]
+			}
+		],
+		"name": "ph",
+		"occludes_2": false
+	},
+	{
+		"active": true,
+		"blockrange": false,
+		"blockwalk": true,
+		"id": 142384,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147656
+				]
+			}
+		],
+		"name": "ph",
+		"occludes_2": false
+	},
+	{
+		"active": true,
+		"blockwalk": false,
+		"forcedecor": true,
+		"id": 142385,
+		"length": 2,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147665
+				]
+			}
+		],
+		"name": "ph",
+		"occludes_2": false,
+		"width": 2
+	},
+	{
+		"active": true,
+		"blockwalk": false,
+		"forcedecor": true,
+		"id": 142386,
+		"length": 2,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147666
+				]
+			}
+		],
+		"name": "ph",
+		"occludes_2": false,
+		"width": 2
+	},
+	{
+		"active": true,
+		"blockwalk": false,
+		"forcedecor": true,
+		"id": 142387,
+		"length": 2,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147663
+				]
+			}
+		],
+		"name": "ph",
+		"occludes_2": false,
+		"width": 2
+	},
+	{
+		"active": true,
+		"blockwalk": false,
+		"forcedecor": true,
+		"id": 142388,
+		"length": 2,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147661
+				]
+			}
+		],
+		"name": "ph",
+		"occludes_2": false,
+		"width": 2
+	},
+	{
+		"active": true,
+		"blockwalk": false,
+		"forcedecor": true,
+		"id": 142389,
+		"length": 2,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147662
+				]
+			}
+		],
+		"name": "ph",
+		"occludes_2": false,
+		"width": 2
+	},
+	{
+		"active": true,
+		"blockwalk": false,
+		"forcedecor": true,
+		"id": 142390,
+		"length": 2,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147664
+				]
+			}
+		],
+		"name": "ph",
+		"occludes_2": false
+	},
+	{
+		"active": true,
+		"blockwalk": false,
+		"forcedecor": true,
+		"id": 142391,
+		"length": 4,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147667
+				]
+			}
+		],
+		"name": "ph",
+		"occludes_2": false,
+		"width": 4
+	},
+	{
+		"actions": [
+			null,
+			null,
+			null,
+			null,
+			"Move"
+		],
+		"active": true,
+		"blockrange": false,
+		"blockwalk": true,
+		"extra": {
+			"construction_house_rename_op_flag": 1, // 1993
+			"construction_house_furniture_dbrow": 21814 // 4550
+		},
+		"id": 142392,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147653
+				]
+			}
+		],
+		"name": "Candy cane post",
+		"occludes_2": false
+	},
+	{
+		"actions": [
+			null,
+			null,
+			null,
+			null,
+			"Move"
+		],
+		"active": true,
+		"blockrange": false,
+		"blockwalk": true,
+		"extra": {
+			"construction_house_rename_op_flag": 1, // 1993
+			"construction_house_furniture_dbrow": 21815 // 4550
+		},
+		"id": 142393,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147655
+				]
+			}
+		],
+		"name": "Peppermint lollypop post",
+		"occludes_2": false
+	},
+	{
+		"actions": [
+			null,
+			null,
+			null,
+			null,
+			"Move"
+		],
+		"active": true,
+		"extra": {
+			"construction_house_rename_op_flag": 1, // 1993
+			"construction_house_furniture_dbrow": 21816 // 4550
+		},
+		"forcedecor": true,
+		"id": 142394,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147659
+				]
+			},
+			{
+				"type": 22,
+				"values": [
+					147660
+				]
+			}
+		],
+		"name": "Small peppermint rug",
+		"occludes_2": false,
+		"translateY": -5
+	},
+	{
+		"actions": [
+			null,
+			null,
+			null,
+			null,
+			"Move"
+		],
+		"active": true,
+		"extra": {
+			"construction_house_rename_op_flag": 1, // 1993
+			"construction_house_furniture_dbrow": 21817 // 4550
+		},
+		"forcedecor": true,
+		"id": 142395,
+		"length": 2,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147657
+				]
+			},
+			{
+				"type": 22,
+				"values": [
+					147658
+				]
+			}
+		],
+		"name": "Large peppermint rug",
+		"occludes_2": false,
+		"translateY": -5,
+		"width": 2
+	},
+	{
+		"actions": [
+			"Sit on",
+			null,
+			null,
+			null,
+			"Move"
+		],
+		"active": true,
+		"blockrange": false,
+		"blockwalk": true,
+		"extra": {
+			"construction_house_rename_op_flag": 1 // 1993
+		},
+		"forceapproach": 11,
+		"id": 142396,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147652
+				]
+			}
+		],
+		"name": "Candy cane bench",
+		"occludes_2": false,
+		"width": 2
+	},
+	{
+		"actions": [
+			null,
+			null,
+			null,
+			null,
+			"Move"
+		],
+		"active": true,
+		"blockwalk": false,
+		"extra": {
+			"construction_house_rename_op_flag": 1 // 1993
+		},
+		"forcedecor": true,
+		"id": 142397,
+		"length": 2,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147665
+				]
+			}
+		],
+		"name": "Peppermint cobblestone path",
+		"occludes_2": false,
+		"width": 2
+	},
+	{
+		"actions": [
+			null,
+			null,
+			null,
+			null,
+			"Move"
+		],
+		"active": true,
+		"blockwalk": false,
+		"extra": {
+			"construction_house_rename_op_flag": 1 // 1993
+		},
+		"forcedecor": true,
+		"id": 142398,
+		"length": 2,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147666
+				]
+			}
+		],
+		"name": "Peppermint cobblestone path",
+		"occludes_2": false,
+		"width": 2
+	},
+	{
+		"actions": [
+			null,
+			null,
+			null,
+			null,
+			"Move"
+		],
+		"active": true,
+		"blockwalk": false,
+		"extra": {
+			"construction_house_rename_op_flag": 1 // 1993
+		},
+		"forcedecor": true,
+		"id": 142399,
+		"length": 2,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147663
+				]
+			}
+		],
+		"name": "Peppermint cobblestone path",
+		"occludes_2": false,
+		"width": 2
+	},
+	{
+		"actions": [
+			null,
+			null,
+			null,
+			null,
+			"Move"
+		],
+		"active": true,
+		"blockwalk": false,
+		"extra": {
+			"construction_house_rename_op_flag": 1 // 1993
+		},
+		"forcedecor": true,
+		"id": 142400,
+		"length": 2,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147661
+				]
+			}
+		],
+		"name": "Peppermint cobblestone path",
+		"occludes_2": false,
+		"width": 2
+	},
+	{
+		"actions": [
+			null,
+			null,
+			null,
+			null,
+			"Move"
+		],
+		"active": true,
+		"blockwalk": false,
+		"extra": {
+			"construction_house_rename_op_flag": 1 // 1993
+		},
+		"forcedecor": true,
+		"id": 142401,
+		"length": 2,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147662
+				]
+			}
+		],
+		"name": "Peppermint cobblestone path",
+		"occludes_2": false,
+		"width": 2
+	},
+	{
+		"actions": [
+			null,
+			null,
+			null,
+			null,
+			"Move"
+		],
+		"active": true,
+		"blockwalk": false,
+		"extra": {
+			"construction_house_rename_op_flag": 1 // 1993
+		},
+		"forcedecor": true,
+		"id": 142402,
+		"length": 2,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147664
+				]
+			}
+		],
+		"name": "Peppermint cobblestone path",
+		"occludes_2": false
+	},
+	{
+		"actions": [
+			null,
+			null,
+			null,
+			null,
+			"Move"
+		],
+		"active": true,
+		"blockwalk": false,
+		"extra": {
+			"construction_house_rename_op_flag": 1 // 1993
+		},
+		"forcedecor": true,
+		"id": 142403,
+		"length": 4,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147667
+				]
+			}
+		],
+		"name": "Peppermint cobblestone path",
+		"occludes_2": false,
+		"width": 4
+	},
+	{
+		"actions": [
+			null,
+			null,
+			null,
+			null,
+			"Move"
+		],
+		"active": true,
+		"blockwalk": false,
+		"colours": [
+			{
+				"original": 64,
+				"replacement": -992
+			}
+		],
+		"extra": {
+			"construction_house_rename_op_flag": 1 // 1993
+		},
+		"forcedecor": true,
+		"id": 142404,
+		"length": 2,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147665
+				]
+			}
+		],
+		"name": "Dark peppermint cobblestone path",
+		"occludes_2": false,
+		"textures": [
+			{
+				"original": 23153,
+				"replacement": 23155
+			}
+		],
+		"width": 2
+	},
+	{
+		"actions": [
+			null,
+			null,
+			null,
+			null,
+			"Move"
+		],
+		"active": true,
+		"blockwalk": false,
+		"colours": [
+			{
+				"original": 64,
+				"replacement": -992
+			}
+		],
+		"extra": {
+			"construction_house_rename_op_flag": 1 // 1993
+		},
+		"forcedecor": true,
+		"id": 142405,
+		"length": 2,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147666
+				]
+			}
+		],
+		"name": "Dark peppermint cobblestone path",
+		"occludes_2": false,
+		"textures": [
+			{
+				"original": 23153,
+				"replacement": 23155
+			}
+		],
+		"width": 2
+	},
+	{
+		"actions": [
+			null,
+			null,
+			null,
+			null,
+			"Move"
+		],
+		"active": true,
+		"blockwalk": false,
+		"colours": [
+			{
+				"original": 64,
+				"replacement": -992
+			}
+		],
+		"extra": {
+			"construction_house_rename_op_flag": 1 // 1993
+		},
+		"forcedecor": true,
+		"id": 142406,
+		"length": 2,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147663
+				]
+			}
+		],
+		"name": "Dark peppermint cobblestone path",
+		"occludes_2": false,
+		"textures": [
+			{
+				"original": 23153,
+				"replacement": 23155
+			}
+		],
+		"width": 2
+	},
+	{
+		"actions": [
+			null,
+			null,
+			null,
+			null,
+			"Move"
+		],
+		"active": true,
+		"blockwalk": false,
+		"colours": [
+			{
+				"original": 64,
+				"replacement": -992
+			}
+		],
+		"extra": {
+			"construction_house_rename_op_flag": 1 // 1993
+		},
+		"forcedecor": true,
+		"id": 142407,
+		"length": 2,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147661
+				]
+			}
+		],
+		"name": "Dark peppermint cobblestone path",
+		"occludes_2": false,
+		"textures": [
+			{
+				"original": 23153,
+				"replacement": 23155
+			}
+		],
+		"width": 2
+	},
+	{
+		"actions": [
+			null,
+			null,
+			null,
+			null,
+			"Move"
+		],
+		"active": true,
+		"blockwalk": false,
+		"colours": [
+			{
+				"original": 64,
+				"replacement": -992
+			}
+		],
+		"extra": {
+			"construction_house_rename_op_flag": 1 // 1993
+		},
+		"forcedecor": true,
+		"id": 142408,
+		"length": 2,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147662
+				]
+			}
+		],
+		"name": "Dark peppermint cobblestone path",
+		"occludes_2": false,
+		"textures": [
+			{
+				"original": 23153,
+				"replacement": 23155
+			}
+		],
+		"width": 2
+	},
+	{
+		"actions": [
+			null,
+			null,
+			null,
+			null,
+			"Move"
+		],
+		"active": true,
+		"blockwalk": false,
+		"colours": [
+			{
+				"original": 64,
+				"replacement": -992
+			}
+		],
+		"extra": {
+			"construction_house_rename_op_flag": 1 // 1993
+		},
+		"forcedecor": true,
+		"id": 142409,
+		"length": 2,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147664
+				]
+			}
+		],
+		"name": "Dark peppermint cobblestone path",
+		"occludes_2": false,
+		"textures": [
+			{
+				"original": 23153,
+				"replacement": 23155
+			}
+		]
+	},
+	{
+		"actions": [
+			null,
+			null,
+			null,
+			null,
+			"Move"
+		],
+		"active": true,
+		"blockwalk": false,
+		"colours": [
+			{
+				"original": 64,
+				"replacement": -992
+			}
+		],
+		"extra": {
+			"construction_house_rename_op_flag": 1 // 1993
+		},
+		"forcedecor": true,
+		"id": 142410,
+		"length": 4,
+		"model": false,
+		"models": [
+			{
+				"type": 22,
+				"values": [
+					147667
+				]
+			}
+		],
+		"name": "Dark peppermint cobblestone path",
+		"occludes_2": false,
+		"textures": [
+			{
+				"original": 23153,
+				"replacement": 23155
+			}
+		],
+		"width": 4
+	},
+	{
+		"active": true,
+		"ambient": 25,
+		"anim": 38503,
+		"blockwalk": false,
+		"colours": [
+			{
+				"original": 663,
+				"replacement": 15248
+			},
+			{
+				"original": -1135,
+				"replacement": 15246
+			},
+			{
+				"original": -1763,
+				"replacement": 14745
+			},
+			{
+				"original": -1759,
+				"replacement": 15248
+			},
+			{
+				"original": -1755,
+				"replacement": 15251
+			}
+		],
+		"contrast": 15,
+		"id": 142411,
+		"length": 20,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147676,
+					147685,
+					147681,
+					147684
+				]
+			}
+		],
+		"name": "Green dragon",
+		"occludes_2": false,
+		"textures": [
+			{
+				"original": 25792,
+				"replacement": 25789
+			},
+			{
+				"original": 25805,
+				"replacement": 25802
+			}
+		],
+		"width": 20
+	},
+	{
+		"active": true,
+		"ambient": 25,
+		"anim": 38504,
+		"blockwalk": false,
+		"colours": [
+			{
+				"original": 663,
+				"replacement": 15248
+			},
+			{
+				"original": -1135,
+				"replacement": 15246
+			},
+			{
+				"original": -1763,
+				"replacement": 14745
+			},
+			{
+				"original": -1759,
+				"replacement": 15248
+			},
+			{
+				"original": -1755,
+				"replacement": 15251
+			}
+		],
+		"contrast": 15,
+		"id": 142412,
+		"length": 20,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147676,
+					147685,
+					147681
+				]
+			}
+		],
+		"name": "Green dragon",
+		"occludes_2": false,
+		"textures": [
+			{
+				"original": 25792,
+				"replacement": 25789
+			},
+			{
+				"original": 25805,
+				"replacement": 25802
+			}
+		],
+		"width": 20
+	},
+	{
+		"active": true,
+		"ambient": 25,
+		"anim": 38505,
+		"blockwalk": false,
+		"colours": [
+			{
+				"original": 663,
+				"replacement": 15248
+			},
+			{
+				"original": -1135,
+				"replacement": 15246
+			},
+			{
+				"original": -1763,
+				"replacement": 14745
+			},
+			{
+				"original": -1759,
+				"replacement": 15248
+			},
+			{
+				"original": -1755,
+				"replacement": 15251
+			}
+		],
+		"contrast": 15,
+		"id": 142413,
+		"length": 20,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147676,
+					147681,
+					147684
+				]
+			}
+		],
+		"name": "Green dragon",
+		"occludes_2": false,
+		"textures": [
+			{
+				"original": 25792,
+				"replacement": 25789
+			},
+			{
+				"original": 25805,
+				"replacement": 25802
+			}
+		],
+		"width": 20
+	},
+	{
+		"active": true,
+		"ambient": 25,
+		"anim": 38503,
+		"blockwalk": false,
+		"colours": [
+			{
+				"original": 663,
+				"replacement": -28783
+			},
+			{
+				"original": -1135,
+				"replacement": -27761
+			},
+			{
+				"original": -1763,
+				"replacement": -27238
+			},
+			{
+				"original": -1759,
+				"replacement": -28781
+			},
+			{
+				"original": -1755,
+				"replacement": -28779
+			}
+		],
+		"contrast": 15,
+		"id": 142414,
+		"length": 20,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147676,
+					147685,
+					147681,
+					147682
+				]
+			}
+		],
+		"name": "Blue dragon",
+		"occludes_2": false,
+		"textures": [
+			{
+				"original": 25792,
+				"replacement": 25786
+			},
+			{
+				"original": 25805,
+				"replacement": 25799
+			}
+		],
+		"width": 20
+	},
+	{
+		"active": true,
+		"ambient": 25,
+		"anim": 38504,
+		"blockwalk": false,
+		"colours": [
+			{
+				"original": 663,
+				"replacement": -28783
+			},
+			{
+				"original": -1135,
+				"replacement": -27761
+			},
+			{
+				"original": -1763,
+				"replacement": -27238
+			},
+			{
+				"original": -1759,
+				"replacement": -28781
+			},
+			{
+				"original": -1755,
+				"replacement": -28779
+			}
+		],
+		"contrast": 15,
+		"id": 142415,
+		"length": 20,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147676,
+					147685,
+					147682
+				]
+			}
+		],
+		"name": "Blue dragon",
+		"occludes_2": false,
+		"textures": [
+			{
+				"original": 25792,
+				"replacement": 25786
+			},
+			{
+				"original": 25805,
+				"replacement": 25799
+			}
+		],
+		"width": 20
+	},
+	{
+		"active": true,
+		"ambient": 25,
+		"anim": 38505,
+		"blockwalk": false,
+		"colours": [
+			{
+				"original": 663,
+				"replacement": -28783
+			},
+			{
+				"original": -1135,
+				"replacement": -27761
+			},
+			{
+				"original": -1763,
+				"replacement": -27238
+			},
+			{
+				"original": -1759,
+				"replacement": -28781
+			},
+			{
+				"original": -1755,
+				"replacement": -28779
+			}
+		],
+		"contrast": 15,
+		"id": 142416,
+		"length": 20,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147676,
+					147681,
+					147682
+				]
+			}
+		],
+		"name": "Blue dragon",
+		"occludes_2": false,
+		"textures": [
+			{
+				"original": 25792,
+				"replacement": 25786
+			},
+			{
+				"original": 25805,
+				"replacement": 25799
+			}
+		],
+		"width": 20
+	},
+	{
+		"active": true,
+		"ambient": 25,
+		"anim": 38503,
+		"blockwalk": false,
+		"contrast": 15,
+		"id": 142417,
+		"length": 20,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147676,
+					147685,
+					147681,
+					147687
+				]
+			}
+		],
+		"name": "Red dragon",
+		"occludes_2": false,
+		"width": 20
+	},
+	{
+		"active": true,
+		"ambient": 25,
+		"anim": 38504,
+		"blockwalk": false,
+		"contrast": 15,
+		"id": 142418,
+		"length": 20,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147676,
+					147685,
+					147682,
+					147684
+				]
+			}
+		],
+		"name": "Red dragon",
+		"occludes_2": false,
+		"width": 20
+	},
+	{
+		"active": true,
+		"ambient": 25,
+		"anim": 38505,
+		"blockwalk": false,
+		"contrast": 15,
+		"id": 142419,
+		"length": 20,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147676,
+					147687,
+					147682,
+					147684
+				]
+			}
+		],
+		"name": "Red dragon",
+		"occludes_2": false,
+		"width": 20
+	},
+	{
+		"active": true,
+		"ambient": 25,
+		"anim": 38503,
+		"blockwalk": false,
+		"colours": [
+			{
+				"original": 4398,
+				"replacement": 62
+			},
+			{
+				"original": 663,
+				"replacement": -1014
+			},
+			{
+				"original": -1135,
+				"replacement": -1017
+			},
+			{
+				"original": -1763,
+				"replacement": -1010
+			},
+			{
+				"original": -1759,
+				"replacement": -1014
+			},
+			{
+				"original": -1755,
+				"replacement": -1014
+			}
+		],
+		"contrast": 15,
+		"id": 142420,
+		"length": 20,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147676,
+					147685,
+					147681,
+					147686
+				]
+			}
+		],
+		"name": "Black dragon",
+		"occludes_2": false,
+		"textures": [
+			{
+				"original": 25792,
+				"replacement": 25783
+			},
+			{
+				"original": 25805,
+				"replacement": 25796
+			}
+		],
+		"width": 20
+	},
+	{
+		"active": true,
+		"ambient": 25,
+		"anim": 38504,
+		"blockwalk": false,
+		"colours": [
+			{
+				"original": 4398,
+				"replacement": 62
+			},
+			{
+				"original": 663,
+				"replacement": -1014
+			},
+			{
+				"original": -1135,
+				"replacement": -1017
+			},
+			{
+				"original": -1763,
+				"replacement": -1010
+			},
+			{
+				"original": -1759,
+				"replacement": -1014
+			},
+			{
+				"original": -1755,
+				"replacement": -1014
+			}
+		],
+		"contrast": 15,
+		"id": 142421,
+		"length": 20,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147676,
+					147684,
+					147683,
+					147687
+				]
+			}
+		],
+		"name": "Black dragon",
+		"occludes_2": false,
+		"textures": [
+			{
+				"original": 25792,
+				"replacement": 25783
+			},
+			{
+				"original": 25805,
+				"replacement": 25796
+			}
+		],
+		"width": 20
+	},
+	{
+		"active": true,
+		"ambient": 25,
+		"anim": 38505,
+		"blockwalk": false,
+		"colours": [
+			{
+				"original": 4398,
+				"replacement": 62
+			},
+			{
+				"original": 663,
+				"replacement": -1014
+			},
+			{
+				"original": -1135,
+				"replacement": -1017
+			},
+			{
+				"original": -1763,
+				"replacement": -1010
+			},
+			{
+				"original": -1759,
+				"replacement": -1014
+			},
+			{
+				"original": -1755,
+				"replacement": -1014
+			}
+		],
+		"contrast": 15,
+		"id": 142422,
+		"length": 20,
+		"model": false,
+		"models": [
+			{
+				"type": 10,
+				"values": [
+					147676,
+					147686,
+					147687,
+					147682
+				]
+			}
+		],
+		"name": "Black dragon",
+		"occludes_2": false,
+		"textures": [
+			{
+				"original": 25792,
+				"replacement": 25783
+			},
+			{
+				"original": 25805,
+				"replacement": 25796
+			}
+		],
+		"width": 20
 	}
 ]

@@ -1,5 +1,5 @@
 //
 function script15642(): void {
-    script15643();
+    script15241();
     return;
 }

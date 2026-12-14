@@ -29,7 +29,7 @@ function script20610(int0: number): void {
         };
         switch (int1) {
             case 1: {
-                IF_SETHIDE(false, comp(1495, 39));  // marketplace_preview:preview_popup
+                IF_SETHIDE(false, comp(1495, 49));
                 break;
             }
             case 2: {
@@ -37,13 +37,13 @@ function script20610(int0: number): void {
                 break;
             }
             default: {
-                IF_SETHIDE(false, comp(1495, 39));  // marketplace_preview:preview_popup
+                IF_SETHIDE(false, comp(1495, 49));
                 break;
             }
         };
         script20625(1);
     } else {
-        IF_SETHIDE(false, comp(1495, 39));  // marketplace_preview:preview_popup
+        IF_SETHIDE(false, comp(1495, 49));
         script20625(2);
     };
     return;

@@ -38,6 +38,7 @@ function script9690(int0: number): void {
             break;
         }
         case 47: {
+            stack(-1);
             stack(1);
             script21136();
             break;

@@ -733,6 +733,13 @@ function script6995(int0: number, int1: number, int2: number, int3: number, int4
         if (((int2 == 0) && (int24 == 1))) {
             IF_SETTEXT(script8213(int11, int12, 1, 1), int32);
         };
+        stack(script11798(int0));
+        stack(int1);
+        script1933();
+        if (BRANCH_EQUALS(1)) {
+            CC_SETONDRAG(callback());
+            CC_SETONDRAGCOMPLETE(callback());
+        };
         if ((int25 == 0)) {
             CC_CLEAROPS();
         };

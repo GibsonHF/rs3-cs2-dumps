@@ -54,6 +54,25 @@ function script3379(int0: number, int1: number, int2: number): void {
     var int19 = 0;
     var int20 = 0;
     var int21 = 0;
+    var int22 = -1;
+    if ((int0 == 17)) {
+        script19421();
+    };
+    if ((((((int0 == 17) && (varbitplayer_27169 == 1)) && (script6431() == 0)) && (int2 == 1)) && (varclient_8613 == 1))) {
+        stack(int0);
+        script21716();
+        int22 = [];
+        stack(int22);
+        script21713();
+        stack(int22);
+        script21714();
+        stack(int22);
+        stack(int0);
+        stack(0);
+        script21710();
+        varclient_8613 = 2;
+        return;
+    };
     script8306();
     if ((((script8314(int0) == -1) || (script6431() == 1)) || (varbitplayer_27169 == 1))) {
         int3 = script10405(int0);
@@ -197,5 +216,9 @@ function script3379(int0: number, int1: number, int2: number): void {
     } else if ((int1 == 1)) {
         script8313(int0);
     };
+    if (((int0 == 17) && (varclient_8613 == 1))) {
+        varclient_8613 = 2;
+    };
+    script19422(int0);
     return;
 }

@@ -14,7 +14,8 @@ function script21265(): void {
         if ((DB_GETFIELDCOUNT(int4, 1425504) > 0)) {
             int2 = dbrow_getfield(int4, 1425504, 0);
             int3 = dbrow_getfield(int4, 1425520, 0);
-            if ((script20846(int2, int3) == 1)) {
+            stack(int2);
+            if ((script20846(int3, 0) == 1)) {
                 stack(1);
                 return;
             };

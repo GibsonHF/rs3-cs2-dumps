@@ -87,6 +87,9 @@ function script2141(int0: number, int1: number, int2: number, int3: number, int4
             break;
         }
         case 48: {
+            if (((int1 == 0) && (script6431() == 1))) {
+                varbitclient_52489 = int0;
+            };
             if ((IF_HASSUBOVERLAY(int2, 1503 as overlayinterface) == 1)) {
                 script11348();
             };
@@ -265,6 +268,9 @@ function script2141(int0: number, int1: number, int2: number, int3: number, int4
             break;
         }
         case 17: {
+            if ((int1 == 0)) {
+                varbitclient_62744 = int0;
+            };
             script21735();
             var int2 = [];
             script21736();
@@ -341,7 +347,16 @@ function script2141(int0: number, int1: number, int2: number, int3: number, int4
             };
             break;
         }
+        case 49: {
+            if ((int1 == 0)) {
+                varbitclient_62744 = int0;
+            };
+            break;
+        }
         case 31: {
+            if ((int1 == 0)) {
+                varbitclient_62744 = int0;
+            };
             script12684(int2);
             break;
         }
@@ -378,6 +393,7 @@ function script2141(int0: number, int1: number, int2: number, int3: number, int4
             break;
         }
         case 47: {
+            stack(-1);
             stack(0);
             script21136();
             break;

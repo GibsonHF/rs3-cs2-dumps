@@ -40,6 +40,7 @@ function script8365(int0: number, int1: number): void {
     script8705(int0);
     script8705(int1);
     script117(int0, int1);
+    script19422(int1);
     script13842(int0);
     script13842(int1);
     return;

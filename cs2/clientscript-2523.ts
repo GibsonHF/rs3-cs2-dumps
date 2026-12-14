@@ -22,9 +22,14 @@ function script2523(int0: number): number {
         case 41498:
         case 41499:
         case 41500:
-        case 41501:
-        case 41502: {
+        case 41501: {
             if ((script15532(0) == 1)) {
+                return 1;
+            };
+            break;
+        }
+        case 41502: {
+            if (((script1931() == 1) || (script15532(0) == 1))) {
                 return 1;
             };
             break;
@@ -139,7 +144,7 @@ function script2523(int0: number): number {
             break;
         }
         case 41549: {
-            if (((PLAYERMEMBER() == false) || (varbitplayer_27945 == 0))) {
+            if (((PLAYERMEMBER() == 0) || (varbitplayer_27945 == 0))) {
                 return 1;
             };
             break;
@@ -155,7 +160,7 @@ function script2523(int0: number): number {
         case 41557:
         case 41558:
         case 41559: {
-            if ((PLAYERMEMBER() == false)) {
+            if ((PLAYERMEMBER() == 0)) {
                 return 1;
             };
             break;
@@ -250,60 +255,6 @@ function script2523(int0: number): number {
             };
             break;
         }
-        case 41605: {
-            if (((script2526(int0) == 1) && (varbitplayer_1906 == 1))) {
-                return 1;
-            };
-            break;
-        }
-        case 41606: {
-            if (((script2526(int0) == 1) && (varbitplayer_1906 == 2))) {
-                return 1;
-            };
-            break;
-        }
-        case 41607: {
-            if (((script2526(int0) == 1) && (varbitplayer_1906 == 4))) {
-                return 1;
-            };
-            break;
-        }
-        case 41608: {
-            if (((script2526(int0) == 1) && (varbitplayer_33080 == 0))) {
-                return 1;
-            };
-            break;
-        }
-        case 41609: {
-            if (((script2526(int0) == 1) && (varbitplayer_33079 == 0))) {
-                return 1;
-            };
-            break;
-        }
-        case 41610: {
-            if (((script2526(int0) == 1) && (varbitplayer_33082 == 0))) {
-                return 1;
-            };
-            break;
-        }
-        case 41611: {
-            if (((script2526(int0) == 1) && (varbitplayer_33081 == 0))) {
-                return 1;
-            };
-            break;
-        }
-        case 48003: {
-            if (((script2526(int0) == 1) && (varbitplayer_53222 == 0))) {
-                return 1;
-            };
-            break;
-        }
-        case 48004: {
-            if (((script2526(int0) == 1) && (varbitplayer_53221 == 0))) {
-                return 1;
-            };
-            break;
-        }
         case 41505:
         case 41506:
         case 41507:
@@ -337,7 +288,7 @@ function script2523(int0: number): number {
             break;
         }
         case 44164: {
-            if ((enum_getvalue(0, 73, 9029 as cs2enum, varbitplayer_22901) == -1 as struct)) {
+            if ((enum_getvalue(0, 73, 9029, varbitplayer_22901) == -1)) {
                 return 1;
             };
             break;
@@ -367,16 +318,16 @@ function script2523(int0: number): number {
             break;
         }
     };
-    if (((varbitplayer_27168 == 1) && (struct_getparam(int0, 7531) == false))) {
+    if (((varbitplayer_27168 == 1) && (struct_getparam(int0, 7531) == 0))) {
         return 1;
     };
-    if (((varbitplayer_27169 == 1) && (struct_getparam(int0, 7532) == false))) {
+    if (((varbitplayer_27169 == 1) && (struct_getparam(int0, 7532) == 0))) {
         return 1;
     };
-    if (((varbitplayer_27170 == 3) && (struct_getparam(int0, 7533) == false))) {
+    if (((varbitplayer_27170 == 3) && (struct_getparam(int0, 7533) == 0))) {
         return 1;
     };
-    if (((varbitplayer_42105 == 1) && (struct_getparam(int0, 7530) == true))) {
+    if (((varbitplayer_42105 == 1) && (struct_getparam(int0, 7530) == 1))) {
         return 1;
     };
     if (((varbitplayer_56621 == 0) && (struct_getparam(int0, 9208) != -1))) {

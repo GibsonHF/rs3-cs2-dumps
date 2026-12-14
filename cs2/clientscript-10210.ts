@@ -444,7 +444,7 @@ function script10210(int0: number, int1: number, int2: number, int3: number, int
                 string5 = "Subscribe";
             };
             string7 = "Membership Required";
-            int17 = 20329;
+            int17 = 21858;
             break;
         }
         case 19: {
@@ -453,7 +453,7 @@ function script10210(int0: number, int1: number, int2: number, int3: number, int
                 string5 = "Subscribe";
             };
             string7 = "Membership Required";
-            int17 = 20329;
+            int17 = 21858;
             break;
         }
         case 12: {
@@ -463,7 +463,7 @@ function script10210(int0: number, int1: number, int2: number, int3: number, int
                 string5 = "Subscribe";
             };
             string7 = "Membership Required";
-            int17 = 20329;
+            int17 = 21858;
             break;
         }
         case 40: {
@@ -473,14 +473,14 @@ function script10210(int0: number, int1: number, int2: number, int3: number, int
                 string5 = "Subscribe";
             };
             string7 = "Membership Required";
-            int17 = 20329;
+            int17 = 21858;
             break;
         }
         case 32: {
             string0 = "The unpaid balance on your account needs to be settled before you can log into game.";
             string5 = "Unpaid Balance";
             string6 = "";
-            int17 = 20329;
+            int17 = 21858;
             break;
         }
         case 47:

@@ -2,7 +2,8 @@
 function script20844(int0: number, int1: number): [number, number, number, number] {
     switch (int1) {
         case 0: {
-            return script20856(int0);
+            stack(int0);
+            return script20856(int2);
         }
         case 1: {
             return [0, 0, 0, 0];

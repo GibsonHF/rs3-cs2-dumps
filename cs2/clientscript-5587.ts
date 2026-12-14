@@ -15,22 +15,26 @@ function script5587(int0: number): void {
             break;
         }
         case 4: {
-            int1 = script2390(21);
+            int1 = script2390(18);
             break;
         }
         case 5: {
-            int1 = script2390(1);
+            int1 = script2390(21);
             break;
         }
         case 6: {
-            int1 = script2390(7);
+            int1 = script2390(1);
             break;
         }
         case 7: {
+            int1 = script2390(7);
+            break;
+        }
+        case 8: {
             script20343(13, -1);
             return;
         }
-        case 8: {
+        case 9: {
             int1 = script2390(12);
             break;
         }

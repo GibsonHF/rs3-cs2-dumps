@@ -49,6 +49,14 @@ function script16564(int0: number, int1: number): number {
             case 8: {
                 return 0;
             }
+            case 9: {
+                unk12179();
+                script21164();
+                if (BRANCH_NOT(8)) {
+                    return 0;
+                };
+                break;
+            }
         };
         int3 = (int3 + 1);
     };

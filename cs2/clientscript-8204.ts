@@ -16,6 +16,9 @@ function script8204(int0: number, int1: number): string {
         } else {
             string0 = struct_getparam(enum_getvalue(0, 73, 7699, int1), 3493);
         };
+        if (((int1 == 17) || (int1 == 18))) {
+            string0 = strconcat(string0, " - Full Window");
+        };
     } else {
         int2 = enum_getvalue(0, 26, 7695, int0);
         string0 = enum_getvalue(0, 36, int2, int1);

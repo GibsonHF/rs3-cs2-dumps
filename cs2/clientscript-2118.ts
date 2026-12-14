@@ -1,6 +1,17 @@
 //
 function script2118(int0: number): void {
-    if ((((int0 == 93716745) || (int0 == 94109708)) || (int0 == 41943063))) {
+    if ((int0 == comp(1925, 12))) {  // toplevel_v2_combat_bar_mobile_revo:revo_bar_text
+        IF_SETONVARTRANSMIT(callback(script12096, 10161, 13846, 13847, 13848, 13849, 5860, 627, 3680, 3680, 9), int0);
+        if ((script1931() == 1)) {
+            if ((varplayer_13847 == 1)) {
+                IF_SETTEXT("M", int0);
+            } else {
+                IF_SETTEXT("S", int0);
+            };
+            return;
+        };
+    };
+    if ((((int0 == comp(1430, 265) /*toplevel_v2_combat_bar:fullscreen_arrow_text*/) || (int0 == comp(1436, 12) /*toplevel_v2_parent_suboverlay_action_bar:fullscreen_arrow_text*/)) || (int0 == comp(640, 23) /*combatv2_actionbar:fullscreen_arrow_text*/))) {
         IF_SETONVARTRANSMIT(callback(script2120, -2147483645, 10160, 13846, 13847, 13848, 13849, 5860, 627, 3680, 3680, 9), int0);
         switch (int0) {
             case 93716745: {

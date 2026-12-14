@@ -245,7 +245,8 @@ function script18274(int0: number, int1: number): void {
         case 48918:
         case 48919:
         case 48920:
-        case 48921: {
+        case 48921:
+        case 3092: {
             IF_SETONTIMER(callback(script18275, int0, int1, (SEQLENGTH(struct_getparam(int0, 2535)) + 1)), comp(1311, 669));  // mtxmgt:anim_listener
             break;
         }

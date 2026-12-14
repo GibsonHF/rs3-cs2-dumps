@@ -1,6 +1,7 @@
 //
 function script6489(int0: number): number {
     var int1 = 0;
+    var int2 = -1 as var_reference;
     switch (int0) {
         case 11167: {
             return varbitplayer_916;
@@ -1813,6 +1814,10 @@ function script6489(int0: number): number {
             };
             if ((struct_getparam(int0, 7559) != -1)) {
                 return script17936(int0);
+            };
+            int2 = struct_getparam(int0, 682);
+            if ((int2 != -1 as var_reference)) {
+                return WORLDMAP_GETDISPLAYCOORD(int2);
             };
             return 0;
         }

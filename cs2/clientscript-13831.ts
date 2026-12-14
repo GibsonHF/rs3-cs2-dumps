@@ -50,7 +50,7 @@ function script13831(int0: number): void {
     var int9 = 5;
     var int10 = -1;
     if ((int1 == 0)) {
-        int8 = script13832(93913091, int2, int8, (int9 - 2));
+        int8 = script13832(93913091, int2, int8, int9);
         int8 = script13832(93913097, int4, int8, int9);
         if ((varbitplayer_22875 == 1)) {
             int8 = (int8 - 5);
@@ -62,12 +62,14 @@ function script13831(int0: number): void {
         int9 = 240;
         int8 = 0;
         int8 = script13832(93913135, 0, int8, int9);
+        IF_SETPOSITION(6, 0, 2, 0, comp(1433, 47));  // escape_menu:csat_layer
         int8 = script13832(93913149, 0, int8, int9);
+        IF_SETPOSITION(6, 4, 2, 2, comp(1433, 61));  // escape_menu:logout_layer
     };
     int8 = (int8 + 40);
     if ((int2 == 0)) {
         script13836(93913094, 93913095);
-        IF_SETSIZE(224, 63, 0, 0, comp(1433, 3));  // escape_menu:parents_layer
+        IF_SETSIZE(201, 63, 1, 0, comp(1433, 3));  // escape_menu:parents_layer
     };
     if ((int3 == 0)) {
         if (((((varbitclient_19036 + varbitclient_19628) + varbitclient_31443) + varbitclient_31921) == 0)) {

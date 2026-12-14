@@ -4,6 +4,10 @@ function script16577(int0: number): number {
         return 1;
     };
     switch (int0) {
+        case 48:
+        case 49:
+        case 31:
+        case 17:
         case 6:
         case 7:
         case 33:

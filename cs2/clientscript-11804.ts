@@ -14,6 +14,13 @@ function script11804(int0: number, int1: number): void {
             return;
         }
     };
+    if ((int1 == 127467696)) {
+        IF_SETONVARTRANSMIT(callback(script11804, int0, int1, 10161, 13846, 627, 3680, 3680, 5), int0);
+        if ((script1931() == 1)) {
+            script14141(int0, int1, 15426, -1, "Auto Revolution sets up this bar automatically.", int2, 0, 1, "Auto Revolution");
+            return;
+        };
+    };
     if ((script11805(int2) == 1)) {
         int2 = 0;
     };

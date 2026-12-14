@@ -79,6 +79,12 @@ function script5588(int0: number, int1: number): void {
                     int0 = varbitclient_52490;
                     break;
                 }
+                case 49: {
+                    if ((((varbitclient_62744 == 49) || (varbitclient_62744 == 31)) || (varbitclient_62744 == 17))) {
+                        int0 = varbitclient_62744;
+                    };
+                    break;
+                }
             };
         };
         if ((varbitplayer_27169 == 1)) {

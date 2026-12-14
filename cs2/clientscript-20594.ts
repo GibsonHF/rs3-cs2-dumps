@@ -47,6 +47,7 @@ function script20594(): void {
     var int32 = 0;
     var int33 = 0;
     var int34 = 1;
+    var int35 = 0;
     varclient_8377 = "";
     CC_DELETEALL(comp(1494, 25));  // marketplace_featured:rotator_panel_middle
     CC_DELETEALL(comp(1494, 26));  // marketplace_featured:rotator_panel_right
@@ -64,9 +65,222 @@ function script20594(): void {
         if ((int2 != -1)) {
             int12 = dbrow_getfield(int2, 1425520, 0);
             int11 = dbrow_getfield(int2, 1425504, 0);
-            int13 = script20465(int11, int12);
+            stack(int11);
+            int13 = script20465(int12, 0);
         };
-        if ((int17 < 4)) {
+        if ((int28 == 0)) {
+            if ((int17 < 4)) {
+                if (((int26 == 1) || (int27 == 3))) {
+                    if ((script20843(int1) == 1)) {
+                        if ((int4 == 0)) {
+                            int4 = 1;
+                            int8 = 97910809;
+                            int17 = (int17 + 1);
+                        } else if ((int5 == 0)) {
+                            int5 = 1;
+                            int8 = 97910810;
+                            int17 = (int17 + 1);
+                        } else if ((int6 == 0)) {
+                            int6 = 1;
+                            int8 = 97910811;
+                            int17 = (int17 + 1);
+                        } else if ((int7 == 0)) {
+                            int7 = 1;
+                            int8 = comp(1494, 28);  // marketplace_featured:carousel_standard_frame
+                            int17 = (int17 + 1);
+                            if (((varbitplayer_20806 == 0) && (MAP_MEMBERS() == 1))) {
+                                int1 = 17529;
+                                int2 = -1;
+                                int26 = 1;
+                                int27 = -1;
+                            };
+                        };
+                        script15938(int8, UI_GETCATEGORY(IF_GETNEXTSUBID(int8)), UI_GETDYNID(IF_GETNEXTSUBID(int8)), 0, 0, 1, 1, 0, 0, 1, 1);
+                        int21 = dbrow_getfield(int1, 1417264, 0);
+                        if ((int2 != -1)) {
+                            int9 = dbrow_getfield(int2, 1425408, 0);
+                            string0 = dbrow_getfield(int2, 1425456, 0);
+                            int10 = script20474(int2);
+                            stack(int11);
+                            [int13, int14, int15, int16] = script20844(int12, 0);
+                            int29 = script8583(int11);
+                            if ((int13 == 0)) {
+                                if ((int12 != 1)) {
+                                    int28 = 1;
+                                } else {
+                                    int28 = 0;
+                                };
+                            } else {
+                                int28 = 0;
+                            };
+                            if ((DB_GETFIELDCOUNT(int2, 1425568) > 0)) {
+                                int3 = dbrow_getfield(int2, 1425568, 0);
+                            };
+                            string2 = script20466(int13, int3, int12);
+                            script10033(UI_GETCATEGORY(IF_GETNEXTSUBID(int8)), UI_GETDYNID(IF_GETNEXTSUBID(int8)), 0, 0, 1, 1, 0, 0, 1, 1, 4128);
+                            int33 = dbrow_getfield(int2, 1425728, 0);
+                            stack(int11);
+                            int32 = script20846(int12, 0);
+                            if ((int28 == 0)) {
+                                if ((int32 == 1)) {
+                                    string3 = `-${TOSTRING_LOCALISED(int16, 1)}%`;
+                                    string4 = script20845(int13, int15, int12);
+                                } else {
+                                    if ((DB_GETFIELDCOUNT(int2, 1425680) > 0)) {
+                                        string3 = dbrow_getfield(int2, 1425680, 0);
+                                    } else {
+                                        string3 = "";
+                                    };
+                                    string4 = "";
+                                };
+                            } else {
+                                if ((DB_GETFIELDCOUNT(int2, 1425680) > 0)) {
+                                    string3 = dbrow_getfield(int2, 1425680, 0);
+                                } else {
+                                    string3 = "";
+                                };
+                                string4 = "";
+                            };
+                            if ((((int26 == 1) || (int27 == 3)) || (int27 == 1))) {
+                                CC_SETOP(1, "Preview");
+                                int34 = 1;
+                            } else {
+                                CC_SETOP(1, "");
+                                int34 = 0;
+                            };
+                            if ((int26 == 0)) {
+                                if ((int27 == 1)) {
+                                    int35 = 1;
+                                } else {
+                                    int35 = 0;
+                                };
+                            } else {
+                                int35 = 0;
+                            };
+                            stack(int8);
+                            script20616(string0, int10, string2, int12, string3, int32, 6, 6, 1, 1, int34, int28, script20658(int11), int29, string4, int33, int35);
+                        } else {
+                            if ((int21 == -1)) {
+                                script12478(`Featured item in position ${inttostring(int0, 10)} has no store item or graphic provided. Defaulting.`);
+                                int1 = 17529;
+                            };
+                            if ((DB_GETFIELDCOUNT(int1, 1417536) > 0)) {
+                                string3 = dbrow_getfield(int1, 1417536, 0);
+                            } else {
+                                string3 = "";
+                            };
+                            stack(int8);
+                            script20617(dbrow_getfield(int1, 1417216, 0), int21, 6, 6, 1, 1, int26, string3);
+                            IF_SETOP(1, "Select", int8);
+                            IF_SETONOP(callback(script20596, int8, 0), int8);
+                        };
+                    };
+                } else if ((((int27 == 1) && (int28 == 0)) && (script20843(int1) == 1))) {
+                    if ((int4 == 0)) {
+                        int4 = 1;
+                        int8 = 97910809;
+                        int17 = (int17 + 1);
+                    } else if ((int5 == 0)) {
+                        int5 = 1;
+                        int8 = 97910810;
+                        int17 = (int17 + 1);
+                    } else if ((int6 == 0)) {
+                        int6 = 1;
+                        int8 = 97910811;
+                        int17 = (int17 + 1);
+                    } else if ((int7 == 0)) {
+                        int7 = 1;
+                        int8 = comp(1494, 28);  // marketplace_featured:carousel_standard_frame
+                        int17 = (int17 + 1);
+                        if (((varbitplayer_20806 == 0) && (MAP_MEMBERS() == 1))) {
+                            int1 = 17529;
+                            int2 = -1;
+                            int26 = 1;
+                            int27 = -1;
+                        };
+                    };
+                    script15938(int8, UI_GETCATEGORY(IF_GETNEXTSUBID(int8)), UI_GETDYNID(IF_GETNEXTSUBID(int8)), 0, 0, 1, 1, 0, 0, 1, 1);
+                    int21 = dbrow_getfield(int1, 1417264, 0);
+                    if ((int2 != -1)) {
+                        int9 = dbrow_getfield(int2, 1425408, 0);
+                        string0 = dbrow_getfield(int2, 1425456, 0);
+                        int10 = script20474(int2);
+                        stack(int11);
+                        [int13, int14, int15, int16] = script20844(int12, 0);
+                        int29 = script8583(int11);
+                        if ((int13 == 0)) {
+                            if ((int12 != 1)) {
+                                int28 = 1;
+                            } else {
+                                int28 = 0;
+                            };
+                        } else {
+                            int28 = 0;
+                        };
+                        if ((DB_GETFIELDCOUNT(int2, 1425568) > 0)) {
+                            int3 = dbrow_getfield(int2, 1425568, 0);
+                        };
+                        string2 = script20466(int13, int3, int12);
+                        script10033(UI_GETCATEGORY(IF_GETNEXTSUBID(int8)), UI_GETDYNID(IF_GETNEXTSUBID(int8)), 0, 0, 1, 1, 0, 0, 1, 1, 4128);
+                        int33 = dbrow_getfield(int2, 1425728, 0);
+                        stack(int11);
+                        int32 = script20846(int12, 0);
+                        if ((int28 == 0)) {
+                            if ((int32 == 1)) {
+                                string3 = `-${TOSTRING_LOCALISED(int16, 1)}%`;
+                                string4 = script20845(int13, int15, int12);
+                            } else {
+                                if ((DB_GETFIELDCOUNT(int2, 1425680) > 0)) {
+                                    string3 = dbrow_getfield(int2, 1425680, 0);
+                                } else {
+                                    string3 = "";
+                                };
+                                string4 = "";
+                            };
+                        } else {
+                            if ((DB_GETFIELDCOUNT(int2, 1425680) > 0)) {
+                                string3 = dbrow_getfield(int2, 1425680, 0);
+                            } else {
+                                string3 = "";
+                            };
+                            string4 = "";
+                        };
+                        if ((((int26 == 1) || (int27 == 3)) || (int27 == 1))) {
+                            CC_SETOP(1, "Preview");
+                            int34 = 1;
+                        } else {
+                            CC_SETOP(1, "");
+                            int34 = 0;
+                        };
+                        if ((int26 == 0)) {
+                            if ((int27 == 1)) {
+                                int35 = 1;
+                            } else {
+                                int35 = 0;
+                            };
+                        } else {
+                            int35 = 0;
+                        };
+                        stack(int8);
+                        script20616(string0, int10, string2, int12, string3, int32, 6, 6, 1, 1, int34, int28, script20658(int11), int29, string4, int33, int35);
+                    } else {
+                        if ((int21 == -1)) {
+                            script12478(`Featured item in position ${inttostring(int0, 10)} has no store item or graphic provided. Defaulting.`);
+                            int1 = 17529;
+                        };
+                        if ((DB_GETFIELDCOUNT(int1, 1417536) > 0)) {
+                            string3 = dbrow_getfield(int1, 1417536, 0);
+                        } else {
+                            string3 = "";
+                        };
+                        stack(int8);
+                        script20617(dbrow_getfield(int1, 1417216, 0), int21, 6, 6, 1, 1, int26, string3);
+                        IF_SETOP(1, "Select", int8);
+                        IF_SETONOP(callback(script20596, int8, 0), int8);
+                    };
+                };
+            };
+        } else if ((((int28 == 1) && (int13 == 0)) && (int17 < 4))) {
             if (((int26 == 1) || (int27 == 3))) {
                 if ((script20843(int1) == 1)) {
                     if ((int4 == 0)) {
@@ -98,16 +312,9 @@ function script20594(): void {
                         int9 = dbrow_getfield(int2, 1425408, 0);
                         string0 = dbrow_getfield(int2, 1425456, 0);
                         int10 = script20474(int2);
-                        [int13, int14, int15, int16] = script20844(int11, int12);
-                        if ((int11 != -1)) {
-                            if ((struct_getparam(int11, 4717) != -1)) {
-                                int29 = 1;
-                            } else {
-                                int29 = 0;
-                            };
-                        } else {
-                            int29 = 0;
-                        };
+                        stack(int11);
+                        [int13, int14, int15, int16] = script20844(int12, 0);
+                        int29 = script8583(int11);
                         if ((int13 == 0)) {
                             if ((int12 != 1)) {
                                 int28 = 1;
@@ -123,7 +330,8 @@ function script20594(): void {
                         string2 = script20466(int13, int3, int12);
                         script10033(UI_GETCATEGORY(IF_GETNEXTSUBID(int8)), UI_GETDYNID(IF_GETNEXTSUBID(int8)), 0, 0, 1, 1, 0, 0, 1, 1, 4128);
                         int33 = dbrow_getfield(int2, 1425728, 0);
-                        int32 = script20846(int11, int12);
+                        stack(int11);
+                        int32 = script20846(int12, 0);
                         if ((int28 == 0)) {
                             if ((int32 == 1)) {
                                 string3 = `-${TOSTRING_LOCALISED(int16, 1)}%`;
@@ -144,22 +352,24 @@ function script20594(): void {
                             };
                             string4 = "";
                         };
-                        if ((int27 == 1)) {
-                            CC_SETOP(1, "");
-                            int34 = 0;
-                        } else {
+                        if ((((int26 == 1) || (int27 == 3)) || (int27 == 1))) {
                             CC_SETOP(1, "Preview");
                             int34 = 1;
+                        } else {
+                            CC_SETOP(1, "");
+                            int34 = 0;
                         };
-                        script20616(int8, string0, int10, string2, int12, string3, int32, 6, 6, 1, 1, int34, int28, script20658(int11), int29, string4, int33);
-                        if ((int27 == 1)) {
-                            script10033(UI_GETCATEGORY(IF_GETNEXTSUBID(int8)), UI_GETDYNID(IF_GETNEXTSUBID(int8)), 0, 0, 0, 0, 0, 0, 1, 1, 4127);
-                            CC_SETCOLOUR(986381);
-                            CC_SETTRANS(75);
-                            script10485(UI_GETCATEGORY(IF_GETNEXTSUBID(int8)), UI_GETDYNID(IF_GETNEXTSUBID(int8)), 0, 0, 0, 0, 0, 0, 1, 1, 2195, "Owned");
-                            CC_SETTEXTALIGN(1, 1, 0);
-                            CC_SETCOLOUR(16777215);
+                        if ((int26 == 0)) {
+                            if ((int27 == 1)) {
+                                int35 = 1;
+                            } else {
+                                int35 = 0;
+                            };
+                        } else {
+                            int35 = 0;
                         };
+                        stack(int8);
+                        script20616(string0, int10, string2, int12, string3, int32, 6, 6, 1, 1, int34, int28, script20658(int11), int29, string4, int33, int35);
                     } else {
                         if ((int21 == -1)) {
                             script12478(`Featured item in position ${inttostring(int0, 10)} has no store item or graphic provided. Defaulting.`);
@@ -206,16 +416,9 @@ function script20594(): void {
                     int9 = dbrow_getfield(int2, 1425408, 0);
                     string0 = dbrow_getfield(int2, 1425456, 0);
                     int10 = script20474(int2);
-                    [int13, int14, int15, int16] = script20844(int11, int12);
-                    if ((int11 != -1)) {
-                        if ((struct_getparam(int11, 4717) != -1)) {
-                            int29 = 1;
-                        } else {
-                            int29 = 0;
-                        };
-                    } else {
-                        int29 = 0;
-                    };
+                    stack(int11);
+                    [int13, int14, int15, int16] = script20844(int12, 0);
+                    int29 = script8583(int11);
                     if ((int13 == 0)) {
                         if ((int12 != 1)) {
                             int28 = 1;
@@ -231,7 +434,8 @@ function script20594(): void {
                     string2 = script20466(int13, int3, int12);
                     script10033(UI_GETCATEGORY(IF_GETNEXTSUBID(int8)), UI_GETDYNID(IF_GETNEXTSUBID(int8)), 0, 0, 1, 1, 0, 0, 1, 1, 4128);
                     int33 = dbrow_getfield(int2, 1425728, 0);
-                    int32 = script20846(int11, int12);
+                    stack(int11);
+                    int32 = script20846(int12, 0);
                     if ((int28 == 0)) {
                         if ((int32 == 1)) {
                             string3 = `-${TOSTRING_LOCALISED(int16, 1)}%`;
@@ -252,22 +456,24 @@ function script20594(): void {
                         };
                         string4 = "";
                     };
-                    if ((int27 == 1)) {
-                        CC_SETOP(1, "");
-                        int34 = 0;
-                    } else {
+                    if ((((int26 == 1) || (int27 == 3)) || (int27 == 1))) {
                         CC_SETOP(1, "Preview");
                         int34 = 1;
+                    } else {
+                        CC_SETOP(1, "");
+                        int34 = 0;
                     };
-                    script20616(int8, string0, int10, string2, int12, string3, int32, 6, 6, 1, 1, int34, int28, script20658(int11), int29, string4, int33);
-                    if ((int27 == 1)) {
-                        script10033(UI_GETCATEGORY(IF_GETNEXTSUBID(int8)), UI_GETDYNID(IF_GETNEXTSUBID(int8)), 0, 0, 0, 0, 0, 0, 1, 1, 4127);
-                        CC_SETCOLOUR(986381);
-                        CC_SETTRANS(75);
-                        script10485(UI_GETCATEGORY(IF_GETNEXTSUBID(int8)), UI_GETDYNID(IF_GETNEXTSUBID(int8)), 0, 0, 0, 0, 0, 0, 1, 1, 2195, "Owned");
-                        CC_SETTEXTALIGN(1, 1, 0);
-                        CC_SETCOLOUR(16777215);
+                    if ((int26 == 0)) {
+                        if ((int27 == 1)) {
+                            int35 = 1;
+                        } else {
+                            int35 = 0;
+                        };
+                    } else {
+                        int35 = 0;
                     };
+                    stack(int8);
+                    script20616(string0, int10, string2, int12, string3, int32, 6, 6, 1, 1, int34, int28, script20658(int11), int29, string4, int33, int35);
                 } else {
                     if ((int21 == -1)) {
                         script12478(`Featured item in position ${inttostring(int0, 10)} has no store item or graphic provided. Defaulting.`);

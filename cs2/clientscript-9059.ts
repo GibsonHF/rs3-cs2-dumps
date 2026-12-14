@@ -1,28 +1,28 @@
 //
 function script9059(int0: number, int1: number, int2: number, int3: number): number {
-    var string0 = script9533(int1, int2, 0, int3);
-    var int4 = 0;
-    var string1 = "";
-    var int5 = 0;
-    var int6 = 0;
-    var int7 = 0;
-    if ((strcmp(string0, "") != 0)) {
-        int4 = script7593(string0, (int0 - (15 * 2)), 26, 14);
-        int7 = (int7 + int4);
-        int7 = (int7 + 5);
+    var int0 = struct_getparam(script10405(18), 3503);
+    if ((int0 == comp(-1, 65535))) {
+        return;
     };
-    var int8 = script9534(int1);
-    if ((int8 > 0)) {
-        if ((TESTBIT(int8, 0) == 1)) {
-            int7 = (int7 + 5);
-            int7 = (int7 + 5);
+    if ((script8314(29) != -1)) {
+        if ((IF_GETHIDE(comp(276, 27)) == true)) {  // toplevel_v2_mobile:chat_panel
+            if ((IF_GETHIDE(int0) == false)) {
+                varclient_8611 = 1;
+            };
+            IF_SETHIDE(true, int0);
+        } else if ((varclient_8611 == true)) {
+            varclient_8611 = false;
+            if ((((IF_GETHIDE(comp(276, 27)) == true) && (varclient_3693 != 1)) && (varclient_3692 != 1))) {  // toplevel_v2_mobile:chat_panel
+                IF_SETHIDE(false, int0);
+                script9292();
+            };
         };
-        if ((TESTBIT(int8, 1) == 1)) {
-            string1 = script9536(int1, int2, int3);
-            int5 = script7593(string1, (int0 - (15 * 2)), 26, 14);
-            int7 = (int7 + int5);
-            int7 = (int7 + 5);
+    } else if ((varclient_8611 == true)) {
+        varclient_8611 = false;
+        if ((((IF_GETHIDE(comp(276, 27)) == true) && (varclient_3693 != 1)) && (varclient_3692 != 1))) {  // toplevel_v2_mobile:chat_panel
+            IF_SETHIDE(false, int0);
+            script9292();
         };
     };
-    return int7;
+    return;
 }

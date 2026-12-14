@@ -31,12 +31,9 @@ function script21565(): void {
     var int20 = -1;
     var int21 = 0;
     var int22 = IF_GETSCROLLY(int1);
-    if ((int12 <= 0)) {
-        stack(21564);
-        IF_SETONTIMER("", int1);
-    } else {
-        IF_SETONTIMER(callback(), int1);
-    };
+    stack(21564);
+    stack(int12);
+    IF_SETONTIMER("i", int1);
     int6 = (int6 + 1);
     while ((int6 < int2)) {
         stack(int0);

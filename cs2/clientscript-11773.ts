@@ -29,7 +29,7 @@ function script11773(int0: number, int1: number): [number, number] {
             break;
         }
         case 1044: {
-            [int3, int4, int2] = script11797(varbitplayer_38831, int1);
+            [int3, int4, int2] = script11797(script11800(1044), int1);
             break;
         }
     };

@@ -33,7 +33,15 @@ function script18120(int0: number, int1: number, int2: number, int3: number, int
     if (((IF_GETLAYER(int4) == comp(1594, 81)) && (int14 == 0))) {  // rewardshop:item_preview_layer
         int13 = 450;
     };
-    IF_SETMODELANIM(struct_getparam(int0, 9359), int4);
+    var int15 = struct_getparam(int0, 9359);
+    if ((int15 == -1 as seq)) {
+        if ((GENDER() == 0)) {
+            int15 = 18019 as seq;
+        } else {
+            int15 = 18038 as seq;
+        };
+    };
+    IF_SETMODELANIM(int15, int4);
     IF_SETMODELANGLE(int8, int9, int10, int11, int12, int13, int4);
     script11618(int1, int2, int4);
     script11619(int3, int4);

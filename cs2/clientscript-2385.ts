@@ -318,7 +318,7 @@ function script2385(int0: number, int1: number): number {
                 case 12: {
                     return 6;
                 }
-                case 29: {
+                case 49: {
                     return 7;
                 }
             };
@@ -512,7 +512,7 @@ function script2385(int0: number, int1: number): number {
             case 12: {
                 return 6;
             }
-            case 29: {
+            case 49: {
                 return 7;
             }
         };

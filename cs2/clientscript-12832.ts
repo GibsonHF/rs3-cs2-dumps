@@ -1,24 +1,19 @@
 //
 function script12832(int0: number): string {
-    if ((MAP_LANG() == 3)) {
-        if ((int0 == 1)) {
-            return `${inttostring(int0, 10)}º`;
-        };
-        return inttostring(int0, 10);
+    script10787();
+    if ((((script1931() == 1) && (IF_FIND(comp(1924, 192)) == 1)) && (cc_getparam(7486) == 1044))) {  // toplevel_v2_combat_bar_mobile_buttons:bar_selection_content_layer
+        script11429();
     };
-    if (((int0 >= 11) && (int0 <= 13))) {
-        return `${inttostring(int0, 10)}th`;
+    if ((script6354(126156813) == 1)) {
+        stack(1925);
+        script10788();
+        script2118(126156812);
+        script14159();
     };
-    switch (MODULO(int0, 10)) {
-        case 1: {
-            return `${inttostring(int0, 10)}st`;
-        }
-        case 2: {
-            return `${inttostring(int0, 10)}nd`;
-        }
-        case 3: {
-            return `${inttostring(int0, 10)}rd`;
-        }
+    if ((script6354(127533057) == 1)) {
+        stack(1946);
+        script10788();
+        script15009();
     };
-    return `${inttostring(int0, 10)}th`;
+    return;
 }

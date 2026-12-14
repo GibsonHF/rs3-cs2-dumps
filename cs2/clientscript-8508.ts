@@ -74,7 +74,8 @@ function script8508(int0: number, int1: number, int2: number, int3: number, int4
         case 114:
         case 118:
         case 132:
-        case 102: {
+        case 102:
+        case 147: {
             if ((((int6 == 1) && (script506(string0) == 0)) && (FRIEND_TEST(REMOVETAGS(string0)) == 0))) {
                 return 0;
             };

@@ -36,21 +36,28 @@ function script1364(): void {
     var int10 = -1;
     var int11 = struct_getparam(21299, 3503);
     var int12 = 0;
-    if ((script9908() == 1)) {
-        if (((script8314(17) == -1) && (script14245() == 0))) {
-            script8311(17);
-        };
-    } else {
-        if (((IF_FIND(comp(1661, 2)) == 1) && (IF_GETHIDE(int11) == false))) {  // christmas_advent_calendar:calendar_layer
-            int12 = 1;
-        };
-        if ((varbitplayer_27169 == 1)) {
-            if (((varbitclient_22877 == (17 + 1)) || (varbitclient_60444 == (17 + 1)))) {
-                int12 = 1;
+    script19423();
+    if (BRANCH_EQUALS(0)) {
+        if ((script9908() == 1)) {
+            if (((script8314(17) == -1) && (script14245() == 0))) {
+                script8311(17);
             };
-        };
-        if (((int12 == 0) && (script8314(17) != -1))) {
-            script8323(17, 0);
+        } else {
+            if ((IF_FIND(comp(1661, 2)) == 1)) {  // christmas_advent_calendar:calendar_layer
+                if ((IF_GETHIDE(int11) == 0)) {
+                    int12 = 1;
+                } else if ((((varbitplayer_27169 == 0) && (script6431() == 0)) && (script8314(17) != -1))) {
+                    int12 = 1;
+                };
+            };
+            if ((varbitplayer_27169 == 1)) {
+                if (((varbitclient_22877 == (17 + 1)) || (varbitclient_60444 == (17 + 1)))) {
+                    int12 = 1;
+                };
+            };
+            if (((int12 == 0) && (script8314(17) != -1))) {
+                script8323(17, 0);
+            };
         };
     };
     if ((IF_HASSUB(script8071()) == 1)) {
@@ -86,7 +93,7 @@ function script1364(): void {
                 script14163();
             };
         } else if ((IF_HASSUBOVERLAY(comp(1418, 2), 389 as overlayinterface) == 1)) {  // toplevel_v2_chatoverlay:open_overlay
-            if ((IF_GETHIDE(comp(389, 0)) == true)) {  // objdialog:root
+            if ((IF_GETHIDE(comp(389, 0)) == 1)) {  // objdialog:root
                 IF_SETNOCLICKTHROUGH(0, struct_getparam(21303, 3503));
                 IF_SETNOCLICKTHROUGH(0, struct_getparam(21303, 6121));
                 IF_SETHIDE(true, comp(1418, 3));  // toplevel_v2_chatoverlay:root
@@ -116,6 +123,8 @@ function script1364(): void {
     if ((varbitplayer_27169 == 1)) {
         script9946();
         script21754();
+    } else if ((script6431() == 1)) {
+        stack(script20815());
     };
     var int13 = script8072();
     var int14 = script8074();
@@ -158,10 +167,10 @@ function script1364(): void {
         script8306();
     };
     script3288();
-    if (((((varplayer_1784 != -1 as npc) || (varplayer_1831 == 24906 as obj)) || (varplayer_1831 == 24907 as obj)) || (varplayer_1831 == 24908 as obj))) {
+    if (((((varplayer_1784 != -1) || (varplayer_1831 == 24906)) || (varplayer_1831 == 24907)) || (varplayer_1831 == 24908))) {
         IF_SETHIDE(false, comp(1430, 28));  // toplevel_v2_combat_bar:main_ops
-    } else if ((varplayer_1831 != -1 as obj)) {
-        if ((OC_CATEGORY(varplayer_1831) == 2840 as category)) {
+    } else if ((varplayer_1831 != -1)) {
+        if ((OC_CATEGORY(varplayer_1831) == 2840)) {
             IF_SETHIDE(false, comp(1430, 28));  // toplevel_v2_combat_bar:main_ops
         } else {
             script8084();

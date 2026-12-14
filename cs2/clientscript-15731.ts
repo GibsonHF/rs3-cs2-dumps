@@ -32,6 +32,6 @@ function script15731(int0: number, int1: number): number {
     stack(string0);
     stack(int3);
     script21263();
-    script20616(string3, 1, dbrow_getfield(int3, 499984, 0), 0, 6, 6, 1, 1, 1, 0, 0, callback(script0), 0);
+    script20616(string3, 1, dbrow_getfield(int3, 499984, 0), 0, 6, 6, 1, 1, 1, 0, 0, callback(script0), 0, 0);
     return 1;
 }

@@ -238,14 +238,7 @@ function script2384(int0: number, int1: number): number {
                 };
             };
         } else if ((script6431() == 1)) {
-            if (((script9908() == 1) && (script8292(9, 5) == 0))) {
-                var int0 = (int0 - 1);
-            };
             switch (int0) {
-                case -1: {
-                    int2 = 17;
-                    break;
-                }
                 case 0: {
                     int2 = 2;
                     break;
@@ -275,7 +268,7 @@ function script2384(int0: number, int1: number): number {
                     break;
                 }
                 case 7: {
-                    int2 = 29;
+                    int2 = 49;
                     break;
                 }
                 default: {
@@ -486,14 +479,7 @@ function script2384(int0: number, int1: number): number {
             int2 = (int2 - 1);
         };
     } else if ((script6431() == 1)) {
-        if (((script9908() == 1) && (script8292(9, 5) == 0))) {
-            int0 = (int0 - 1);
-        };
         switch (int0) {
-            case -1: {
-                int2 = 17;
-                break;
-            }
             case 0: {
                 int2 = 2;
                 break;
@@ -523,7 +509,7 @@ function script2384(int0: number, int1: number): number {
                 break;
             }
             case 7: {
-                int2 = 29;
+                int2 = 49;
                 break;
             }
             default: {

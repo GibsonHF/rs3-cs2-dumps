@@ -505,33 +505,6 @@ function script2526(int0: number): number {
         case 32485: {
             return varbitplayer_51015;
         }
-        case 41605: {
-            return varbitplayer_33076;
-        }
-        case 41606: {
-            return varbitplayer_33077;
-        }
-        case 41607: {
-            return varbitplayer_33078;
-        }
-        case 41608: {
-            return varbitplayer_33079;
-        }
-        case 41609: {
-            return varbitplayer_33080;
-        }
-        case 41610: {
-            return varbitplayer_33081;
-        }
-        case 41611: {
-            return varbitplayer_33082;
-        }
-        case 48003: {
-            return varbitplayer_53221;
-        }
-        case 48004: {
-            return varbitplayer_53222;
-        }
         case 41612: {
             return varbitplayer_27450;
         }

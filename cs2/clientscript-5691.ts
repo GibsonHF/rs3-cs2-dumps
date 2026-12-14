@@ -1,5 +1,6 @@
 //
 function script5691(int0: number): void {
+    IF_SETONTIMER(callback(), comp(1218, 251));  // skillguide:entry_list_image_layer
     IF_SETHIDE(true, comp(1218, 252));  // skillguide:entry_list_tooltip_layer
     script21573();
     var int1 = [];

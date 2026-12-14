@@ -36,15 +36,45 @@ function script8359(int0: number, int1: number, int2: number): void {
             script1846(int0);
         } else {
             IF_SETHIDE(true, int4);
-            IF_SETPOSITION(struct_getparam(int7, 3583), IF_GETY(int5), 0, 0, int5);
-            IF_SETSIZE((2 * struct_getparam(int7, 3583)), IF_GETHEIGHT(int5), 1, 0, int5);
+            if ((varbitplayer_38842 == 1)) {
+                if ((int7 == 29114)) {
+                    if ((int1 >= 6)) {
+                        IF_SETPOSITION(4, IF_GETY(int5), 0, 0, int5);
+                        IF_SETSIZE(8, IF_GETHEIGHT(int5), 1, 0, int5);
+                    } else {
+                        IF_SETPOSITION(struct_getparam(int7, 3583), IF_GETY(int5), 0, 0, int5);
+                        IF_SETSIZE((2 * struct_getparam(int7, 3583)), IF_GETHEIGHT(int5), 1, 0, int5);
+                    };
+                } else {
+                    IF_SETPOSITION(struct_getparam(int7, 3583), IF_GETY(int5), 0, 0, int5);
+                    IF_SETSIZE((2 * struct_getparam(int7, 3583)), IF_GETHEIGHT(int5), 1, 0, int5);
+                };
+            } else {
+                IF_SETPOSITION(struct_getparam(int7, 3583), IF_GETY(int5), 0, 0, int5);
+                IF_SETSIZE((2 * struct_getparam(int7, 3583)), IF_GETHEIGHT(int5), 1, 0, int5);
+            };
             IF_SETSCROLLSIZE(0, 0, int5);
             IF_SETSCROLLPOS(0, 0, int5);
         };
     } else {
         IF_SETHIDE(true, int4);
-        IF_SETPOSITION(struct_getparam(int7, 3583), IF_GETY(int5), 0, 0, int5);
-        IF_SETSIZE((2 * struct_getparam(int7, 3583)), IF_GETHEIGHT(int5), 1, 0, int5);
+        if ((varbitplayer_38842 == 1)) {
+            if ((int7 == 29114)) {
+                if ((int1 >= 6)) {
+                    IF_SETPOSITION(4, IF_GETY(int5), 0, 0, int5);
+                    IF_SETSIZE(8, IF_GETHEIGHT(int5), 1, 0, int5);
+                } else {
+                    IF_SETPOSITION(struct_getparam(int7, 3583), IF_GETY(int5), 0, 0, int5);
+                    IF_SETSIZE((2 * struct_getparam(int7, 3583)), IF_GETHEIGHT(int5), 1, 0, int5);
+                };
+            } else {
+                IF_SETPOSITION(struct_getparam(int7, 3583), IF_GETY(int5), 0, 0, int5);
+                IF_SETSIZE((2 * struct_getparam(int7, 3583)), IF_GETHEIGHT(int5), 1, 0, int5);
+            };
+        } else {
+            IF_SETPOSITION(struct_getparam(int7, 3583), IF_GETY(int5), 0, 0, int5);
+            IF_SETSIZE((2 * struct_getparam(int7, 3583)), IF_GETHEIGHT(int5), 1, 0, int5);
+        };
         IF_SETSCROLLSIZE(0, 0, int5);
         IF_SETSCROLLPOS(0, 0, int5);
     };

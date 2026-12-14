@@ -17,6 +17,7 @@ function script13845(int0: number, int1: number, int2: number, int3: number, int
     var int20 = script14441();
     var int21 = -1;
     var string0 = "";
+    var string1 = "";
     var int22 = script6431();
     while ((int4 <= int5)) {
         int6 = enum_getvalue(0, 0, int2, int4);
@@ -105,6 +106,10 @@ function script13845(int0: number, int1: number, int2: number, int3: number, int
                 string0 = struct_getparam(int20, 3493);
             };
         };
+        string1 = string0;
+        if (((int6 == 134) || (int6 == 140))) {
+            string1 = strconcat(string0, " - Full Window");
+        };
         if ((CC_FIND(int0, int4) == 1)) {
             cc_setparam(3536, int6);
             if ((varbitplayer_27169 == 1)) {
@@ -120,7 +125,7 @@ function script13845(int0: number, int1: number, int2: number, int3: number, int
             } else {
                 CC_SETOPBASE(string0);
             };
-            CC_SETONMOUSEREPEAT(callback(script8799, string0, -2147483645, -2147483643));
+            CC_SETONMOUSEREPEAT(callback(script8799, string1, -2147483645, -2147483643));
             switch (int3) {
                 case 0:
                 case 1:
@@ -130,7 +135,7 @@ function script13845(int0: number, int1: number, int2: number, int3: number, int
                     if ((int15 == 0)) {
                         if ((int3 == 2)) {
                             if ((int6 == 47)) {
-                                CC_SETONOP(callback(script5587, 7));
+                                CC_SETONOP(callback(script5587, 8));
                             } else if ((varbitplayer_27169 == 1)) {
                                 if ((int14 == int6)) {
                                     stack(21706);
@@ -236,7 +241,7 @@ function script13845(int0: number, int1: number, int2: number, int3: number, int
                             CC_SETOP(1, "Close");
                         };
                         if ((((((int6 != 139) && (varbitplayer_38842 == 0)) && (varbitplayer_27169 == 0)) && (int3 != 2)) && (int3 != 1))) {
-                            CC_SETONMOUSEREPEAT(callback(script15978, -2147483645, -2147483643, int17, int3, string0));
+                            CC_SETONMOUSEREPEAT(callback(script15978, -2147483645, -2147483643, int17, int3, string1));
                         };
                     };
                     break;

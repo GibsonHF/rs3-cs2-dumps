@@ -28,7 +28,7 @@ function script8502(int0: number, int1: number, int2: number): void {
     var int9 = -1;
     [int5, string0, int6, string1, string2, string3, string4, int7, string5, int8, int9] = unk11059(int4);
     var int10 = 0;
-    define_array(147);
+    define_array(149);
     while ((int4 <= int2)) {
         if ((int5 != -1)) {
             if ((int6 == 100)) {

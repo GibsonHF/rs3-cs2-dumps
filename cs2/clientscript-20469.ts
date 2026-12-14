@@ -1,10 +1,13 @@
 //
 function script20469(int0: number, int1: number, int2: number, int3: number): [number, number] {
-    if (((int2 == 0) && (script20614(int0) == 0))) {
-        if ((int3 == 1)) {
-            script1296("This item is not available to purchase.");
+    if ((int2 == 0)) {
+        stack(int0);
+        if ((script20614(0) == 0)) {
+            if ((int3 == 1)) {
+                script1296("This item is not available to purchase.");
+            };
+            return [0, 0];
         };
-        return [0, 0];
     };
     if ((((int1 != -1 as dbrow) && (DB_GETROWTABLE(int1) == 348)) && (script20473(dbrow_getfield(int1, 1425424, 0)) == 0))) {
         if ((int3 == 1)) {
@@ -60,7 +63,7 @@ function script20469(int0: number, int1: number, int2: number, int3: number): [n
             return [0, 3];
         };
     };
-    if ((script7149(int1) == 0)) {
+    if (((script17817(int1) == 0) || (script18587(int1) == 0))) {
         return [0, 0];
     };
     return [1, -1];

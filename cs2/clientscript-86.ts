@@ -58,6 +58,10 @@ function script86(int0: number, int1: number, int2: number): void {
                     IF_TRIGGEROP(comp(1477, 1), int6, 1);  // toplevel_v2:chat_open_interface_listener
                     break;
                 }
+                case 147: {
+                    IF_TRIGGEROP(comp(1477, 1), int6, 1);  // toplevel_v2:chat_open_interface_listener
+                    break;
+                }
                 case 141: {
                     IF_TRIGGEROP(comp(1477, 1), 5, 1);  // toplevel_v2:chat_open_interface_listener
                     break;

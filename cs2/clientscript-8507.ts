@@ -167,7 +167,9 @@ function script8507(int0: number, int1: number, int2: number, int3: number): num
         case 119:
         case 132:
         case 102:
-        case 104: {
+        case 104:
+        case 148:
+        case 147: {
             return int5;
         }
         case 41:

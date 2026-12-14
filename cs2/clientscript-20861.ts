@@ -19,9 +19,13 @@ function script20861(int0: number, int1: number): [number, number] {
                 var int1 = (int1 + 20);
                 int6 = script20635(int1);
                 if ((int0 != 1)) {
-                    int7 = script20642(int6, 0);
+                    stack(int6);
+                    stack(0);
+                    int7 = script20642(int0, int8);
                 } else {
-                    int7 = script20642(int6, 1);
+                    stack(int6);
+                    stack(1);
+                    int7 = script20642(int0, int8);
                 };
                 int1 = script20637(int1, int7, int6);
                 if ((int7 > 0)) {
@@ -30,6 +34,10 @@ function script20861(int0: number, int1: number): [number, number] {
                     int8 = (int8 + int7);
                 } else {
                     int1 = int9;
+                };
+                if ((((int7 >= enum_getvalue(0, 0, 10689, int4)) && (int7 != int5)) && (int0 == 0))) {
+                    script2995(98172930, IF_GETNEXTSUBID(comp(1498, 2)), 11, int1, 1, 0, 22, 20, 1, 0, 2099, "End of section. Please use the categories to the left to view more stock.");  // marketplace_store:items_holder
+                    int1 = (int1 + 30);
                 };
             };
         };

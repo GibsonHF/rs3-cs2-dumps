@@ -72,6 +72,10 @@ function script8506(int0: number, int1: number, int2: number, int3: number, int4
             CC_SETOP(1, "Accept trade");
             break;
         }
+        case 147: {
+            CC_SETOP(4, "Accept gift");
+            break;
+        }
         case 101:
         case 105:
         case 106:

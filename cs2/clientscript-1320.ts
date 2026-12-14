@@ -1,5 +1,9 @@
 //
 function script1320(int0: number, int1: number): void {
+    if ((script8584(int0) == 1)) {
+        script11429();
+        return;
+    };
     var int2 = 85;
     var int3 = 3;
     var int4 = script11800(int0);
@@ -7,19 +11,19 @@ function script1320(int0: number, int1: number): void {
     var int6 = IF_GETWIDTH(comp(1924, 189));  // toplevel_v2_combat_bar_mobile_buttons:bar_selection_layer
     var int7 = 0;
     var int8 = (int2 + 10);
-    var int9 = 40 as fontmetrics;
+    var int9 = 40;
     var int10 = 100;
     if ((int6 > IF_GETWIDTH(comp(276, 0)))) {  // toplevel_v2_mobile:root
         int10 = ((IF_GETWIDTH(comp(276, 0)) * 100) / int6);  // toplevel_v2_mobile:root
         int2 = ((int2 * int10) / 100);
         int3 = ((int3 * int10) / 100);
         int8 = (int2 + 10);
-        int9 = 38 as fontmetrics;
+        int9 = 38;
     };
     var int11 = (int6 / int5);
     var int12 = ((int11 - int2) / 2);
     var int13 = 18617;
-    var int14 = comp(1924, 192);  // toplevel_v2_combat_bar_mobile_buttons:bar_selection_content_layer
+    var int14 = 126091456;
     IF_SETSIZE(int6, IF_GETHEIGHT(comp(1924, 189)), 0, 0, comp(1924, 189));  // toplevel_v2_combat_bar_mobile_buttons:bar_selection_layer
     CC_DELETEALL(int14);
     while ((int7 < int5)) {

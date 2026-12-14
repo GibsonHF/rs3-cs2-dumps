@@ -31,7 +31,8 @@ function script8505(int0: number, int1: number, int2: number, int3: number, stri
         case 134:
         case 142:
         case 144:
-        case 33: {
+        case 33:
+        case 148: {
             CC_SETTEXT(`${string3}${string0}`);
             break;
         }
@@ -45,7 +46,8 @@ function script8505(int0: number, int1: number, int2: number, int3: number, stri
             CC_SETTEXT(`${string3}<col=ffffff>From ${string1}:</col> ${string0}`);
             break;
         }
-        case 100: {
+        case 100:
+        case 147: {
             CC_SETTEXT(`${string3}<col=ff78d9>${string1} ${string0}`);
             break;
         }

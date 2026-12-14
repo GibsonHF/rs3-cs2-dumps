@@ -1,6 +1,5 @@
 //
 function script21249(): void {
-    var int0 = varbitplayer_62212;
     var int1 = 0;
     var int2 = 0;
     var int3 = 1;
@@ -19,7 +18,6 @@ function script21249(): void {
         int4 = MAX(1, ((int2 + 2) / (24 + 2)));
         int5 = int4;
     };
-    stack(int0);
     stack(int1);
     stack(int2);
     stack(int3);

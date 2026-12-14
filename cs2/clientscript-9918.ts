@@ -87,7 +87,9 @@ function script9918(int0: number): number {
         case 119:
         case 132:
         case 102:
-        case 104: {
+        case 104:
+        case 148:
+        case 147: {
             return varbitplayer_60414;
         }
         case 41:

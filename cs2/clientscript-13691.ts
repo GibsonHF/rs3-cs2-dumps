@@ -1,7 +1,7 @@
 //
 function script13691(int0: number): void {
     var int1 = int0;
-    if ((varbitplayer_27169 == 1)) {
+    if (((varbitplayer_27169 == 1) || (script6431() == 1))) {
         int1 = 0;
     };
     switch (int1) {

@@ -1,7 +1,7 @@
 //
 function script9929(): number {
     if ((script6431() == 1)) {
-        return 8;
+        return script2387(0);
     };
     if ((varbitplayer_27169 == 1)) {
         if ((script15532(0) == 1)) {

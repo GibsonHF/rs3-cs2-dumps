@@ -90,6 +90,10 @@ function script8378(int0: number, int1: number): void {
         };
         switch (struct_getparam(int7, 8296)) {
             case 1: {
+                int21 = script8374(int3);
+                if ((((varbitplayer_38842 == 1) && (int7 == 29114)) && (int21 >= 6))) {
+                    int19 = 4;
+                };
                 IF_SETPOSITION(int19, 0, 0, 0, int3);
                 IF_SETSIZE((int19 * 2), int18, 1, 0, int3);
                 IF_SETPOSITION(int19, 0, 0, 0, int4);
@@ -98,6 +102,16 @@ function script8378(int0: number, int1: number): void {
                 IF_SETSIZE(0, (int18 - int20), 1, 1, int6);
                 IF_SETPOSITION(int8, ((int18 + int15) - int20), 0, 0, int5);
                 IF_SETSIZE((int8 + int9), (((int18 + int15) + int16) - int20), 1, 1, int5);
+                if (((varbitplayer_38842 == 1) && (int7 == 29114))) {
+                    if ((int21 >= 6)) {
+                        int17 = MIN(int17, (IF_GETWIDTH(int3) / int21));
+                    };
+                    stack(int3);
+                    stack(int21);
+                    stack(int17);
+                    stack(int18);
+                    script21825();
+                };
                 break;
             }
             case 2: {

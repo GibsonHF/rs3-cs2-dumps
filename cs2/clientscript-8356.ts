@@ -16,6 +16,9 @@ function script8356(int0: number, int1: number, int2: number, int3: number, int4
     var int17 = 0;
     var int18 = 0;
     var int2 = MAX(0, MIN(int2, int13));
+    if ((((int1 == 17) && (varclient_8613 == 1)) && (varclient_8616 == 0))) {
+        varclient_8614 = (int0 + 1);
+    };
     var int19 = script8373(0);
     while ((int17 < int2)) {
         if ((CC_FIND(int9, int19) == 1)) {

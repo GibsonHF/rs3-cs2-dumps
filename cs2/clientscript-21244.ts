@@ -1,10 +1,9 @@
 //
 function script21244(): void {
-    var int1 = 0;
     var int2 = 0;
+    var int3 = 0;
     var string0 = "";
     var string1 = "";
-    var int3 = 0;
     var int4 = 0;
     var int5 = 0;
     var int6 = 0;
@@ -32,7 +31,7 @@ function script21244(): void {
     var int28 = ((24 - 18) / 2);
     CC_DELETEALL(comp(1623, 8));  // plugin_hub_parent_manage_permissions:permissions_list
     CC_DELETEALL(comp(1623, 9));  // plugin_hub_parent_manage_permissions:permissions_scrollbar
-    if ((int0 == 1)) {
+    if ((int1 == 1)) {
         CC_DELETEALL(comp(1623, 5));  // plugin_hub_parent_manage_permissions:permissions_layer
     };
     script21252();
@@ -61,11 +60,15 @@ function script21244(): void {
         script20480(106364937, 0, 0, 0, 1, 1, 0, 0, 1, 1, 21333, "None of your enabled plugins populate this window.<br><br>Visit the Plugin Hub using the button below to install or enable other plugins.", -1, 1, 1);
         return;
     };
+    if ((int0 == -1)) {
+        var int0 = varbitplayer_62212;
+    };
+    stack(int0);
     script21249();
-    [int5, int3, int4, int6, int7, int8] = [];
-    stack(int5);
-    stack(int3);
+    [int4, int5, int6, int7, int8] = [];
+    stack(int0);
     stack(int4);
+    stack(int5);
     script21250();
     stack(int13);
     stack(int8);
@@ -80,43 +83,43 @@ function script21244(): void {
         stack(int6);
         stack(int9);
         stack(int10);
-        stack(int5);
+        stack(int0);
         script21245();
         [int22, int23] = [];
         stack(106364936);
         stack(int22);
         stack(int23);
-        stack(int5);
+        stack(int0);
         stack(-1);
         stack(int17);
         stack("Previous");
         script21247();
         int19 = (int19 + 1);
     };
-    while ((int1 < int11)) {
-        stack(int1);
-        unk12028();
-        int2 = [];
+    while ((int2 < int11)) {
         stack(int2);
+        unk12028();
+        int3 = [];
+        stack(int3);
         script21253();
         if (BRANCH_EQUALS(1)) {
             if (((int21 >= int16) && (int20 < int14))) {
-                stack(int2);
+                stack(int3);
                 stack(6);
                 stack(-1);
                 unk11677();
                 string0 = [];
-                script1917(int2);
+                script1917(int3);
                 string1 = [];
                 stack(int19);
                 stack(int6);
                 stack(int9);
                 stack(int10);
-                stack(int5);
+                stack(int0);
                 script21245();
                 [int22, int23] = [];
                 int24 = IF_GETNEXTSUBID(comp(1623, 8));  // plugin_hub_parent_manage_permissions:permissions_list
-                if ((int2 == varclient_8509)) {
+                if ((int3 == varclient_8509)) {
                     int25 = 1;
                 } else {
                     int25 = 0;
@@ -127,19 +130,19 @@ function script21244(): void {
                     CC_SETONMOUSEREPEAT(callback(script8799, string0, -2147483645, -2147483643));
                     CC_SETOP(1, "Open");
                     stack(21251);
-                    stack(int2);
+                    stack(int3);
                     stack(-2147483645);
                     stack(-2147483643);
                     CC_SETONOP("iii");
                     CC_SETNOCLICKTHROUGH(true);
-                    cc_setparam(9501, int2);
+                    cc_setparam(9501, int3);
                     if ((STRING_LENGTH(string1) == 0)) {
                         stack(string0);
                         script21254();
                         CC_SETTEXT();
                     } else {
                         script2994(106364936, IF_GETNEXTSUBID(comp(1623, 8)), (int22 + int28), (int23 + int28), 0, 0, 18, 18, 0, 0, -1);  // plugin_hub_parent_manage_permissions:permissions_list
-                        stack(int2);
+                        stack(int3);
                         stack(string1);
                         stack(0);
                         unk11465();
@@ -150,20 +153,20 @@ function script21244(): void {
             };
             int21 = (int21 + 1);
         };
-        int1 = (int1 + 1);
+        int2 = (int2 + 1);
     };
     if ((int27 == 1)) {
         stack(int19);
         stack(int6);
         stack(int9);
         stack(int10);
-        stack(int5);
+        stack(int0);
         script21245();
         [int22, int23] = [];
         stack(106364936);
         stack(int22);
         stack(int23);
-        stack(int5);
+        stack(int0);
         stack(1);
         stack(int18);
         stack("Next");

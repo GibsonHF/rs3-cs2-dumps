@@ -106,6 +106,11 @@ function script8825(int0: number, int1: number): [number, number] {
                     int3 = varbitclient_62594;
                     break;
                 }
+                case 18: {
+                    int2 = varbitclient_62742;
+                    int3 = varbitclient_62743;
+                    break;
+                }
                 case 21: {
                     int2 = varbitclient_62592;
                     int3 = varbitclient_62596;

@@ -10,7 +10,7 @@ function script9924(int0: number): void {
             script8844(1, 3, 8, 93782018, 4);
             script8844(1, 4, 8, 93782018, 5);
             script8844(1, 5, 8, 93782018, 48);
-            script8844(8, script8825(2, 12), 93782019, -1);
+            script8844(9, script8825(2, 12), 93782019, -1);
             IF_SETONVARTRANSMIT(callback(script9923, 12314, 1), comp(1431, 3));  // toplevel_v2_ribbon:parent_listener
         };
     } else if ((IF_GETNEXTSUBID(comp(1431, 2)) > 0)) {  // toplevel_v2_ribbon:quickchild_listener
@@ -29,7 +29,7 @@ function script9924(int0: number): void {
         if ((CC_FIND(comp(1431, 2), 48) == 1)) {  // toplevel_v2_ribbon:quickchild_listener
             CC_SETOPKEY(1, 0, 0, -1, 0, -1, 0, -1, 0, -1, 0);
         };
-        IF_SETOPKEY(8, 0, 0, comp(1431, 3));  // toplevel_v2_ribbon:parent_listener
+        IF_SETOPKEY(9, 0, 0, comp(1431, 3));  // toplevel_v2_ribbon:parent_listener
         IF_SETONVARTRANSMIT(callback(), comp(1431, 3));  // toplevel_v2_ribbon:parent_listener
     };
     return;

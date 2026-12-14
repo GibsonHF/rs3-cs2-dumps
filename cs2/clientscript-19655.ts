@@ -13,7 +13,7 @@ function script19655(): number {
     if (((int1 == 11) || (script18365() == 1))) {
         return 3;
     };
-    if (((int1 == 0) || (script20422() == 1))) {
+    if ((script20422() == 1)) {
         return 4;
     };
     if ((script8697() == 1)) {

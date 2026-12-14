@@ -1,77 +1,25 @@
 //
 function script9078(int0: number, int1: number, int2: number, int3: number, int4: number, int5: number, int6: number, int7: number): number {
-    var string0 = "";
-    var int8 = 0;
-    var int9 = 5;
-    string0 = script9533(int4, int5, int3, int6);
-    if ((strcmp(string0, "") != 0)) {
-        int8 = script7593(string0, (int2 - (15 * 2)), 26, 14);
-        int9 = (int9 + int8);
-        int9 = (int9 + 5);
+    if ((script6431() == 0)) {
+        return;
     };
-    var int10 = script9534(int4);
-    var int11 = 0;
-    var string1 = "";
-    var int12 = 0;
-    if ((int10 > 0)) {
-        if ((TESTBIT(int10, 0) == 1)) {
-            int11 = 5;
-            int9 = (int9 + int11);
-            int9 = (int9 + 5);
+    var int0 = 0;
+    if ((IF_FIND(comp(279, 12)) == 1)) {  // mobile_ribbon_left:bp3_wrapper
+        if (((script8314(29) != -1) || (varclient_8610 == true))) {
+            int0 = 1;
         };
-        if ((TESTBIT(int10, 1) == 1)) {
-            string1 = script9536(int4, int5, int6);
-            int12 = script7593(string1, (int2 - (15 * 2)), 26, 14);
-            int9 = (int9 + int12);
-            int9 = (int9 + 5);
+        if ((CC_FIND(comp(279, 12), 0) == 0)) {  // mobile_ribbon_left:bp3_wrapper
+            CC_CREATE(comp(279, 12), 5, 0);  // mobile_ribbon_left:bp3_wrapper
+        };
+        CC_SETPOSITION(0, 0, 0, 0);
+        CC_SETSIZE(0, 0, 1, 1);
+        if ((int0 == 1)) {
+            CC_SETGRAPHIC(13355 as graphic);
+            IF_SETOP(1, "Close", comp(279, 12));  // mobile_ribbon_left:bp3_wrapper
+        } else {
+            CC_SETGRAPHIC(13354 as graphic);
+            IF_SETOP(1, "Open", comp(279, 12));  // mobile_ribbon_left:bp3_wrapper
         };
     };
-    var int1 = (int1 + 5);
-    CC_CREATE(int0, 4, IF_GETNEXTSUBID(int0));
-    if ((int8 > 0)) {
-        CC_SETPOSITION(15, int1, 0, 0);
-        CC_SETTEXT(string0);
-        CC_SETTEXTFONT(26 as fontmetrics);
-        CC_SETTEXTALIGN(0, 1, 14);
-        CC_SETSIZE((15 * 2), int8, 1, 0);
-        script11024(19);
-        script9124(int0, int4, int5, int6, int3);
-        int1 = (int1 + int8);
-        int1 = (int1 + 5);
-    };
-    CC_CREATE(int0, 4, IF_GETNEXTSUBID(int0));
-    if ((int12 > 0)) {
-        CC_SETPOSITION(15, int1, 0, 0);
-        CC_SETTEXT(string1);
-        CC_SETTEXTFONT(26 as fontmetrics);
-        CC_SETTEXTALIGN(0, 1, 14);
-        CC_SETSIZE((15 * 2), int12, 1, 0);
-        script11024(19);
-        int1 = (int1 + int12);
-        int1 = (int1 + 5);
-    };
-    var int13 = 0;
-    if ((int11 > 0)) {
-        CC_CREATE(int0, 5, IF_GETNEXTSUBID(int0));
-        CC_SETPOSITION(15, int1, 0, 0);
-        CC_SETSIZE(22, int11, 0, 0);
-        CC_SETGRAPHIC(31701 as graphic);
-        int13 = CC_GETID();
-        CC_CREATE(int0, 5, IF_GETNEXTSUBID(int0));
-        CC_SETPOSITION(0, int1, 1, 0);
-        CC_SETSIZE((44 + (15 * 2)), int11, 1, 0);
-        CC_SETGRAPHIC(31702 as graphic);
-        CC_CREATE(int0, 5, IF_GETNEXTSUBID(int0));
-        CC_SETPOSITION(15, int1, 2, 0);
-        CC_SETSIZE(22, int11, 0, 0);
-        CC_SETGRAPHIC(31703 as graphic);
-        CC_CREATE(int0, 5, IF_GETNEXTSUBID(int0));
-        CC_SETPOSITION((15 + 2), (int1 + 1), 0, 0);
-        CC_SETGRAPHIC(31696 as graphic);
-        script9131(int0, int13, int4, int5, int6);
-        script9129(int0, int13, int4, int5, int6);
-        int1 = (int1 + int11);
-        int1 = (int1 + 5);
-    };
-    return int1;
+    return;
 }

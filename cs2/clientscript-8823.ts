@@ -114,6 +114,11 @@ function script8823(int0: number, int1: number, int2: number, int3: number): [nu
                     varbitclient_62594 = int4;
                     break;
                 }
+                case 18: {
+                    varbitclient_62742 = int2;
+                    varbitclient_62743 = int4;
+                    break;
+                }
                 case 21: {
                     varbitclient_62592 = int2;
                     varbitclient_62596 = int4;

@@ -18,7 +18,8 @@ function script20599(int0: number, int1: number, int2: number, int3: number): vo
             int7 = dbrow_getfield(int4, 1425520, 0);
             int5 = script20620(int7);
             if ((int7 != -1)) {
-                int8 = script20465(int6, int7);
+                stack(int6);
+                int8 = script20465(int7, 0);
             };
             if ((int8 != -1)) {
                 if ((int5 != -1 as graphic)) {

@@ -731,7 +731,7 @@ function script8411(int0: number, int1: number): void {
                     if ((int0 != 1001)) {
                         if ((int0 != 1056)) {
                             if ((int0 != 1008)) {
-                                if ((int0 != 17)) {
+                                if (((int0 != 17) || (script6431() == 1))) {
                                     if ((enum_getreversecount(0, 7717 as cs2enum, int0) != 0)) {
                                         IF_SETHIDE(true, int9);
                                     } else {
@@ -952,7 +952,7 @@ function script8411(int0: number, int1: number): void {
                     if ((int0 != 1001)) {
                         if ((int0 != 1056)) {
                             if ((int0 != 1008)) {
-                                if ((int0 != 17)) {
+                                if (((int0 != 17) || (script6431() == 1))) {
                                     if ((enum_getreversecount(0, 7717 as cs2enum, int0) != 0)) {
                                         IF_SETHIDE(true, int9);
                                     } else {

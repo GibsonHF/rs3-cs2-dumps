@@ -66,17 +66,20 @@ function script8831(int0: number, int1: number): [number, number] {
                 case 17: {
                     return [3, 0];
                 }
-                case 21: {
+                case 18: {
                     return [4, 0];
                 }
-                case 1: {
+                case 21: {
                     return [5, 0];
                 }
-                case 7: {
+                case 1: {
                     return [6, 0];
                 }
-                case 13: {
+                case 7: {
                     return [7, 0];
+                }
+                case 13: {
+                    return [8, 0];
                 }
                 case 12: {
                     return [255, 0];

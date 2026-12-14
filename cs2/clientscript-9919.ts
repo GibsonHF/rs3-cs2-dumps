@@ -84,7 +84,9 @@ function script9919(int0: number, int1: number): number {
         case 119:
         case 132:
         case 102:
-        case 104: {
+        case 104:
+        case 148:
+        case 147: {
             return 6;
         }
         case 41:

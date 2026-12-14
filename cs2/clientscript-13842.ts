@@ -1,5 +1,9 @@
 //
 function script13842(int0: number): void {
+    if (((script6431() == 1) && (int0 == 29))) {
+        stack(script9078());
+        return;
+    };
     if ((enum_hasoutput(0, 13319 as cs2enum, int0) == 0)) {
         return;
     };

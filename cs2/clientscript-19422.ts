@@ -1,21 +1,40 @@
 //
 function script19422(int0: number): void {
-    script19423(2, 85327910, 85327911, 85327912, 85327888);
-    script19423(0, 85327913, 85327914, 85327915, 85327905);
-    script19423(1, 85327916, 85327917, 85327918, 85327907);
-    switch (varbitplayer_56563) {
-        case 2: {
-            script19425(int0);
-            break;
-        }
-        case 0: {
-            script19426(int0);
-            break;
-        }
-        case 1: {
-            script19429(int0);
-            break;
-        }
+    if (((varclient_8613 != 2) || (int0 == 17))) {
+        return;
+    };
+    if ((script6431() == 1)) {
+        if ((varclient_8616 == 3)) {
+            stack(int0);
+            script21716();
+            stack(17);
+            script21716();
+            if (BRANCH_EQUALS()) {
+                varclient_8617 = (int0 + 1);
+            };
+        };
+        if (((varclient_8616 == 3) && (varbitclient_38843 == (int0 + 1)))) {
+            varclient_8614 = (int0 + 1);
+        };
+    } else if ((varbitplayer_27169 == 1)) {
+        stack(int0);
+        script21716();
+        stack(17);
+        script21716();
+        if (BRANCH_EQUALS()) {
+            varclient_8617 = (int0 + 1);
+        };
+        if ((varclient_8616 == 2)) {
+            if ((varbitclient_60444 == (int0 + 1))) {
+                varclient_8614 = (int0 + 1);
+            } else if (((varclient_8616 == 1) && (varbitclient_22877 == (int0 + 1)))) {
+                varclient_8614 = (int0 + 1);
+            };
+        } else if (((varclient_8616 == 1) && (varbitclient_22877 == (int0 + 1)))) {
+            varclient_8614 = (int0 + 1);
+        };
+    } else if ((script8314(17) == int0)) {
+        varclient_8614 = (int0 + 1);
     };
     return;
 }

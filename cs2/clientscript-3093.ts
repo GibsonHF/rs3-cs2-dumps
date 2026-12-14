@@ -40,7 +40,7 @@ function script3093(int0: number, int1: number, int2: number, string0: string, s
             } else {
                 int18 = MAX(int18, (((int14 + int15) + int8) + int9));
             };
-            if ((int1 == 20329)) {
+            if ((int1 == 21858)) {
                 IF_SETPOSITION(0, 0, 2, 2, comp(820, 12));  // lobbyscreen_popup:left_button
                 IF_SETPOSITION(0, 0, 0, 2, comp(820, 13));  // lobbyscreen_popup:right_button
             } else {

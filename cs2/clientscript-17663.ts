@@ -158,6 +158,72 @@ function script17663(int0: number): string {
             string0 = script5359(string0);
             break;
         }
+        case 39141: {
+            stack(string0);
+            script21812();
+            string0 = [];
+            break;
+        }
+        case 39142: {
+            stack(string0);
+            script21813();
+            string0 = [];
+            break;
+        }
+        case 39143: {
+            stack(string0);
+            script21814();
+            string0 = [];
+            break;
+        }
+        case 39144: {
+            stack(string0);
+            script21815();
+            string0 = [];
+            break;
+        }
+        case 39145: {
+            stack(string0);
+            script21816();
+            string0 = [];
+            break;
+        }
+        case 39146: {
+            stack(string0);
+            script21817();
+            string0 = [];
+            break;
+        }
+        case 39147: {
+            stack(string0);
+            script21818();
+            string0 = [];
+            break;
+        }
+        case 39148: {
+            stack(string0);
+            script21819();
+            string0 = [];
+            break;
+        }
+        case 39149: {
+            stack(string0);
+            script21820();
+            string0 = [];
+            break;
+        }
+        case 39150: {
+            stack(string0);
+            script21821();
+            string0 = [];
+            break;
+        }
+        case 39151: {
+            stack(string0);
+            script21822();
+            string0 = [];
+            break;
+        }
         case 53445: {
             stack(string0);
             script6240();

@@ -311729,9 +311729,9 @@
   },
   {
     "domain": "PLAYER",
-    "source": "6957 [combatv2_target_effects_7]",
-    "lsb": 7,
-    "msb": 9,
+    "source": "11693 [wof_popup_tracker_4]",
+    "lsb": 22,
+    "msb": 22,
     "wiki_sync": false,
     "id": "38966 [combatv2_target_side_panel_target_topaz_debuff_stacks]"
   },
@@ -501689,10 +501689,274 @@
   },
   {
     "domain": "PLAYER",
-    "source": "11693 [wof_popup_tracker_4]",
+    "source": "13887 [combatv2_auto_revolution_slot_6_obj]",
+    "lsb": 0,
+    "msb": 0,
+    "wiki_sync": false,
+    "id": "62711 [construction_house_furniture_painting_winner_runefest_2026_perseus]"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13753 [championships_points]",
+    "lsb": 7,
+    "msb": 7,
+    "wiki_sync": false,
+    "id": "62712 [construction_house_furniture_painting_winner_runefest_2026_chummie]"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12240 [trh_promos_var42]",
+    "lsb": 28,
+    "msb": 28,
+    "wiki_sync": false,
+    "id": "62713 [construction_house_furniture_painting_winner_runefest_2026_suyo]"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "12240 [trh_promos_var42]",
+    "lsb": 29,
+    "msb": 29,
+    "wiki_sync": false,
+    "id": "62714 [invent_blueprint_thieving_bag_unlocked]"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13878 [combatv2_auto_revolution_slot_2_int]",
+    "lsb": 10,
+    "msb": 10,
+    "wiki_sync": false,
+    "id": "62715 [invent_blueprint_thieving_bag_mushroom_unlocked]"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13878 [combatv2_auto_revolution_slot_2_int]",
+    "lsb": 11,
+    "msb": 11,
+    "wiki_sync": false,
+    "id": "62716 [smithing_interface_filter_locked]"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13878 [combatv2_auto_revolution_slot_2_int]",
+    "lsb": 12,
+    "msb": 12,
+    "wiki_sync": false,
+    "id": "62717 [uitutorial_smithing_upgrades_seen]"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13878 [combatv2_auto_revolution_slot_2_int]",
+    "lsb": 13,
+    "msb": 13,
+    "wiki_sync": false,
+    "id": "62718 [uitutorial_mining_stamina_seen]"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13878 [combatv2_auto_revolution_slot_2_int]",
+    "lsb": 14,
+    "msb": 14,
+    "wiki_sync": false,
+    "id": "62719 [uitutorial_prayer_bone_offering_seen]"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13878 [combatv2_auto_revolution_slot_2_int]",
+    "lsb": 15,
+    "msb": 15,
+    "wiki_sync": false,
+    "id": "62720 [uitutorial_magic_ability_surge_unlock]"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13878 [combatv2_auto_revolution_slot_2_int]",
+    "lsb": 16,
+    "msb": 16,
+    "wiki_sync": false,
+    "id": "62721 [uitutorial_ranged_ability_escape_unlock]"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13878 [combatv2_auto_revolution_slot_2_int]",
+    "lsb": 17,
+    "msb": 17,
+    "wiki_sync": false,
+    "id": "62722 [uitutorial_melee_ability_dive_unlock]"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13878 [combatv2_auto_revolution_slot_2_int]",
+    "lsb": 18,
+    "msb": 18,
+    "wiki_sync": false,
+    "id": "62723 [uitutorial_combat_action_bar_seen]"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13878 [combatv2_auto_revolution_slot_2_int]",
+    "lsb": 19,
+    "msb": 19,
+    "wiki_sync": false,
+    "id": "62724 [uitutorial_combat_adrenaline_seen]"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13878 [combatv2_auto_revolution_slot_2_int]",
+    "lsb": 20,
+    "msb": 20,
+    "wiki_sync": false,
+    "id": "62725 [uitutorial_combat_healing_seen]"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13878 [combatv2_auto_revolution_slot_2_int]",
+    "lsb": 21,
+    "msb": 21,
+    "wiki_sync": false,
+    "id": "62726 [uitutorial_combat_armour_style_seen]"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13878 [combatv2_auto_revolution_slot_2_int]",
     "lsb": 22,
     "msb": 22,
     "wiki_sync": false,
-    "id": "62711 [construction_house_furniture_painting_winner_runefest_2026_perseus]"
+    "id": "62727 [uitutorial_combat_xp_seen]"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13878 [combatv2_auto_revolution_slot_2_int]",
+    "lsb": 23,
+    "msb": 23,
+    "wiki_sync": false,
+    "id": "62728"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13878 [combatv2_auto_revolution_slot_2_int]",
+    "lsb": 24,
+    "msb": 24,
+    "wiki_sync": false,
+    "id": "62729"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13878 [combatv2_auto_revolution_slot_2_int]",
+    "lsb": 25,
+    "msb": 25,
+    "wiki_sync": false,
+    "id": "62730"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13878 [combatv2_auto_revolution_slot_2_int]",
+    "lsb": 26,
+    "msb": 26,
+    "wiki_sync": false,
+    "id": "62731"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13878 [combatv2_auto_revolution_slot_2_int]",
+    "lsb": 27,
+    "msb": 27,
+    "wiki_sync": false,
+    "id": "62732"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13878 [combatv2_auto_revolution_slot_2_int]",
+    "lsb": 28,
+    "msb": 28,
+    "wiki_sync": false,
+    "id": "62733"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13878 [combatv2_auto_revolution_slot_2_int]",
+    "lsb": 29,
+    "msb": 29,
+    "wiki_sync": false,
+    "id": "62734"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13878 [combatv2_auto_revolution_slot_2_int]",
+    "lsb": 30,
+    "msb": 30,
+    "wiki_sync": false,
+    "id": "62735"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13888 [combatv2_auto_revolution_slot_7_int]",
+    "lsb": 0,
+    "msb": 3,
+    "wiki_sync": false,
+    "id": "62736"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13888 [combatv2_auto_revolution_slot_7_int]",
+    "lsb": 4,
+    "msb": 20,
+    "wiki_sync": false,
+    "id": "62737"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13889 [combatv2_auto_revolution_slot_7_obj]",
+    "lsb": 0,
+    "msb": 2,
+    "wiki_sync": false,
+    "id": "62738"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13889 [combatv2_auto_revolution_slot_7_obj]",
+    "lsb": 3,
+    "msb": 5,
+    "wiki_sync": false,
+    "id": "62739"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13889 [combatv2_auto_revolution_slot_7_obj]",
+    "lsb": 6,
+    "msb": 6,
+    "wiki_sync": false,
+    "id": "62740"
+  },
+  {
+    "domain": "PLAYER",
+    "source": "13889 [combatv2_auto_revolution_slot_7_obj]",
+    "lsb": 7,
+    "msb": 7,
+    "wiki_sync": false,
+    "id": "62741"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "8618",
+    "lsb": 0,
+    "msb": 7,
+    "wiki_sync": false,
+    "id": "62742"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "7161 [keybind_modifier_toplevel_5]",
+    "lsb": 24,
+    "msb": 25,
+    "wiki_sync": false,
+    "id": "62743"
+  },
+  {
+    "domain": "CLIENT",
+    "source": "6504 [toplevel_v2_ribbon_state_temp]",
+    "lsb": 15,
+    "msb": 20,
+    "wiki_sync": false,
+    "id": "62744"
   }
 ]

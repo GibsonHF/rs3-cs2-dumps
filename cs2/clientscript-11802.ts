@@ -1,9 +1,7 @@
 //
 function script11802(int0: number): number {
-    if (((int0 == 1430) || (int0 == 1436))) {
-        if ((script1931() == 1)) {
-            return 1000000;
-        };
+    if ((script8584(script11798(int0)) == 1)) {
+        return 1000000;
     };
     switch (int0) {
         case 1436: {

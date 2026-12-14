@@ -26,9 +26,9 @@ function script84(int0: number): void {
     } else {
         [int2, int3, int4, int5, int6, int7, int8, int9, int10, int11, int12, int13] = script9910();
     };
-    define_array(147);
+    define_array(149);
     var int14 = 0;
-    while ((int14 < 147)) {
+    while ((int14 < 149)) {
         switch (int14) {
             case 120:
             case 115: {
@@ -206,7 +206,9 @@ function script84(int0: number): void {
             case 119:
             case 132:
             case 102:
-            case 104: {
+            case 104:
+            case 147:
+            case 148: {
                 pop_array(int14, int3);
                 break;
             }

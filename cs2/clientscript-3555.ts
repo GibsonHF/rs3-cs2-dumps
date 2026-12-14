@@ -5,9 +5,9 @@ function script3555(): void {
             if ((struct_getparam(21301, 3507) != comp(-1, 65535))) {
                 IF_TRIGGEROP(struct_getparam(21301, 3507), 1, 1);
             };
-        } else if ((IF_GETHIDE(comp(274, 157)) == false)) {  // escape_menu_mobile:logout_popup
-            IF_SETHIDE(true, comp(274, 157));  // escape_menu_mobile:logout_popup
-        } else if ((IF_GETHIDE(comp(274, 144)) == false)) {  // escape_menu_mobile:side_panel
+        } else if ((IF_GETHIDE(comp(274, 158)) == false)) {  // escape_menu_mobile:logout_popup_block_rect
+            IF_SETHIDE(true, comp(274, 158));  // escape_menu_mobile:logout_popup_block_rect
+        } else if ((IF_GETHIDE(comp(274, 145)) == false)) {  // escape_menu_mobile:settings_click_close
             script9540();
         } else if ((script15532(0) == 1)) {
             IF_TRIGGEROP(comp(279, 1), -1, 1);  // mobile_ribbon_left:home_screen_button

@@ -25,11 +25,6 @@ function script17960(int0: number, int1: number, int2: number, int3: number, int
         int14 = dbrow_getfield(int8, 1040464, 0);
         int15 = 1;
     };
-    var int16 = struct_getparam(int0, 5406);
-    if ((int16 == -1 as seq)) {
-        int16 = 18019 as seq;
-    };
-    IF_SETMODELANIM(int16, int5);
     script18120(int0, int1, int2, int4, int5, int6, int7, int8);
     if ((int8 == -1 as dbrow)) {
         int9 = 0;

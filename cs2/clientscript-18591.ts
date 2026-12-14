@@ -1,6 +1,11 @@
 //
 function script18591(int0: number, int1: number, string0: string): string {
-    var string0 = `${string0}<br>- Incapacitates you granting immunity to all damage.`;
-    string0 = `${string0}<br>- After <col=ffffff>${script15973(10, 1)}</col>, heal for <col=ffffff>250%</col> of the damage mitigated and gain immunity to <col=ffffff>Stuns</col> and <col=ffffff>Binds</col> for <col=ffffff>${script15973(25, 1)}</col>.`;
+    if ((int0 == -1)) {
+        return "";
+    };
+    var string0 = struct_getparam(int0, 4592);
+    if ((int1 == 1)) {
+        string0 = `${string0}:gift`;
+    };
     return string0;
 }

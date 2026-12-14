@@ -2,7 +2,7 @@
 function script14159(): void {
     var int0 = false;
     if ((varbitplayer_40200 == 1)) {
-        int0 = true;
+        int0 = 1;
     };
     IF_SETHIDE(int0, comp(1923, 5));  // toplevel_v2_combat_bar_mobile:stat_globes
     var int1 = script10405(1043);
@@ -12,8 +12,10 @@ function script14159(): void {
         int3 = 5;
     };
     var int4 = (5 + int3);
-    if (((script5918() == 1) && (varplayer_7879 == 1))) {
-        int4 = (50 + int3);
+    if (((script5918() == 1) || (script1931() == 1))) {
+        if ((varplayer_7879 == 1)) {
+            int4 = (50 + int3);
+        };
     };
     IF_SETPOSITION(-6, int4, 1, 2, comp(1923, 5));  // toplevel_v2_combat_bar_mobile:stat_globes
     IF_SETPOSITION(0, int3, 1, 2, int2);
@@ -22,8 +24,8 @@ function script14159(): void {
     var int7 = 0;
     var int8 = 0;
     var int9 = 0;
-    if ((int0 == true)) {
-        if ((IF_GETHIDE(int2) == false)) {
+    if ((int0 == 1)) {
+        if ((IF_GETHIDE(int2) == 0)) {
             int5 = script8408(126156813);
         } else {
             int9 = 2;

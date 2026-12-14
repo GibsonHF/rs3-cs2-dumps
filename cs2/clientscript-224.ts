@@ -53,7 +53,8 @@ function script224(): void {
             case 136:
             case 140:
             case 143:
-            case 146: {
+            case 146:
+            case 148: {
                 break;
             }
             default: {

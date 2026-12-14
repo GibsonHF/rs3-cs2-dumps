@@ -6,10 +6,10 @@ function script13892(): void {
     var int3 = 0;
     var int4 = 0;
     var int5 = -1;
-    var int6 = -1 as struct;
-    var int7 = comp(-1, 65535);
+    var int6 = -1;
+    var int7 = -1;
     var int8 = 0;
-    var int9 = false;
+    var int9 = 0;
     if (((varclient_3692 == 1) || (varclient_3693 == 1))) {
         int8 = 1;
     };
@@ -31,14 +31,14 @@ function script13892(): void {
         int5 = script10405(int0);
         if ((int5 != -1)) {
             int7 = struct_getparam(int5, 3503);
-            if (((int7 != comp(-1, 65535)) && (IF_FIND(int7) == 1))) {
+            if (((int7 != -1) && (IF_FIND(int7) == 1))) {
                 if ((enum_getreversecount(0, 13330 as cs2enum, int0) <= 0)) {
                     if (((int8 == 0) || (script9932(int0) == 0))) {
-                        int6 = enum_getvalue(0, 73, 7712 as cs2enum, int0);
-                        if ((int6 != -1 as struct)) {
+                        int6 = enum_getvalue(0, 73, 7712, int0);
+                        if ((int6 != -1)) {
                             CC_SETSIZE(struct_getparam(int6, 3484), struct_getparam(int6, 3485), 0, 0);
                         };
-                        int9 = false;
+                        int9 = 0;
                         switch (int0) {
                             case 1042: {
                                 script14159();
@@ -46,7 +46,7 @@ function script13892(): void {
                             }
                             case 1043: {
                                 if ((varplayer_7879 != 1)) {
-                                    int9 = true;
+                                    int9 = 1;
                                 };
                                 break;
                             }
@@ -57,7 +57,7 @@ function script13892(): void {
                             case 1048: {
                                 CC_SETSIZE(65, 410, 0, 0);
                                 CC_SETPOSITION(((50 + 250) - 4), int10, 2, 0);
-                                int9 = true;
+                                int9 = 1;
                                 break;
                             }
                             case 1009: {
@@ -86,14 +86,6 @@ function script13892(): void {
                             }
                             case 1010: {
                                 CC_SETPOSITION(250, 0, 0, 0);
-                                break;
-                            }
-                            case 1021: {
-                                CC_SETPOSITION(390, 40, 2, 0);
-                                break;
-                            }
-                            case 1050: {
-                                CC_SETPOSITION(350, 0, 2, 0);
                                 break;
                             }
                             case 1030: {
@@ -144,7 +136,7 @@ function script13892(): void {
                                 CC_SETSIZE(250, 410, 0, 0);
                                 CC_SETPOSITION(50, int10, 2, 0);
                                 if ((IF_HASSUB(script8073()) == 0)) {
-                                    int9 = true;
+                                    int9 = 1;
                                 };
                                 break;
                             }
@@ -205,18 +197,22 @@ function script13892(): void {
                                 CC_SETSIZE(0, 0, 1, 1);
                                 break;
                             }
+                            case 29: {
+                                int9 = IF_GETHIDE(int7);
+                                break;
+                            }
                             case 32: {
                                 CC_SETPOSITION(0, 185, 0, 0);
                                 script15870();
-                                if (((varbitclient_44897 == 1) || (IF_GETHIDE(comp(276, 27)) == false))) {  // toplevel_v2_mobile:chat_panel
-                                    int9 = true;
+                                if (((varbitclient_44897 == 1) || (IF_GETHIDE(comp(276, 27)) == 0))) {  // toplevel_v2_mobile:chat_panel
+                                    int9 = 1;
                                 };
                                 script10162();
                                 script10228();
                                 break;
                             }
                             case 1036: {
-                                CC_SETPOSITION(((8 + IF_GETX(comp(279, 21))) + IF_GETWIDTH(comp(279, 21))), IF_GETY(comp(279, 21)), 0, 0);  // mobile_ribbon_left:secondary_event_hud_hide
+                                CC_SETPOSITION(((8 + IF_GETX(comp(279, 22))) + IF_GETWIDTH(comp(279, 22))), IF_GETY(comp(279, 22)), 0, 0);  // mobile_ribbon_left:secondary_event_wrapper
                                 break;
                             }
                             case 1051: {
@@ -224,7 +220,7 @@ function script13892(): void {
                                 break;
                             }
                             case 18: {
-                                if ((IF_GETHIDE(comp(276, 27)) == true)) {  // toplevel_v2_mobile:chat_panel
+                                if ((IF_GETHIDE(comp(276, 27)) == 1)) {  // toplevel_v2_mobile:chat_panel
                                     CC_SETPOSITION(0, 82, 0, 0);
                                     CC_SETSIZE(300, 100, 0, 0);
                                 } else {
@@ -242,7 +238,7 @@ function script13892(): void {
                                         break;
                                     }
                                     case 0: {
-                                        int9 = true;
+                                        int9 = 1;
                                         break;
                                     }
                                 };
@@ -258,9 +254,9 @@ function script13892(): void {
                                 CC_SETSIZE(285, 110, 0, 1);
                                 if ((script14238(int0) == 1)) {
                                     CC_SENDTOFRONT();
-                                    int9 = false;
+                                    int9 = 0;
                                 } else {
-                                    int9 = true;
+                                    int9 = 1;
                                 };
                                 break;
                             }
@@ -282,20 +278,20 @@ function script13892(): void {
                                         CC_SETSIZE(250, 410, 0, 0);
                                         CC_SETPOSITION(50, int10, 2, 0);
                                     };
-                                    int9 = true;
+                                    int9 = 1;
                                 };
                                 break;
                             }
                         };
                         CC_SETHIDE(int9);
-                        if ((struct_getparam(int5, 3521) == true)) {
+                        if ((struct_getparam(int5, 3521) == 1)) {
                             if ((script16577(int0) == 0)) {
                                 script8361(int0);
                             } else {
                                 script8350(14, int0, 0);
                             };
                         };
-                        if ((struct_getparam(int5, 3533) == true)) {
+                        if ((struct_getparam(int5, 3533) == 1)) {
                             script8393(int0, 0);
                         };
                         IF_SETONRESIZE(callback(script9933, int0, -2147483645), int7);
@@ -329,6 +325,7 @@ function script13892(): void {
         };
         int1 = (int1 + 1);
     };
+    stack(script20815(script9060()));
     IF_SETPOSITION(int14, int15, 0, 0, comp(1477, 862));  // toplevel_v2:bond_overlays
     IF_SETSIZE((int14 + int16), (int15 + int17), 1, 1, comp(1477, 862));  // toplevel_v2:bond_overlays
     if (((varbitclient_49616 == 0) && (script2384(0, 1) < 0))) {

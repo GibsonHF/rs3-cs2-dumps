@@ -11,6 +11,8 @@ function script21710(): void {
     script21720();
     var int8 = [];
     var int9 = -1;
+    var int10 = varclient_8614;
+    var int11 = varclient_8617;
     stack(int0);
     stack(int1);
     script21719();
@@ -45,6 +47,10 @@ function script21710(): void {
     stack(int1);
     script21721();
     script10535(int0);
+    if (((int1 != int0) && (varclient_8613 == 2))) {
+        varclient_8614 = int10;
+        varclient_8617 = int11;
+    };
     script8361(int0);
     while ((int6 < 8)) {
         stack(int0);

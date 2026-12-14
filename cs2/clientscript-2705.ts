@@ -8,7 +8,7 @@ function script2705(): number {
         };
     };
     var int1 = 0;
-    define_array(147);
+    define_array(149);
     var int2 = 0;
     var int3 = 0;
     var string0 = "";

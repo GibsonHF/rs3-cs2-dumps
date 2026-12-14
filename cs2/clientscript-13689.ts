@@ -1,6 +1,6 @@
 //
 function script13689(): void {
-    var int0 = comp(1639, 6);  // slayer_count:graphic_layer
+    var int0 = 107413510;
     var int1 = 0;
     var int2 = 0;
     [int1, int2] = script8138(1031);
@@ -12,6 +12,8 @@ function script13689(): void {
         IF_SETOP(1, "Shrink", int0);
         IF_SETSIZE(struct_getparam(31708, 3484), struct_getparam(31708, 3485), 0, 0, comp(1639, 3));  // slayer_count:slayer_window_wrapper
     };
+    script21808();
+    script21809();
     if ((varbitplayer_40059 == 0)) {
         IF_SETOP(2, "Reaper", int0);
         IF_SETGRAPHIC(13214 as graphic, comp(1639, 4));  // slayer_count:slayer_graphic

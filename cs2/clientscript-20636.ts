@@ -15,12 +15,16 @@ function script20636(int0: number, int1: number, int2: number, int3: number): nu
             if (((int7 != 0) && (int7 != 1))) {
                 int8 = CC_SETPARAM_STRING(script20644(int7, int1), 1425408, 0, -1, 0);
                 if ((int8 > 0)) {
-                    int4 = (int4 + script20642(int2, int3));
+                    stack(int4);
+                    stack(int2);
+                    int4 = (int3 + script20642(int7, int4));
                 };
             };
         };
     } else {
-        int4 = (int4 + script20642(int2, int3));
+        stack(int4);
+        stack(int2);
+        int4 = (int3 + script20642(int7, int4));
     };
     return int4;
 }

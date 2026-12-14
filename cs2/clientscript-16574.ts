@@ -1,6 +1,8 @@
 //
 function script16574(int0: number): number {
     switch (int0) {
+        case 53987:
+        case 53988:
         case 37429:
         case 37428:
         case 21290:

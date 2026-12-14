@@ -12,6 +12,11 @@ function script16572(): void {
         if ((script8314(1028) != -1)) {
             script8323(1028, 0);
         };
+        varclient_8610 = false;
+        if ((script8314(29) != -1)) {
+            varclient_8610 = true;
+            IF_SETHIDE(true, struct_getparam(32401, 3503));
+        };
         IF_SETHIDE(false, comp(276, 27));  // toplevel_v2_mobile:chat_panel
         IF_SETPOSITION(script3365(56164380), script3366(56164380), 0, 0, int1);
         IF_SETSIZE(IF_GETWIDTH(comp(857, 28)), IF_GETHEIGHT(comp(857, 28)), 0, 0, int1);  // mobile_chat_panel:contents
@@ -26,12 +31,19 @@ function script16572(): void {
         IF_SETPOSITION(0, 82, 0, 0, int1);
         IF_SETSIZE(300, 100, 0, 0, int1);
         script9292();
+        if ((varclient_8610 == true)) {
+            varclient_8610 = false;
+            if ((varbitclient_44897 == 1)) {
+                script8311(29);
+            };
+        };
     };
     script15881();
     script8491(18);
     script1558(18, 0);
     script15871();
     script10228();
+    stack(script9060());
     script15872();
     return;
 }

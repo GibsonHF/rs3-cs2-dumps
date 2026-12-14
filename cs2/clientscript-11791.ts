@@ -35,7 +35,7 @@ function script11791(int0: number, int1: number, int2: number, int3: number): vo
             break;
         }
         case 1044: {
-            script11794(varbitplayer_38831, int1, int2, int3);
+            script11794(script11800(1044), int1, int2, int3);
             break;
         }
     };

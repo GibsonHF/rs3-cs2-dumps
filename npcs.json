@@ -12555,6 +12555,17 @@
 		}
 	},
 	{
+		"animateIdle": false,
+		"boundSize": 1,
+		"combat": 0,
+		"drawMapDot": false,
+		"id": 330,
+		"models": [
+			121926
+		],
+		"movementCapabilities": 1
+	},
+	{
 		"animation_group": 2,
 		"boundSize": 1,
 		"color_replacements": {
@@ -31290,6 +31301,31 @@
 		"name": "Pirate Guard"
 	},
 	{
+		"actions": [
+			"Interact",
+			null,
+			null,
+			null,
+			null
+		],
+		"animation_group": 4957,
+		"boundSize": 1,
+		"combat": 0,
+		"drawMapDot": false,
+		"extra": {
+			"follower_obj": 64900, // 75 chisel:pet_item_id
+			"mtx_no_recolour": 1, // 477 chisel:pet_category
+			"mtxmgt_pet_struct": 3083 // 5051 chisel:pet_varbit_reference
+		},
+		"id": 800,
+		"models": [
+			147624,
+			147623
+		],
+		"movementCapabilities": 1,
+		"name": "Bartholomew"
+	},
+	{
 		"action_cursors": [
 			44,
 			null,
@@ -36250,6 +36286,23 @@
 		"name": "Border Guard"
 	},
 	{
+		"animation_group": 4957,
+		"boundSize": 1,
+		"combat": 0,
+		"drawMapDot": false,
+		"extra": {
+			"mtx_no_recolour": 1, // 477 chisel:pet_category
+			"mtxmgt_pet_struct": 3083 // 5051 chisel:pet_varbit_reference
+		},
+		"id": 927,
+		"models": [
+			147624,
+			147623
+		],
+		"movementCapabilities": 3,
+		"name": "Bartholomew"
+	},
+	{
 		"action_cursors": [
 			44,
 			null,
@@ -37338,6 +37391,17 @@
 		"name": "Chicken",
 		"scaleXZ": 80,
 		"scaleY": 80
+	},
+	{
+		"animateIdle": false,
+		"boundSize": 1,
+		"combat": 0,
+		"drawMapDot": false,
+		"id": 952,
+		"models": [
+			121926
+		],
+		"movementCapabilities": 1
 	},
 	{
 		"action_cursors": [
@@ -45698,6 +45762,17 @@
 		"name": "The Shaikahan"
 	},
 	{
+		"animateIdle": false,
+		"boundSize": 1,
+		"combat": 0,
+		"drawMapDot": false,
+		"id": 1174,
+		"models": [
+			121926
+		],
+		"movementCapabilities": 1
+	},
+	{
 		"action_cursors": [
 			44,
 			null,
@@ -45731,6 +45806,17 @@
 		"quests": [
 			341
 		]
+	},
+	{
+		"animateIdle": false,
+		"boundSize": 1,
+		"combat": 0,
+		"drawMapDot": false,
+		"id": 1176,
+		"models": [
+			121926
+		],
+		"movementCapabilities": 1
 	},
 	{
 		"action_cursors": [
@@ -46104,6 +46190,17 @@
 		"texture_replacements": {
 			"4840": 4843
 		}
+	},
+	{
+		"animateIdle": false,
+		"boundSize": 1,
+		"combat": 0,
+		"drawMapDot": false,
+		"id": 1189,
+		"models": [
+			121926
+		],
+		"movementCapabilities": 1
 	},
 	{
 		"action_cursors": [

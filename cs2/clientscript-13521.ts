@@ -17,5 +17,6 @@ function script13521(int0: number, int1: number, int2: number, int3: number, int
         return;
     };
     IF_SETSIZE((int7 + (int3 * int1)), (IF_GETHEIGHT(comp(1639, 3)) + (int3 * int2)), 0, 0, comp(1639, 3));  // slayer_count:slayer_window_wrapper
+    script21808();
     return;
 }

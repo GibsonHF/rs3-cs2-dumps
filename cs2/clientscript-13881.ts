@@ -10,7 +10,6 @@ function script13881(): void {
     script385(25);
     stack(500);
     IF_SETFEEDBACKMODE();
-    varbitplayer_44849 = 0;
     if ((varbitplayer_27169 == 1)) {
         varbitplayer_44849 = 1;
         varbitplayer_27169 = 0;

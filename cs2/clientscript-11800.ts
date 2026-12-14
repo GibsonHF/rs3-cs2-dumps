@@ -1,6 +1,6 @@
 //
 function script11800(int0: number): number {
-    if (((int0 == 1003) && (script1931() == 1))) {
+    if ((script8584(int0) == 1)) {
         return 1000000;
     };
     switch (int0) {

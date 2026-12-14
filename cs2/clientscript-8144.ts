@@ -107,7 +107,7 @@ function script8144(): void {
                 int18 = 4;
             };
         } else if ((int33 == 1)) {
-            int7 = 8;
+            int7 = script2387(0);
             int22 = 50;
             int23 = 50;
             int20 = 0;
@@ -139,7 +139,7 @@ function script8144(): void {
             int21 = 7;
         };
     } else if ((int33 == 1)) {
-        int7 = 8;
+        int7 = script2387(0);
         int22 = 50;
         int23 = 50;
         int20 = 0;

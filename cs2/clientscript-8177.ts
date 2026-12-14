@@ -17,7 +17,7 @@ function script8177(): void {
     };
     IF_SETHIDE(false, comp(1477, 851));  // toplevel_v2:escape_menu_background
     IF_SETHIDE(true, comp(1433, 62));  // escape_menu:logout_popup
-    IF_SETHIDE(true, comp(274, 157));  // escape_menu_mobile:logout_popup
+    IF_SETHIDE(true, comp(274, 158));  // escape_menu_mobile:logout_popup_block_rect
     script6739(9);
     script8841(1, 1);
     script13831(1);

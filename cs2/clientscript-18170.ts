@@ -13,8 +13,8 @@ function script18170(int0: number): void {
     IF_SETOP(5, string0, comp(1920, 7));  // toplevel_v2_minimap_legacy:xpx2smallbutton
     IF_SETOP(6, string1, comp(1920, 7));  // toplevel_v2_minimap_legacy:xpx2smallbutton
     if ((int0 == 2)) {
-        IF_SETOP(2, string0, comp(279, 17));  // mobile_ribbon_left:event_wrapper
-        IF_SETOP(3, string1, comp(279, 17));  // mobile_ribbon_left:event_wrapper
+        IF_SETOP(2, string0, comp(279, 18));  // mobile_ribbon_left:event_icon
+        IF_SETOP(3, string1, comp(279, 18));  // mobile_ribbon_left:event_icon
     };
     return;
 }

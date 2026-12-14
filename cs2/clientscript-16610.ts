@@ -51,6 +51,10 @@ function script16610(int0: number, int1: number): void {
             };
             break;
         }
+        case 147: {
+            CC_SETOPCURSOR(4, 210);
+            break;
+        }
         case 141: {
             CC_SETOPCURSOR(4, 210);
             break;

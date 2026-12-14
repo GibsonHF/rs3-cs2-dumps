@@ -9292,7 +9292,8 @@
 			"mtxmgt_preview_spotanim_model": 140360, // 2537
 			"mtxmgt_pos_string": "rs:kills:occultLootbeam", // 4592
 			"mtxmgt_parent_id": 2388, // 4744
-			"mtxmgt_preview_hide_player": 1 // 9251
+			"mtxmgt_preview_hide_player": 1, // 9251
+			"mtxmgt_interface_positioning": 21849 // 9254
 		},
 		"id": 976
 	},
@@ -9314,7 +9315,7 @@
 			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8839, // 6628
 			"mtxmgt_preview_default_x_angle": 110, // 8196
-			"mtxmgt_interface_positioning": 18239 // 9254
+			"mtxmgt_interface_positioning": 20073 // 9254
 		},
 		"id": 977
 	},
@@ -37376,6 +37377,7 @@
 			"motw_banner_de": 3510, // 6385
 			"motw_banner_fr": 3508, // 6386
 			"motw_banner_pt": 3509, // 6387
+			"motw_end_date": 9076, // 6389
 			"motw_title": "Christmas Collection", // 6391
 			"motw_onclick": 14 // 6392
 		},
@@ -39563,6 +39565,145 @@
 	},
 	{
 		"extra": {
+			"mtxmgt_name": "Tundral Stalker Weapons", // 2533 chisel:SGS_name
+			"mtxmgt_pos_string": "rs:packs:tundralStalkerWeaponBundle", // 4592
+			"mtxmgt_pack_structs": 5578, // 4717 chisel:sgs_pack_components
+			"mtxmgt_parent_id": 2587 // 4744
+		},
+		"id": 3066
+	},
+	{
+		"extra": {
+			"mtxmgt_name": "Permafrost Weapons", // 2533 chisel:SGS_name
+			"mtxmgt_pos_string": "rs:packs:permafrostWeaponBundle", // 4592
+			"mtxmgt_pack_structs": 5577, // 4717 chisel:sgs_pack_components
+			"mtxmgt_parent_id": 2586 // 4744
+		},
+		"id": 3067
+	},
+	{
+		"extra": {
+			"mtxmgt_name": "Aurora Weapons", // 2533 chisel:SGS_name
+			"mtxmgt_pos_string": "rs:packs:auroraWeaponBundle", // 4592
+			"mtxmgt_pack_structs": 7705, // 4717 chisel:sgs_pack_components
+			"mtxmgt_parent_id": 2588 // 4744
+		},
+		"id": 3068
+	},
+	{
+		"extra": {
+			"mtxmgt_name": "Snow Queen's Guard Weapons", // 2533 chisel:SGS_name
+			"mtxmgt_pos_string": "rs:packs:snowQueensGuardWeaponBundle", // 4592
+			"mtxmgt_pack_structs": 5583, // 4717 chisel:sgs_pack_components
+			"mtxmgt_parent_id": 2589 // 4744
+		},
+		"id": 3069
+	},
+	{
+		"extra": {
+			"mtxmgt_name": "Winter Wood Weapons", // 2533 chisel:SGS_name
+			"mtxmgt_pos_string": "rs:packs:winterWoodWeaponBundle", // 4592
+			"mtxmgt_pack_structs": 8073, // 4717 chisel:sgs_pack_components
+			"mtxmgt_parent_id": 2590 // 4744
+		},
+		"id": 3070
+	},
+	{
+		"extra": {
+			"marketplace_preview_recolourable": 1, // 1331
+			"marketplace_preview_default_colour": 7, // 2274
+			"mtxmgt_category": 2, // 2531 chisel:solomons_category
+			"mtxmgt_subcat": 20, // 2532 chisel:SGS_sub_group
+			"mtxmgt_name": "Candy Cane Outfit", // 2533 chisel:SGS_name
+			"mtxmgt_source": 1, // 2546
+			"mtxmgt_pos_string": "rs:outfits:candyCaneOutfit", // 4592
+			"mtxmgt_pack_structs": 10389, // 4717 chisel:sgs_pack_components
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"mtxmgt_parent_id": 2570, // 4744
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 9056 // 6628
+		},
+		"id": 3071
+	},
+	{
+		"extra": {
+			"mtxmgt_name": "Candy Collection Bundle", // 2533 chisel:SGS_name
+			"mtxmgt_pos_string": "rs:packs:candyCaneOutfitBundle", // 4592
+			"mtxmgt_pack_structs": 10404, // 4717 chisel:sgs_pack_components
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"mtxmgt_parent_id": 2576 // 4744
+		},
+		"id": 3072
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 2, // 2531 chisel:solomons_category
+			"mtxmgt_subcat": 4, // 2532 chisel:SGS_sub_group
+			"mtxmgt_name": "Candy Cane Top", // 2533 chisel:SGS_name
+			"mtxmgt_source": 1, // 2546
+			"mtxmgt_parent_struct": 3071, // 4419 chisel:outfit_parent_vbId
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 9056 // 6628
+		},
+		"id": 3073
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 2, // 2531 chisel:solomons_category
+			"mtxmgt_subcat": 7, // 2532 chisel:SGS_sub_group
+			"mtxmgt_name": "Candy Cane Legs", // 2533 chisel:SGS_name
+			"mtxmgt_source": 1, // 2546
+			"mtxmgt_parent_struct": 3071, // 4419 chisel:outfit_parent_vbId
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 9056 // 6628
+		},
+		"id": 3074
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 2, // 2531 chisel:solomons_category
+			"mtxmgt_subcat": 10, // 2532 chisel:SGS_sub_group
+			"mtxmgt_name": "Candy Cane Shoes", // 2533 chisel:SGS_name
+			"mtxmgt_source": 1, // 2546
+			"mtxmgt_parent_struct": 3071, // 4419 chisel:outfit_parent_vbId
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 9056 // 6628
+		},
+		"id": 3075
+	},
+	{
+		"extra": {
+			"marketplace_preview_recolourable": 1, // 1331
+			"marketplace_preview_default_colour": 7, // 2274
+			"mtxmgt_category": 2, // 2531 chisel:solomons_category
+			"mtxmgt_subcat": 20, // 2532 chisel:SGS_sub_group
+			"mtxmgt_name": "Candy Cane Outfit (Fancy)", // 2533 chisel:SGS_name
+			"mtxmgt_source": 1, // 2546
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"mtxmgt_parent_id": 2570, // 4744
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 9056 // 6628
+		},
+		"id": 3076
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 2, // 2531 chisel:solomons_category
+			"mtxmgt_subcat": 4, // 2532 chisel:SGS_sub_group
+			"mtxmgt_name": "Candy Cane Top (Fancy)", // 2533 chisel:SGS_name
+			"mtxmgt_source": 1, // 2546
+			"mtxmgt_parent_struct": 3076, // 4419 chisel:outfit_parent_vbId
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 9056 // 6628
+		},
+		"id": 3077
+	},
+	{
+		"extra": {
 			"skillguide_name": "Corrupt morrigan's javelin", // 2210 chisel:skillguide_what
 			"skillguide_level": 20, // 2212 chisel:required_level?
 			"skillguide_item": 13953, // 2213
@@ -39582,6 +39723,101 @@
 			"skillguide_filter": 5 // 2220 chisel:skill_ui_subcategory
 		},
 		"id": 3079
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 2, // 2531 chisel:solomons_category
+			"mtxmgt_subcat": 7, // 2532 chisel:SGS_sub_group
+			"mtxmgt_name": "Candy Cane Legs (Fancy)", // 2533 chisel:SGS_name
+			"mtxmgt_source": 1, // 2546
+			"mtxmgt_parent_struct": 3076, // 4419 chisel:outfit_parent_vbId
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 9056 // 6628
+		},
+		"id": 3080
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 2, // 2531 chisel:solomons_category
+			"mtxmgt_subcat": 10, // 2532 chisel:SGS_sub_group
+			"mtxmgt_name": "Candy Cane Shoes (Fancy)", // 2533 chisel:SGS_name
+			"mtxmgt_source": 1, // 2546
+			"mtxmgt_parent_struct": 3076, // 4419 chisel:outfit_parent_vbId
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 9056 // 6628
+		},
+		"id": 3081
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 2, // 2531 chisel:solomons_category
+			"mtxmgt_subcat": 3, // 2532 chisel:SGS_sub_group
+			"mtxmgt_name": "Peppermint Lollypop Staff", // 2533 chisel:SGS_name
+			"mtxmgt_source": 1, // 2546
+			"mtxmgt_filters": 32768, // 4591
+			"mtxmgt_pos_string": "rs:combatgear:candyCaneStaff", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"mtxmgt_parent_id": 2571, // 4744
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 9056 // 6628
+		},
+		"id": 3082
+	},
+	{
+		"extra": {
+			"mtx_no_recolour": 1, // 477 chisel:pet_category
+			"mtxmgt_category": 5, // 2531 chisel:solomons_category
+			"mtxmgt_subcat": 2, // 2532 chisel:SGS_sub_group
+			"mtxmgt_name": "Bartholomew", // 2533 chisel:SGS_name
+			"mtxmgt_preview_y_offset": 70, // 2541
+			"mtxmgt_source": 1, // 2546
+			"mtx_front_end_confirm_pet_offset_y": 50, // 2997 chisel:potion_effect_unk1
+			"mtxmgt_renameable": 0, // 4420
+			"mtxmgt_pos_string": "rs:companions:gingerbreadMan", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
+			"mtxmgt_parent_id": 2572, // 4744
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 9056, // 6628
+			"mtxmgt_pet_info": 3084, // 8226
+			"mtxmgt_interface_positioning": 20274 // 9254
+		},
+		"id": 3083
+	},
+	{
+		"extra": {
+			"mtxmgt_pet_adult_npc": 800 // 3152
+		},
+		"id": 3084
+	},
+	{
+		"id": 3085
+	},
+	{
+		"extra": {
+			"mtxmgt_pet_override_npc": 800, // 4692
+			"mtxmgt_pet_override_model": 147624, // 4693
+			"mtxmgt_pet_override_bas": 4957, // 4694
+			"mtxmgt_pet_override_model2": 147623 // 5813
+		},
+		"id": 3086
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 2, // 2531 chisel:solomons_category
+			"mtxmgt_subcat": 14, // 2532 chisel:SGS_sub_group
+			"mtxmgt_name": "Snowy Footsteps Trail", // 2533 chisel:SGS_name
+			"mtxmgt_source": 1, // 2546
+			"mtxmgt_pos_string": "rs:effects:snowyFootstepsTrail", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"mtxmgt_parent_id": 2573, // 4744
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 9056, // 6628
+			"marketplace_preview_as_trail": 1 // 7522
+		},
+		"id": 3087
 	},
 	{
 		"extra": {
@@ -39627,6 +39863,29 @@
 			"skillguide_filter": 5 // 2220 chisel:skill_ui_subcategory
 		},
 		"id": 3091
+	},
+	{
+		"extra": {
+			"extra_0002AA": 16839930, // 682
+			"mtxmgt_category": 4, // 2531 chisel:solomons_category
+			"mtxmgt_subcat": 1, // 2532 chisel:SGS_sub_group
+			"mtxmgt_name": "Snowman Teleport Animation", // 2533 chisel:SGS_name
+			"mtxmgt_preview_anim": 38421, // 2535
+			"mtxmgt_preview_spotanim": 38422, // 2536
+			"mtxmgt_preview_spotanim_model": 147618, // 2537
+			"mtxmgt_preview_spotanim_2": 38423, // 2538
+			"mtxmgt_preview_spotanim_model_2": 147621, // 2539
+			"mtxmgt_preview_zoom_offset": 400, // 2540
+			"mtxmgt_preview_y_offset": 150, // 2541
+			"mtxmgt_source": 4, // 2546
+			"mtxmgt_pos_string": "rs:spells:snowmanTeleport", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
+			"mtxmgt_parent_id": 2574, // 4744
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 9056 // 6628
+		},
+		"id": 3092
 	},
 	{
 		"extra": {
@@ -39688,6 +39947,47 @@
 	},
 	{
 		"id": 3098
+	},
+	{
+		"extra": {
+			"extra_0002AA": 16839929, // 682
+			"mtxmgt_category": 4, // 2531 chisel:solomons_category
+			"mtxmgt_subcat": 6, // 2532 chisel:SGS_sub_group
+			"mtxmgt_name": "Santa's Throne Rest", // 2533 chisel:SGS_name
+			"mtxmgt_preview_anim": 38416, // 2535
+			"mtxmgt_preview_spotanim": 38419, // 2536
+			"mtxmgt_preview_spotanim_model": 147619, // 2537
+			"mtxmgt_preview_zoom_offset": 300, // 2540
+			"mtxmgt_preview_y_offset": 80, // 2541
+			"mtxmgt_source": 1, // 2546
+			"mtxmgt_skill_anim": 38415, // 3303
+			"mtxmgt_skill_spotanim": 9521, // 3304
+			"mtxmgt_skill_spotanim2": 9522, // 3305
+			"mtxmgt_skill_end_anim": 38417, // 4175
+			"mtxmgt_preview_prevent_rotation": 1, // 4267
+			"mtxmgt_skill_end_spotanim": 9523, // 4268
+			"mtxmgt_skill_baseanimset": 4956, // 4269
+			"mtxmgt_pos_string": "rs:skills:santasThroneRest", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
+			"mtxmgt_parent_id": 2575, // 4744
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 9056, // 6628
+			"mtxmgt_preview_default_y_angle": 100, // 8546
+			"mtxmgt_spotanim2_loops": 1, // 8751
+			"mtxmgt_interface_positioning": 21812 // 9254
+		},
+		"id": 3099
+	},
+	{
+		"extra": {
+			"mtxmgt_name": "Cosy Wool Bundle", // 2533 chisel:SGS_name
+			"mtxmgt_pos_string": "rs:packs:cosyWoolBundle", // 4592
+			"mtxmgt_pack_structs": 10409, // 4717 chisel:sgs_pack_components
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"mtxmgt_parent_id": 2577 // 4744
+		},
+		"id": 3100
 	},
 	{
 		"id": 3101
@@ -40044,6 +40344,16 @@
 	},
 	{
 		"extra": {
+			"mtxmgt_name": "Cosy Gingerbread Bundle", // 2533 chisel:SGS_name
+			"mtxmgt_pos_string": "rs:packs:cosyGingerbreadBundle", // 4592
+			"mtxmgt_pack_structs": 10411, // 4717 chisel:sgs_pack_components
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"mtxmgt_parent_id": 2578 // 4744
+		},
+		"id": 3137
+	},
+	{
+		"extra": {
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 10, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Ozan Boots", // 2533 chisel:SGS_name
@@ -40278,6 +40588,16 @@
 	},
 	{
 		"extra": {
+			"mtxmgt_name": "Cosy Candy Cane Bundle", // 2533 chisel:SGS_name
+			"mtxmgt_pos_string": "rs:packs:cosyCandyCaneBundle", // 4592
+			"mtxmgt_pack_structs": 10412, // 4717 chisel:sgs_pack_components
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"mtxmgt_parent_id": 2579 // 4744
+		},
+		"id": 3155
+	},
+	{
+		"extra": {
 			"skillguide_name": "Longbow sight", // 2210 chisel:skillguide_what
 			"skillguide_level": 45, // 2212 chisel:required_level?
 			"skillguide_item": 18330, // 2213
@@ -40398,6 +40718,16 @@
 	},
 	{
 		"extra": {
+			"mtxmgt_name": "Cosy Accessories Mega Bundle", // 2533 chisel:SGS_name
+			"mtxmgt_pos_string": "rs:packs:cosyAccessoriesMegaBundle", // 4592
+			"mtxmgt_pack_structs": 10437, // 4717 chisel:sgs_pack_components
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"mtxmgt_parent_id": 2580 // 4744
+		},
+		"id": 3165
+	},
+	{
+		"extra": {
 			"skillguide_name": "Daemonheim: Bathus weaponry", // 2210 chisel:skillguide_what
 			"skillguide_level": 10, // 2212 chisel:required_level?
 			"skillguide_item": 16432, // 2213
@@ -40437,6 +40767,19 @@
 			"skillguide_extra_req_custom_1": "Shortbow: Marmaros arrows<br>Longbow: Marmaros arrows" // 2574
 		},
 		"id": 3168
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 2, // 2531 chisel:solomons_category
+			"mtxmgt_subcat": 0, // 2532 chisel:SGS_sub_group
+			"mtxmgt_name": "Cosy Bobble Hat (Wool)", // 2533 chisel:SGS_name
+			"mtxmgt_source": 1, // 2546
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"mtxmgt_parent_id": 2577, // 4744
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 9056 // 6628
+		},
+		"id": 3169
 	},
 	{
 		"extra": {
@@ -40482,6 +40825,19 @@
 	},
 	{
 		"extra": {
+			"mtxmgt_category": 2, // 2531 chisel:solomons_category
+			"mtxmgt_subcat": 2, // 2532 chisel:SGS_sub_group
+			"mtxmgt_name": "Cosy Scarf (Wool)", // 2533 chisel:SGS_name
+			"mtxmgt_source": 1, // 2546
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"mtxmgt_parent_id": 2577, // 4744
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 9056 // 6628
+		},
+		"id": 3173
+	},
+	{
+		"extra": {
 			"skillguide_name": "Daemonheim: Kratonite weaponry", // 2210 chisel:skillguide_what
 			"skillguide_level": 30, // 2212 chisel:required_level?
 			"skillguide_item": 16442, // 2213
@@ -40521,6 +40877,19 @@
 			"skillguide_extra_req_custom_1": "Shortbow: Fractite arrows<br>Longbow: Fractite arrows" // 2574
 		},
 		"id": 3176
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 2, // 2531 chisel:solomons_category
+			"mtxmgt_subcat": 9, // 2532 chisel:SGS_sub_group
+			"mtxmgt_name": "Cosy Mittens (Wool)", // 2533 chisel:SGS_name
+			"mtxmgt_source": 1, // 2546
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"mtxmgt_parent_id": 2577, // 4744
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 9056 // 6628
+		},
+		"id": 3177
 	},
 	{
 		"extra": {
@@ -40566,6 +40935,19 @@
 	},
 	{
 		"extra": {
+			"mtxmgt_category": 2, // 2531 chisel:solomons_category
+			"mtxmgt_subcat": 0, // 2532 chisel:SGS_sub_group
+			"mtxmgt_name": "Cosy Bobble Hat (Gingerbread)", // 2533 chisel:SGS_name
+			"mtxmgt_source": 1, // 2546
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"mtxmgt_parent_id": 2578, // 4744
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 9056 // 6628
+		},
+		"id": 3181
+	},
+	{
+		"extra": {
 			"skillguide_name": "Daemonheim: Zephyrium weaponry", // 2210 chisel:skillguide_what
 			"skillguide_level": 50, // 2212 chisel:required_level?
 			"skillguide_item": 16452, // 2213
@@ -40605,6 +40987,19 @@
 			"skillguide_extra_req_custom_1": "Shortbow: Argonite arrows<br>Longbow: Argonite arrows" // 2574
 		},
 		"id": 3184
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 2, // 2531 chisel:solomons_category
+			"mtxmgt_subcat": 2, // 2532 chisel:SGS_sub_group
+			"mtxmgt_name": "Cosy Scarf (Gingerbread)", // 2533 chisel:SGS_name
+			"mtxmgt_source": 1, // 2546
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"mtxmgt_parent_id": 2578, // 4744
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 9056 // 6628
+		},
+		"id": 3185
 	},
 	{
 		"extra": {
@@ -40651,6 +41046,19 @@
 	},
 	{
 		"extra": {
+			"mtxmgt_category": 2, // 2531 chisel:solomons_category
+			"mtxmgt_subcat": 9, // 2532 chisel:SGS_sub_group
+			"mtxmgt_name": "Cosy Mittens (Gingerbread)", // 2533 chisel:SGS_name
+			"mtxmgt_source": 1, // 2546
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"mtxmgt_parent_id": 2578, // 4744
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 9056 // 6628
+		},
+		"id": 3189
+	},
+	{
+		"extra": {
 			"skillguide_name": "Daemonheim: Katagon weaponry", // 2210 chisel:skillguide_what
 			"skillguide_level": 70, // 2212 chisel:required_level?
 			"skillguide_item": 16462, // 2213
@@ -40693,6 +41101,19 @@
 			"skillguide_extra_req_custom_1": "Shortbow: Gorgonite arrows<br>Longbow: Gorgonite arrows" // 2574
 		},
 		"id": 3192
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 2, // 2531 chisel:solomons_category
+			"mtxmgt_subcat": 0, // 2532 chisel:SGS_sub_group
+			"mtxmgt_name": "Cosy Bobble Hat (Candy Cane)", // 2533 chisel:SGS_name
+			"mtxmgt_source": 1, // 2546
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"mtxmgt_parent_id": 2579, // 4744
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 9056 // 6628
+		},
+		"id": 3193
 	},
 	{
 		"extra": {
@@ -40755,6 +41176,19 @@
 	},
 	{
 		"extra": {
+			"mtxmgt_category": 2, // 2531 chisel:solomons_category
+			"mtxmgt_subcat": 2, // 2532 chisel:SGS_sub_group
+			"mtxmgt_name": "Cosy Scarf (Candy Cane)", // 2533 chisel:SGS_name
+			"mtxmgt_source": 1, // 2546
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"mtxmgt_parent_id": 2579, // 4744
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 9056 // 6628
+		},
+		"id": 3198
+	},
+	{
+		"extra": {
 			"skillguide_name": "Daemonheim: Promethium weaponry", // 2210 chisel:skillguide_what
 			"skillguide_level": 90, // 2212 chisel:required_level?
 			"skillguide_item": 16472, // 2213
@@ -40811,6 +41245,19 @@
 			"skillguide_extra_req_custom_1": "Shortbow: Sagittarian arrows<br>Longbow: Sagittarian arrows" // 2574
 		},
 		"id": 3202
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 2, // 2531 chisel:solomons_category
+			"mtxmgt_subcat": 9, // 2532 chisel:SGS_sub_group
+			"mtxmgt_name": "Cosy Mittens (Candy Cane)", // 2533 chisel:SGS_name
+			"mtxmgt_source": 1, // 2546
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"mtxmgt_parent_id": 2579, // 4744
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 9056 // 6628
+		},
+		"id": 3203
 	},
 	{
 		"extra": {
@@ -41698,6 +42145,17 @@
 	},
 	{
 		"extra": {
+			"mtxmgt_category": 7, // 2531 chisel:solomons_category
+			"mtxmgt_name": "Candy Furniture Bundle", // 2533 chisel:SGS_name
+			"mtxmgt_pos_string": "rs:packs:candyCaneConstructionBundle", // 4592
+			"mtxmgt_pack_structs": 10438, // 4717 chisel:sgs_pack_components
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"mtxmgt_parent_id": 2585 // 4744
+		},
+		"id": 3278
+	},
+	{
+		"extra": {
 			"toplevel_v2_default_window_prev_tab": 22, // 3486
 			"toplevel_v2_default_window_next_tab": 25, // 3487
 			"toplevel_v2_default_window_vis": 0 // 3488
@@ -41814,6 +42272,40 @@
 			"skillguide_extra_req_quest_2": 95 // 9553
 		},
 		"id": 3286
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 7, // 2531 chisel:solomons_category
+			"mtxmgt_name": "Candy Garden Posts", // 2533 chisel:SGS_name
+			"mtxmgt_pos_string": "rs:construction:candyCanes", // 4592
+			"mtxmgt_pack_structs": 10595, // 4717 chisel:sgs_pack_components
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"mtxmgt_parent_id": 2583 // 4744
+		},
+		"id": 3287
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 7, // 2531 chisel:solomons_category
+			"mtxmgt_name": "Peppermint Rugs", // 2533 chisel:SGS_name
+			"mtxmgt_pos_string": "rs:construction:candyCaneRug", // 4592
+			"mtxmgt_pack_structs": 10657, // 4717 chisel:sgs_pack_components
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"mtxmgt_parent_id": 2584 // 4744
+		},
+		"id": 3288
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 7, // 2531 chisel:solomons_category
+			"mtxmgt_name": "Candy Cane Bench", // 2533 chisel:SGS_name
+			"mtxmgt_pos_string": "rs:construction:candyCaneBench", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"mtxmgt_parent_id": 2581, // 4744
+			"mtxmgt_interface_positioning": 20270, // 9254
+			"league_locality": 21818 // 9457
+		},
+		"id": 3289
 	},
 	{
 		"extra": {
@@ -43005,6 +43497,17 @@
 	},
 	{
 		"extra": {
+			"mtxmgt_category": 7, // 2531 chisel:solomons_category
+			"mtxmgt_name": "Peppermint Cobblestone Path", // 2533 chisel:SGS_name
+			"mtxmgt_pos_string": "rs:construction:candyCanePath", // 4592
+			"mtxmgt_pack_structs": 10685, // 4717 chisel:sgs_pack_components
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"mtxmgt_parent_id": 2582 // 4744
+		},
+		"id": 3384
+	},
+	{
+		"extra": {
 			"skillguide_name": "Possibility of quadruple loot from H.A.M. members", // 2210 chisel:skillguide_what
 			"skillguide_level": 35, // 2212 chisel:required_level?
 			"skillguide_item": 4295, // 2213
@@ -43083,6 +43586,15 @@
 	},
 	{
 		"extra": {
+			"mtxmgt_category": 7, // 2531 chisel:solomons_category
+			"mtxmgt_name": "Candy cane post", // 2533 chisel:SGS_name
+			"mtxmgt_interface_positioning": 20270, // 9254
+			"league_locality": 21814 // 9457
+		},
+		"id": 3391
+	},
+	{
+		"extra": {
 			"skillguide_name": "Possibility of quadruple loot from warriors", // 2210 chisel:skillguide_what
 			"skillguide_level": 45, // 2212 chisel:required_level?
 			"skillguide_item": 3245, // 2213
@@ -43158,6 +43670,15 @@
 			"skillguide_extra_req_level_2": 60 // 9550
 		},
 		"id": 3397
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 7, // 2531 chisel:solomons_category
+			"mtxmgt_name": "Peppermint lollypop post", // 2533 chisel:SGS_name
+			"mtxmgt_interface_positioning": 20270, // 9254
+			"league_locality": 21815 // 9457
+		},
+		"id": 3398
 	},
 	{
 		"extra": {
@@ -43625,6 +44146,15 @@
 	},
 	{
 		"extra": {
+			"mtxmgt_category": 7, // 2531 chisel:solomons_category
+			"mtxmgt_name": "Small peppermint rug", // 2533 chisel:SGS_name
+			"mtxmgt_interface_positioning": 20472, // 9254
+			"league_locality": 21816 // 9457
+		},
+		"id": 3435
+	},
+	{
+		"extra": {
 			"skillguide_name": "Access to Livid Farm", // 2210 chisel:skillguide_what
 			"skillguide_info": "Also requires: 50 Construction, 60 Crafting, 60 Farming, 70 Magic", // 2211 chisel:skillguide_req_items
 			"skillguide_level": 60, // 2212 chisel:required_level?
@@ -43893,8 +44423,8 @@
 			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 2048, // 4591
 			"mtxmgt_pos_string": "rs:accessories:eggSmasherHammer", // 4592
-			"release_date": 7351, // 4742 chisel:th_available_date
-			"withdraw_date": 8810, // 4743 chisel:available_till
+			"release_date": 9133, // 4742 chisel:th_available_date
+			"withdraw_date": 9163, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1289, // 4744
 			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 7351, // 6628
@@ -44570,7 +45100,8 @@
 			"mtxmgt_pos_string": "rs:companions:bik_drake", // 4592
 			"release_date": 8874, // 4742 chisel:th_available_date
 			"mtxmgt_parent_id": 1277, // 4744
-			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_interface_positioning": 20363 // 9254
 		},
 		"id": 3504
 	},
@@ -44609,7 +45140,8 @@
 			"mtxmgt_pos_string": "rs:companions:ful_drake", // 4592
 			"release_date": 8874, // 4742 chisel:th_available_date
 			"mtxmgt_parent_id": 1278, // 4744
-			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_interface_positioning": 20363 // 9254
 		},
 		"id": 3508
 	},
@@ -44648,7 +45180,8 @@
 			"mtxmgt_pos_string": "rs:companions:ful_war_dog", // 4592
 			"release_date": 8874, // 4742 chisel:th_available_date
 			"mtxmgt_parent_id": 1279, // 4744
-			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_interface_positioning": 20274 // 9254
 		},
 		"id": 3512
 	},
@@ -44688,7 +45221,8 @@
 			"mtxmgt_pos_string": "rs:companions:bik_war_dog", // 4592
 			"release_date": 8874, // 4742 chisel:th_available_date
 			"mtxmgt_parent_id": 1280, // 4744
-			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_interface_positioning": 20363 // 9254
 		},
 		"id": 3516
 	},
@@ -48878,6 +49412,15 @@
 	},
 	{
 		"extra": {
+			"mtxmgt_category": 7, // 2531 chisel:solomons_category
+			"mtxmgt_name": "Large peppermint rug", // 2533 chisel:SGS_name
+			"mtxmgt_interface_positioning": 20472, // 9254
+			"league_locality": 21817 // 9457
+		},
+		"id": 3863
+	},
+	{
+		"extra": {
 			"skillguide_name": "Twisted bird skull necklace", // 2210 chisel:skillguide_what
 			"skillguide_level": 21, // 2212 chisel:required_level?
 			"skillguide_item": 19886, // 2213
@@ -49146,6 +49689,15 @@
 			"skillguide_extra_req_level_2": 80 // 9550
 		},
 		"id": 3884
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 7, // 2531 chisel:solomons_category
+			"mtxmgt_name": "Peppermint cobblestone path (7 variants)", // 2533 chisel:SGS_name
+			"mtxmgt_interface_positioning": 21810, // 9254
+			"league_locality": 21826 // 9457
+		},
+		"id": 3885
 	},
 	{
 		"extra": {
@@ -52026,6 +52578,15 @@
 			"combatv2_requires_target_foe": 0 // 3394
 		},
 		"id": 4106
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 7, // 2531 chisel:solomons_category
+			"mtxmgt_name": "Dark peppermint cobblestone path (7 variants)", // 2533 chisel:SGS_name
+			"mtxmgt_interface_positioning": 21810, // 9254
+			"league_locality": 21840 // 9457
+		},
+		"id": 4107
 	},
 	{
 		"extra": {
@@ -58700,6 +59261,42 @@
 	},
 	{
 		"extra": {
+			"mtxmgt_category": 7, // 2531 chisel:solomons_category
+			"mtxmgt_name": "Peppermint cobblestone path (straight)", // 2533 chisel:SGS_name
+			"mtxmgt_interface_positioning": 21810, // 9254
+			"league_locality": 21826 // 9457
+		},
+		"id": 4658
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 7, // 2531 chisel:solomons_category
+			"mtxmgt_name": "Peppermint cobblestone path (thin)", // 2533 chisel:SGS_name
+			"mtxmgt_interface_positioning": 21810, // 9254
+			"league_locality": 21827 // 9457
+		},
+		"id": 4659
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 7, // 2531 chisel:solomons_category
+			"mtxmgt_name": "Peppermint cobblestone path (edge)", // 2533 chisel:SGS_name
+			"mtxmgt_interface_positioning": 21810, // 9254
+			"league_locality": 21828 // 9457
+		},
+		"id": 4660
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 7, // 2531 chisel:solomons_category
+			"mtxmgt_name": "Peppermint cobblestone path (diagonal 1)", // 2533 chisel:SGS_name
+			"mtxmgt_interface_positioning": 21810, // 9254
+			"league_locality": 21829 // 9457
+		},
+		"id": 4661
+	},
+	{
+		"extra": {
 			"skillguide_name": "Ogre composite bow", // 2210 chisel:skillguide_what
 			"skillguide_level": 30, // 2212 chisel:required_level?
 			"skillguide_item": 4827, // 2213
@@ -58710,6 +59307,120 @@
 			"skillguide_extra_req_quest_2": 104 // 9553
 		},
 		"id": 4662
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 7, // 2531 chisel:solomons_category
+			"mtxmgt_name": "Peppermint cobblestone path (diagonal 2)", // 2533 chisel:SGS_name
+			"mtxmgt_interface_positioning": 21810, // 9254
+			"league_locality": 21830 // 9457
+		},
+		"id": 4663
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 7, // 2531 chisel:solomons_category
+			"mtxmgt_name": "Peppermint cobblestone path (end)", // 2533 chisel:SGS_name
+			"mtxmgt_interface_positioning": 21810, // 9254
+			"league_locality": 21831 // 9457
+		},
+		"id": 4664
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 7, // 2531 chisel:solomons_category
+			"mtxmgt_name": "Peppermint cobblestone path (curved)", // 2533 chisel:SGS_name
+			"mtxmgt_interface_positioning": 21811, // 9254
+			"league_locality": 21832 // 9457
+		},
+		"id": 4665
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 7, // 2531 chisel:solomons_category
+			"mtxmgt_name": "Dark peppermint cobblestone path (straight)", // 2533 chisel:SGS_name
+			"mtxmgt_interface_positioning": 21810, // 9254
+			"league_locality": 21840 // 9457
+		},
+		"id": 4666
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 7, // 2531 chisel:solomons_category
+			"mtxmgt_name": "Dark peppermint cobblestone path (thin)", // 2533 chisel:SGS_name
+			"mtxmgt_interface_positioning": 21810, // 9254
+			"league_locality": 21841 // 9457
+		},
+		"id": 4667
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 7, // 2531 chisel:solomons_category
+			"mtxmgt_name": "Dark peppermint cobblestone path (edge)", // 2533 chisel:SGS_name
+			"mtxmgt_interface_positioning": 21810, // 9254
+			"league_locality": 21842 // 9457
+		},
+		"id": 4668
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 7, // 2531 chisel:solomons_category
+			"mtxmgt_name": "Dark peppermint cobblestone path (diagonal 1)", // 2533 chisel:SGS_name
+			"mtxmgt_interface_positioning": 21810, // 9254
+			"league_locality": 21843 // 9457
+		},
+		"id": 4669
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 7, // 2531 chisel:solomons_category
+			"mtxmgt_name": "Dark peppermint cobblestone path (diagonal 2)", // 2533 chisel:SGS_name
+			"mtxmgt_interface_positioning": 21810, // 9254
+			"league_locality": 21844 // 9457
+		},
+		"id": 4670
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 7, // 2531 chisel:solomons_category
+			"mtxmgt_name": "Dark peppermint cobblestone path (end)", // 2533 chisel:SGS_name
+			"mtxmgt_interface_positioning": 21810, // 9254
+			"league_locality": 21845 // 9457
+		},
+		"id": 4671
+	},
+	{
+		"extra": {
+			"mtxmgt_category": 7, // 2531 chisel:solomons_category
+			"mtxmgt_name": "Dark peppermint cobblestone path (curved)", // 2533 chisel:SGS_name
+			"mtxmgt_interface_positioning": 21811, // 9254
+			"league_locality": 21846 // 9457
+		},
+		"id": 4672
+	},
+	{
+		"extra": {
+			"motw_banner_en": 19860, // 6381
+			"motw_banner_de": 19863, // 6385
+			"motw_banner_fr": 19861, // 6386
+			"motw_banner_pt": 19862, // 6387
+			"motw_start_date": 9074, // 6388
+			"motw_end_date": 9104, // 6389
+			"motw_title": "January Sale", // 6391
+			"motw_onclick": 14 // 6392
+		},
+		"id": 4673
+	},
+	{
+		"extra": {
+			"combatv2_ability_name": "Lucky Lightning.", // 2794 chisel:spell_name
+			"combatv2_ability_object": 41623, // 4677 chisel:buff_item_id
+			"combatv2_buff_type": 1, // 8109 chisel:is_burn
+			"combatv2_buff_uses_stacks": 1, // 8110
+			"combatv2_buff_category": 6, // 8114 chisel:buff_category
+			"combatv2_buff_priority": 60 // 8115 chisel:buff_priority
+		},
+		"id": 4674
 	},
 	{
 		"extra": {
@@ -59054,6 +59765,17 @@
 	},
 	{
 		"extra": {
+			"rewardshop_item_name": "Aurora skybox", // 4849 chisel:rewards_interface_item_name
+			"rewardshop_cost": 1500, // 4850 chisel:rewards_interface_cost
+			"rewardshop_obj": 59961, // 4851 chisel:rewards_interface_item
+			"rewardshop_buy_option_1": 1, // 4854
+			"rewardshop_tooltip": "Unlocks the Aurora skybox.", // 4858 chisel:rewards_interface_item_desc
+			"rewardshop_usetooltip": 1 // 4862 chisel:outfit_piece_4
+		},
+		"id": 4711
+	},
+	{
+		"extra": {
 			"skillguide_name": "Rune dart", // 2210 chisel:skillguide_what
 			"skillguide_level": 81, // 2212 chisel:required_level?
 			"skillguide_item": 811, // 2213
@@ -59298,6 +60020,28 @@
 	},
 	{
 		"extra": {
+			"rewardshop_item_name": "'Aurora' title", // 4849 chisel:rewards_interface_item_name
+			"rewardshop_cost": 500, // 4850 chisel:rewards_interface_cost
+			"rewardshop_icon": 17706, // 4852 chisel:rewards_interface_sprite
+			"rewardshop_buy_option_1": 1, // 4854
+			"rewardshop_tooltip": "Unlocks the 'Aurora' title.", // 4858 chisel:rewards_interface_item_desc
+			"rewardshop_usetooltip": 1 // 4862 chisel:outfit_piece_4
+		},
+		"id": 4737
+	},
+	{
+		"extra": {
+			"rewardshop_cost": 100, // 4850 chisel:rewards_interface_cost
+			"rewardshop_obj": 30406, // 4851 chisel:rewards_interface_item
+			"rewardshop_is_reward_obj": 1, // 4853
+			"rewardshop_buy_option_1": 1, // 4854
+			"rewardshop_buy_option_2": 5, // 4855
+			"rewardshop_buy_option_3": 10 // 4856
+		},
+		"id": 4738
+	},
+	{
+		"extra": {
 			"skillguide_item": 21364, // 2213
 			"skillguide_skill": 19, // 2215
 			"skillguide_members": 1, // 2217 chisel:skillguide_is_members
@@ -59382,6 +60126,17 @@
 	},
 	{
 		"extra": {
+			"rewardshop_cost": 100, // 4850 chisel:rewards_interface_cost
+			"rewardshop_obj": 30404, // 4851 chisel:rewards_interface_item
+			"rewardshop_is_reward_obj": 1, // 4853
+			"rewardshop_buy_option_1": 1, // 4854
+			"rewardshop_buy_option_2": 5, // 4855
+			"rewardshop_buy_option_3": 10 // 4856
+		},
+		"id": 4747
+	},
+	{
+		"extra": {
 			"skillguide_name": "Daemonheim: Tangle gum trap", // 2210 chisel:skillguide_what
 			"skillguide_level": 3, // 2212 chisel:required_level?
 			"skillguide_item": 17756, // 2213
@@ -59390,6 +60145,28 @@
 			"skillguide_info_tools_multi_index": 0 // 2560
 		},
 		"id": 4748
+	},
+	{
+		"extra": {
+			"rewardshop_cost": 100, // 4850 chisel:rewards_interface_cost
+			"rewardshop_obj": 30402, // 4851 chisel:rewards_interface_item
+			"rewardshop_is_reward_obj": 1, // 4853
+			"rewardshop_buy_option_1": 1, // 4854
+			"rewardshop_buy_option_2": 5, // 4855
+			"rewardshop_buy_option_3": 10 // 4856
+		},
+		"id": 4749
+	},
+	{
+		"extra": {
+			"rewardshop_cost": 100, // 4850 chisel:rewards_interface_cost
+			"rewardshop_obj": 30400, // 4851 chisel:rewards_interface_item
+			"rewardshop_is_reward_obj": 1, // 4853
+			"rewardshop_buy_option_1": 1, // 4854
+			"rewardshop_buy_option_2": 5, // 4855
+			"rewardshop_buy_option_3": 10 // 4856
+		},
+		"id": 4750
 	},
 	{
 		"extra": {
@@ -59415,6 +60192,13 @@
 	},
 	{
 		"extra": {
+			"toplevel_v2_default_window_prev_tab": -1, // 3486
+			"toplevel_v2_default_window_next_tab": 31 // 3487
+		},
+		"id": 4753
+	},
+	{
+		"extra": {
 			"skillguide_name": "Daemonheim: Seeping elm trap", // 2210 chisel:skillguide_what
 			"skillguide_level": 13, // 2212 chisel:required_level?
 			"skillguide_item": 17758, // 2213
@@ -59426,6 +60210,20 @@
 	},
 	{
 		"extra": {
+			"toplevel_v2_default_window_prev_tab": 49, // 3486
+			"toplevel_v2_default_window_next_tab": 17 // 3487
+		},
+		"id": 4755
+	},
+	{
+		"extra": {
+			"toplevel_v2_default_window_prev_tab": 31, // 3486
+			"toplevel_v2_default_window_next_tab": -1 // 3487
+		},
+		"id": 4756
+	},
+	{
+		"extra": {
 			"skillguide_name": "Daemonheim: Blood spindle - 26 arrow shafts", // 2210 chisel:skillguide_what
 			"skillguide_level": 20, // 2212 chisel:required_level?
 			"skillguide_item": 17742, // 2213
@@ -59434,6 +60232,13 @@
 			"skillguide_info_tools_multi_index": 0 // 2560
 		},
 		"id": 4757
+	},
+	{
+		"extra": {
+			"toplevel_v2_default_window_prev_tab": -1, // 3486
+			"toplevel_v2_default_window_next_tab": 6 // 3487
+		},
+		"id": 4758
 	},
 	{
 		"extra": {
@@ -61172,6 +61977,7 @@
 			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8972, // 6628
 			"mtxmgt_preview_default_y_angle": 150, // 8546
+			"mtxmgt_interface_positioning": 21851, // 9254
 			"marketplace_furniture_unlock_only": 38106, // 9479
 			"marketplace_bonus_xp_dummy_struct": 38108 // 9480
 		},
@@ -83672,7 +84478,11 @@
 			"mtxmgt_name": "Rory the reindeer", // 2533 chisel:SGS_name
 			"mtxmgt_preview_zoom_offset": 100, // 2540
 			"mtxmgt_preview_y_offset": 100, // 2541
-			"mtxmgt_pos_string": "rs:pets:reindeer" // 4592
+			"mtxmgt_pos_string": "rs:pets:reindeer", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
+			"original_release_date": 7215, // 6628
+			"mtxmgt_interface_positioning": 21809 // 9254
 		},
 		"id": 7013
 	},
@@ -106121,8 +106931,8 @@
 			"mtxmgt_name": "Tundral stalker", // 2533 chisel:SGS_name
 			"mtxmgt_source": 1, // 2546
 			"mtxmgt_pos_string": "rs:outfits:tundralStalker", // 4592
-			"release_date": 8587, // 4742 chisel:th_available_date
-			"withdraw_date": 8616, // 4743 chisel:available_till
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 947, // 4744
 			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 6865 // 6628
@@ -106325,8 +107135,8 @@
 			"mtxmgt_name": "Tundral stalker hood", // 2533 chisel:SGS_name
 			"mtxmgt_source": 1, // 2546
 			"mtxmgt_parent_struct": 11558, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8587, // 4742 chisel:th_available_date
-			"withdraw_date": 8616, // 4743 chisel:available_till
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 6865 // 6628
 		},
@@ -106339,8 +107149,8 @@
 			"mtxmgt_name": "Tundral stalker coat top", // 2533 chisel:SGS_name
 			"mtxmgt_source": 1, // 2546
 			"mtxmgt_parent_struct": 11558, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8587, // 4742 chisel:th_available_date
-			"withdraw_date": 8616, // 4743 chisel:available_till
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 6865 // 6628
 		},
@@ -106523,8 +107333,8 @@
 			"mtxmgt_name": "Tundral stalker coat bottom", // 2533 chisel:SGS_name
 			"mtxmgt_source": 1, // 2546
 			"mtxmgt_parent_struct": 11558, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8587, // 4742 chisel:th_available_date
-			"withdraw_date": 8616, // 4743 chisel:available_till
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 6865 // 6628
 		},
@@ -106708,8 +107518,8 @@
 			"mtxmgt_name": "Tundral stalker gloves", // 2533 chisel:SGS_name
 			"mtxmgt_source": 1, // 2546
 			"mtxmgt_parent_struct": 11558, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8587, // 4742 chisel:th_available_date
-			"withdraw_date": 8616, // 4743 chisel:available_till
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 6865 // 6628
 		},
@@ -106847,8 +107657,8 @@
 			"mtxmgt_name": "Tundral stalker boots", // 2533 chisel:SGS_name
 			"mtxmgt_source": 1, // 2546
 			"mtxmgt_parent_struct": 11558, // 4419 chisel:outfit_parent_vbId
-			"release_date": 8587, // 4742 chisel:th_available_date
-			"withdraw_date": 8616, // 4743 chisel:available_till
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 6865 // 6628
 		},
@@ -159868,7 +160678,8 @@
 			"mtxmgt_preview_spotanim_model": 72115, // 2537
 			"mtxmgt_preview_zoom_offset": 300, // 2540
 			"mtxmgt_preview_y_offset": 100, // 2541
-			"mtxmgt_pos_string": "rs:spells:arcaneteleport" // 4592
+			"mtxmgt_pos_string": "rs:spells:arcaneteleport", // 4592
+			"mtxmgt_interface_positioning": 20073 // 9254
 		},
 		"id": 19414
 	},
@@ -168935,11 +169746,12 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 20, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Permafrost knight", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
-			"release_date": 6865, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_source": 1, // 2546
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 949, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 6865 // 6628
 		},
 		"id": 21185
 	},
@@ -195356,11 +196168,14 @@
 	},
 	{
 		"extra": {
+			"marketplace_preview_recolourable": 1, // 1331
+			"marketplace_preview_default_colour": 7, // 2274
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 20, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Glad Tidings", // 2533 chisel:SGS_name
 			"mtxmgt_pos_string": "rs:outfits:gladtidingsoutfit", // 4592
-			"release_date": 4312 // 4742 chisel:th_available_date
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076 // 4743 chisel:available_till
 		},
 		"id": 25752
 	},
@@ -217256,7 +218071,7 @@
 	},
 	{
 		"extra": {
-			"toplevel_v2_default_window_prev_tab": -1, // 3486
+			"toplevel_v2_default_window_prev_tab": 48, // 3486
 			"toplevel_v2_default_window_next_tab": 7 // 3487
 		},
 		"id": 28405
@@ -225852,12 +226667,15 @@
 			"mtxmgt_subcat": 2, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Redd", // 2533 chisel:SGS_name
 			"mtxmgt_preview_y_offset": 70, // 2541
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_renameable": 0, // 4420
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:followers:reddrobin", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1196, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215, // 6628
+			"mtxmgt_interface_positioning": 20274 // 9254
 		},
 		"id": 29116
 	},
@@ -225924,12 +226742,15 @@
 			"mtxmgt_subcat": 2, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Helena", // 2533 chisel:SGS_name
 			"mtxmgt_preview_y_offset": 70, // 2541
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_renameable": 0, // 4420
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:followers:helena", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1198, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215, // 6628
+			"mtxmgt_interface_positioning": 20363 // 9254
 		},
 		"id": 29124
 	},
@@ -225996,12 +226817,15 @@
 			"mtxmgt_subcat": 2, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Edwin", // 2533 chisel:SGS_name
 			"mtxmgt_preview_y_offset": 70, // 2541
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_renameable": 0, // 4420
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:followers:edwin", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1200, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215, // 6628
+			"mtxmgt_interface_positioning": 21809 // 9254
 		},
 		"id": 29132
 	},
@@ -241980,11 +242804,13 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 20, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Snow Queen's Guard Outfit", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_source": 1, // 2546
+			"mtxmgt_pos_string": "rs:outfits:snowQueensGuard", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1204, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 30450
 	},
@@ -241993,11 +242819,12 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 0, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Snow Queen's Guard Helmet", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_parent_struct": 30450, // 4419 chisel:outfit_parent_vbId
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 30451
 	},
@@ -242006,11 +242833,12 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 4, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Snow Queen's Guard Platebody", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_parent_struct": 30450, // 4419 chisel:outfit_parent_vbId
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 30452
 	},
@@ -242019,11 +242847,12 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 7, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Snow Queen's Guard Platelegs", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_parent_struct": 30450, // 4419 chisel:outfit_parent_vbId
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 30453
 	},
@@ -242032,11 +242861,12 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 9, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Snow Queen's Guard Gloves", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_parent_struct": 30450, // 4419 chisel:outfit_parent_vbId
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 30454
 	},
@@ -242045,11 +242875,12 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 10, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Snow Queen's Guard Boots", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_parent_struct": 30450, // 4419 chisel:outfit_parent_vbId
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 30455
 	},
@@ -242164,11 +242995,13 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 0, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Winter Wood Tiara", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_source": 1, // 2546
+			"mtxmgt_pos_string": "rs:accessories:winterWoodTiara", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1207, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 30464
 	},
@@ -242183,14 +243016,17 @@
 			"mtxmgt_preview_spotanim_model": 124715, // 2537
 			"mtxmgt_preview_zoom_offset": 400, // 2540
 			"mtxmgt_preview_y_offset": 100, // 2541
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_anim_preview_player_on_top": 1, // 3363
 			"mtxmgt_preview_prevent_rotation": 1, // 4267
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:spells:winterWardrobeTeleport", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1208, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
-			"mtxmgt_preview_default_y_angle": 1200 // 8546
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215, // 6628
+			"mtxmgt_preview_default_y_angle": 1200, // 8546
+			"mtxmgt_interface_positioning": 21813 // 9254
 		},
 		"id": 30465
 	},
@@ -242214,9 +243050,11 @@
 			"mtxmgt_skill_end_spotanim": 7613, // 4268
 			"mtxmgt_skill_baseanimset": 4594, // 4269
 			"mtxmgt_pos_string": "rs:skills:hearty_feast_rest", // 4592
-			"release_date": 9044, // 4742 chisel:th_available_date
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1209, // 4744
-			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 30466
 	},
@@ -242235,12 +243073,15 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 3, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Aurora Longsword", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 524292, // 4591
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:auroraSword", // 4592
+			"mtxmgt_pack_structs": 10331, // 4717 chisel:sgs_pack_components
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1210, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 30468
 	},
@@ -242249,12 +243090,13 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 5, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Aurora Off-Hand Longsword", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 524292, // 4591
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1210, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 30469
 	},
@@ -242263,12 +243105,14 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 3, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Aurora 2h Sword", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 256, // 4591
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:aurora2hSword", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1211, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 30470
 	},
@@ -264875,11 +265719,12 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 0, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Permafrost knight helmet", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_parent_struct": 21185, // 4419 chisel:outfit_parent_vbId
-			"release_date": 6865, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 6865 // 6628
 		},
 		"id": 32691
 	},
@@ -264888,11 +265733,12 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 4, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Permafrost knight platebody", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_parent_struct": 21185, // 4419 chisel:outfit_parent_vbId
-			"release_date": 6865, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 6865 // 6628
 		},
 		"id": 32692
 	},
@@ -264901,11 +265747,12 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 7, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Permafrost knight platelegs", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_parent_struct": 21185, // 4419 chisel:outfit_parent_vbId
-			"release_date": 6865, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 6865 // 6628
 		},
 		"id": 32693
 	},
@@ -265722,9 +266569,11 @@
 			"mtxmgt_preview_y_offset": 70, // 2541
 			"mtxmgt_renameable": 0, // 4420
 			"mtxmgt_pos_string": "rs:followers:christmaspet", // 4592
-			"release_date": 5038, // 4742 chisel:th_available_date
-			"withdraw_date": 5066, // 4743 chisel:available_till
-			"mtxmgt_parent_id": 65 // 4744
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
+			"mtxmgt_parent_id": 65, // 4744
+			"original_release_date": 7215, // 6628
+			"mtxmgt_interface_positioning": 20363 // 9254
 		},
 		"id": 32766
 	},
@@ -267422,27 +268271,6 @@
 			"control_type": 11 // 7513
 		},
 		"id": 32989
-	},
-	{
-		"extra": {
-			"control_separator_text": "Melee", // 5390 chisel:th_prizes_enum_19
-			"control_type": 11 // 7513
-		},
-		"id": 32990
-	},
-	{
-		"extra": {
-			"control_separator_text": "Ranged", // 5390 chisel:th_prizes_enum_19
-			"control_type": 11 // 7513
-		},
-		"id": 32991
-	},
-	{
-		"extra": {
-			"control_separator_text": "Magic", // 5390 chisel:th_prizes_enum_19
-			"control_type": 11 // 7513
-		},
-		"id": 32992
 	},
 	{
 		"extra": {
@@ -271827,11 +272655,12 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 9, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Permafrost knight gloves", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_parent_struct": 21185, // 4419 chisel:outfit_parent_vbId
-			"release_date": 6865, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 6865 // 6628
 		},
 		"id": 33350
 	},
@@ -339089,78 +339918,67 @@
 	},
 	{
 		"extra": {
-			"combatv2_ability_name": "Down to Earth - Each stack lowers magic damage by 1%.", // 2794 chisel:spell_name
-			"combatv2_ability_object": 41628, // 4677 chisel:buff_item_id
-			"combatv2_buff_type": 1, // 8109 chisel:is_burn
-			"combatv2_buff_uses_stacks": 1, // 8110
-			"combatv2_buff_category": 6, // 8114 chisel:buff_category
-			"combatv2_buff_priority": 60 // 8115 chisel:buff_priority
-		},
-		"id": 39140
-	},
-	{
-		"extra": {
-			"combatv2_ability_info": "Lucky Lightning - 5% chance to perform 10% more damage." // 2795 chisel:spell_desc
+			"combatv2_ability_name": "Lucky Lightning" // 2794 chisel:spell_name
 		},
 		"id": 39141
 	},
 	{
 		"extra": {
-			"combatv2_ability_info": "Earth's Fury - 5% chance to stun opponent for 4.8 seconds. Only Binds in PvP." // 2795 chisel:spell_desc
+			"combatv2_ability_name": "Earth's Fury" // 2794 chisel:spell_name
 		},
 		"id": 39142
 	},
 	{
 		"extra": {
-			"combatv2_ability_info": "Down to Earth - 5% chance to reduce opponent's magic level by 2 and damage by 1%. Caps at 10 levels and 5% damage." // 2795 chisel:spell_desc
+			"combatv2_ability_name": "Down to Earth" // 2794 chisel:spell_name
 		},
 		"id": 39143
 	},
 	{
 		"extra": {
-			"combatv2_ability_info": "Sea Curse - 5% chance to perform +15% damage to enemies weak to water. Performs 15% less damage on enemies weak to fire. Turns off opponent's run in PvP." // 2795 chisel:spell_desc
+			"combatv2_ability_name": "Sea Curse" // 2794 chisel:spell_name
 		},
 		"id": 39144
 	},
 	{
 		"extra": {
-			"combatv2_ability_info": "Clear Mind - 5% chance to steal 5% of your maximum prayer points from your opponent." // 2795 chisel:spell_desc
+			"combatv2_ability_name": "Clear Mind" // 2794 chisel:spell_name
 		},
 		"id": 39145
 	},
 	{
 		"extra": {
-			"combatv2_ability_info": "Magical Poison - 55% chance to inflict a single poison hit against your enemy for 2-4% of weapon damage (scaling with poison modifiers)." // 2795 chisel:spell_desc
+			"combatv2_ability_name": "Magical Poison" // 2794 chisel:spell_name
 		},
 		"id": 39146
 	},
 	{
 		"extra": {
-			"combatv2_ability_info": "Blood Forfeit - 5% chance to deal an additional 25-125% (PvP: 5-20%) ability damage based on your enemy's remaining life points and hit yourself for 5% of your current lifepoints." // 2795 chisel:spell_desc
+			"combatv2_ability_name": "Blood Forfeit" // 2794 chisel:spell_name
 		},
 		"id": 39147
 	},
 	{
 		"extra": {
-			"combatv2_ability_info": "Armour Piercing - 5% chance to hit with 100% accuracy and deal up to 15% more damage." // 2795 chisel:spell_desc
+			"combatv2_ability_name": "Armour Piercing" // 2794 chisel:spell_name
 		},
 		"id": 39148
 	},
 	{
 		"extra": {
-			"combatv2_ability_info": "Dragon's breath - 5% chance to hit your opponent a 2nd time for 25% of your current attack as dragonfire. Dragons and those under dragonfire protection are immune." // 2795 chisel:spell_desc
+			"combatv2_ability_name": "Dragon's Breath" // 2794 chisel:spell_name
 		},
 		"id": 39149
 	},
 	{
 		"extra": {
-			"combatv2_ability_info": "Life leech - 10% chance to heal up to 25% of damage potential (capping at 2.5k) and dealing 25% more damage." // 2795 chisel:spell_desc
+			"combatv2_ability_name": "Life Leech" // 2794 chisel:spell_name
 		},
 		"id": 39150
 	},
 	{
 		"extra": {
-			"combatv2_ability_info": "Deathmark - 10% chance to instantly provide 10% adrenaline and an additional 1% adrenaline from basic abilities for 15 seconds." // 2795 chisel:spell_desc
+			"combatv2_ability_name": "Deathmark" // 2794 chisel:spell_name
 		},
 		"id": 39151
 	},
@@ -347349,7 +348167,8 @@
 			"mtxmgt_parent_id": 1431, // 4744
 			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace, or by purchasing from other players.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 7631, // 6628
-			"mtxmgt_preview_default_y_angle": 150 // 8546
+			"mtxmgt_preview_default_y_angle": 150, // 8546
+			"mtxmgt_interface_positioning": 21852 // 9254
 		},
 		"id": 39860
 	},
@@ -365644,48 +366463,6 @@
 			"settings_vis": 2 // 7529
 		},
 		"id": 41604
-	},
-	{
-		"extra": {
-			"settings_label": "Attack XP" // 7527 chisel:game_settings_caption
-		},
-		"id": 41605
-	},
-	{
-		"extra": {
-			"settings_label": "Strength XP" // 7527 chisel:game_settings_caption
-		},
-		"id": 41606
-	},
-	{
-		"extra": {
-			"settings_label": "Defence XP" // 7527 chisel:game_settings_caption
-		},
-		"id": 41607
-	},
-	{
-		"extra": {
-			"settings_label": "Ranged XP" // 7527 chisel:game_settings_caption
-		},
-		"id": 41608
-	},
-	{
-		"extra": {
-			"settings_label": "Defence XP" // 7527 chisel:game_settings_caption
-		},
-		"id": 41609
-	},
-	{
-		"extra": {
-			"settings_label": "Magic XP" // 7527 chisel:game_settings_caption
-		},
-		"id": 41610
-	},
-	{
-		"extra": {
-			"settings_label": "Defence XP" // 7527 chisel:game_settings_caption
-		},
-		"id": 41611
 	},
 	{
 		"extra": {
@@ -390814,12 +391591,14 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 3, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Aurora Halberd", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 4096, // 4591
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:auroraHalberd", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1212, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 43930
 	},
@@ -392259,12 +393038,15 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 3, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Aurora Battleaxe", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 2097168, // 4591
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:auroraBattleaxe", // 4592
+			"mtxmgt_pack_structs": 10332, // 4717 chisel:sgs_pack_components
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1213, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 44017
 	},
@@ -392273,12 +393055,13 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 5, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Aurora Off-Hand Battleaxe", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 2097168, // 4591
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1213, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 44018
 	},
@@ -392287,12 +393070,15 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 3, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Aurora Scimitar", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 524292, // 4591
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:auroraScimitar", // 4592
+			"mtxmgt_pack_structs": 10380, // 4717 chisel:sgs_pack_components
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1214, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 44019
 	},
@@ -396398,11 +397184,12 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 10, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Permafrost knight boots", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_parent_struct": 21185, // 4419 chisel:outfit_parent_vbId
-			"release_date": 6865, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 6865 // 6628
 		},
 		"id": 44302
 	},
@@ -396411,11 +397198,13 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 2, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Tundral stalker necklace", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
-			"release_date": 6865, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_source": 1, // 2546
+			"mtxmgt_pos_string": "rs:accessories:tundralStalkerNecklace", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 957, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 6865 // 6628
 		},
 		"id": 44303
 	},
@@ -396424,12 +397213,14 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 5, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Tundral stalker shield", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 33554432, // 4591
-			"release_date": 6865, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:tundralStalkerShield", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 958, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 6865 // 6628
 		},
 		"id": 44304
 	},
@@ -396442,6 +397233,7 @@
 			"mtxmgt_filters": 33554432, // 4591
 			"mtxmgt_pos_string": "rs:combatgear:glacial_siren_shield", // 4592
 			"release_date": 9044, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 959, // 4744
 			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace." // 4751 chisel:cosmetic_unlock_hint
 		},
@@ -396452,12 +397244,14 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 5, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Permafrost knight shield", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 33554432, // 4591
-			"release_date": 6865, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:permafrostShield", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 960, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 6865 // 6628
 		},
 		"id": 44306
 	},
@@ -396489,11 +397283,14 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 1, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Ice cloak", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
-			"release_date": 6865, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_source": 1, // 2546
+			"mtxmgt_pos_string": "rs:accessories:iceCloak", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 962, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 6865, // 6628
+			"mtxmgt_interface_positioning": 18391 // 9254
 		},
 		"id": 44309
 	},
@@ -396529,12 +397326,15 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 3, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Tundral stalker sword", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 524292, // 4591
-			"release_date": 6865, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:tundralStalkerSword", // 4592
+			"mtxmgt_pack_structs": 5581, // 4717 chisel:sgs_pack_components
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 964, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 6865 // 6628
 		},
 		"id": 44312
 	},
@@ -396543,12 +397343,13 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 5, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Tundral stalker off-hand sword", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 524292, // 4591
-			"release_date": 6865, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 964, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 6865 // 6628
 		},
 		"id": 44313
 	},
@@ -396557,12 +397358,14 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 3, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Tundral stalker halberd", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 4096, // 4591
-			"release_date": 6865, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:tundralStalkerHalberd", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 965, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 6865 // 6628
 		},
 		"id": 44314
 	},
@@ -396571,12 +397374,14 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 3, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Tundral stalker bow", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 8192, // 4591
-			"release_date": 6865, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:tundralStalkerBow", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 966, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 6865 // 6628
 		},
 		"id": 44315
 	},
@@ -396585,12 +397390,14 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 3, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Tundral stalker maul", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 2048, // 4591
-			"release_date": 6865, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:tundralStalkerMaul", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 967, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 6865 // 6628
 		},
 		"id": 44316
 	},
@@ -396599,12 +397406,14 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 3, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Tundral stalker crossbow", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 16384, // 4591
-			"release_date": 6865, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:tundralStalkerCrossbow", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 968, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 6865 // 6628
 		},
 		"id": 44317
 	},
@@ -396755,12 +397564,15 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 3, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Permafrost knight sword", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 524292, // 4591
-			"release_date": 6865, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:permafrostSword", // 4592
+			"mtxmgt_pack_structs": 5579, // 4717 chisel:sgs_pack_components
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 975, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 6865 // 6628
 		},
 		"id": 44329
 	},
@@ -396769,12 +397581,13 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 5, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Permafrost knight off-hand sword", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 524292, // 4591
-			"release_date": 6865, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 975, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 6865 // 6628
 		},
 		"id": 44330
 	},
@@ -398187,12 +399000,14 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 3, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Permafrost knight impaler", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 256, // 4591
-			"release_date": 6865, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:permafrostJoustingPike", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 976, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 6865 // 6628
 		},
 		"id": 44442
 	},
@@ -398417,12 +399232,14 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 3, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Permafrost knight 2h sword", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 256, // 4591
-			"release_date": 6865, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:permafrost2hSword", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 977, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 6865 // 6628
 		},
 		"id": 44455
 	},
@@ -398431,12 +399248,15 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 3, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Permafrost knight mace", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 1048584, // 4591
-			"release_date": 6865, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:permafrostMace", // 4592
+			"mtxmgt_pack_structs": 5580, // 4717 chisel:sgs_pack_components
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 978, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 6865 // 6628
 		},
 		"id": 44456
 	},
@@ -398445,12 +399265,13 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 5, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Permafrost knight off-hand mace", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 1048584, // 4591
-			"release_date": 6865, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 978, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 6865 // 6628
 		},
 		"id": 44457
 	},
@@ -398459,12 +399280,14 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 3, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Permafrost knight halberd", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 4096, // 4591
-			"release_date": 6865, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:permafrostHalberd", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 979, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 6865 // 6628
 		},
 		"id": 44458
 	},
@@ -400108,12 +400931,14 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 3, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Permafrost knight war axe", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 2048, // 4591
-			"release_date": 6865, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:permafrostWarAxe", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 980, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 6865 // 6628
 		},
 		"id": 44598
 	},
@@ -409574,12 +410399,13 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 5, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Aurora Off-Hand Scimitar", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 524292, // 4591
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1214, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 45385
 	},
@@ -412570,12 +413396,15 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 3, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Aurora Warhammer", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 1048584, // 4591
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:auroraWarhammer", // 4592
+			"mtxmgt_pack_structs": 10384, // 4717 chisel:sgs_pack_components
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1215, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 45632
 	},
@@ -412584,12 +413413,13 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 5, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Aurora Off-Hand Warhammer", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 1048584, // 4591
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1215, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 45633
 	},
@@ -412598,12 +413428,14 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 3, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Aurora Scythe", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 4096, // 4591
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:auroraScythe", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1216, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 45634
 	},
@@ -412872,12 +413704,15 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 3, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Snow Queen's Guard Shortsword", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 524292, // 4591
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:snowQueensGuardSword", // 4592
+			"mtxmgt_pack_structs": 8075, // 4717 chisel:sgs_pack_components
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1217, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 45659
 	},
@@ -412886,12 +413721,13 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 5, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Snow Queen's Guard Off-Hand Shortsword", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 524292, // 4591
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1217, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 45660
 	},
@@ -412900,12 +413736,14 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 3, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Snow Queen's Guard 2h Sword", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 256, // 4591
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:snowQueensGuard2hSword", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1218, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 45661
 	},
@@ -412914,12 +413752,14 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 3, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Snow Queen's Guard Spear", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 512, // 4591
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:snowQueensGuardSpear", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1219, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 45662
 	},
@@ -412928,12 +413768,15 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 3, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Snow Queen's Guard Battleaxe", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 2097168, // 4591
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:snowQueensGuardBattleaxe", // 4592
+			"mtxmgt_pack_structs": 9250, // 4717 chisel:sgs_pack_components
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1220, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 45663
 	},
@@ -414060,12 +414903,13 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 5, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Snow Queen's Guard Off-Hand Battleaxe", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 2097168, // 4591
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1220, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 45761
 	},
@@ -416244,12 +417088,14 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 3, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Snow Queen's Guard Bow", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 8192, // 4591
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:snowQueensGuardBow", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1221, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 45931
 	},
@@ -416258,12 +417104,14 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 3, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Snow Queen's Guard 2h Crossbow", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 16384, // 4591
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:snowQueensGuard2hCrossbow", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1222, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 45932
 	},
@@ -416272,12 +417120,14 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 5, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Snow Queen's Guard Shield", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 33554432, // 4591
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:snowQueensGuardShield", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1223, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 45933
 	},
@@ -416286,12 +417136,14 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 3, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Winter Wood Wand", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 65536, // 4591
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:winterWoodWand", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1224, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 45934
 	},
@@ -416300,12 +417152,14 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 3, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Winter Wood Staff", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 32768, // 4591
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:winterWoodStaff", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1225, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 45935
 	},
@@ -416314,12 +417168,15 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 3, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Winter Wood Shortsword", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 524292, // 4591
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:winterWoodSword", // 4592
+			"mtxmgt_pack_structs": 10388, // 4717 chisel:sgs_pack_components
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1226, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 45936
 	},
@@ -416328,12 +417185,13 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 5, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Winter Wood Off-Hand Shortsword", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 524292, // 4591
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1226, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 45937
 	},
@@ -416342,12 +417200,14 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 3, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Winter Wood Bow", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 8192, // 4591
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:winterWoodBow", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1227, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 45938
 	},
@@ -416356,12 +417216,14 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 5, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Winter Wood Book", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 67108864, // 4591
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:winterWoodBook", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1228, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 45939
 	},
@@ -416370,12 +417232,14 @@
 			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_subcat": 3, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Winter Wood Scythe", // 2533 chisel:SGS_name
-			"mtxmgt_source": 9, // 2546
+			"mtxmgt_source": 1, // 2546
 			"mtxmgt_filters": 4096, // 4591
-			"release_date": 7215, // 4742 chisel:th_available_date
-			"withdraw_date": 7633, // 4743 chisel:available_till
+			"mtxmgt_pos_string": "rs:combatgear:winterWoodScythe", // 4592
+			"release_date": 9056, // 4742 chisel:th_available_date
+			"withdraw_date": 9076, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 1229, // 4744
-			"mtxmgt_source_custom": "This item can be obtained from the Yak Coin Shop in the Marketplace." // 4751 chisel:cosmetic_unlock_hint
+			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
+			"original_release_date": 7215 // 6628
 		},
 		"id": 45940
 	},
@@ -424605,7 +425469,8 @@
 			"release_date": 8867, // 4742 chisel:th_available_date
 			"mtxmgt_parent_id": 1388, // 4744
 			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace, or by purchasing from other players.", // 4751 chisel:cosmetic_unlock_hint
-			"original_release_date": 7540 // 6628
+			"original_release_date": 7540, // 6628
+			"mtxmgt_interface_positioning": 21850 // 9254
 		},
 		"id": 46648
 	},
@@ -431324,7 +432189,8 @@
 			"mtxmgt_parent_id": 1499, // 4744
 			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace, or by purchasing from other players.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 7778, // 6628
-			"mtxmgt_preview_default_y_angle": 150 // 8546
+			"mtxmgt_preview_default_y_angle": 150, // 8546
+			"mtxmgt_interface_positioning": 21852 // 9254
 		},
 		"id": 47230
 	},
@@ -435798,7 +436664,8 @@
 			"release_date": 8587, // 4742 chisel:th_available_date
 			"mtxmgt_parent_id": 1484, // 4744
 			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace, or by purchasing from other players.", // 4751 chisel:cosmetic_unlock_hint
-			"original_release_date": 7722 // 6628
+			"original_release_date": 7722, // 6628
+			"mtxmgt_interface_positioning": 21851 // 9254
 		},
 		"id": 47598
 	},
@@ -439972,18 +440839,6 @@
 	},
 	{
 		"extra": {
-			"settings_label": "Necromancy XP" // 7527 chisel:game_settings_caption
-		},
-		"id": 48003
-	},
-	{
-		"extra": {
-			"settings_label": "Defence XP" // 7527 chisel:game_settings_caption
-		},
-		"id": 48004
-	},
-	{
-		"extra": {
 			"control_type": 4, // 7513
 			"control_enum": 14577, // 7514
 			"settings_label": "Necromancy damage", // 7527 chisel:game_settings_caption
@@ -440144,13 +440999,6 @@
 			"control_type": 11 // 7513
 		},
 		"id": 48026
-	},
-	{
-		"extra": {
-			"control_separator_text": "Necromancy", // 5390 chisel:th_prizes_enum_19
-			"control_type": 11 // 7513
-		},
-		"id": 48027
 	},
 	{
 		"extra": {
@@ -451253,7 +452101,6 @@
 	},
 	{
 		"extra": {
-			"mtxmgt_category": 2, // 2531 chisel:solomons_category
 			"mtxmgt_name": "Off-Duty Attire", // 2533 chisel:SGS_name
 			"mtxmgt_source": 1, // 2546
 			"mtxmgt_pos_string": "rs:packs:mtx141Bundle", // 4592
@@ -458892,7 +459739,8 @@
 			"release_date": 8874, // 4742 chisel:th_available_date
 			"mtxmgt_parent_id": 1790, // 4744
 			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace, or by purchasing from other players.", // 4751 chisel:cosmetic_unlock_hint
-			"original_release_date": 8044 // 6628
+			"original_release_date": 8044, // 6628
+			"mtxmgt_interface_positioning": 21851 // 9254
 		},
 		"id": 49530
 	},
@@ -477649,7 +478497,8 @@
 			"mtxmgt_name": "Light Romancer Attire (Brown Plaid)", // 2533 chisel:SGS_name
 			"mtxmgt_source": 1, // 2546
 			"mtxmgt_pos_string": "rs:outfits:lightRomancerBrown", // 4592
-			"withdraw_date": 8775, // 4743 chisel:available_till
+			"release_date": 9105, // 4742 chisel:th_available_date
+			"withdraw_date": 9132, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 2066, // 4744
 			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace." // 4751 chisel:cosmetic_unlock_hint
 		},
@@ -477661,8 +478510,8 @@
 			"mtxmgt_subcat": 4, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Light Romancer Top (Brown Plaid)", // 2533 chisel:SGS_name
 			"mtxmgt_source": 1, // 2546
-			"release_date": 8387, // 4742 chisel:th_available_date
-			"withdraw_date": 8775, // 4743 chisel:available_till
+			"release_date": 9105, // 4742 chisel:th_available_date
+			"withdraw_date": 9132, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 2066, // 4744
 			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8387, // 6628
@@ -477676,8 +478525,8 @@
 			"mtxmgt_subcat": 7, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Light Romancer Bottoms (Brown Plaid)", // 2533 chisel:SGS_name
 			"mtxmgt_source": 1, // 2546
-			"release_date": 8387, // 4742 chisel:th_available_date
-			"withdraw_date": 8775, // 4743 chisel:available_till
+			"release_date": 9105, // 4742 chisel:th_available_date
+			"withdraw_date": 9132, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 2066, // 4744
 			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8387, // 6628
@@ -477691,8 +478540,8 @@
 			"mtxmgt_subcat": 10, // 2532 chisel:SGS_sub_group
 			"mtxmgt_name": "Light Romancer Feet (Brown Plaid)", // 2533 chisel:SGS_name
 			"mtxmgt_source": 1, // 2546
-			"release_date": 8387, // 4742 chisel:th_available_date
-			"withdraw_date": 8775, // 4743 chisel:available_till
+			"release_date": 9105, // 4742 chisel:th_available_date
+			"withdraw_date": 9132, // 4743 chisel:available_till
 			"mtxmgt_parent_id": 2066, // 4744
 			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
 			"original_release_date": 8387, // 6628
@@ -489267,7 +490116,7 @@
 			"mtxmgt_parent_id": 2226, // 4744
 			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
 			"mtxmgt_preview_default_x_angle": 110, // 8196
-			"mtxmgt_interface_positioning": 18239 // 9254
+			"mtxmgt_interface_positioning": 20073 // 9254
 		},
 		"id": 52143
 	},
@@ -489288,7 +490137,7 @@
 			"mtxmgt_parent_id": 2225, // 4744
 			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
 			"mtxmgt_preview_default_x_angle": 110, // 8196
-			"mtxmgt_interface_positioning": 18239 // 9254
+			"mtxmgt_interface_positioning": 20073 // 9254
 		},
 		"id": 52144
 	},
@@ -491297,7 +492146,7 @@
 			"mtxmgt_parent_id": 2240, // 4744
 			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
 			"mtxmgt_preview_default_x_angle": 110, // 8196
-			"mtxmgt_interface_positioning": 18239 // 9254
+			"mtxmgt_interface_positioning": 20073 // 9254
 		},
 		"id": 52299
 	},
@@ -491318,7 +492167,7 @@
 			"mtxmgt_parent_id": 2241, // 4744
 			"mtxmgt_source_custom": "This cosmetic can be obtained from the Marketplace.", // 4751 chisel:cosmetic_unlock_hint
 			"mtxmgt_preview_default_x_angle": 110, // 8196
-			"mtxmgt_interface_positioning": 18239 // 9254
+			"mtxmgt_interface_positioning": 20073 // 9254
 		},
 		"id": 52300
 	},
@@ -510974,8 +511823,8 @@
 			"toplevel_v2_parent_tab_struct_default": 21161, // 3454
 			"toplevel_v2_window_name": "Quests", // 3493 chisel:interface_name
 			"toplevel_v2_window_icon": 37239, // 3495
-			"toplevel_v2_window_tab_icon": 37516, // 3496
-			"toplevel_v2_window_tab_icon_inactive": 37520, // 3497
+			"toplevel_v2_window_tab_icon": 19872, // 3496
+			"toplevel_v2_window_tab_icon_inactive": 19876, // 3497
 			"toplevel_v2_window_parent_button": 31727, // 5146
 			"toplevel_v2_parent_allowed_in_combat": 1 // 5720
 		},
@@ -510990,8 +511839,8 @@
 			"toplevel_v2_parent_tab_struct_default": 21163, // 3454
 			"toplevel_v2_window_name": "Minigames", // 3493 chisel:interface_name
 			"toplevel_v2_window_icon": 37238, // 3495
-			"toplevel_v2_window_tab_icon": 37481, // 3496
-			"toplevel_v2_window_tab_icon_inactive": 37485, // 3497
+			"toplevel_v2_window_tab_icon": 37619, // 3496
+			"toplevel_v2_window_tab_icon_inactive": 37623, // 3497
 			"toplevel_v2_window_parent_button": 31727, // 5146
 			"toplevel_v2_parent_allowed_in_combat": 1 // 5720
 		},
@@ -511185,7 +512034,9 @@
 			"toplevel_v2_window_allow_transparent_background": 1, // 3539
 			"toplevel_v2_window_allow_title": 1, // 3545
 			"toplevel_v2_window_tab_legacy_icon": 1818, // 4394
-			"toplevel_v2_window_allow_lightweight": 1 // 5770
+			"toplevel_v2_window_allow_lightweight": 1, // 5770
+			"toplevel_v2_window_tab_mobile_icon": 19884, // 8096
+			"toplevel_v2_window_tab_mobile_icon_selected": 19885 // 8097
 		},
 		"id": 53988
 	},

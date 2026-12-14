@@ -2,7 +2,7 @@
 function script9899(int0: number, int1: number, int2: number, int3: number, int4: number): void {
     IF_SETONTIMER(callback(), int4);
     while ((int1 <= int2)) {
-        if (((((((((int0 != 2) || (int1 == 3)) || (int1 == 22)) || (int1 == 17)) || (int1 == 21)) || (int1 == 1)) || (int1 == 7)) || (int1 == 12))) {
+        if ((((((((((int0 != 2) || (int1 == 3)) || (int1 == 22)) || (int1 == 17)) || (int1 == 18)) || (int1 == 21)) || (int1 == 1)) || (int1 == 7)) || (int1 == 12))) {
             script8823(int0, int1, 0, 0);
             script8212(int0, int1, -1, -1);
         };
