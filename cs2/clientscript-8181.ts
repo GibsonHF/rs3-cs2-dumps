@@ -8,7 +8,7 @@ function script8181(int0: number, int1: number): void {
             if ((script16266() == 1)) {
                 return;
             };
-            if ((IF_HASSUB(comp(1477, 790)) == 1)) {  // toplevel_v2:npc_chat_holder
+            if ((IF_HASSUB(comp(1477, 790)) == 1)) {  // toplevel_v2:big_window
                 script18123();
             } else {
                 if ((((script4550(1316) == 1) || (script9571(1316) == 1)) || (script4550(516) == 1))) {
@@ -36,11 +36,11 @@ function script8181(int0: number, int1: number): void {
                         };
                     } else if ((script8292(3, 1) == 1)) {
                         if ((IF_GETHIDE(comp(870, 29)) == false)) {
-                            IF_TRIGGEROP(comp(1245, 14), -1, 1);
+                            IF_TRIGGEROP(comp(1245, 14), -1, 1);  // adventure_guide_path_embed:mainmodal_window_close_button
                             return;
                         };
-                    } else if (((script8292(3, 2) == 1) && (IF_GETHIDE(comp(1628, 10)) == false))) {  // adventure_guide_journey_main:left_panel
-                        IF_TRIGGEROP(comp(1245, 14), -1, 1);
+                    } else if (((script8292(3, 2) == 1) && (IF_GETHIDE(comp(1628, 10)) == false))) {  // adventure_guide_paths:path_layer
+                        IF_TRIGGEROP(comp(1245, 14), -1, 1);  // adventure_guide_path_embed:mainmodal_window_close_button
                         return;
                     };
                     script8290(0);
@@ -56,9 +56,9 @@ function script8181(int0: number, int1: number): void {
                     if (((script8081(1045, 743) == 1) && (varplayer_9670 == 12))) {
                         return;
                     };
-                    if ((IF_HASSUB(comp(1477, 728)) == 1)) {  // toplevel_v2:bank_window_background
+                    if ((IF_HASSUB(comp(1477, 728)) == 1)) {  // toplevel_v2:bank_window
                         script675();
-                    } else if ((IF_GETHIDE(comp(1477, 833)) == false)) {  // toplevel_v2:context_menu_content_layer
+                    } else if ((IF_GETHIDE(comp(1477, 833)) == false)) {  // toplevel_v2:context_menu_layer
                         script2256(96797505);
                     } else if ((int0 == 93913160)) {
                         script4143();

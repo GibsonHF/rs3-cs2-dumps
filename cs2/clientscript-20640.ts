@@ -1,9 +1,9 @@
 //
 function script20640(): void {
-    if ((IF_GETHEIGHT(comp(707, 14)) <= 5)) {  // stock_favourites:search_layer ?
-        IF_SETHIDE(true, comp(707, 1));  // stock_favourites:search_contents ?
+    if ((IF_GETHEIGHT(comp(707, 14)) <= 5)) {  // stock_favourites:search_layer
+        IF_SETHIDE(true, comp(707, 1));  // stock_favourites:search_contents
     } else {
-        IF_SETHIDE(false, comp(707, 1));  // stock_favourites:search_contents ?
+        IF_SETHIDE(false, comp(707, 1));  // stock_favourites:search_contents
     };
     return;
 }

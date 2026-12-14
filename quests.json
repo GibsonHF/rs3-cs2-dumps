@@ -1,7 +1,7 @@
 [
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 0,
 		"name": "Cabin Fever",
@@ -46,7 +46,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 2,
 		"name": "Scorpion Catcher",
@@ -54,7 +54,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 3,
 		"name": "The Golem",
@@ -110,7 +110,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 5,
 		"name": "The Path of Glouphrie",
@@ -118,7 +118,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 6,
 		"name": "Cook's Assistant",
@@ -126,7 +126,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 7,
 		"name": "Witch's House",
@@ -134,7 +134,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 8,
 		"name": "Elemental Workshop I",
@@ -142,7 +142,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 9,
 		"name": "Priest in Peril",
@@ -150,7 +150,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 10,
 		"name": "Shades of Mort'ton",
@@ -158,7 +158,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 11,
 		"name": "Love Story",
@@ -166,7 +166,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 12,
 		"name": "The Slug Menace",
@@ -220,7 +220,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 14,
 		"name": "Spirit of Summer",
@@ -309,7 +309,7 @@
 		"extra": {
 			"quest_release_year": 2001, // 7834
 			"quest_release_number": 4, // 7835 chisel:quest_nth_in_release_year
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 17,
 		"name": "Romeo and Juliet",
@@ -367,7 +367,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 19,
 		"name": "In Search of the Myreque",
@@ -458,7 +458,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 22,
 		"name": "My Arm's Big Adventure",
@@ -558,7 +558,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 25,
 		"name": "Dealing With Scabaras",
@@ -566,7 +566,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 26,
 		"name": "The Darkness of Hallowvale",
@@ -727,7 +727,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 31,
 		"name": "Underground Pass",
@@ -735,7 +735,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 32,
 		"name": "Grim Tales",
@@ -944,7 +944,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 38,
 		"name": "Heroes' Quest",
@@ -1022,7 +1022,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 41,
 		"name": "As a First Resort",
@@ -1030,7 +1030,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 42,
 		"name": "Lost City",
@@ -1198,7 +1198,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 47,
 		"name": "Legacy of Seergaze",
@@ -1206,7 +1206,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 48,
 		"name": "Swan Song",
@@ -1214,7 +1214,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 49,
 		"name": "Back to my Roots",
@@ -1222,7 +1222,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 50,
 		"name": "The Fremennik Trials",
@@ -1275,7 +1275,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 52,
 		"name": "Wolf Whistle",
@@ -1285,7 +1285,7 @@
 		"extra": {
 			"quest_release_year": 2001, // 7834
 			"quest_release_number": 15, // 7835 chisel:quest_nth_in_release_year
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 53,
 		"name": "Black Knights' Fortress",
@@ -1302,7 +1302,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 54,
 		"name": "Observatory Quest",
@@ -1312,7 +1312,7 @@
 		"extra": {
 			"quest_release_year": 2003, // 7834
 			"quest_release_number": 11, // 7835 chisel:quest_nth_in_release_year
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 55,
 		"name": "Rune Mysteries",
@@ -1382,7 +1382,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 57,
 		"name": "Between a Rock...",
@@ -1623,7 +1623,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 64,
 		"name": "Prince Ali Rescue",
@@ -1631,7 +1631,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 65,
 		"name": "The Grand Tree",
@@ -1679,7 +1679,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 67,
 		"name": "Rat Catchers",
@@ -1725,7 +1725,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 69,
 		"name": "The Dig Site",
@@ -1862,7 +1862,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 73,
 		"name": "A Fairy Tale I - Growing Pains",
@@ -2040,7 +2040,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 78,
 		"name": "Tree Gnome Village",
@@ -2091,7 +2091,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 80,
 		"name": "Smoking Kills",
@@ -2236,7 +2236,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 84,
 		"name": "Recipe For Disaster: Another Cook's Quest",
@@ -2391,7 +2391,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 88,
 		"name": "The Great Brain Roberry",
@@ -2399,7 +2399,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 89,
 		"name": "Tai Bwo Wannai Trio",
@@ -2453,7 +2453,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 91,
 		"name": "Land of the Goblins",
@@ -2540,7 +2540,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 94,
 		"name": "Elemental Workshop II",
@@ -2597,7 +2597,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 96,
 		"name": "Kennith's Concerns",
@@ -2646,7 +2646,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 98,
 		"name": "Forgettable Tale of a Drunken Dwarf",
@@ -2654,7 +2654,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 99,
 		"name": "Doric's Quest",
@@ -2662,7 +2662,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 100,
 		"name": "Regicide",
@@ -2760,7 +2760,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 103,
 		"name": "Wanted!",
@@ -2810,7 +2810,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 105,
 		"name": "Horror from the Deep",
@@ -2818,7 +2818,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 106,
 		"name": "Fight Arena",
@@ -2826,7 +2826,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 107,
 		"name": "Enlightened Journey",
@@ -2870,7 +2870,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 109,
 		"name": "Perils of Ice Mountain",
@@ -3003,7 +3003,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 113,
 		"name": "The Tourist Trap",
@@ -3203,7 +3203,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 118,
 		"name": "Garden of Tranquillity",
@@ -3211,7 +3211,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 119,
 		"name": "Legends' Quest",
@@ -3299,7 +3299,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 122,
 		"name": "Hunt for Red Raktuber",
@@ -3557,7 +3557,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 129,
 		"name": "Mournings Ends Part II",
@@ -3622,7 +3622,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 132,
 		"name": "Vampyre Slayer",
@@ -3675,7 +3675,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 134,
 		"name": "The Giant Dwarf",
@@ -3734,7 +3734,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 136,
 		"name": "The Feud",
@@ -3819,7 +3819,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 139,
 		"name": "TokTz-Ket-Dill",
@@ -3866,7 +3866,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 141,
 		"name": "Icthlarin's Little Helper",
@@ -3915,7 +3915,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 143,
 		"name": "The Eyes of Glouphrie",
@@ -4052,7 +4052,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 147,
 		"name": "Monk's Friend",
@@ -4146,7 +4146,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 150,
 		"name": "The Hand in the Sand",
@@ -4196,7 +4196,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 152,
 		"name": "The Knight's Sword",
@@ -4204,7 +4204,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 153,
 		"name": "Olaf's Quest",
@@ -4212,7 +4212,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 154,
 		"name": "A Fairy Tale II - Cure a Queen",
@@ -4271,7 +4271,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 156,
 		"name": "Mournings Ends Part 1",
@@ -4279,7 +4279,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 157,
 		"name": "Throne of Miscellania",
@@ -4287,7 +4287,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 158,
 		"name": "Contact!",
@@ -4295,7 +4295,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 159,
 		"name": "Recipe For Disaster: Freeing Skrach Uglogwee",
@@ -4303,7 +4303,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 160,
 		"name": "Recipe For Disaster: Freeing Pirate Pete",
@@ -4311,7 +4311,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 161,
 		"name": "Recipe For Disaster: Freeing the Goblin Generals",
@@ -4319,7 +4319,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 162,
 		"name": "Recipe For Disaster: Freeing King Awowogei",
@@ -4327,7 +4327,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 163,
 		"name": "Recipe For Disaster: Freeing Sir Amik Varze",
@@ -4335,7 +4335,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 164,
 		"name": "Recipe For Disaster: Freeing Evil Dave",
@@ -4343,7 +4343,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 165,
 		"name": "Recipe For Disaster: Freeing the Mountain Dwarf",
@@ -4351,7 +4351,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 166,
 		"name": "Recipe For Disaster: Freeing the Lumbridge Sage",
@@ -4404,7 +4404,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 168,
 		"name": "The Temple at Senntisten",
@@ -4412,7 +4412,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 169,
 		"name": "Blood Runs Deep",
@@ -4506,7 +4506,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 172,
 		"name": "The Blood Pact",
@@ -4555,7 +4555,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 174,
 		"name": "Buyers and Cellars",
@@ -4563,7 +4563,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 175,
 		"name": "A Fairy Tale III - Battle at Ork's Rift",
@@ -4571,7 +4571,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 176,
 		"name": "Elemental Workshop III",
@@ -4579,7 +4579,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 177,
 		"name": "The Quiet Before the Swarm",
@@ -4625,7 +4625,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 179,
 		"name": "Gunnar's Ground",
@@ -4633,7 +4633,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 180,
 		"name": "The Void Stares Back",
@@ -4643,7 +4643,7 @@
 		"extra": {
 			"quest_release_year": 2010, // 7834
 			"quest_release_number": 17, // 7835 chisel:quest_nth_in_release_year
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 181,
 		"name": "O Little Town of Daemonheim",
@@ -4666,7 +4666,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 183,
 		"name": "Do No Evil",
@@ -4677,7 +4677,7 @@
 			"quest_age": 2, // 7831 chisel:quest_age_period
 			"quest_release_year": 2010, // 7834
 			"quest_release_number": 11, // 7835 chisel:quest_nth_in_release_year
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 184,
 		"name": "Partying is Such Sweet Sorrow",
@@ -4790,7 +4790,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 187,
 		"name": "Elemental Workshop IV",
@@ -4856,7 +4856,7 @@
 			"quest_name_first_letter_no_accents": "H", // 7219 chisel:quest_sort_char
 			"quest_release_year": 2011, // 7834
 			"quest_release_number": 5, // 7835 chisel:quest_nth_in_release_year
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 189,
 		"name": "Holly",
@@ -4876,7 +4876,7 @@
 			"quest_name_first_letter_no_accents": "H", // 7219 chisel:quest_sort_char
 			"quest_release_year": 2011, // 7834
 			"quest_release_number": 6, // 7835 chisel:quest_nth_in_release_year
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 190,
 		"members": true,
@@ -4894,7 +4894,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 191,
 		"name": "Deadliest Catch",
@@ -4902,7 +4902,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 192,
 		"name": "Salt in the Wound",
@@ -4910,7 +4910,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 193,
 		"name": "The Branches of Darkmeyer",
@@ -4976,7 +4976,7 @@
 		"extra": {
 			"quest_release_year": 2011, // 7834
 			"quest_release_number": 14, // 7835 chisel:quest_nth_in_release_year
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 195,
 		"name": "Deathcon II",
@@ -5028,7 +5028,7 @@
 		"extra": {
 			"quest_release_year": 2011, // 7834
 			"quest_release_number": 16, // 7835 chisel:quest_nth_in_release_year
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 197,
 		"name": "Turkey Protest",
@@ -5045,7 +5045,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 198,
 		"name": "A Towering Feast",
@@ -5053,7 +5053,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 199,
 		"name": "The Firemaker's Curse",
@@ -5061,7 +5061,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 200,
 		"name": "Let Them Eat Pie",
@@ -5069,7 +5069,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 201,
 		"name": "The Elder Kiln",
@@ -5077,7 +5077,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 202,
 		"name": "Song from the Depths",
@@ -5085,7 +5085,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 203,
 		"name": "Carnillean Rising",
@@ -5139,7 +5139,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 205,
 		"name": "Diamond in the Rough",
@@ -5147,7 +5147,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 206,
 		"name": "Stolen Hearts",
@@ -5155,7 +5155,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 207,
 		"name": "What's Mine is Yours",
@@ -5163,7 +5163,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 208,
 		"name": "Rune Mysteries",
@@ -5171,7 +5171,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 209,
 		"name": "Rune Memories",
@@ -5179,7 +5179,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 210,
 		"name": "The Brink of Extinction",
@@ -5189,7 +5189,7 @@
 		"extra": {
 			"quest_release_year": 2012, // 7834
 			"quest_release_number": 21, // 7835 chisel:quest_nth_in_release_year
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 211,
 		"name": "A Stray in a Manger",
@@ -5206,7 +5206,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 212,
 		"name": "The World Wakes",
@@ -5214,7 +5214,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 213,
 		"name": "Bringing Home the Bacon",
@@ -5222,7 +5222,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 214,
 		"name": "The Death of Chivalry",
@@ -5279,7 +5279,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 216,
 		"name": "Missing, Presumed Death",
@@ -5287,7 +5287,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 217,
 		"name": "Tutorial",
@@ -5295,7 +5295,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 218,
 		"name": "One of a Kind",
@@ -5303,7 +5303,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 219,
 		"name": "Fate of the Gods",
@@ -5311,7 +5311,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 220,
 		"name": "A Shadow over Ashdale",
@@ -5319,7 +5319,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 221,
 		"name": "The Mighty Fall",
@@ -5383,7 +5383,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 223,
 		"name": "Broken Home",
@@ -5441,7 +5441,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 225,
 		"name": "Dishonour among Thieves",
@@ -5449,7 +5449,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 226,
 		"name": "Dimension of Disaster",
@@ -5457,7 +5457,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 227,
 		"name": "Dimension of Disaster: Coin of the Realm",
@@ -5465,7 +5465,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 228,
 		"name": "Dimension of Disaster: Shield of Arrav",
@@ -5473,7 +5473,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 229,
 		"name": "Dimension of Disaster: Demon Slayer",
@@ -5481,7 +5481,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 230,
 		"name": "Dimension of Disaster: Defender of Varrock",
@@ -5489,7 +5489,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 231,
 		"name": "Dimension of Disaster: Curse of Arrav",
@@ -5497,7 +5497,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 232,
 		"name": "Crocodile Tears",
@@ -5505,7 +5505,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 233,
 		"name": "The Light Within",
@@ -5513,7 +5513,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 234,
 		"name": "The Lord of Vampyrium",
@@ -5521,7 +5521,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 235,
 		"name": "Call of the Ancestors",
@@ -5529,7 +5529,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 236,
 		"name": "Tutorial",
@@ -5537,7 +5537,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 237,
 		"name": "Nomad's Elegy",
@@ -5545,7 +5545,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 238,
 		"name": "River of Blood",
@@ -5553,7 +5553,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 239,
 		"name": "Kindred Spirits",
@@ -5561,7 +5561,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 240,
 		"name": "Gower Quest",
@@ -5569,7 +5569,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 241,
 		"name": "Children of Mah",
@@ -5577,7 +5577,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 242,
 		"name": "Impressing the Locals",
@@ -5585,7 +5585,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 243,
 		"name": "Sliske's Endgame",
@@ -5593,7 +5593,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 244,
 		"name": "Back to the Freezer",
@@ -5601,7 +5601,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 245,
 		"name": "Hero's Welcome",
@@ -5609,7 +5609,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 246,
 		"name": "Our Man in the North",
@@ -5617,7 +5617,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 247,
 		"name": "The Jack of Spades",
@@ -5625,7 +5625,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 248,
 		"name": "'Phite Club",
@@ -5633,7 +5633,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 249,
 		"name": "",
@@ -5641,7 +5641,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 250,
 		"name": "Evil Dave's Big Day Out",
@@ -5649,7 +5649,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 251,
 		"name": "Ghost Stories of Gielinor",
@@ -5657,7 +5657,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 252,
 		"name": "Pieces of Hate",
@@ -5665,7 +5665,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 253,
 		"name": "You Are It",
@@ -5673,7 +5673,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 254,
 		"name": "The Needle Skips",
@@ -5681,7 +5681,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 255,
 		"name": "Violet is Blue",
@@ -5689,7 +5689,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 256,
 		"name": "Tutorial",
@@ -5782,7 +5782,7 @@
 		"extra": {
 			"quest_release_year": 2001, // 7834
 			"quest_release_number": 10, // 7835 chisel:quest_nth_in_release_year
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 259,
 		"name": "Prince Ali Rescue",
@@ -5801,7 +5801,7 @@
 		"extra": {
 			"quest_release_year": 2001, // 7834
 			"quest_release_number": 13, // 7835 chisel:quest_nth_in_release_year
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 260,
 		"name": "Doric's Quest",
@@ -9639,7 +9639,7 @@
 		"extra": {
 			"quest_release_year": 2011, // 7834
 			"quest_release_number": 17, // 7835 chisel:quest_nth_in_release_year
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 348,
 		"name": "A Towering Feast",
@@ -11638,7 +11638,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 394,
 		"name": "Ghost Stories of Gielinor",
@@ -11702,7 +11702,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 396,
 		"name": "The G-Nome Project",
@@ -14174,7 +14174,7 @@
 		"extra": {
 			"quest_category_retitle": "Easter 2019", // 7244
 			"quest_release_year": 2019, // 7834
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 451,
 		"name": "Guilded Eggstravaganza",
@@ -14191,7 +14191,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 452,
 		"name": "Raksha, the Shadow Colossus",
@@ -14238,7 +14238,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 454,
 		"name": "The Vault of Shadows",
@@ -14291,7 +14291,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 458,
 		"name": "Desperate Measures",
@@ -14299,7 +14299,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 459,
 		"name": "Sins of the Father",
@@ -14424,7 +14424,7 @@
 	},
 	{
 		"extra": {
-			"extra_0024F6": 1 // 9462
+			"quest_disabled": 1 // 9462
 		},
 		"id": 463,
 		"name": "Foreshadowing",

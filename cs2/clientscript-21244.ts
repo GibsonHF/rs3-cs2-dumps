@@ -29,10 +29,10 @@ function script21244(): void {
     var int26 = 0;
     var int27 = 0;
     var int28 = ((24 - 18) / 2);
-    CC_DELETEALL(comp(1623, 8));  // plugin_hub_parent_manage_permissions:permissions_list
-    CC_DELETEALL(comp(1623, 9));  // plugin_hub_parent_manage_permissions:permissions_scrollbar
+    CC_DELETEALL(comp(1623, 8));  // toplevel_v2_plugin_content:plugin_buttons_layer
+    CC_DELETEALL(comp(1623, 9));  // toplevel_v2_plugin_content:info_layer
     if ((int1 == 1)) {
-        CC_DELETEALL(comp(1623, 5));  // plugin_hub_parent_manage_permissions:permissions_layer
+        CC_DELETEALL(comp(1623, 5));  // toplevel_v2_plugin_content:plugin_content
     };
     script21252();
     [int11, int12, int13] = [];
@@ -118,14 +118,14 @@ function script21244(): void {
                 stack(int0);
                 script21245();
                 [int22, int23] = [];
-                int24 = IF_GETNEXTSUBID(comp(1623, 8));  // plugin_hub_parent_manage_permissions:permissions_list
+                int24 = IF_GETNEXTSUBID(comp(1623, 8));  // toplevel_v2_plugin_content:plugin_buttons_layer
                 if ((int3 == varclient_8509)) {
                     int25 = 1;
                 } else {
                     int25 = 0;
                 };
                 script7853(106364936, int24, int22, int23, 0, 0, 24, 24, 0, 0, 14908, "", 1, 1, 1, int25);
-                if ((CC_FIND(comp(1623, 8), int24) == 1)) {  // plugin_hub_parent_manage_permissions:permissions_list
+                if ((CC_FIND(comp(1623, 8), int24) == 1)) {  // toplevel_v2_plugin_content:plugin_buttons_layer
                     CC_SETOPBASE(string0);
                     CC_SETONMOUSEREPEAT(callback(script8799, string0, -2147483645, -2147483643));
                     CC_SETOP(1, "Open");
@@ -141,7 +141,7 @@ function script21244(): void {
                         script21254();
                         CC_SETTEXT();
                     } else {
-                        script2994(106364936, IF_GETNEXTSUBID(comp(1623, 8)), (int22 + int28), (int23 + int28), 0, 0, 18, 18, 0, 0, -1);  // plugin_hub_parent_manage_permissions:permissions_list
+                        script2994(106364936, IF_GETNEXTSUBID(comp(1623, 8)), (int22 + int28), (int23 + int28), 0, 0, 18, 18, 0, 0, -1);  // toplevel_v2_plugin_content:plugin_buttons_layer
                         stack(int3);
                         stack(string1);
                         stack(0);

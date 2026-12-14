@@ -1,7 +1,7 @@
 //
 function script21176(): void {
     var string0 = "";
-    if ((IF_FIND(comp(1578, 11)) == 1)) {  // plugin_hub_parent_install:install_button
+    if ((IF_FIND(comp(1578, 11)) == 1)) {  // plugin_hub_parent_auth:input
         string0 = CC_GETTEXT();
         if ((STRING_LENGTH(string0) != 5)) {
             unk11175();

@@ -1,15 +1,15 @@
 //
 function script21168(): void {
-    var int1 = comp(1578, 8);  // plugin_hub_parent_install:button_wrapper
+    var int1 = comp(1578, 8);  // plugin_hub_parent_auth:body
     var int2 = 48;
     var int3 = false;
     var int4 = true;
     var string0 = "";
     var int5 = 0;
-    var int6 = comp(1578, 9);  // plugin_hub_parent_install:prepare_buttons
-    var int7 = comp(1578, 11);  // plugin_hub_parent_install:install_button
-    var int8 = comp(1578, 14);  // plugin_hub_parent_install:prepare_button
-    var int9 = comp(1578, 15);  // plugin_hub_parent_install:prepare_spinner
+    var int6 = comp(1578, 9);  // plugin_hub_parent_auth:input_wrapper
+    var int7 = comp(1578, 11);  // plugin_hub_parent_auth:input
+    var int8 = comp(1578, 14);  // plugin_hub_parent_auth:button_1
+    var int9 = comp(1578, 15);  // plugin_hub_parent_auth:button_2
     CC_DELETEALL(int1);
     IF_SETHIDE(true, int6);
     IF_SETHIDE(true, int8);
@@ -53,7 +53,7 @@ function script21168(): void {
             stack("i");
             stack(int7);
             unk11576();
-            IF_SETGRAPHIC(30018 as graphic, comp(1578, 13));  // plugin_hub_parent_install:install_spinner
+            IF_SETGRAPHIC(30018 as graphic, comp(1578, 13));  // plugin_hub_parent_auth:show_hide_graphic
             script9077(int7, 1, 1, 0, 255);
             IF_SETHIDE(false, int6);
             script16747(int8, 17062);
@@ -86,7 +86,7 @@ function script21168(): void {
             script16747(int7, 4488);
             IF_SETPOSITION(14, (int5 + 4), 1, 0, int6);
             IF_SETTEXT("", int7);
-            IF_SETGRAPHIC(30018 as graphic, comp(1578, 13));  // plugin_hub_parent_install:install_spinner
+            IF_SETGRAPHIC(30018 as graphic, comp(1578, 13));  // plugin_hub_parent_auth:show_hide_graphic
             unk10992("Confirmation Code", -1701144064, 255, int7);
             stack(21172);
             stack(-2147483647);
@@ -125,14 +125,14 @@ function script21168(): void {
             break;
         }
     };
-    IF_SETHIDE(int4, comp(1578, 23));  // plugin_hub_parent_install:loading_blackout
-    IF_SETHIDE(int3, comp(1578, 18));  // plugin_hub_parent_install:dependency_list
+    IF_SETHIDE(int4, comp(1578, 23));  // plugin_hub_parent_auth:loading_layer
+    IF_SETHIDE(int3, comp(1578, 18));  // plugin_hub_parent_auth:nav_info
     if ((int3 == true)) {
-        IF_SETSIZE(0, 70, 1, 1, comp(1578, 8));  // plugin_hub_parent_install:button_wrapper
-        IF_SETSIZE(0, 48, 1, 0, comp(1578, 16));  // plugin_hub_parent_install:dependency_wrapper
+        IF_SETSIZE(0, 70, 1, 1, comp(1578, 8));  // plugin_hub_parent_auth:body
+        IF_SETSIZE(0, 48, 1, 0, comp(1578, 16));  // plugin_hub_parent_auth:footer
     } else {
-        IF_SETSIZE(0, 110, 1, 1, comp(1578, 8));  // plugin_hub_parent_install:button_wrapper
-        IF_SETSIZE(0, 88, 1, 0, comp(1578, 16));  // plugin_hub_parent_install:dependency_wrapper
+        IF_SETSIZE(0, 110, 1, 1, comp(1578, 8));  // plugin_hub_parent_auth:body
+        IF_SETSIZE(0, 88, 1, 0, comp(1578, 16));  // plugin_hub_parent_auth:footer
     };
     return;
 }

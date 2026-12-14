@@ -6,13 +6,13 @@ function script13901(): void {
     };
     var int0 = script15873();
     var int1 = (int0 + IF_GETX(comp(1924, 4)));  // toplevel_v2_combat_bar_mobile_buttons:revo_bar_start
-    var int2 = (((IF_GETWIDTH(comp(1477, 61)) - 250) - 50) + int0);  // toplevel_v2:plugin_build_layer_bottom
+    var int2 = (((IF_GETWIDTH(comp(1477, 61)) - 250) - 50) + int0);  // toplevel_v2:game_area
     var int3 = varbitplayer_38639;
     if ((script1931() == 1)) {
         int3 = 12;
     };
     var int4 = (6 + (28 * int3));
-    var int5 = ((IF_GETX(comp(1477, 61)) + (IF_GETWIDTH(comp(1477, 61)) / 2)) - (int4 / 2));  // toplevel_v2:plugin_build_layer_bottom
+    var int5 = ((IF_GETX(comp(1477, 61)) + (IF_GETWIDTH(comp(1477, 61)) / 2)) - (int4 / 2));  // toplevel_v2:game_area
     var int6 = MIN(-12, (int2 - (int5 + int4)));
     var int7 = int3;
     var int8 = 0;

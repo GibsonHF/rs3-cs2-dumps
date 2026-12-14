@@ -72,7 +72,7 @@ function script8288(int0: number): void {
         case 3: {
             switch (int24) {
                 case 3: {
-                    IF_TRIGGEROP(comp(1477, 24), -1, 1);  // toplevel_v2:intern_notes_holder
+                    IF_TRIGGEROP(comp(1477, 24), -1, 1);  // toplevel_v2:intern_notes_daily_challenge
                     break;
                 }
                 case 1: {
@@ -94,9 +94,9 @@ function script8288(int0: number): void {
         }
         case 4: {
             if ((int24 == 1)) {
-                IF_TRIGGEROP(comp(1477, 25), -1, 1);  // toplevel_v2:intern_notes_daily_challenge
+                IF_TRIGGEROP(comp(1477, 25), -1, 1);  // toplevel_v2:intern_notes_community_events
             } else if (((varbitplayer_52957 > 0) && (script14441() == -1))) {
-                IF_TRIGGEROP(comp(1477, 25), -1, 1);  // toplevel_v2:intern_notes_daily_challenge
+                IF_TRIGGEROP(comp(1477, 25), -1, 1);  // toplevel_v2:intern_notes_community_events
             };
             break;
         }

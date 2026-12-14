@@ -1,6 +1,6 @@
 {
   "revision": 952,
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "entries": {
     "2": "duel_start",
     "5": "opn_abbey_ambience_03",
@@ -2687,9 +2687,10 @@
     "86314": "rs_reignited_woodcutting_lvlup_01",
     "86317": "rsr_total_level_up_jingle_01",
     "86322": "rsr_total_max_level_up_jingle_01",
-    "86325": "poh_alpine_lodge_02",
-    "86328": "poh_gothic_manor_01",
-    "86395": "rs_remastered_main_theme_01",
-    "86466": "rs_reignited_tradeparade_v03"
+    "86389": "rs_remastered_main_theme_01",
+    "86460": "rs_reignited_tradeparade_v03",
+    "86463": "poh_alpine_lodge_02",
+    "86466": "poh_gothic_manor_01",
+    "86468": "rs_10_sec_silence"
   }
 }

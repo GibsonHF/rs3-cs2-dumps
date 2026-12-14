@@ -1,7 +1,7 @@
 //
 function script21186(): void {
     var int2 = ((int0 / 50) + MIN(1, MODULO(int0, 50)));
-    CC_DELETEALL(comp(1586, 28));
+    CC_DELETEALL(comp(1586, 28));  // plugin_hub_parent_browse:pages
     if ((int2 <= 1)) {
         if ((int0 > 0)) {
             script20480(103940124, 0, 0, 0, 1, 1, 0, 0, 1, 1, 2100, `Showing ${inttostring(int0, 10)} matching ${script4583(int0, "plugin", "plugins")}.`, -1, 1, 1);
@@ -82,7 +82,7 @@ function script21186(): void {
     stack(-2);
     stack(int2);
     script21187();
-    if ((CC_FINDBYCATEGORY(comp(1586, 28), 200, 0) == 1)) {
+    if ((CC_FINDBYCATEGORY(comp(1586, 28), 200, 0) == 1)) {  // plugin_hub_parent_browse:pages
         CC_SETSIZE(int4, 24, 0, 0);
     };
     return;

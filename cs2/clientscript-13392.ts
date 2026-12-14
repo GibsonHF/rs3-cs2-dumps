@@ -14,8 +14,8 @@ function script13392(int0: number, int1: number, int2: number, int3: number): vo
     var int9 = 0;
     var int10 = 0;
     [int0, int1, int5, int6, int7, int8, int9, int10] = script13393(int0, int1, int2, int3, int4);
-    IF_SETSIZE((int5 + int8), MAX(int6, int9), 0, 0, comp(1322, 4));  // minimenu:universe_layer ?
-    IF_SETPOSITION(int0, int1, 0, 0, comp(1322, 4));  // minimenu:universe_layer ?
+    IF_SETSIZE((int5 + int8), MAX(int6, int9), 0, 0, comp(1322, 4));  // minimenu:universe_layer
+    IF_SETPOSITION(int0, int1, 0, 0, comp(1322, 4));  // minimenu:universe_layer
     if ((script13749() == 1)) {
         if ((int3 > 3)) {
             if ((int10 == 0)) {
@@ -78,7 +78,7 @@ function script13392(int0: number, int1: number, int2: number, int3: number): vo
     };
     if ((script13749() == 0)) {
         stack(21256);
-        IF_SETONTIMER("", comp(1322, 1));  // minimenu:clickout_and_blocking_layer ?
+        IF_SETONTIMER("", comp(1322, 1));  // minimenu:clickout_and_blocking_layer
     };
     return;
 }

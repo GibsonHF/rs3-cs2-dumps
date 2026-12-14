@@ -1,7 +1,7 @@
 //
 function script9904(): void {
-    IF_SETONOP(callback(script8146, 29), comp(279, 12));  // mobile_ribbon_left:bp3_wrapper
-    IF_SETOPBASE("Drops", comp(279, 12));  // mobile_ribbon_left:bp3_wrapper
+    IF_SETONOP(callback(script8146, 29), comp(279, 12));  // mobile_ribbon_left:drops_wrapper
+    IF_SETOPBASE("Drops", comp(279, 12));  // mobile_ribbon_left:drops_wrapper
     stack(script9060());
     script9292();
     IF_SETONCHATTRANSMIT(callback(script2703), 18284551);

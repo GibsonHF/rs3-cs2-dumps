@@ -19,9 +19,9 @@ function script21162(): void {
     IF_SETHIDE(false, int0);
     if ((varbitplayer_62213 == 1)) {
         varbitplayer_62213 = 0;
-        IF_TRIGGEROP(comp(1578, 21), -1, 1);  // plugin_hub_parent_install:close_button
+        IF_TRIGGEROP(comp(1578, 21), -1, 1);  // plugin_hub_parent_auth:auth_skip
     };
-    IF_SETHIDE(script6427(varbitplayer_62214), comp(1578, 21));  // plugin_hub_parent_install:close_button
+    IF_SETHIDE(script6427(varbitplayer_62214), comp(1578, 21));  // plugin_hub_parent_auth:auth_skip
     if ((int1 == 1)) {
         stack(20);
         stack(varbitplayer_62195);

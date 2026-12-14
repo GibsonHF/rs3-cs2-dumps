@@ -31,7 +31,7 @@ function script21363(): void {
         stack(9);
         IF_SETONTIMER("ii", 57016336);
     } else {
-        IF_SETONTIMER(callback(), comp(870, 16));
+        IF_SETONTIMER(callback(), comp(870, 16));  // adventure_guide_journey_main:journey_scroll_layer
     };
     return;
 }

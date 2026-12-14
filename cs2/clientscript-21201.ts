@@ -1,10 +1,10 @@
 //
 function script21201(): void {
-    CC_DELETEALL(comp(1589, 18));
-    CC_DELETEALL(comp(1589, 19));
-    IF_SETTEXT("", comp(1589, 17));
-    IF_SETSCROLLSIZE(0, 0, comp(1589, 18));
-    IF_SETTEXT("Installation complete", comp(1589, 17));
+    CC_DELETEALL(comp(1589, 18));  // plugin_hub_parent_install:dependency_list
+    CC_DELETEALL(comp(1589, 19));  // plugin_hub_parent_install:dependency_scrollbar
+    IF_SETTEXT("", comp(1589, 17));  // plugin_hub_parent_install:dependency_title
+    IF_SETSCROLLSIZE(0, 0, comp(1589, 18));  // plugin_hub_parent_install:dependency_list
+    IF_SETTEXT("Installation complete", comp(1589, 17));  // plugin_hub_parent_install:dependency_title
     var string0 = "The plugin has been installed and enabled. Use the 'manage' tab to change the settings of your new plugins, or close this window and install another plugin.";
     stack(int0);
     unk12195();

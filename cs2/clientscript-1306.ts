@@ -18,7 +18,7 @@ function script1306(int0: number, int1: number): void {
         CLIENTOPTION_SET(6, script42(varclient_987));
     };
     IF_SETHIDE(int0, comp(1477, 929));
-    IF_SETHIDE(int0, comp(1477, 861));  // toplevel_v2:fixed_overlay_windows
+    IF_SETHIDE(int0, comp(1477, 861));  // toplevel_v2:fullscreen_pop_ups
     IF_SETHIDE(int0, comp(1477, 924));
     var int2 = 0;
     var int3 = 0;

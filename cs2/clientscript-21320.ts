@@ -16,11 +16,11 @@ function script21320(): void {
         int4 = script19840(int3);
     };
     varbitclient_14894 = int4;
-    if (((int3 == -1) || (IF_FIND(comp(1245, 2)) == 0))) {
+    if (((int3 == -1) || (IF_FIND(comp(1245, 2)) == 0))) {  // adventure_guide_path_embed:mainmodal_window
         script21395();
         return;
     };
-    IF_SETHIDE(false, comp(1628, 10));  // adventure_guide_journey_main:left_panel
+    IF_SETHIDE(false, comp(1628, 10));  // adventure_guide_paths:path_layer
     stack(int3);
     stack(int4);
     stack(106692618);

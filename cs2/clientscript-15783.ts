@@ -37,17 +37,17 @@ function script15783(): void {
                 int5 = dbrow_getfield(int0, 507920, 0);
             };
             IF_SETHIDE(true, comp(279, 6));  // mobile_ribbon_left:chat_wrapper
-            IF_SETHIDE(true, comp(1477, 422));  // toplevel_v2:chat_window_edit_block
+            IF_SETHIDE(true, comp(1477, 422));  // toplevel_v2:chat_window_content
             IF_SETHIDE(true, comp(279, 3));  // mobile_ribbon_left:internal_notifications_escape_layer
             IF_SETHIDE(true, comp(274, 69));  // escape_menu_mobile:adventures_notification_layer
             IF_SETHIDE(true, comp(279, 10));  // mobile_ribbon_left:activity_tracker_wrapper
-            IF_SETHIDE(true, comp(279, 16));  // mobile_ribbon_left:event_hud_hide
-            IF_SETHIDE(true, comp(279, 17));  // mobile_ribbon_left:event_wrapper
-            IF_SETHIDE(true, comp(279, 22));  // mobile_ribbon_left:secondary_event_wrapper
+            IF_SETHIDE(true, comp(279, 16));  // mobile_ribbon_left:calendar_wrapper
+            IF_SETHIDE(true, comp(279, 17));  // mobile_ribbon_left:event_hud_hide
+            IF_SETHIDE(true, comp(279, 22));  // mobile_ribbon_left:secondary_event_hud_hide
             if ((varbitclient_44897 == 1)) {
-                IF_SETHIDE(true, comp(1477, 387));  // toplevel_v2:cheevo_tracker_window_background
+                IF_SETHIDE(true, comp(1477, 387));  // toplevel_v2:cheevo_tracker_window
             } else {
-                IF_SETHIDE(script6430(int1), comp(1477, 387));  // toplevel_v2:cheevo_tracker_window_background
+                IF_SETHIDE(script6430(int1), comp(1477, 387));  // toplevel_v2:cheevo_tracker_window
             };
             [int8, int9, int10, int11] = script2956();
             if ((int2 == 1)) {
@@ -69,7 +69,7 @@ function script15783(): void {
                     if ((varplayer_7879 == 1)) {
                         int12 = 200;
                     };
-                    if ((IF_GETHEIGHT(comp(1477, 387)) != int12)) {  // toplevel_v2:cheevo_tracker_window_background
+                    if ((IF_GETHEIGHT(comp(1477, 387)) != int12)) {  // toplevel_v2:cheevo_tracker_window
                         script15869();
                     };
                 };
@@ -96,7 +96,7 @@ function script15783(): void {
             stack(int3);
             stack(int4);
             script21805();
-            IF_SETHIDE(true, comp(1477, 420));  // toplevel_v2:chat_window_background
+            IF_SETHIDE(true, comp(1477, 420));  // toplevel_v2:chat_window
             if ((script9932(1003) == 1)) {
                 int6 = script10405(1003);
             };

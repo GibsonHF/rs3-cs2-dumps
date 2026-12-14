@@ -1,6 +1,6 @@
 //
 function script21346(): void {
-    if ((IF_GETWIDTH(comp(870, 6)) <= 0)) {
+    if ((IF_GETWIDTH(comp(870, 6)) <= 0)) {  // adventure_guide_journey_main:main
         return;
     };
     if ((varbitclient_14896 == 1)) {

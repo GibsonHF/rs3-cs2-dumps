@@ -1,8 +1,8 @@
 //
 function script18751(int0: number, int1: number, string0: string): string {
-    IF_SETHIDE(false, comp(1495, 39));  // marketplace_preview:preview_popup
+    IF_SETHIDE(false, comp(1495, 39));  // marketplace_preview:purchase_panel
     IF_SETHIDE(false, comp(1495, 2));  // marketplace_preview:background
-    IF_SETHIDE(true, comp(1495, 45));
+    IF_SETHIDE(true, comp(1495, 45));  // marketplace_preview:gifting_panel
     CC_DELETEALL(int8);
     var int13 = 0;
     var int14 = 0;
@@ -99,17 +99,17 @@ function script18751(int0: number, int1: number, string0: string): string {
         };
     };
     if ((int6 == 1)) {
-        IF_SETHIDE(false, comp(1495, 42));  // marketplace_preview:description_panel
+        IF_SETHIDE(false, comp(1495, 42));  // marketplace_preview:gift_button_layer
         if ((int7 == 0)) {
-            IF_SETENABLED(false, comp(1495, 58));  // marketplace_preview:com_58
+            IF_SETENABLED(false, comp(1495, 58));  // marketplace_preview:gift_button
         };
     };
     if (((int3 == 0) || (int4 == 0))) {
         IF_SETENABLED(false, int12);
         if ((int5 == 1)) {
-            IF_SETTEXT("<sprite=17057><col=60B33F>Owned</col>", comp(1495, 59));  // marketplace_preview:com_59
-            IF_SETHIDE(false, comp(1495, 59));  // marketplace_preview:com_59
-            IF_SETPOSITION(0, 20, 1, 0, comp(1495, 40));  // marketplace_preview:spinner_blackout
+            IF_SETTEXT("<sprite=17057><col=60B33F>Owned</col>", comp(1495, 59));  // marketplace_preview:owned_text
+            IF_SETHIDE(false, comp(1495, 59));  // marketplace_preview:owned_text
+            IF_SETPOSITION(0, 20, 1, 0, comp(1495, 40));  // marketplace_preview:purchase_container
         };
     };
     return;

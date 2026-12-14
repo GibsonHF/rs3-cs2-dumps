@@ -9,6 +9,6 @@ function script21454(): void {
     stack(11926);
     stack(11926);
     stack(6);
-    IF_SETONVARTRANSMIT("Y", comp(1652, 2));  // group_ironman_achievements_parent:tab_contents_3
+    IF_SETONVARTRANSMIT("Y", comp(1652, 2));  // group_ironman_rules:tab_contents_1
     return;
 }

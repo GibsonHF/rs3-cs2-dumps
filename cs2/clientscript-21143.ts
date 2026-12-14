@@ -5,7 +5,7 @@ function script21143(): void {
     };
     switch (int0) {
         case 2: {
-            IF_SETSIZE(0, 0, 1, 1, comp(1604, 7));  // toplevel_v2_plugin_content:footer_separator_layer
+            IF_SETSIZE(0, 0, 1, 1, comp(1604, 7));  // plugin_hub_parent_manage:list_layer
             stack(105119753);
             stack(105119748);
             stack(105119754);
@@ -14,7 +14,7 @@ function script21143(): void {
             break;
         }
         case 1: {
-            IF_SETSIZE(0, 0, 1, 1, comp(1586, 8));  // plugin_hub_parent_manage:list_contents
+            IF_SETSIZE(0, 0, 1, 1, comp(1586, 8));  // plugin_hub_parent_browse:list_layer
             stack(21193);
             stack(-2147483647);
             stack(-2147483646);
@@ -28,8 +28,8 @@ function script21143(): void {
                 stack(103940107);
                 stack(int1);
                 IF_SETONTIMER("iiii", 103940097);
-                IF_SETHIDE(false, comp(1586, 22));  // plugin_hub_parent_manage:uninstall_listener
-                IF_SETHIDE(true, comp(1586, 5));  // plugin_hub_parent_manage:sort
+                IF_SETHIDE(false, comp(1586, 22));  // plugin_hub_parent_browse:loading_layer
+                IF_SETHIDE(true, comp(1586, 5));  // plugin_hub_parent_browse:content
             } else {
                 stack(103940106);
                 stack(103940118);

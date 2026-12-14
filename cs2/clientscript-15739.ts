@@ -46,7 +46,7 @@ function script15739(int0: number, int1: number, int2: number, string0: string, 
     script20547(int2, dbrow_getfield(int0, 500080, 0));
     IF_SETONOP(callback(script20548), comp(1495, 22));  // marketplace_preview:preview_window_close_button
     IF_SETONOP(callback(script20548), comp(1495, 2));  // marketplace_preview:background
-    IF_SETONOP(callback(script15743, string2), comp(1495, 61));  // marketplace_preview:com_61
+    IF_SETONOP(callback(script15743, string2), comp(1495, 61));  // marketplace_preview:purchase_button
     IF_SETHIDE(false, comp(828, 8));  // mobile_shop_hard_currency:confirm_buy_container
     return;
 }

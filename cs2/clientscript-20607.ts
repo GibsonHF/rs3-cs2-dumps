@@ -1,8 +1,8 @@
 //
 function script20607(int0: number, int1: number, int2: number, int3: number, int4: number, int5: number, int6: number, int7: number, int8: number, string0: string): void {
-    CC_DELETEALL(comp(1495, 54));  // marketplace_preview:com_54
-    IF_SETSCROLLSIZE(0, 0, comp(1495, 53));  // marketplace_preview:purchase_price_layer
-    CC_DELETEALL(comp(1495, 53));  // marketplace_preview:purchase_price_layer
+    CC_DELETEALL(comp(1495, 54));  // marketplace_preview:scrollbar_layer
+    IF_SETSCROLLSIZE(0, 0, comp(1495, 53));  // marketplace_preview:description_layer
+    CC_DELETEALL(comp(1495, 53));  // marketplace_preview:description_layer
     var int10 = script20491(2100);
     var string3 = script20608(int0, int2);
     var string4 = script20855(int0);
@@ -34,8 +34,8 @@ function script20607(int0: number, int1: number, int2: number, int3: number, int
         };
         string1 = strconcat(string1, "This item includes an offhand variant.");
     };
-    var int11 = script15891(string1, IF_GETWIDTH(comp(1495, 53)), int10, 0);  // marketplace_preview:purchase_price_layer
-    script2995(97976373, IF_GETNEXTSUBID(comp(1495, 53)), 0, 0, 0, 0, 0, int11, 1, 0, 2100, string1);  // marketplace_preview:purchase_price_layer
+    var int11 = script15891(string1, IF_GETWIDTH(comp(1495, 53)), int10, 0);  // marketplace_preview:description_layer
+    script2995(97976373, IF_GETNEXTSUBID(comp(1495, 53)), 0, 0, 0, 0, 0, int11, 1, 0, 2100, string1);  // marketplace_preview:description_layer
     var int12 = int11;
     string1 = "";
     var string6 = "";
@@ -61,8 +61,8 @@ function script20607(int0: number, int1: number, int2: number, int3: number, int
         };
     };
     if ((int4 == 1)) {
-        int11 = script15891("Discounts for partially owned packages are not supported at this time.", IF_GETWIDTH(comp(1495, 53)), int10, 0);  // marketplace_preview:purchase_price_layer
-        script2995(97976373, IF_GETNEXTSUBID(comp(1495, 53)), 0, (int12 + 15), 0, 0, 0, int11, 1, 0, 2100, "Discounts for partially owned packages are not supported at this time.");  // marketplace_preview:purchase_price_layer
+        int11 = script15891("Discounts for partially owned packages are not supported at this time.", IF_GETWIDTH(comp(1495, 53)), int10, 0);  // marketplace_preview:description_layer
+        script2995(97976373, IF_GETNEXTSUBID(comp(1495, 53)), 0, (int12 + 15), 0, 0, 0, int11, 1, 0, 2100, "Discounts for partially owned packages are not supported at this time.");  // marketplace_preview:description_layer
         int12 = (int12 + (int11 + 15));
     };
     var int13 = 0;
@@ -114,8 +114,8 @@ function script20607(int0: number, int1: number, int2: number, int3: number, int
             int12 = script20854(int10, int14, string8, 97976373);
         };
     };
-    if ((int12 > IF_GETHEIGHT(comp(1495, 53)))) {  // marketplace_preview:purchase_price_layer
-        IF_SETSCROLLSIZE(0, int12, comp(1495, 53));  // marketplace_preview:purchase_price_layer
+    if ((int12 > IF_GETHEIGHT(comp(1495, 53)))) {  // marketplace_preview:description_layer
+        IF_SETSCROLLSIZE(0, int12, comp(1495, 53));  // marketplace_preview:description_layer
         script7791(97976374, 97976373);
     };
     return;

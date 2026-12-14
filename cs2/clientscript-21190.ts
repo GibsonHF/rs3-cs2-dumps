@@ -136,6 +136,6 @@ function script21190(): void {
         CC_SETONMOUSEOVER(callback(script688, -2147483645, -2147483643, 36606));
         CC_SETONMOUSELEAVE(callback(script688, -2147483645, -2147483643, 36606));
     };
-    IF_SETHIDE(true, comp(1586, 22));  // plugin_hub_parent_manage:uninstall_listener
+    IF_SETHIDE(true, comp(1586, 22));  // plugin_hub_parent_browse:loading_layer
     return;
 }

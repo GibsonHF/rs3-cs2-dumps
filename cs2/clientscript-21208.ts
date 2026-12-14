@@ -3,7 +3,7 @@ function script21208(): void {
     stack(-1);
     unk11777();
     if (BRANCH_EQUALS(1)) {
-        IF_SETHIDE(true, comp(1604, 27));
+        IF_SETHIDE(true, comp(1604, 27));  // plugin_hub_parent_manage:auth_layer
         stack(int0);
         stack(int1);
         stack(int2);
@@ -26,7 +26,7 @@ function script21208(): void {
         return;
     };
     varclient_8511 = CLIENTCLOCK();
-    IF_SETONTIMER(callback(), comp(1604, 1));  // toplevel_v2_plugin_content:init
+    IF_SETONTIMER(callback(), comp(1604, 1));  // plugin_hub_parent_manage:rebuild_listener
     unk12054();
     var int4 = [];
     if ((int4 < 1)) {

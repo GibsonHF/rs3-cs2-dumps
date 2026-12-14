@@ -15,7 +15,7 @@ function script21336(): void {
     stack(8739);
     stack(8739);
     stack(10);
-    IF_SETONVARTRANSMIT("Y", comp(870, 16));
+    IF_SETONVARTRANSMIT("Y", comp(870, 16));  // adventure_guide_journey_main:journey_scroll_layer
     varclient_8560 = false;
     script21347();
     varbitclient_14909 = [];

@@ -1,6 +1,6 @@
 //
 function script21411(): void {
-    var int7 = comp(870, 6);
+    var int7 = comp(870, 6);  // adventure_guide_journey_main:main
     var int8 = int1;
     var int9 = (int1 + 2);
     var int10 = MIN(int4, MAX(24, ((int5 * int4) / int6)));

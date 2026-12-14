@@ -9,10 +9,10 @@ function script21200(): void {
     var int6 = (0 - 4);
     var int7 = (2500 * 10);
     if ((int2 <= 1)) {
-        IF_SETTEXT("Dependencies", comp(1589, 17));
+        IF_SETTEXT("Dependencies", comp(1589, 17));  // plugin_hub_parent_install:dependency_title
         script2995(104136722, int3, 0, 0, 0, 0, 0, 40, 1, 0, 13569, "The selected plugin has no dependencies.");
     } else {
-        IF_SETTEXT("Installing includes all dependencies:", comp(1589, 17));
+        IF_SETTEXT("Installing includes all dependencies:", comp(1589, 17));  // plugin_hub_parent_install:dependency_title
         while ((int3 < int2)) {
             stack(int3);
             unk11996();

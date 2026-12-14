@@ -1,6 +1,6 @@
 //
 function script21381(): void {
-    if ((CC_FINDBYCATEGORY(comp(870, 8), int1, 1) == 1)) {
+    if ((CC_FINDBYCATEGORY(comp(870, 8), int1, 1) == 1)) {  // adventure_guide_journey_main:left_panel_list
         unk11234();
         CC_BUTTON_SETTOGGLED(script6430());
     };

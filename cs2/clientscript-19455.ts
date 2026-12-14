@@ -1,6 +1,6 @@
 //
 function script19455(): void {
-    var int0 = comp(1648, 24);  // adventure_guide_template:node_icon_3
+    var int0 = comp(1648, 24);  // group_ironman_overview:overview_details_panel
     CC_DELETEALL(int0);
     var int1 = 0;
     var int2 = 0;

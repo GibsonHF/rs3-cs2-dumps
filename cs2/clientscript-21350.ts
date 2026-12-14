@@ -1,6 +1,6 @@
 //
 function script21350(): void {
-    var int1 = comp(870, 8);
+    var int1 = comp(870, 8);  // adventure_guide_journey_main:left_panel_list
     if ((IF_FIND(int1) == 1)) {
         if ((cc_getparam(2530) == int0)) {
             stack(int0);

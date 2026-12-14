@@ -1,6 +1,6 @@
 //
 function script21415(): void {
-    var int4 = comp(870, 6);
+    var int4 = comp(870, 6);  // adventure_guide_journey_main:main
     var int5 = 0;
     var int6 = 0;
     var int7 = 0;

@@ -212,7 +212,7 @@ function script13892(): void {
                                 break;
                             }
                             case 1036: {
-                                CC_SETPOSITION(((8 + IF_GETX(comp(279, 22))) + IF_GETWIDTH(comp(279, 22))), IF_GETY(comp(279, 22)), 0, 0);  // mobile_ribbon_left:secondary_event_wrapper
+                                CC_SETPOSITION(((8 + IF_GETX(comp(279, 22))) + IF_GETWIDTH(comp(279, 22))), IF_GETY(comp(279, 22)), 0, 0);  // mobile_ribbon_left:secondary_event_hud_hide
                                 break;
                             }
                             case 1051: {
@@ -271,7 +271,7 @@ function script13892(): void {
                                     CC_SETSIZE(int3, int4, 0, 0);
                                 };
                                 if ((struct_getparam(int5, 3534) != -1)) {
-                                    if (((IF_GETHEIGHT(comp(1477, 61)) - int10) < 410)) {  // toplevel_v2:plugin_build_layer_bottom
+                                    if (((IF_GETHEIGHT(comp(1477, 61)) - int10) < 410)) {  // toplevel_v2:game_area
                                         CC_SETSIZE(250, int10, 0, 1);
                                         CC_SETPOSITION(50, int10, 2, 0);
                                     } else {
@@ -326,8 +326,8 @@ function script13892(): void {
         int1 = (int1 + 1);
     };
     stack(script20815(script9060()));
-    IF_SETPOSITION(int14, int15, 0, 0, comp(1477, 862));  // toplevel_v2:bond_overlays
-    IF_SETSIZE((int14 + int16), (int15 + int17), 1, 1, comp(1477, 862));  // toplevel_v2:bond_overlays
+    IF_SETPOSITION(int14, int15, 0, 0, comp(1477, 862));  // toplevel_v2:fixed_overlay_windows
+    IF_SETSIZE((int14 + int16), (int15 + int17), 1, 1, comp(1477, 862));  // toplevel_v2:fixed_overlay_windows
     if (((varbitclient_49616 == 0) && (script2384(0, 1) < 0))) {
         script1159();
     };

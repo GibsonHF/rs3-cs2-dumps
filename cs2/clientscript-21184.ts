@@ -1,7 +1,7 @@
 //
 function script21184(): void {
-    IF_SETONTIMER(callback(), comp(1586, 2));  // plugin_hub_parent_manage:main
-    IF_SETHIDE(false, comp(1586, 5));  // plugin_hub_parent_manage:sort
+    IF_SETONTIMER(callback(), comp(1586, 2));  // plugin_hub_parent_browse:search_listener
+    IF_SETHIDE(false, comp(1586, 5));  // plugin_hub_parent_browse:content
     switch (int3) {
         case 0: {
             IF_SETHIDE(true, int1);

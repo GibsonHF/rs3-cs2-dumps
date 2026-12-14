@@ -16,20 +16,20 @@ function script14223(int0: number, int1: number, int2: number, int3: number): vo
     [int4, int5] = script14226(int2, int6, int7, string0);
     var int10 = (int4 + 10);
     var int11 = (int5 + (2 * 10));
-    var int3 = MAX(0, (int3 - IF_GETSCROLLY(comp(1322, 9))));  // minimenu:menu_build_layer ?
-    if (((int3 + int5) > IF_GETHEIGHT(comp(1322, 4)))) {  // minimenu:universe_layer ?
-        int3 = (IF_GETHEIGHT(comp(1322, 4)) - int5);  // minimenu:universe_layer ?
+    var int3 = MAX(0, (int3 - IF_GETSCROLLY(comp(1322, 9))));  // minimenu:menu_build_layer
+    if (((int3 + int5) > IF_GETHEIGHT(comp(1322, 4)))) {  // minimenu:universe_layer
+        int3 = (IF_GETHEIGHT(comp(1322, 4)) - int5);  // minimenu:universe_layer
     };
     var int12 = (int3 - 10);
     if ((int3 < int12)) {
         int11 = (int11 - (int12 - int3));
         int12 = 0;
     };
-    IF_SETHIDE(false, comp(1322, 2));  // minimenu:submenu_blocking_layer ?
-    IF_SETSIZE(int10, int11, 0, 0, comp(1322, 2));  // minimenu:submenu_blocking_layer ?
-    IF_SETSIZE(int4, int5, 0, 0, comp(1322, 11));  // minimenu:submenu_layer ?
-    IF_SETPOSITION(IF_GETWIDTH(comp(1322, 10) /*minimenu:menu_layer ?*/), int3, 0, 0, comp(1322, 11) /*minimenu:submenu_layer ?*/);
-    IF_SETPOSITION((IF_GETWIDTH(comp(1322, 10) /*minimenu:menu_layer ?*/) + IF_GETX(comp(1322, 4) /*minimenu:universe_layer ?*/)), (int12 + IF_GETY(comp(1322, 4) /*minimenu:universe_layer ?*/)), 0, 0, comp(1322, 2) /*minimenu:submenu_blocking_layer ?*/);
+    IF_SETHIDE(false, comp(1322, 2));  // minimenu:submenu_blocking_layer
+    IF_SETSIZE(int10, int11, 0, 0, comp(1322, 2));  // minimenu:submenu_blocking_layer
+    IF_SETSIZE(int4, int5, 0, 0, comp(1322, 11));  // minimenu:submenu_layer
+    IF_SETPOSITION(IF_GETWIDTH(comp(1322, 10) /*minimenu:menu_layer*/), int3, 0, 0, comp(1322, 11) /*minimenu:submenu_layer*/);
+    IF_SETPOSITION((IF_GETWIDTH(comp(1322, 10) /*minimenu:menu_layer*/) + IF_GETX(comp(1322, 4) /*minimenu:universe_layer*/)), (int12 + IF_GETY(comp(1322, 4) /*minimenu:universe_layer*/)), 0, 0, comp(1322, 2) /*minimenu:submenu_blocking_layer*/);
     script13636(int4, int5, int5, int6, 86638608, 86638604, string0);
     var int13 = 0;
     while ((int13 < int7)) {

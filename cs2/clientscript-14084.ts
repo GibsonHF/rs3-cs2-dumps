@@ -53,35 +53,35 @@ function script14084(int0: number): void {
             }
         };
     } else {
-        IF_SETOPKEY(1, 0, 0, comp(105, 225));  // stockmarket:search_input ?
-        IF_SETOPKEY(1, 0, 0, comp(105, 12));  // stockmarket:offersummary0 ?
-        IF_SETOPKEY(1, 0, 0, comp(105, 26));  // stockmarket:offersummary1 ?
-        IF_SETOPKEY(1, 0, 0, comp(105, 40));  // stockmarket:offersummary2 ?
-        IF_SETOPKEY(1, 0, 0, comp(105, 54));  // stockmarket:offersummary3 ?
-        IF_SETOPKEY(1, 0, 0, comp(105, 68));  // stockmarket:offersummary4 ?
-        IF_SETOPKEY(1, 0, 0, comp(105, 82));  // stockmarket:offersummary5 ?
-        IF_SETOPKEY(1, 0, 0, comp(105, 96));  // stockmarket:offersummary6 ?
-        IF_SETOPKEY(1, 0, 0, comp(105, 110));  // stockmarket:offersummary7 ?
-        IF_SETOPKEY(1, 0, 0, comp(105, 16));  // stockmarket:choosebuy0 ?
-        IF_SETOPKEY(1, 0, 0, comp(105, 30));  // stockmarket:choosebuy1 ?
-        IF_SETOPKEY(1, 0, 0, comp(105, 44));  // stockmarket:choosebuy2 ?
-        IF_SETOPKEY(1, 0, 0, comp(105, 58));  // stockmarket:choosebuy3 ?
-        IF_SETOPKEY(1, 0, 0, comp(105, 72));  // stockmarket:choosebuy4 ?
-        IF_SETOPKEY(1, 0, 0, comp(105, 86));  // stockmarket:choosebuy5 ?
-        IF_SETOPKEY(1, 0, 0, comp(105, 100));  // stockmarket:choosebuy6 ?
-        IF_SETOPKEY(1, 0, 0, comp(105, 114));  // stockmarket:choosebuy7 ?
-        IF_SETOPKEY(1, 0, 0, comp(105, 19));  // stockmarket:choosesell0 ?
-        IF_SETOPKEY(1, 0, 0, comp(105, 33));  // stockmarket:choosesell1 ?
-        IF_SETOPKEY(1, 0, 0, comp(105, 47));  // stockmarket:choosesell2 ?
-        IF_SETOPKEY(1, 0, 0, comp(105, 61));  // stockmarket:choosesell3 ?
-        IF_SETOPKEY(1, 0, 0, comp(105, 75));  // stockmarket:choosesell4 ?
-        IF_SETOPKEY(1, 0, 0, comp(105, 89));  // stockmarket:choosesell5 ?
-        IF_SETOPKEY(1, 0, 0, comp(105, 103));  // stockmarket:choosesell6 ?
-        IF_SETOPKEY(1, 0, 0, comp(105, 117));  // stockmarket:choosesell7 ?
-        IF_SETOPKEY(1, 0, 0, comp(105, 124));  // stockmarket:lending_container ?
-        IF_SETOPKEY(1, 0, 0, comp(105, 131));  // stockmarket:backbutton ?
-        IF_SETOPKEY(1, 0, 0, comp(651, 0));  // stockmarket_collectall:send_to_inv ?
-        IF_SETOPKEY(1, 0, 0, comp(651, 1));  // stockmarket_collectall:send_to_bank ?
+        IF_SETOPKEY(1, 0, 0, comp(105, 225));  // stockmarket:search_input
+        IF_SETOPKEY(1, 0, 0, comp(105, 12));  // stockmarket:offersummary0
+        IF_SETOPKEY(1, 0, 0, comp(105, 26));  // stockmarket:offersummary1
+        IF_SETOPKEY(1, 0, 0, comp(105, 40));  // stockmarket:offersummary2
+        IF_SETOPKEY(1, 0, 0, comp(105, 54));  // stockmarket:offersummary3
+        IF_SETOPKEY(1, 0, 0, comp(105, 68));  // stockmarket:offersummary4
+        IF_SETOPKEY(1, 0, 0, comp(105, 82));  // stockmarket:offersummary5
+        IF_SETOPKEY(1, 0, 0, comp(105, 96));  // stockmarket:offersummary6
+        IF_SETOPKEY(1, 0, 0, comp(105, 110));  // stockmarket:offersummary7
+        IF_SETOPKEY(1, 0, 0, comp(105, 16));  // stockmarket:choosebuy0
+        IF_SETOPKEY(1, 0, 0, comp(105, 30));  // stockmarket:choosebuy1
+        IF_SETOPKEY(1, 0, 0, comp(105, 44));  // stockmarket:choosebuy2
+        IF_SETOPKEY(1, 0, 0, comp(105, 58));  // stockmarket:choosebuy3
+        IF_SETOPKEY(1, 0, 0, comp(105, 72));  // stockmarket:choosebuy4
+        IF_SETOPKEY(1, 0, 0, comp(105, 86));  // stockmarket:choosebuy5
+        IF_SETOPKEY(1, 0, 0, comp(105, 100));  // stockmarket:choosebuy6
+        IF_SETOPKEY(1, 0, 0, comp(105, 114));  // stockmarket:choosebuy7
+        IF_SETOPKEY(1, 0, 0, comp(105, 19));  // stockmarket:choosesell0
+        IF_SETOPKEY(1, 0, 0, comp(105, 33));  // stockmarket:choosesell1
+        IF_SETOPKEY(1, 0, 0, comp(105, 47));  // stockmarket:choosesell2
+        IF_SETOPKEY(1, 0, 0, comp(105, 61));  // stockmarket:choosesell3
+        IF_SETOPKEY(1, 0, 0, comp(105, 75));  // stockmarket:choosesell4
+        IF_SETOPKEY(1, 0, 0, comp(105, 89));  // stockmarket:choosesell5
+        IF_SETOPKEY(1, 0, 0, comp(105, 103));  // stockmarket:choosesell6
+        IF_SETOPKEY(1, 0, 0, comp(105, 117));  // stockmarket:choosesell7
+        IF_SETOPKEY(1, 0, 0, comp(105, 124));  // stockmarket:lending_container
+        IF_SETOPKEY(1, 0, 0, comp(105, 131));  // stockmarket:backbutton
+        IF_SETOPKEY(1, 0, 0, comp(651, 0));  // stockmarket_collectall:send_to_inv
+        IF_SETOPKEY(1, 0, 0, comp(651, 1));  // stockmarket_collectall:send_to_bank
         script8844(1, 0, 0, 6881424, 0);
     };
     return;

@@ -1,7 +1,7 @@
 //
 function script21256(): void {
-    if ((IF_GETHIDE(comp(1322, 1)) == true)) {  // minimenu:clickout_and_blocking_layer ?
-        IF_SETONTIMER(callback(), comp(1322, 1));  // minimenu:clickout_and_blocking_layer ?
+    if ((IF_GETHIDE(comp(1322, 1)) == true)) {  // minimenu:clickout_and_blocking_layer
+        IF_SETONTIMER(callback(), comp(1322, 1));  // minimenu:clickout_and_blocking_layer
         return;
     };
     stack(86638595);

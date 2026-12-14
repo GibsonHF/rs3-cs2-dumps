@@ -9,14 +9,14 @@ function script1364(): void {
         if ((script8314(1008) == -1)) {
             IF_SETHIDE(false, struct_getparam(21300, 3503));
             IF_SETHIDE(false, struct_getparam(21300, 3505));
-            IF_SETHIDE(true, comp(1477, 785));  // toplevel_v2:side_modal_window_content
+            IF_SETHIDE(true, comp(1477, 785));  // toplevel_v2:side_modal_window_alt_content
             script10399(-1);
         };
-    } else if ((IF_HASSUB(comp(1477, 785)) == 1)) {  // toplevel_v2:side_modal_window_content
+    } else if ((IF_HASSUB(comp(1477, 785)) == 1)) {  // toplevel_v2:side_modal_window_alt_content
         if ((script8314(1008) == -1)) {
             IF_SETHIDE(false, struct_getparam(21300, 3503));
             IF_SETHIDE(true, struct_getparam(21300, 3505));
-            IF_SETHIDE(false, comp(1477, 785));  // toplevel_v2:side_modal_window_content
+            IF_SETHIDE(false, comp(1477, 785));  // toplevel_v2:side_modal_window_alt_content
             script10399(-1);
         };
     } else {
@@ -43,7 +43,7 @@ function script1364(): void {
                 script8311(17);
             };
         } else {
-            if ((IF_FIND(comp(1661, 2)) == 1)) {  // christmas_advent_calendar:calendar_layer
+            if ((IF_FIND(comp(1661, 2)) == 1)) {  // minigames_default:build_layer
                 if ((IF_GETHIDE(int11) == 0)) {
                     int12 = 1;
                 } else if ((((varbitplayer_27169 == 0) && (script6431() == 0)) && (script8314(17) != -1))) {
@@ -70,7 +70,7 @@ function script1364(): void {
             IF_SETNOCLICKTHROUGH(1, struct_getparam(21303, 6121));
         };
         script14163();
-    } else if ((IF_HASSUB(comp(1477, 795)) == 1)) {  // toplevel_v2:mes_window_content
+    } else if ((IF_HASSUB(comp(1477, 795)) == 1)) {  // toplevel_v2:mes_window_content_overlays
         if ((script8847(12) != -1)) {
             script8841(12, 0);
         };
@@ -155,7 +155,7 @@ function script1364(): void {
         };
         script20393(0, 5);
     };
-    if ((IF_HASSUB(comp(1477, 790)) == 1)) {  // toplevel_v2:npc_chat_holder
+    if ((IF_HASSUB(comp(1477, 790)) == 1)) {  // toplevel_v2:big_window
         script20393(1, 7);
     } else {
         script20393(0, 7);

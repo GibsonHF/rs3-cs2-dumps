@@ -1,7 +1,7 @@
 //
 function script21410(): void {
     var int4 = 0;
-    if ((CC_FINDBYCATEGORY(comp(870, 6), 0, int1) == 1)) {
+    if ((CC_FINDBYCATEGORY(comp(870, 6), 0, int1) == 1)) {  // adventure_guide_journey_main:main
         int4 = (CC_GETSCROLLY() + (int0 * 32));
         stack(int1);
         stack(int2);

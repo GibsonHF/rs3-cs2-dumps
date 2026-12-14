@@ -1,16 +1,16 @@
 //
 function script21181(): void {
-    if ((IF_FIND(comp(1578, 11)) == 1)) {  // plugin_hub_parent_install:install_button
+    if ((IF_FIND(comp(1578, 11)) == 1)) {  // plugin_hub_parent_auth:input
         unk11820();
         if (BRANCH_EQUALS(1)) {
-            IF_SETGRAPHIC(30022 as graphic, comp(1578, 13));  // plugin_hub_parent_install:install_spinner
+            IF_SETGRAPHIC(30022 as graphic, comp(1578, 13));  // plugin_hub_parent_auth:show_hide_graphic
             stack(0);
             unk11368();
             unk11774();
             CC_INPUT_SETUP();
             unk11175();
         } else {
-            IF_SETGRAPHIC(30018 as graphic, comp(1578, 13));  // plugin_hub_parent_install:install_spinner
+            IF_SETGRAPHIC(30018 as graphic, comp(1578, 13));  // plugin_hub_parent_auth:show_hide_graphic
             stack(1);
             unk11368();
             unk11774();

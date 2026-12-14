@@ -13,6 +13,6 @@ function script21205(): void {
         stack(int0);
         script21261();
     };
-    IF_TRIGGEROP(comp(1589, 21), -1, 1);
+    IF_TRIGGEROP(comp(1589, 21), -1, 1);  // plugin_hub_parent_install:close_button
     return;
 }

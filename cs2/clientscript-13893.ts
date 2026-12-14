@@ -29,9 +29,9 @@ function script13893(int0: number): void {
     IF_SETHIDE(int5, comp(279, 1));  // mobile_ribbon_left:home_screen_button
     IF_SETHIDE(int5, comp(279, 6));  // mobile_ribbon_left:chat_wrapper
     IF_SETHIDE(int5, comp(279, 10));  // mobile_ribbon_left:activity_tracker_wrapper
-    IF_SETHIDE(int5, comp(279, 12));  // mobile_ribbon_left:bp3_wrapper
-    IF_SETHIDE(int5, comp(279, 16));  // mobile_ribbon_left:event_hud_hide
-    IF_SETHIDE(int5, comp(279, 17));  // mobile_ribbon_left:event_wrapper
-    IF_SETHIDE(int5, comp(279, 22));  // mobile_ribbon_left:secondary_event_wrapper
+    IF_SETHIDE(int5, comp(279, 12));  // mobile_ribbon_left:drops_wrapper
+    IF_SETHIDE(int5, comp(279, 16));  // mobile_ribbon_left:calendar_wrapper
+    IF_SETHIDE(int5, comp(279, 17));  // mobile_ribbon_left:event_hud_hide
+    IF_SETHIDE(int5, comp(279, 22));  // mobile_ribbon_left:secondary_event_hud_hide
     return;
 }

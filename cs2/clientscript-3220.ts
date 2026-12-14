@@ -6,6 +6,6 @@ function script3220(): void {
     };
     IF_SETHIDE(int0, comp(745, 10));  // statusicons:daily_rewards_icon_layer
     IF_SETHIDE(int0, comp(1920, 8));  // toplevel_v2_minimap_legacy:daily_rewards_icon_layer
-    IF_SETHIDE(int0, comp(279, 20));  // mobile_ribbon_left:daily_rewards_icon
+    IF_SETHIDE(int0, comp(279, 20));  // mobile_ribbon_left:daily_rewards_icon_layer
     return;
 }

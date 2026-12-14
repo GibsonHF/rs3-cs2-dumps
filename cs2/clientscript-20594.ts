@@ -1,12 +1,12 @@
 //
 function script20594(): void {
     if ((script20612() == 0)) {
-        IF_SETHIDE(false, comp(1494, 31));  // marketplace_featured:carousel_price_text
+        IF_SETHIDE(false, comp(1494, 31));  // marketplace_featured:unavailable_layer
         script1106();
         script1108();
         return;
     };
-    IF_SETHIDE(true, comp(1494, 31));  // marketplace_featured:carousel_price_text
+    IF_SETHIDE(true, comp(1494, 31));  // marketplace_featured:unavailable_layer
     var int0 = -1;
     var int1 = -1;
     var int2 = -1;
@@ -49,10 +49,10 @@ function script20594(): void {
     var int34 = 1;
     var int35 = 0;
     varclient_8377 = "";
-    CC_DELETEALL(comp(1494, 25));  // marketplace_featured:rotator_panel_middle
-    CC_DELETEALL(comp(1494, 26));  // marketplace_featured:rotator_panel_right
-    CC_DELETEALL(comp(1494, 27));  // marketplace_featured:rotator_button_layer
-    CC_DELETEALL(comp(1494, 28));  // marketplace_featured:carousel_standard_frame
+    CC_DELETEALL(comp(1494, 25));  // marketplace_featured:fixed_slot_1
+    CC_DELETEALL(comp(1494, 26));  // marketplace_featured:fixed_slot_2
+    CC_DELETEALL(comp(1494, 27));  // marketplace_featured:fixed_slot_3
+    CC_DELETEALL(comp(1494, 28));  // marketplace_featured:fixed_slot_4
     stack(0);
     stack(74);
     stack(9903);
@@ -86,7 +86,7 @@ function script20594(): void {
                             int17 = (int17 + 1);
                         } else if ((int7 == 0)) {
                             int7 = 1;
-                            int8 = comp(1494, 28);  // marketplace_featured:carousel_standard_frame
+                            int8 = comp(1494, 28);  // marketplace_featured:fixed_slot_4
                             int17 = (int17 + 1);
                             if (((varbitplayer_20806 == 0) && (MAP_MEMBERS() == 1))) {
                                 int1 = 17529;
@@ -190,7 +190,7 @@ function script20594(): void {
                         int17 = (int17 + 1);
                     } else if ((int7 == 0)) {
                         int7 = 1;
-                        int8 = comp(1494, 28);  // marketplace_featured:carousel_standard_frame
+                        int8 = comp(1494, 28);  // marketplace_featured:fixed_slot_4
                         int17 = (int17 + 1);
                         if (((varbitplayer_20806 == 0) && (MAP_MEMBERS() == 1))) {
                             int1 = 17529;
@@ -297,7 +297,7 @@ function script20594(): void {
                         int17 = (int17 + 1);
                     } else if ((int7 == 0)) {
                         int7 = 1;
-                        int8 = comp(1494, 28);  // marketplace_featured:carousel_standard_frame
+                        int8 = comp(1494, 28);  // marketplace_featured:fixed_slot_4
                         int17 = (int17 + 1);
                         if (((varbitplayer_20806 == 0) && (MAP_MEMBERS() == 1))) {
                             int1 = 17529;
@@ -401,7 +401,7 @@ function script20594(): void {
                     int17 = (int17 + 1);
                 } else if ((int7 == 0)) {
                     int7 = 1;
-                    int8 = comp(1494, 28);  // marketplace_featured:carousel_standard_frame
+                    int8 = comp(1494, 28);  // marketplace_featured:fixed_slot_4
                     int17 = (int17 + 1);
                     if (((varbitplayer_20806 == 0) && (MAP_MEMBERS() == 1))) {
                         int1 = 17529;
@@ -530,11 +530,11 @@ function script20594(): void {
             script20598(97910787, int25);
         };
         script20850(int22);
-        IF_SETHIDE(false, comp(1494, 2));  // marketplace_featured:preview_triggerop_layer
-        IF_SETHIDE(true, comp(1494, 22));  // marketplace_featured:carousel_price_layer
+        IF_SETHIDE(false, comp(1494, 2));  // marketplace_featured:carousel_standard
+        IF_SETHIDE(true, comp(1494, 22));  // marketplace_featured:carousel_static
     } else {
-        IF_SETHIDE(true, comp(1494, 2));  // marketplace_featured:preview_triggerop_layer
-        IF_SETHIDE(false, comp(1494, 22));  // marketplace_featured:carousel_price_layer
+        IF_SETHIDE(true, comp(1494, 2));  // marketplace_featured:carousel_standard
+        IF_SETHIDE(false, comp(1494, 22));  // marketplace_featured:carousel_static
         script20598(97910806, int24);
     };
     script20595();

@@ -11,7 +11,7 @@ function script21385(): void {
     };
     if ((varbitclient_14908 >= int0)) {
         varbitclient_14911 = 1;
-        IF_SETONTIMER(callback(), comp(870, 17));
+        IF_SETONTIMER(callback(), comp(870, 17));  // adventure_guide_journey_main:journey_scroll_events
     };
     return;
 }

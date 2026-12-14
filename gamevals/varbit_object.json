@@ -1,6 +1,6 @@
 {
   "revision": 952,
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "entries": {
     "0": "polypore_charges",
     "581": "emrg_tick",
@@ -439,13 +439,13 @@
     "57599": "crafting_armour_current_item_xp_pool",
     "57600": "crafting_armour_miscuts",
     "59859": "anniversary_skillcapes_cape_redeem_token_skill_tracker",
-    "61728": "colossi_divination_obj_charges",
-    "61729": "pre_championship_sweet",
-    "61730": "pre_championship_savoury",
-    "61731": "pre_championship_bitter",
-    "61732": "pre_championship_sour",
-    "61733": "pre_championship_fruity",
-    "61734": "pre_championship_spicy",
-    "61745": "havenhythe_hero_painting_id"
+    "61516": "colossi_divination_obj_charges",
+    "61527": "havenhythe_hero_painting_id",
+    "61934": "pre_championship_sweet",
+    "61935": "pre_championship_savoury",
+    "61936": "pre_championship_bitter",
+    "61937": "pre_championship_sour",
+    "61938": "pre_championship_fruity",
+    "61939": "pre_championship_spicy"
   }
 }

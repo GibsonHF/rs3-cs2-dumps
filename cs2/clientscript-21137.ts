@@ -2,7 +2,7 @@
 function script21137(): void {
     var int0 = 106364933;
     CC_DELETEALL(int0);
-    CC_DELETEALL(comp(1623, 9));  // plugin_hub_parent_manage_permissions:permissions_scrollbar
+    CC_DELETEALL(comp(1623, 9));  // toplevel_v2_plugin_content:info_layer
     var int1 = 0;
     unk12054();
     var int2 = [];

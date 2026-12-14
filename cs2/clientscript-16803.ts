@@ -1,6 +1,6 @@
 //
 function script16803(string0: string): void {
-    if ((IF_HASSUBMODAL(comp(1477, 728), 517) == 0)) {  // toplevel_v2:bank_window_background
+    if ((IF_HASSUBMODAL(comp(1477, 728), 517) == 0)) {  // toplevel_v2:bank_window
         IF_RESUME_PAUSEBUTTON(33882451);
         IF_SETHIDE(true, comp(517, 330));  // bank:confirm_withdraw_item_layer
         return;

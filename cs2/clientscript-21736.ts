@@ -1,6 +1,6 @@
 //
 function script21736(): void {
-    var int0 = comp(1661, 2);  // christmas_advent_calendar:calendar_layer
+    var int0 = comp(1661, 2);  // minigames_default:build_layer
     var int1 = 8;
     var int2 = 0;
     var int3 = 0;

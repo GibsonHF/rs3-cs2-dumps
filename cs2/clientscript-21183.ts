@@ -3,8 +3,8 @@ function script21183(): void {
     stack(-1);
     unk11777();
     if (BRANCH_EQUALS(1)) {
-        IF_SETHIDE(true, comp(1586, 29));
-        IF_SETHIDE(false, comp(1586, 5));  // plugin_hub_parent_manage:sort
+        IF_SETHIDE(true, comp(1586, 29));  // plugin_hub_parent_browse:auth_layer
+        IF_SETHIDE(false, comp(1586, 5));  // plugin_hub_parent_browse:content
         stack(int0);
         stack(int1);
         stack(int2);
@@ -33,7 +33,7 @@ function script21183(): void {
         IF_SETHIDE(false, int1);
         return;
     };
-    IF_SETONTIMER(callback(), comp(1586, 1));  // plugin_hub_parent_manage:rebuild_listener
+    IF_SETONTIMER(callback(), comp(1586, 1));  // plugin_hub_parent_browse:rebuild_listener
     if ((varclient_8501 == -1)) {
         varclient_8501 = 0;
     };
@@ -89,7 +89,7 @@ function script21183(): void {
         IF_SETHIDE(false, int1);
         return;
     };
-    IF_SETHIDE(false, comp(1586, 5));  // plugin_hub_parent_manage:sort
+    IF_SETHIDE(false, comp(1586, 5));  // plugin_hub_parent_browse:content
     stack(int0);
     stack(int1);
     stack(int2);

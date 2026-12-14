@@ -108,7 +108,7 @@ function script21401(): void {
         int13 = (int13 + 1);
     };
     var int22 = IF_GETPARENTLAYER(int0);
-    CC_DELETEALL(comp(1245, 8));
+    CC_DELETEALL(comp(1245, 8));  // adventure_guide_path_embed:path_scrollbar
     if (((int3 == 0) || (int12 <= IF_GETWIDTH(int22)))) {
         IF_SETSCROLLPOS(0, 0, int0);
     };

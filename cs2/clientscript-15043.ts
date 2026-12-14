@@ -1,5 +1,5 @@
 //
 function script15043(): void {
-    IF_SETHIDE(true, comp(105, 240));  // stockmarket:loading_layer ?
+    IF_SETHIDE(true, comp(105, 240));  // stockmarket:loading_layer
     return;
 }

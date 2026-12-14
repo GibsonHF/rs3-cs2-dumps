@@ -1,7 +1,7 @@
 //
 function script21342(): void {
-    IF_SETONTIMER(callback(), comp(870, 1));
-    if ((IF_FIND(comp(870, 8)) == 1)) {
+    IF_SETONTIMER(callback(), comp(870, 1));  // adventure_guide_journey_main:resize
+    if ((IF_FIND(comp(870, 8)) == 1)) {  // adventure_guide_journey_main:left_panel_list
         stack(57016329);
         stack(57016328);
         stack(cc_getparam(8060));

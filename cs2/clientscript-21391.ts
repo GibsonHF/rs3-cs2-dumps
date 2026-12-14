@@ -18,7 +18,7 @@ function script21391(): void {
         stack(varbitclient_14888);
         stack(6);
         script21346();
-        IF_SETONTIMER(callback(), comp(870, 17));
+        IF_SETONTIMER(callback(), comp(870, 17));  // adventure_guide_journey_main:journey_scroll_events
         return;
     };
     stack(21391);
